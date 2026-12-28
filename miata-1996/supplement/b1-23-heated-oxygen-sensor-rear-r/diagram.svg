@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 184" width="192" height="184" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect class="background" x="0" y="0" width="192" height="184" fill="#ffffff"/>
+  <g class="visual-layer">
+    <polygon class="el" data-kind="component" data-id="heated_oxygen_sensor_rear" points="16,15 160,15 160,166 16,166" fill="none" stroke="#141414" stroke-width="4.72" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="el" data-kind="label" data-id="label-0" x="56" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">B/Y</text>
+    <text class="el" data-kind="label" data-id="label-1" x="119" y="67" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">R/L</text>
+    <text class="el" data-kind="label" data-id="label-2" x="56" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">B</text>
+    <text class="el" data-kind="label" data-id="label-3" x="119" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">B/L</text>
+  </g>
+  <g class="hit-layer">
+    <g class="hit" data-kind="component" data-id="heated_oxygen_sensor_rear"><rect x="9.64" y="8.64" width="156.72" height="163.72" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-0"><rect x="28.39" y="48.03" width="55.22" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-1"><rect x="93.06" y="47.03" width="51.89" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-2"><rect x="42.56" y="95.03" width="26.89" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-3"><rect x="93.06" y="95.03" width="51.89" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+  </g>
+</svg>

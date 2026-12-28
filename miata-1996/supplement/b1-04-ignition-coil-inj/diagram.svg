@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect class="background" x="0" y="0" width="160" height="70" fill="#ffffff"/>
+  <g class="visual-layer">
+    <polygon class="el" data-kind="component" data-id="ignition_coil" points="8,5 84,5 84,62 8,62" fill="none" stroke="#141414" stroke-width="4.72" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="el" data-kind="label" data-id="label-0" x="47" y="33" font-family="DejaVu Sans, Arial, sans-serif" font-size="21.53" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">L/Y</text>
+  </g>
+  <g class="hit-layer">
+    <g class="hit" data-kind="component" data-id="ignition_coil"><rect x="1.64" y="-1.36" width="88.72" height="69.72" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-0"><rect x="25.99" y="16.62" width="42.01" height="32.76" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+  </g>
+</svg>

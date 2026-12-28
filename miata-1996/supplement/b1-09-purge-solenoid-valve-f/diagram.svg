@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 138" width="224" height="138" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect class="background" x="0" y="0" width="224" height="138" fill="#ffffff"/>
+  <g class="visual-layer">
+    <polygon class="el" data-kind="component" data-id="purge_solenoid_valve" points="22,17 188,17 188,120 22,120" fill="none" stroke="#141414" stroke-width="4.72" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="el" data-kind="label" data-id="label-0" x="69" y="69" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">Y/R</text>
+    <text class="el" data-kind="label" data-id="label-1" x="141" y="69" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">W/R</text>
+  </g>
+  <g class="hit-layer">
+    <g class="hit" data-kind="component" data-id="purge_solenoid_valve"><rect x="15.64" y="10.64" width="178.72" height="115.72" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-0"><rect x="41.39" y="49.03" width="55.22" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-1"><rect x="113.39" y="49.03" width="55.22" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+  </g>
+</svg>

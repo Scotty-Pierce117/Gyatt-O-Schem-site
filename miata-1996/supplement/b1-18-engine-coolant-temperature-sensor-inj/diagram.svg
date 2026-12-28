@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 140" width="224" height="140" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect class="background" x="0" y="0" width="224" height="140" fill="#ffffff"/>
+  <g class="visual-layer">
+    <polygon class="el" data-kind="component" data-id="engine_coolant_temperature_sensor" points="8,18 205,18 205,133 8,133" fill="none" stroke="#141414" stroke-width="4.72" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="el" data-kind="label" data-id="label-0" x="69" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">B/L</text>
+    <text class="el" data-kind="label" data-id="label-1" x="143" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">L/W</text>
+  </g>
+  <g class="hit-layer">
+    <g class="hit" data-kind="component" data-id="engine_coolant_temperature_sensor"><rect x="1.64" y="11.64" width="209.72" height="127.72" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-0"><rect x="43.06" y="56.03" width="51.89" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-1"><rect x="117.06" y="56.03" width="51.89" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+  </g>
+</svg>
