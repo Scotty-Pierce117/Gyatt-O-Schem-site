@@ -1,0 +1,37 @@
+schema: 2
+page:
+  id: b1-04-ignition-coil-inj
+  title: B1-04 Ignition Coil (INJ)
+  source_page: 3447
+  image_size:
+  - 160
+  - 70
+  status: partial
+  verified: false
+components:
+- id: ignition_coil
+  type: box
+  name: IGNITION COIL
+  box:
+  - 8
+  - 5
+  - 84
+  - 62
+  label_position: none
+labels:
+- text: L/Y
+  at:
+  - 47
+  - 33
+  halign: center
+wires: []
+omitted:
+- what: Connector-housing side-view / profile silhouette (unlabelled)
+  where: right-hand shape, outer rectangle ~[91, 14, 148, 52]; horizontal rail at y≈23-25 splitting a narrow upper slot (y≈17-22) from a larger lower body (y≈26-50); 1-px latch bumps on the right edge at y≈37-38 and y≈48; ticks along the bottom edge at y≈53 (x≈92-106, 111-115, 126-128, 133-135)
+  why: Schema v2 has no connector-housing / connector-face / side-view element. The shape carries no text or wire and is not an electrical device; modelling it as a second `box` component would invent a device, and any pin or wire would invent an electrical connection. It is therefore left out of the geometry and described here.
+- what: Heavy/irregular border line-art of the left front-view square (4-px border strokes, small notch in the top border, small breaks/ticks along the bottom border)
+  where: 'left square [8, 5, 84, 62]: top-border notch at x≈59-61, y≈5-8; bottom-border ticks at y≈59, x≈71-73 and 78-84'
+  why: Schema v2 `box` components draw a plain rectangle only; stroke weight, keying notches and border ticks are connector drawing/scan details with no schema representation.
+- what: Connector title / locator text (e.g. 'B1-04', 'IGNITION COIL (INJ)'), view-direction arrow, pin numbering and wire count
+  where: not present anywhere in the 160x70 strip (all margins are blank)
+  why: The strip carries only the 'L/Y' callout and the two drawn outlines; the connector id and title come from the manifest / surrounding manual pages (the reference connector view is on manual page 3320), not from this image. Nothing is invented to fill the gap.

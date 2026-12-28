@@ -1,0 +1,65 @@
+schema: 2
+page:
+  id: b1-24-egr-boost-sensor-f
+  title: B1-24 EGR Boost Sensor (F)
+  source_page: 3447
+  image_size:
+  - 368
+  - 172
+  status: partial
+  verified: false
+components:
+- id: egr_boost_sensor
+  type: box
+  name: EGR BOOST SENSOR
+  box:
+  - 6
+  - 22
+  - 346
+  - 164
+  label_position: none
+labels:
+- text: BR/B
+  at:
+  - 66
+  - 94
+  size: 20
+  halign: center
+- text: B/L
+  at:
+  - 139
+  - 94
+  size: 20
+  halign: center
+- text: LG/W
+  at:
+  - 213
+  - 92
+  size: 20
+  halign: center
+- text: B/Y
+  at:
+  - 285
+  - 92
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Outer housing shell outline detail: stadium-like rounded-rectangle walls (~3 px heavy stroke, corner radius ~20-25 px) with small serrated/tick marks along parts of the top and bottom walls (only the plain rectangle [6, 22, 346, 164] is carried by the `box` component)'
+  where: 'outer housing x6-346, y22-164 (slight scan skew, right side ~3-5 px higher than left): left wall x6-8, y~52-138; right wall x344-346, y~53-130; top wall y~22-28 (interrupted at x134-218 by the raised tab); bottom wall y~159-164; rounded corners at all four corners'
+  why: Schema v2 `box` components are plain rectangles without stroke width, corner radius or wall-detail properties.
+- what: Raised top-centre locating tab containing an X-marked latch rectangle
+  where: tab outer x134-218, y6-24 (side walls x134-136 and x216-218, top wall y6-8); internal latch rectangle x143-210, y19-40 (top wall y19-22, side walls x143-146 and x207-210, bottom sits on the inner shroud top wall y38-40) with an X mark inside at approx x147-207, y22-38
+  why: Schema v2 has no tab / notch / latch element for component housings.
+- what: Nested inner rounded-rectangle shroud, upper and lower inner arch lines around the cavity block, and the two side latch bars at mid-height
+  where: 'inner shroud envelope x20-333, y36-151 (~3 px walls, rounded corners): left wall x20-22 y~57-133, right wall x330-333 y~57-133, top wall y36-41, bottom wall y146-151; upper arch horizontal line y~50-55 spanning x~54-301, ends curving down to the cavity block top wall at left x~47-50 (y~56-66) and right x~302-305 (y~52-65); lower arch horizontal line y~131-136 spanning x~51-302, ends curving up to the cavity block bottom wall at left x~47-49 (y~121-134) and right x~302-305 (y~118-130); left side bars x6-22 at y107-110 and y121-124 (pocket y110-121); right side bars x330-346 at y103-106 and y118-121 (pocket y106-118)'
+  why: Schema v2 has no element for internal frames, ribs, pockets, bars or nested housing outlines inside a connector body.
+- what: 'Central 4-cell cavity strip: heavy-bordered (~3 px walls) rectangle split into four side-by-side cells by three vertical dividers, with small serration/tick marks along the walls'
+  where: 'block x29-324, y62-124 (slight scan skew, right side ~4 px higher than left): left wall x29-31 (y66-123); vertical dividers x102-104 (y66-123), x175-178 (y65-122) and x248-251 (y64-121); right wall x321-324 (y62-120); top wall y66-68 at left sloping to y62-65 at right; bottom wall y121-124 at left sloping to y118-120 at right; cell interiors x32-101 (y69-120), x105-174 (y69-120), x179-247 (y67-118) and x252-320 (y66-117)'
+  why: Schema v2 has no connector-face / cavity-grid / divider element and no stroke or serration properties.
+- what: Cavity / terminal positions and their wire-colour assignments (four side-by-side cells, one colour code per cell)
+  where: cell 1 x32-101, y69-120 (BR/B); cell 2 x105-174, y69-120 (B/L); cell 3 x179-247, y67-118 (LG/W); cell 4 x252-320, y66-117 (B/Y)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule and infer electrical connections the source does not draw, so the colour codes are kept as free-standing `labels`.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 368x172 image; the only printed content is the four cavity colour codes BR/B, B/L, LG/W and B/Y
+  why: The "B1-24 EGR Boost Sensor (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared; the cavity-to-terminal mapping is not inferred.

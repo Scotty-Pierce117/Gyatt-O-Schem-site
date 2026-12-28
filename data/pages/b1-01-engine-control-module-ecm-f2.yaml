@@ -1,0 +1,643 @@
+schema: 2
+page:
+  id: b1-01-engine-control-module-ecm-f2
+  title: B1-01 Engine Control Module (ECM) (F2)
+  source_page: 3447
+  image_size:
+  - 192
+  - 2050
+  status: partial
+  verified: false
+labels:
+- text: 1V
+  at:
+  - 16
+  - 43
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 62
+  - 43
+  size: 18
+  halign: center
+- text: LG
+  at:
+  - 117
+  - 43
+  size: 18
+  halign: center
+- text: 1U
+  at:
+  - 163
+  - 43
+  size: 18
+  halign: center
+- text: 1T
+  at:
+  - 16
+  - 133
+  size: 18
+  halign: center
+- text: G/L
+  at:
+  - 62
+  - 133
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 117
+  - 133
+  size: 18
+  halign: center
+- text: 1S
+  at:
+  - 163
+  - 133
+  size: 18
+  halign: center
+- text: 1R
+  at:
+  - 16
+  - 206
+  size: 18
+  halign: center
+- text: G
+  at:
+  - 62
+  - 206
+  size: 18
+  halign: center
+- text: G/B
+  at:
+  - 117
+  - 206
+  size: 18
+  halign: center
+- text: 1Q
+  at:
+  - 163
+  - 206
+  size: 18
+  halign: center
+- text: 1P
+  at:
+  - 16
+  - 280
+  size: 18
+  halign: center
+- text: L/O
+  at:
+  - 62
+  - 280
+  size: 18
+  halign: center
+- text: B/LG
+  at:
+  - 117
+  - 280
+  size: 18
+  halign: center
+- text: 1O
+  at:
+  - 163
+  - 280
+  size: 18
+  halign: center
+- text: 1N
+  at:
+  - 16
+  - 353
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 62
+  - 353
+  size: 18
+  halign: center
+- text: G/R
+  at:
+  - 117
+  - 353
+  size: 18
+  halign: center
+- text: 1M
+  at:
+  - 163
+  - 353
+  size: 18
+  halign: center
+- text: 1L
+  at:
+  - 16
+  - 427
+  size: 18
+  halign: center
+- text: BR/W
+  at:
+  - 62
+  - 427
+  size: 18
+  halign: center
+- text: LG/B
+  at:
+  - 117
+  - 427
+  size: 18
+  halign: center
+- text: 1K
+  at:
+  - 163
+  - 427
+  size: 18
+  halign: center
+- text: 1J
+  at:
+  - 16
+  - 499
+  size: 18
+  halign: center
+- text: R/W
+  at:
+  - 62
+  - 499
+  size: 18
+  halign: center
+- text: LG/Y
+  at:
+  - 117
+  - 499
+  size: 18
+  halign: center
+- text: 1I
+  at:
+  - 163
+  - 499
+  size: 18
+  halign: center
+- text: 1H
+  at:
+  - 16
+  - 572
+  size: 18
+  halign: center
+- text: R/B
+  at:
+  - 62
+  - 572
+  size: 18
+  halign: center
+- text: L/B
+  at:
+  - 117
+  - 572
+  size: 18
+  halign: center
+- text: 1G
+  at:
+  - 163
+  - 572
+  size: 18
+  halign: center
+- text: 1F
+  at:
+  - 16
+  - 646
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 62
+  - 646
+  size: 18
+  halign: center
+- text: Y/B
+  at:
+  - 117
+  - 646
+  size: 18
+  halign: center
+- text: 1E
+  at:
+  - 163
+  - 646
+  size: 18
+  halign: center
+- text: 1D
+  at:
+  - 16
+  - 738
+  size: 18
+  halign: center
+- text: W/B
+  at:
+  - 62
+  - 738
+  size: 18
+  halign: center
+- text: V
+  at:
+  - 117
+  - 738
+  size: 18
+  halign: center
+- text: 1C
+  at:
+  - 163
+  - 738
+  size: 18
+  halign: center
+- text: 1B
+  at:
+  - 16
+  - 812
+  size: 18
+  halign: center
+- text: L/W
+  at:
+  - 62
+  - 812
+  size: 18
+  halign: center
+- text: B/G
+  at:
+  - 117
+  - 812
+  size: 18
+  halign: center
+- text: 1A
+  at:
+  - 163
+  - 812
+  size: 18
+  halign: center
+- text: 3P
+  at:
+  - 16
+  - 939
+  size: 18
+  halign: center
+- text: L/Y
+  at:
+  - 62
+  - 939
+  size: 18
+  halign: center
+- text: B/L
+  at:
+  - 117
+  - 939
+  size: 18
+  halign: center
+- text: 3O
+  at:
+  - 163
+  - 939
+  size: 18
+  halign: center
+- text: 3N
+  at:
+  - 16
+  - 1011
+  size: 18
+  halign: center
+- text: B/Y
+  at:
+  - 62
+  - 1011
+  size: 18
+  halign: center
+- text: R/W
+  at:
+  - 117
+  - 1011
+  size: 18
+  halign: center
+- text: 3M
+  at:
+  - 163
+  - 1011
+  size: 18
+  halign: center
+- text: 3L
+  at:
+  - 16
+  - 1085
+  size: 18
+  halign: center
+- text: R
+  at:
+  - 62
+  - 1085
+  size: 18
+  halign: center
+- text: R/B
+  at:
+  - 117
+  - 1085
+  size: 18
+  halign: center
+- text: 3K
+  at:
+  - 163
+  - 1085
+  size: 18
+  halign: center
+- text: 3J
+  at:
+  - 16
+  - 1158
+  size: 18
+  halign: center
+- text: LG/R
+  at:
+  - 62
+  - 1158
+  size: 18
+  halign: center
+- text: LG/W
+  at:
+  - 117
+  - 1158
+  size: 18
+  halign: center
+- text: 3I
+  at:
+  - 163
+  - 1158
+  size: 18
+  halign: center
+- text: 3H
+  at:
+  - 16
+  - 1232
+  size: 18
+  halign: center
+- text: BR/B
+  at:
+  - 62
+  - 1232
+  size: 18
+  halign: center
+- text: L/W
+  at:
+  - 117
+  - 1232
+  size: 18
+  halign: center
+- text: 3G
+  at:
+  - 163
+  - 1232
+  size: 18
+  halign: center
+- text: 3F
+  at:
+  - 16
+  - 1305
+  size: 18
+  halign: center
+- text: R/B
+  at:
+  - 62
+  - 1305
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 117
+  - 1305
+  size: 18
+  halign: center
+- text: 3E
+  at:
+  - 163
+  - 1305
+  size: 18
+  halign: center
+- text: 3D
+  at:
+  - 16
+  - 1377
+  size: 18
+  halign: center
+- text: R/L
+  at:
+  - 62
+  - 1377
+  size: 18
+  halign: center
+- text: R/G
+  at:
+  - 117
+  - 1377
+  size: 18
+  halign: center
+- text: 3C
+  at:
+  - 163
+  - 1377
+  size: 18
+  halign: center
+- text: 3B
+  at:
+  - 16
+  - 1450
+  size: 18
+  halign: center
+- text: R/W
+  at:
+  - 62
+  - 1450
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 117
+  - 1450
+  size: 18
+  halign: center
+- text: 3A
+  at:
+  - 163
+  - 1450
+  size: 18
+  halign: center
+- text: 4Z
+  at:
+  - 16
+  - 1580
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 62
+  - 1580
+  size: 18
+  halign: center
+- text: L/W
+  at:
+  - 117
+  - 1580
+  size: 18
+  halign: center
+- text: 4Y
+  at:
+  - 163
+  - 1580
+  size: 18
+  halign: center
+- text: 4X
+  at:
+  - 16
+  - 1654
+  size: 18
+  halign: center
+- text: G
+  at:
+  - 62
+  - 1654
+  size: 18
+  halign: center
+- text: G/W
+  at:
+  - 117
+  - 1654
+  size: 18
+  halign: center
+- text: 4W
+  at:
+  - 163
+  - 1654
+  size: 18
+  halign: center
+- text: 4V
+  at:
+  - 16
+  - 1726
+  size: 18
+  halign: center
+- text: Y/B
+  at:
+  - 62
+  - 1726
+  size: 18
+  halign: center
+- text: Y
+  at:
+  - 117
+  - 1726
+  size: 18
+  halign: center
+- text: 4U
+  at:
+  - 163
+  - 1726
+  size: 18
+  halign: center
+- text: 4T
+  at:
+  - 16
+  - 1818
+  size: 18
+  halign: center
+- text: Y/R
+  at:
+  - 62
+  - 1818
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 117
+  - 1818
+  size: 18
+  halign: center
+- text: 4S
+  at:
+  - 163
+  - 1818
+  size: 18
+  halign: center
+- text: 4R
+  at:
+  - 16
+  - 1891
+  size: 18
+  halign: center
+- text: BR
+  at:
+  - 62
+  - 1891
+  size: 18
+  halign: center
+- text: L/O
+  at:
+  - 117
+  - 1891
+  size: 18
+  halign: center
+- text: 4Q
+  at:
+  - 163
+  - 1891
+  size: 18
+  halign: center
+- text: 4P
+  at:
+  - 16
+  - 1964
+  size: 18
+  halign: center
+- text: Y/W
+  at:
+  - 62
+  - 1964
+  size: 18
+  halign: center
+- text: Y
+  at:
+  - 117
+  - 1964
+  size: 18
+  halign: center
+- text: 4O
+  at:
+  - 163
+  - 1964
+  size: 18
+  halign: center
+- text: 4N
+  at:
+  - 16
+  - 2038
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 117
+  - 2038
+  size: 18
+  halign: center
+- text: 4M
+  at:
+  - 163
+  - 2038
+  size: 18
+  halign: center
+wires: []
+unreadable:
+- where: section 4, row 4N/4M, left cell (~x 40-88, y 2002-2050), around (62, 2025)
+  note: Only the leading characters "BR/" of the wire-colour code are visible before the image ends at y 2050; the rest of the code is cut off. No colour label is recorded for this cell (not a legend problem - the code is incomplete). The pin labels 4N and 4M in the same row are clipped at the bottom edge too but are still legible and are transcribed under labels.
+omitted:
+- what: Three bordered two-column pinout table grids (sections 1, 3 and 4), including all cell divider lines and the three blank spacer rows (section 1 after 1V/1U and after 1F/1E; section 4 after 4V/4U)
+  where: block 1 box ~[34, 5, 147, 849]; block 3 box ~[34, 901, 147, 1489]; block 4 box ~[35, 1542, 148, 2050]
+  why: Schema v2 has no table/grid or connector-face/pinout element, and the grid is not an electrical component or wire; inventing components/pins/wires to draw it would misrepresent the source. Every populated cell's printed pin id and colour code is transcribed as a free-standing label at its source position; the grid art itself is not represented.
+- what: 'Clip at the bottom edge: rest of the 4N/4M row (left cell colour code, lower part of the 4N/4M pin labels, bottom border) and any further section 4 rows below y 2050'
+  where: y >= 2050 (row 4N/4M starts at y 2002 and follows the ~72 px row pitch of the other rows; image height is 2050)
+  why: Source image is clipped at the bottom edge; whatever lies below y 2050 is absent from the source and must not be reconstructed from memory. status is partial.
+- what: Connector title/heading, section headings, pinout legend or view-direction note
+  where: not present anywhere in the 192x2050 strip
+  why: The strip contains only the pin ids, cell colour codes/"*" marks and grid lines; no heading text is printed on the image (the connectors/title in the manifest come from the manual's surrounding pages, not this image).

@@ -1,0 +1,390 @@
+schema: offpage-targets-1
+pages:
+  at-charging-and-starting-system:
+    op_1:
+      number: 1
+      destinations:
+      - name: TRANSMISSION CONTROL MODULE
+        section: H-1
+        targets:
+        - ec-at-control-system
+        note: ''
+      - name: CRUISE CONTROL MODULE
+        section: Q
+        targets:
+        - cruise-control-system
+        note: ''
+    op_2:
+      number: 2
+      destinations:
+      - name: INSTRUMENT CLUSTER
+        section: C-b
+        targets:
+        - instrument-cluster-c-b
+        note: ''
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1c
+        targets:
+        - engine-control-system
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: B-1c circuit sheet is engine-control-system (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+  audio-system-type-2:
+    op_33:
+      number: 33
+      destinations:
+      - name: VEHICLE SPEED SENSOR
+        section: C-b
+        targets:
+        - instrument-cluster-c-b
+        note: VSS is part of the C-B instrument-cluster circuit (see notes/instrument-cluster-c-b.md; VSS detail is not a visible YAML component).
+  cooling-fan:
+    op_63:
+      number: 63
+      destinations:
+      - name: MAIN RELAY
+        section: B-1a
+        targets:
+        - ignition-system-engine-control-system
+        - b1-02-main-relay-e
+        note: B-1a circuit sheet (ignition-system-engine-control-system) contains MAIN RELAY; b1-02-main-relay-e is the B1-02 connector-face strip titled MAIN RELAY.
+    op_13:
+      number: 13
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1c
+        targets:
+        - engine-control-system
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: B-1c circuit sheet is engine-control-system (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+      - name: DATA LINK CONNECTOR
+        section: U
+        targets:
+        - data-link-connectors
+        note: Data Link Connectors page (section U).
+  data-link-connectors:
+    op_55:
+      number: 55
+      destinations:
+      - name: SAS UNIT
+        section: S
+        targets:
+        - air-bag-system
+        note: air-bag-system contains the SAS UNIT (Supplemental Restraint System).
+    op_4:
+      number: 4
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1a
+        targets:
+        - ignition-system-engine-control-system
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: B-1a circuit sheet is ignition-system-engine-control-system (contains the ECM bar/off-page ECM reference); the three B1-01 pages are ECM connector pinout strips (F2).
+    op_11:
+      number: 11
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1c
+        targets:
+        - engine-control-system
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: B-1c circuit sheet is engine-control-system (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+  daytime-running-lights:
+    op_41:
+      number: 41
+      destinations:
+      - name: HEADLIGHT RELAY
+        section: E-1
+        targets:
+        - headlights-retractable-and-front-fog-lights
+        note: E-1 headlights/retractable/front-fog page contains HEADLIGHT RELAY.
+  engine-control-module:
+    op_65:
+      number: 65
+      destinations:
+      - name: HEATED OXYGEN SENSOR (REAR)
+        section: B-1a
+        targets:
+        - b1-23-heated-oxygen-sensor-rear-r
+        - ignition-system-engine-control-system
+        note: b1-23-heated-oxygen-sensor-rear-r is the B1-23 connector-face strip titled HEATED OXYGEN SENSOR (REAR); ignition-system-engine-control-system is the B-1a circuit sheet (notes mention the rear sensor in the Mitchell recovery; the separately drawn LEMON sensor circuit is the front sensor on this sheet).
+    op_6:
+      number: 6
+      destinations:
+      - name: HEATED OXYGEN SENSOR (FRONT)
+        section: B-1a
+        targets:
+        - b1-06-heated-oxygen-sensor-front-f
+        - ignition-system-engine-control-system
+        note: b1-06-heated-oxygen-sensor-front-f is the B1-06 connector-face strip titled HEATED OXYGEN SENSOR (FRONT); ignition-system-engine-control-system is the B-1a circuit sheet that directly contains HEATED OXYGEN SENSOR (FRONT).
+  headlights-retractable-and-front-fog-lights:
+    op_41:
+      number: 41
+      destinations:
+      - name: DAYTIME RUNNING LIGHT (DRL) CONTROL MODULE
+        section: E-2
+        targets:
+        - daytime-running-lights
+        note: ''
+    op_34:
+      number: 34
+      destinations:
+      - name: INSTRUMENT CLUSTER
+        section: C-b
+        targets:
+        - instrument-cluster-c-b
+        note: ''
+      - name: ILLUMINATION LIGHTS
+        section: I-1
+        targets:
+        - illumination-lights
+        note: ''
+      - name: AUDIO UNIT
+        section: J-1, 2
+        targets:
+        - audio-system-type-1
+        - audio-system-type-2
+        note: Audio system is split across two variant pages, Audio System (Type 1) and Audio System (Type 2); both contain AUDIO UNIT, so both are offered as candidates.
+    op_20:
+      number: 20
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1c
+        targets:
+        - engine-control-system
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: B-1c circuit sheet is engine-control-system (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+      - name: PARKING LIGHTS, FRONT SIDE MARKER LIGHTS, LICENCE PLATE LIGHTS, REAR SIDE MARKER LIGHTS, TAILLIGHTS
+        section: E-3
+        targets:
+        - parking-marker-and-tail-lights
+        note: ''
+    op_39:
+      number: 39
+      destinations:
+      - name: INSTRUMENT CLUSTER
+        section: C-b
+        targets:
+        - instrument-cluster-c-b
+        note: ''
+  horn-brake-and-backup-lights:
+    op_56:
+      number: 56
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1c
+        targets:
+        - engine-control-system
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: B-1c circuit sheet is engine-control-system (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+      - name: SHIFT-LOCK ACTU
+        section: H-2
+        targets:
+        - at-shift-lock-and-key-interlock
+        note: Printed text is clipped at the right edge ('SHIFT-LOCK ACTU'); H-2 and notes confirm SHIFT-LOCK ACTUATOR on the AT Shift-Lock System, Key Interlock System page.
+      - name: CRUISE CONTROL MODULE
+        section: Q
+        targets:
+        - cruise-control-system
+        note: ''
+      - name: ABS CONTROL MODULE
+        section: O-b
+        targets:
+        - antilock-brake-system-o-b
+        note: O-b page (Antilock Brake System (O-B)); O-A is the separate O-a page.
+  ignition-system-engine-control-system:
+    op_64:
+      number: 64
+      destinations:
+      - name: GENERATOR
+        section: A-1, 2
+        targets:
+        - at-charging-and-starting-system
+        - mt-charging-and-starting-system
+        note: A-1 (AT) and A-2 (MT) are the AT/MT Charging System, Starting System pages; the generator/alternator charging half is clipped off the right edge of both scans (per notes, confirmed by Mitchell recovery).
+    op_63:
+      number: 63
+      destinations:
+      - name: COOLING FAN RELAY
+        section: B-3
+        targets:
+        - cooling-fan
+        - cooling-fan-block-diagram
+        note: B-3 cooling-fan circuit page contains COOLING FAN RELAY; cooling-fan-block-diagram is the companion block diagram from the same manual page (source 3455).
+    op_5:
+      number: 5
+      destinations:
+      - name: FUEL INJE SOLENOID
+        section: ''
+        targets: []
+        note: 'unresolved: bracketed block clipped at the right edge - printed lines ''FUEL INJE'' / ''SOLENOID'' are fragments of a cut-off fuel-injection solenoid destination; no section code readable.'
+      - name: CAMSHAFT
+        section: ''
+        targets: []
+        note: 'unresolved: clipped at the right edge; full name and section code cut off. Possible candidates (not asserted): engine-control-module (CAMSHAFT POSITION SENSOR circuit), b1-16-camshaft-position-sensor-f (connector-face strip).'
+      - name: MASS AIR
+        section: ''
+        targets: []
+        note: 'unresolved: clipped at the right edge; the following line is ''(SECTION'' with the code cut off. Possible candidates (not asserted): engine-control-module (MASS AIR FLOW SENSOR circuit), b1-17-mass-air-flow-sensor-f (connector-face strip).'
+      - name: FUEL PUMP
+        section: ''
+        targets: []
+        note: 'unresolved: clipped at the right edge; the following line is ''(SECTION'' with the code cut off. No dedicated fuel-pump circuit page among the LEMON pages (control-system-diagram-1/2 show FUEL PUMP only in system diagrams).'
+      - name: DATA LINK
+        section: ''
+        targets:
+        - data-link-connectors
+        note: 'partially resolved: clipped at the right edge - only ''DATA LINK'' is readable and the following ''(SECTION'' code is cut off; mapped to data-link-connectors on the readable name alone (rest of name/section not asserted).'
+    op_65:
+      number: 65
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1b
+        targets:
+        - engine-control-module
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: Printed text clipped at the right edge ('ENGINE CONTRO' / 'MODULE (ECM)' / '(SECTION B-1b', missing closing paren); wording and B-1b section confirmed by visible fragment + notes. B-1b circuit sheet is engine-control-module (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+    op_6:
+      number: 6
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1b
+        targets:
+        - engine-control-module
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: Printed text clipped at the right edge ('ENGINE CONTRO' / 'MODULE (ECM)' / '(SECTION B-1b', missing closing paren); wording and B-1b section confirmed by visible fragment + notes. B-1b circuit sheet is engine-control-module (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+  illumination-lights:
+    op_34:
+      number: 34
+      destinations:
+      - name: TNS RELAY
+        section: E-1
+        targets:
+        - headlights-retractable-and-front-fog-lights
+        note: E-1 headlights/retractable/front-fog page contains TNS RELAY.
+    op_40:
+      number: 40
+      destinations:
+      - name: INSTRUMENT CLUSTER
+        section: C-b
+        targets:
+        - instrument-cluster-c-b
+        note: ''
+      - name: AUDIO UNIT
+        section: J-1
+        targets:
+        - audio-system-type-1
+        - audio-system-type-2
+        note: 'J-1 audio unit: Audio system is split across two variant pages, Audio System (Type 1) and Audio System (Type 2); both contain AUDIO UNIT, so both are offered as candidates.'
+  instrument-cluster-c-b:
+    op_30:
+      number: 30
+      destinations:
+      - name: TRANSMISSION CONTROL MODULE
+        section: H-1
+        targets:
+        - ec-at-control-system
+        note: ''
+    op_2:
+      number: 2
+      destinations:
+      - name: STARTING SYSTEM
+        section: A-1
+        targets:
+        - at-charging-and-starting-system
+        note: A-1 is the AT Starting System page (wire V, AT annotation per source/notes; A-2 is MT).
+    op_60:
+      number: 60
+      destinations:
+      - name: STARTING SYSTEM
+        section: A-2
+        targets:
+        - mt-charging-and-starting-system
+        note: A-2 is the MT Starting System page (wire B/L, MT annotation per source/notes; A-1 is AT).
+    op_62:
+      number: 62
+      destinations:
+      - name: INSTRUMENT CLUSTER
+        section: C-a
+        targets:
+        - instrument-cluster-c-a
+        note: Source text is only '(SECTION C-a)'; the destination name comes from the INSTRUMENT CLUSTER heading printed directly above the block on the page. Targets the C-A half of the instrument-cluster diagram.
+    op_31:
+      number: 31
+      destinations:
+      - name: FLASHER UNIT
+        section: F-1
+        targets:
+        - turn-and-hazard-warning-lights
+        note: F-1 Turn And Hazard Warning Lights page; the flasher unit is in the clipped right-hand area (per notes).
+    op_32:
+      number: 32
+      destinations:
+      - name: FLASHER UNIT
+        section: F-1
+        targets:
+        - turn-and-hazard-warning-lights
+        note: F-1 Turn And Hazard Warning Lights page; the flasher unit is in the clipped right-hand area (per notes).
+  mt-charging-and-starting-system:
+    op_60:
+      number: 60
+      destinations:
+      - name: INSTRUMENT CLUSTER
+        section: C-b
+        targets:
+        - instrument-cluster-c-b
+        note: ''
+    op_2:
+      number: 2
+      destinations:
+      - name: ENGINE CONTROL MODULE (ECM)
+        section: B-1c
+        targets:
+        - engine-control-system
+        - b1-01-engine-control-module-ecm-f2
+        - b1-01-engine-control-module-ecm-f2-2
+        - b1-01-engine-control-module-ecm-f2-3
+        note: B-1c circuit sheet is engine-control-system (contains ENGINE CONTROL MODULE (ECM)); the three B1-01 pages are ECM connector pinout strips (F2).
+  parking-marker-and-tail-lights:
+    op_20:
+      number: 20
+      destinations:
+      - name: TNS RELAY
+        section: E-1
+        targets:
+        - headlights-retractable-and-front-fog-lights
+        note: E-1 headlights/retractable/front-fog page contains TNS RELAY.
+  power-antenna:
+    op_54:
+      number: 54
+      destinations:
+      - name: AUDIO UNIT
+        section: J-1, 2
+        targets:
+        - audio-system-type-1
+        - audio-system-type-2
+        note: Audio system is split across two variant pages, Audio System (Type 1) and Audio System (Type 2); both contain AUDIO UNIT, so both are offered as candidates.
+  sound-warning-system:
+    op_53:
+      number: 53
+      destinations:
+      - name: INTERIOR LIGHT
+        section: I-2
+        targets:
+        - cigarette-interior-trunk-lights-rear-defroster
+        note: I-2 page title includes Interior Light and its notes cover the interior-light circuit (clipped right-hand area, confirmed by Mitchell notes).

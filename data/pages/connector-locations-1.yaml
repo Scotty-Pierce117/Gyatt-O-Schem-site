@@ -1,0 +1,415 @@
+schema: 2
+page:
+  id: connector-locations-1
+  title: Connector Locations 1
+  source_page: 3447
+  image_size:
+  - 2050
+  - 1616
+  status: partial
+  verified: false
+labels:
+- text: '[GREEN]'
+  at:
+  - 118
+  - 259
+  size: 16
+  halign: left
+- text: (F) - (E)
+  at:
+  - 118
+  - 279
+  size: 16
+  halign: left
+- text: X-09
+  at:
+  - 181
+  - 306
+  size: 20
+  halign: center
+- text: (F) - (E)
+  at:
+  - 32
+  - 383
+  size: 16
+  halign: left
+- text: X-08
+  at:
+  - 95
+  - 412
+  size: 20
+  halign: center
+- text: '[BLACK] ← MT'
+  at:
+  - 5
+  - 446
+  size: 16
+  halign: left
+- text: (F) - (E)
+  at:
+  - 5
+  - 466
+  size: 16
+  halign: left
+- text: X-12
+  at:
+  - 70
+  - 493
+  size: 20
+  halign: center
+- text: MAIN
+  at:
+  - 272
+  - 146
+  size: 16
+  halign: left
+- text: FUSE
+  at:
+  - 272
+  - 165
+  size: 16
+  halign: left
+- text: BLOCK
+  at:
+  - 272
+  - 184
+  size: 16
+  halign: left
+- text: X-02
+  at:
+  - 336
+  - 212
+  size: 20
+  halign: center
+- text: MAIN
+  at:
+  - 443
+  - 103
+  size: 16
+  halign: left
+- text: FUSE
+  at:
+  - 443
+  - 122
+  size: 16
+  halign: left
+- text: BLOCK
+  at:
+  - 443
+  - 142
+  size: 16
+  halign: left
+- text: X-01
+  at:
+  - 508
+  - 170
+  size: 20
+  halign: center
+- text: MAIN
+  at:
+  - 618
+  - 120
+  size: 16
+  halign: left
+- text: RELAY
+  at:
+  - 618
+  - 141
+  size: 16
+  halign: left
+- text: B1-02
+  at:
+  - 620
+  - 167
+  size: 20
+  halign: left
+- text: '[BLACK]'
+  at:
+  - 820
+  - 80
+  size: 16
+  halign: left
+- text: MAIN
+  at:
+  - 820
+  - 99
+  size: 16
+  halign: left
+- text: FUSE
+  at:
+  - 820
+  - 119
+  size: 16
+  halign: left
+- text: BLOCK
+  at:
+  - 820
+  - 139
+  size: 16
+  halign: left
+- text: X-03
+  at:
+  - 882
+  - 168
+  size: 20
+  halign: center
+- text: (F) - (E)
+  at:
+  - 1004
+  - 178
+  size: 16
+  halign: left
+- text: X-10
+  at:
+  - 1066
+  - 206
+  size: 20
+  halign: center
+- text: '[GRAY]'
+  at:
+  - 1166
+  - 249
+  size: 16
+  halign: left
+- text: (F) - (INJ)
+  at:
+  - 1166
+  - 268
+  size: 16
+  halign: left
+- text: X-15
+  at:
+  - 1230
+  - 297
+  size: 20
+  halign: center
+- text: '[GRAY]'
+  at:
+  - 1215
+  - 363
+  size: 16
+  halign: left
+- text: IGNITION
+  at:
+  - 1215
+  - 383
+  size: 16
+  halign: left
+- text: COIL
+  at:
+  - 1215
+  - 402
+  size: 16
+  halign: left
+- text: B1-03
+  at:
+  - 1215
+  - 427
+  size: 20
+  halign: left
+- text: '[GRAY]'
+  at:
+  - 1397
+  - 430
+  size: 16
+  halign: left
+- text: IGNITION
+  at:
+  - 1397
+  - 450
+  size: 16
+  halign: left
+- text: COIL
+  at:
+  - 1397
+  - 470
+  size: 16
+  halign: left
+- text: B1-04
+  at:
+  - 1397
+  - 499
+  size: 20
+  halign: left
+- text: B1-06
+  at:
+  - 1478
+  - 749
+  size: 20
+  halign: left
+- text: HEATED
+  at:
+  - 1478
+  - 771
+  size: 16
+  halign: left
+- text: OXYGEN
+  at:
+  - 1478
+  - 790
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 1478
+  - 809
+  size: 16
+  halign: left
+- text: (FRONT)
+  at:
+  - 1478
+  - 829
+  size: 16
+  halign: left
+- text: '[BLACK]'
+  at:
+  - 1478
+  - 848
+  size: 16
+  halign: left
+- text: B1-05
+  at:
+  - 1136
+  - 1174
+  size: 20
+  halign: left
+- text: POWER
+  at:
+  - 1136
+  - 1189
+  size: 16
+  halign: left
+- text: STEERING
+  at:
+  - 1136
+  - 1210
+  size: 16
+  halign: left
+- text: PRESSURE
+  at:
+  - 1136
+  - 1229
+  size: 16
+  halign: left
+- text: SWITCH
+  at:
+  - 1136
+  - 1251
+  size: 16
+  halign: left
+- text: X-04
+  at:
+  - 1927
+  - 813
+  size: 20
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1862
+  - 833
+  size: 16
+  halign: left
+- text: (F2) - (R)
+  at:
+  - 1875
+  - 956
+  size: 16
+  halign: left
+- text: X-30
+  at:
+  - 1935
+  - 985
+  size: 20
+  halign: center
+- text: (F) - (F2)
+  at:
+  - 1711
+  - 1054
+  size: 16
+  halign: left
+- text: X-16
+  at:
+  - 1772
+  - 1083
+  size: 20
+  halign: center
+- text: (F) - (F2)
+  at:
+  - 1567
+  - 1138
+  size: 16
+  halign: left
+- text: X-17
+  at:
+  - 1630
+  - 1168
+  size: 20
+  halign: center
+- text: X-18
+  at:
+  - 1511
+  - 1321
+  size: 20
+  halign: center
+- text: (F) - (F2)
+  at:
+  - 1449
+  - 1345
+  size: 16
+  halign: left
+- text: '6'
+  at:
+  - 994
+  - 364
+  size: 16
+  halign: center
+- text: '2'
+  at:
+  - 1896
+  - 337
+  size: 16
+  halign: center
+- text: '1'
+  at:
+  - 1527
+  - 941
+  size: 16
+  halign: center
+- text: '3'
+  at:
+  - 393
+  - 1139
+  size: 16
+  halign: center
+wires: []
+unreadable:
+- where: bottom-right corner, boxed label starting at x≈2001, y≈1525-1580 (clipped by right edge)
+  note: 'Boxed connector callout clipped by the right edge: only ''X-'' of the boxed id and ''(F) -'' of the parenthetical line below it are visible; the connector number and the rest of the range are cut off.'
+omitted:
+- what: 'Any connector (`connectors[]`) or wire (`wires[]`) entries for the printed connector ids: the page draws only location callouts, with no wire runs, chevrons, harness symbols or electrical connections'
+  where: whole page
+  why: schema v2 `connectors` require an `axis` (chevron direction on a wire run) and are meant to be passed by wires; declaring them here would invent wires/chevrons/connections that are not in the source
+- what: Main under-hood / engine-bay pictorial illustration (car body outline, engine, harness routing, connectors and components line art)
+  where: left/centre of page, x≈185-1370, y≈275-1095
+  why: schema v2 has no pictorial-illustration or harness-routing element; the drawing shows no schematic electrical connections
+- what: Partial upper-right detail illustration (fuse-block / engine-compartment area with harness and connector art), cut off at the right edge
+  where: upper right, x≈1705-2050, y≈415-835 (clipped at x=2049)
+  why: schema v2 has no pictorial-illustration element; source image clipped at right edge
+- what: Partial lower-right detail illustration (body panel / front fascia with grommet and wiring detail), cut off at the right edge
+  where: lower right, x≈1685-2050, y≈1030-1500 (clipped at x=2049)
+  why: schema v2 has no pictorial-illustration element; source image clipped at right edge
+- what: 'Straight leader lines (no arrowheads) from every callout to its location in the drawings: X-01, X-02, X-03, X-04, X-08, X-09, X-10, X-12, X-15, X-16, X-17, X-18, X-30, B1-02, B1-03, B1-04, B1-05, B1-06 and numbered circles 1, 2, 3, 6 (the X-30 leader runs off the right edge)'
+  where: between the callout labels and the three illustrations across the whole page
+  why: schema v2 has no leader-line / callout-pointer element; the labels are recorded at their printed positions only
+- what: Rectangular frames drawn around the boxed connector labels X-01, X-02, X-03, X-04, X-08, X-09, X-10, X-12, X-15, X-16, X-17, X-18, X-30 and the clipped bottom-right label
+  where: 'frames approx: X-01 [444,144,572,176]; X-02 [273,187,400,218]; X-03 [820,142,945,174]; X-04 [1862,787,1992,819]; X-08 [31,385,160,420]; X-09 [116,280,246,314]; X-10 [1003,179,1130,212]; X-12 [5,465,136,499]; X-15 [1165,270,1295,302]; X-16 [1709,1056,1836,1089]; X-17 [1566,1140,1694,1173]; X-18 [1447,1293,1575,1325]; X-30 [1871,958,1999,990]; clipped bottom-right frame from x≈2001, y≈1525-1560'
+  why: schema v2 `labels` carry no frame/box attribute; the boxed callouts are transcribed as plain text labels
+- what: Circle outlines around the numbered callout digits 1, 2, 3 and 6
+  where: circles centred ≈[1527,932] (1), [1896,329] (2), [393,1130] (3), [994,356] (6), radius ≈15 px
+  why: schema v2 has no circled-number callout element; the digits are transcribed as labels
+- what: Remainder of the clipped boxed connector label at bottom right (only 'X-' and '(F) -' visible) and whatever it points to
+  where: bottom-right corner, x≈2001-2050, y≈1525-1580
+  why: source image clipped at right edge; the visible fragment is recorded under `unreadable`
+- what: 'All material beyond the right edge of the image: continuation of the upper-right and lower-right illustrations, the far end of the X-30 leader, and any further labels, callouts or numbered circles (numbered callouts 4 and 5 are not visible anywhere on this image; they may lie in the clipped region or elsewhere)'
+  where: x >= 2049 (right edge), full page height
+  why: source image clipped at right edge

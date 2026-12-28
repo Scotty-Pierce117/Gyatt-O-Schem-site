@@ -1,0 +1,409 @@
+schema: 2
+page:
+  id: mitchell-fig-26-charging-circuit
+  title: 'Fig. 26: Charging Circuit'
+  source_page: 27
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_mfb_bus
+  at:
+  - 558
+  - 1056
+- id: sp_wht
+  at:
+  - 558
+  - 1572
+- id: sp_blk_yel
+  at:
+  - 1818
+  - 1572
+- id: sp_cl_left
+  at:
+  - 1718
+  - 2012
+- id: sp_cl_right
+  at:
+  - 1818
+  - 2012
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  label_position: none
+  box:
+  - 468
+  - 1833
+  - 546
+  - 2064
+  pins:
+    pos:
+    - 507
+    - 1824
+    neg:
+    - 507
+    - 2075
+- id: alternator
+  type: box
+  name: ALTERNATOR
+  label_position: none
+  box:
+  - 1045
+  - 2040
+  - 1281
+  - 2294
+  pins:
+    bat:
+    - 1112
+    - 2040
+    grn:
+    - 1163
+    - 2024
+    blk:
+    - 1213
+    - 2024
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN FUSE
+  rating: 80A
+  pins:
+    top:
+    - 557
+    - 1106
+    bottom:
+    - 557
+    - 1165
+- id: fuel_inj_fuse
+  type: fuse
+  name: FUEL INJ FUSE
+  rating: 30A
+  pins:
+    top:
+    - 709
+    - 1106
+    bottom:
+    - 709
+    - 1165
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 10A (1995, 96) / 15A (1997)
+  pins:
+    top:
+    - 1818
+    - 1106
+    bottom:
+    - 1818
+    - 1165
+- id: charge_diode
+  type: diode
+  pins:
+    anode:
+    - 1718
+    - 1990
+    cathode:
+    - 1718
+    - 1970
+- id: charge_ind_lamp
+  type: lamp
+  name: CHARGE IND
+  pins:
+    left:
+    - 1718
+    - 2076
+    right:
+    - 1818
+    - 2076
+- id: charge_ind_resistor
+  type: resistor
+  pins:
+    left:
+    - 1727
+    - 2156
+    right:
+    - 1809
+    - 2156
+labels:
+- text: MAIN FUSE
+  at:
+  - 950
+  - 1022
+  halign: left
+- text: BLOCK
+  at:
+  - 950
+  - 1060
+  halign: left
+- text: (RIGHT REAR
+  at:
+  - 950
+  - 1096
+  halign: left
+- text: CORNER OF ENGINE
+  at:
+  - 950
+  - 1133
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 950
+  - 1169
+  halign: left
+- text: MAIN
+  at:
+  - 1487
+  - 1046
+  halign: left
+- text: RELAY
+  at:
+  - 1487
+  - 1083
+  halign: left
+- text: HOT IN ON
+  at:
+  - 1742
+  - 1001
+  halign: left
+- text: OR START
+  at:
+  - 1743
+  - 1038
+  halign: left
+- text: FUSE
+  at:
+  - 2145
+  - 1079
+  halign: left
+- text: BLOCK
+  at:
+  - 2145
+  - 1115
+  halign: left
+- text: (LEFT
+  at:
+  - 2156
+  - 1152
+  halign: left
+- text: KICK
+  at:
+  - 2145
+  - 1188
+  halign: left
+- text: PANEL)
+  at:
+  - 2145
+  - 1226
+  halign: left
+- text: STARTER
+  at:
+  - 860
+  - 2287
+  halign: center
+- text: ALTERNATOR
+  at:
+  - 1275
+  - 2052
+  halign: left
+- text: CHARGE IND
+  at:
+  - 1768
+  - 2194
+  halign: center
+- text: INSTRUMENT
+  at:
+  - 1777
+  - 2257
+  halign: center
+- text: CLUSTER
+  at:
+  - 1772
+  - 2294
+  halign: center
+- text: NCA
+  at:
+  - 484
+  - 2140
+  halign: center
+wires:
+- id: w_mfb_to_main_fuse
+  from: splice:sp_mfb_bus
+  to: main_fuse.top
+  verified: false
+- id: w_mfb_to_fuel_fuse
+  from: splice:sp_mfb_bus
+  to: fuel_inj_fuse.top
+  waypoints:
+  - - 709
+    - 1056
+  verified: false
+- id: w_blk_main_to_starter
+  from: splice:sp_mfb_bus
+  to:
+  - 861
+  - 2074
+  waypoints:
+  - - 507
+    - 1056
+  - - 507
+    - 1622
+  - - 911
+    - 1622
+  - - 911
+    - 2021
+  color: B
+  verified: false
+- id: w_main_fuse_out
+  from: main_fuse.bottom
+  to: splice:sp_wht
+  color: W
+  verified: false
+- id: w_wht_to_alternator
+  from: splice:sp_wht
+  to: alternator.bat
+  waypoints:
+  - - 1112
+    - 1572
+  color: W
+  verified: false
+- id: w_fuel_fuse_out
+  from: fuel_inj_fuse.bottom
+  to:
+  - 1415
+  - 1221
+  waypoints:
+  - - 709
+    - 1472
+  - - 1365
+    - 1472
+  - - 1365
+    - 1269
+  color: W/G
+  verified: false
+- id: w_whtgrn_to_alternator
+  from:
+  - 1415
+  - 1221
+  to: alternator.grn
+  waypoints:
+  - - 1416
+    - 1523
+  - - 1164
+    - 1523
+  color: W/G
+  verified: false
+- id: w_meter_in
+  from:
+  - 1818
+  - 1069
+  to: meter_fuse.top
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.bottom
+  to: splice:sp_blk_yel
+  color: B/Y
+  verified: false
+- id: w_blkyel_to_cluster
+  from: splice:sp_blk_yel
+  to: splice:sp_cl_right
+  color: B/Y
+  verified: false
+- id: w_whtblk_to_diode
+  from: alternator.blk
+  to: charge_diode.cathode
+  waypoints:
+  - - 1212
+    - 1572
+  - - 1718
+    - 1572
+  color: W/B
+  verified: false
+- id: w_diode_to_left_node
+  from: charge_diode.anode
+  to: splice:sp_cl_left
+  verified: false
+- id: w_left_node_to_lamp
+  from: splice:sp_cl_left
+  to: charge_ind_lamp.left
+  verified: false
+- id: w_left_node_to_resistor
+  from: splice:sp_cl_left
+  to: charge_ind_resistor.left
+  waypoints:
+  - - 1668
+    - 2012
+  - - 1668
+    - 2156
+  verified: false
+- id: w_right_node_to_lamp
+  from: splice:sp_cl_right
+  to: charge_ind_lamp.right
+  verified: false
+- id: w_right_node_to_resistor
+  from: splice:sp_cl_right
+  to: charge_ind_resistor.right
+  waypoints:
+  - - 1868
+    - 2012
+  - - 1868
+    - 2156
+  verified: false
+- id: w_batt_pos
+  from: battery.pos
+  to:
+  - 861
+  - 2074
+  waypoints:
+  - - 507
+    - 1671
+  - - 861
+    - 1671
+  color: B
+  verified: false
+- id: w_batt_neg
+  from: battery.neg
+  to:
+  - 507
+  - 2254
+  verified: false
+omitted:
+- what: Dashed MAIN FUSE BLOCK enclosure (dashed rectangle); its caption MAIN FUSE / BLOCK / (RIGHT REAR / CORNER OF ENGINE / COMPARTMENT) is transcribed as labels
+  where: box [451, 1017, 932, 1252] (upper-left of diagram)
+  why: schema v2 box has no dashed-outline style; contents (MAIN FUSE 80A, FUEL INJ FUSE 30A, bus and splice sp_mfb_bus) are transcribed individually
+- what: Dashed MAIN RELAY enclosure (empty dashed rectangle; no coil/contact internals drawn) and its bottom semicircular terminal cup
+  where: box [1357, 1035, 1473, 1200]; terminal cup bottom apex around (1415, 1221); caption MAIN / RELAY in labels
+  why: schema v2 box has no dashed-outline style and no relay element without drawn coil/contact; the two WHT/GRN wires end at bare coordinate [1415, 1221] at the relay terminal cup and are not joined in the wire graph (cf. mitchell-fig-01 MAIN RELAY)
+- what: Dashed FUSE BLOCK (LEFT KICK PANEL) enclosure (dashed rectangle); its caption FUSE / BLOCK / (LEFT / KICK / PANEL) is transcribed as labels
+  where: box [1762, 1069, 2131, 1252] (upper-right of diagram)
+  why: schema v2 box has no dashed-outline style; the METER FUSE internal and the HOT IN ON OR START caption are transcribed individually
+- what: Dashed STARTER enclosure (empty dashed rectangle; starter internals not drawn on this page) and the terminal cup above its top border
+  where: box [803, 2095, 917, 2256]; terminal cup around (844-877, 2074-2085); caption STARTER in labels
+  why: schema v2 box has no dashed-outline style; the two BLK wires end at bare coordinate [861, 2074] at the starter terminal cup and are not joined in the wire graph
+- what: Dashed INSTRUMENT CLUSTER enclosure (dashed rectangle); its caption INSTRUMENT / CLUSTER is transcribed as labels
+  where: box [1616, 1940, 1920, 2227] (lower-right of diagram)
+  why: schema v2 box has no dashed-outline style; contents (charge_diode, charge_ind_lamp, charge_ind_resistor, splices sp_cl_left/sp_cl_right, internal wires, CHARGE IND caption) are transcribed individually
+- what: Unlabelled battery chassis-ground glyph (filled dot with three decreasing horizontal bars) at the bottom of the NCA cable
+  where: dot centre (507, 2276) spanning x~497-518, y~2266-2287; bars y=2286 x=486-529, y=2295 x=495-521, y=2304 x=503-511; wire w_batt_neg ends at bare [507, 2254]
+  why: no printed Mitchell ground code; schema ground ids are the printed ground codes and coded point grounds are modelled only (cf. mitchell-fig-27/20 battery ground glyph)
+- what: Unlabelled alternator case chassis-ground glyph (filled dot on the generator circle bottom with three decreasing horizontal bars below)
+  where: dot centre ~(1163, 2292), bars around x=1136-1188, y=2308-2328 (directly on the alternator symbol, no conductor)
+  why: no printed Mitchell ground code; drawn directly on the alternator symbol with no wire; schema ground ids are printed ground codes (cf. mitchell-fig-27/20 unlabelled ground treatment)
+- what: 'Alternator generator body outline art: large circle (centre ~(1163, 2176), radius ~118) overlapped by the rectangular terminal housing [1061, 2040, 1265, ~2105]'
+  where: alternator symbol, x=1044-1282, y=2040-2294
+  why: 'schema v2 has no alternator/generator symbol type (components: battery, motor circle-M, box); modelled as a `box` component with the full symbol bbox [1045, 2040, 1281, 2294] and pins at the three top wire terminals'
+- what: 'Assembly-boundary arrowheads and semicircular terminal cups (open V arrows and cup/arch marks): MAIN FUSE BLOCK bottom at x=507, 557, 709 (down arrows tip y~1252, cups y~1258-1270); MAIN RELAY bottom cup at (1414, ~1210-1221); FUSE BLOCK top up arrow at x=1818 (tip y=1069) and bottom down arrow + cup at x=1818 (tip y~1252, cup y~1258-1270); INSTRUMENT CLUSTER top cups at x=1718, 1818 (y~1912-1925) and up arrows just inside the boundary (apex y~1940, wings to y~1956); STARTER top cup at (861, 2074-2085); ALTERNATOR top cups at (1163, 2024-2030) and (1213, 2024-2030)'
+  where: at the listed enclosure and component boundaries throughout the diagram
+  why: Mitchell arrowheads/cups carry no printed connector IDs and schema v2 has no arrowhead/cup decoration; wires pass continuously through boundary marks or end at the specified bare terminal coordinates
+- what: Dashed line style of the WHT span from MAIN FUSE bottom/cup down to splice sp_wht (x=557, y~1165-1572) and of the BLK/YEL span from METER FUSE bottom/cup down to splice sp_blk_yel (x=1818, y~1165-1572)
+  where: x=557, y 1269-1572 and x=1818, y 1269-1572 (spans of w_main_fuse_out and w_meter_out)
+  why: schema v2 wires have no dashed-line-style field; each conductor is one solid wire to its splice
+- what: Printed NCA (no colour available) designation beside the BATTERY negative cable, stored as a label instead of a wire colour
+  where: rotated vertical text at x~473-496, y~2108-2171 beside w_batt_neg (x=507)
+  why: NCA is not a colour code in the manual legend; wire w_batt_neg is stored without a colour code (cf. mitchell-fig-27/12 treatment of NCA)
+- what: 'Mitchell fuse, indicator-lamp and diode symbol art: fuses drawn as two solid terminal dots joined by an S-curve (MAIN FUSE, FUEL INJ FUSE, METER FUSE), CHARGE IND lamp drawn as a circle (~r=47 at (1767,2076)) with filament loop, diode drawn as a filled triangle against a cathode bar'
+  where: fuses at x=557, 709, 1818 (y 1106-1165); lamp centre ~(1767,2076); diode at (1718,1970-1990)
+  why: modelled with the schema fuse, lamp and diode internals (renderer draws open-circle fuse terminals with a wave, a circle-X lamp and an open triangle; differences are cosmetic only, cf. mitchell-fig-04)
+unreadable: []

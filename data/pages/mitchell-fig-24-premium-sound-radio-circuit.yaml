@@ -1,0 +1,862 @@
+schema: 2
+page:
+  id: mitchell-fig-24-premium-sound-radio-circuit
+  title: 'Fig. 24: Premium Sound Radio Circuit'
+  source_page: 25
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_cigar
+  at:
+  - 793
+  - 868
+- id: sp_room
+  at:
+  - 1077
+  - 868
+- id: sp_1502
+  at:
+  - 1502
+  - 1246
+- id: sp_1598
+  at:
+  - 1598
+  - 1341
+- id: sp_1692
+  at:
+  - 1692
+  - 1528
+- id: sp_1787
+  at:
+  - 1787
+  - 1624
+- id: sp_1645_a
+  at:
+  - 1645
+  - 2097
+- id: sp_1738_a
+  at:
+  - 1738
+  - 2191
+- id: sp_1738_b
+  at:
+  - 1738
+  - 2380
+- id: sp_1645_b
+  at:
+  - 1645
+  - 2475
+components:
+- id: audio_unit
+  type: box
+  name: AUDIO UNIT
+  label_position: none
+  box:
+  - 365
+  - 975
+  - 487
+  - 2503
+  pins:
+    pin_1a:
+    - 510
+    - 1010
+    pin_1c:
+    - 510
+    - 1104
+    pin_1d:
+    - 510
+    - 1151
+    pin_1e:
+    - 510
+    - 1198
+    pin_1h:
+    - 510
+    - 1341
+    pin_1k:
+    - 510
+    - 1481
+    pin_1l:
+    - 510
+    - 1528
+    pin_1m:
+    - 510
+    - 1575
+    pin_1n:
+    - 510
+    - 1624
+    pin_2a:
+    - 510
+    - 2142
+    pin_2b:
+    - 510
+    - 2191
+    pin_2f:
+    - 510
+    - 2380
+    pin_2h:
+    - 510
+    - 2475
+- id: speaker_passenger_left
+  type: box
+  name: PASSENGER'S LEFT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 649
+  - 2159
+  - 804
+  pins:
+    upper:
+    - 2085
+    - 679
+    lower:
+    - 2085
+    - 772
+- id: speaker_passenger_right
+  type: box
+  name: PASSENGER'S RIGHT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 932
+  - 2159
+  - 1087
+  pins:
+    upper:
+    - 2085
+    - 961
+    lower:
+    - 2085
+    - 1057
+- id: speaker_driver_right
+  type: box
+  name: DRIVER'S RIGHT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 1216
+  - 2159
+  - 1372
+  pins:
+    upper:
+    - 2085
+    - 1246
+    lower:
+    - 2085
+    - 1341
+- id: speaker_driver_left
+  type: box
+  name: DRIVER'S LEFT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 1499
+  - 2159
+  - 1654
+  pins:
+    upper:
+    - 2085
+    - 1528
+    lower:
+    - 2085
+    - 1624
+- id: speaker_left_woofer
+  type: box
+  name: LEFT DOOR WOOFER
+  label_position: none
+  box:
+  - 2085
+  - 1782
+  - 2159
+  - 1939
+  pins:
+    upper:
+    - 2085
+    - 1813
+    lower:
+    - 2085
+    - 1907
+- id: speaker_left_tweeter
+  type: box
+  name: LEFT DOOR TWEETER
+  label_position: none
+  box:
+  - 2085
+  - 2066
+  - 2159
+  - 2222
+  pins:
+    upper:
+    - 2085
+    - 2097
+    lower:
+    - 2085
+    - 2191
+- id: speaker_right_woofer
+  type: box
+  name: RIGHT DOOR WOOFER
+  label_position: none
+  box:
+  - 2085
+  - 2349
+  - 2159
+  - 2506
+  pins:
+    upper:
+    - 2085
+    - 2380
+    lower:
+    - 2085
+    - 2475
+- id: speaker_right_tweeter
+  type: box
+  name: RIGHT DOOR TWEETER
+  label_position: none
+  box:
+  - 2085
+  - 2634
+  - 2159
+  - 2789
+  pins:
+    upper:
+    - 2085
+    - 2662
+    lower:
+    - 2085
+    - 2760
+internals:
+- id: cigar_fuse
+  type: fuse
+  name: CIGAR FUSE 2
+  rating: 15A
+  pins:
+    top:
+    - 793
+    - 622
+    bottom:
+    - 793
+    - 677
+- id: room_fuse
+  type: fuse
+  name: ROOM FUSE 1
+  rating: 10A
+  pins:
+    top:
+    - 1077
+    - 622
+    bottom:
+    - 1077
+    - 677
+labels:
+- text: HOT IN ACCY
+  at:
+  - 794
+  - 520
+  halign: center
+- text: OR ON
+  at:
+  - 794
+  - 554
+  halign: center
+- text: HOT AT
+  at:
+  - 1078
+  - 520
+  halign: center
+- text: ALL TIMES
+  at:
+  - 1077
+  - 554
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 534
+  - 598
+  halign: center
+- text: (LEFT SIDE
+  at:
+  - 546
+  - 634
+  halign: center
+- text: OF DASH)
+  at:
+  - 556
+  - 668
+  halign: center
+- text: © 1995 VFTC
+  at:
+  - 1987
+  - 518
+  halign: left
+- text: AUDIO
+  at:
+  - 367
+  - 908
+  halign: left
+- text: UNIT
+  at:
+  - 369
+  - 942
+  halign: left
+- text: 1A
+  at:
+  - 541
+  - 987
+  halign: center
+- text: 1B
+  at:
+  - 541
+  - 1034
+  halign: center
+- text: 1C
+  at:
+  - 541
+  - 1082
+  halign: center
+- text: 1D
+  at:
+  - 541
+  - 1129
+  halign: center
+- text: 1E
+  at:
+  - 541
+  - 1176
+  halign: center
+- text: 1F
+  at:
+  - 541
+  - 1223
+  halign: center
+- text: 1G
+  at:
+  - 541
+  - 1272
+  halign: center
+- text: 1H
+  at:
+  - 541
+  - 1318
+  halign: center
+- text: 1I
+  at:
+  - 541
+  - 1365
+  halign: center
+- text: 1J
+  at:
+  - 541
+  - 1412
+  halign: center
+- text: 1K
+  at:
+  - 541
+  - 1461
+  halign: center
+- text: 1L
+  at:
+  - 541
+  - 1508
+  halign: center
+- text: 1M
+  at:
+  - 541
+  - 1554
+  halign: center
+- text: 1N
+  at:
+  - 541
+  - 1601
+  halign: center
+- text: 2A
+  at:
+  - 541
+  - 2122
+  halign: center
+- text: 2B
+  at:
+  - 541
+  - 2169
+  halign: center
+- text: 2C
+  at:
+  - 541
+  - 2216
+  halign: center
+- text: 2D
+  at:
+  - 541
+  - 2264
+  halign: center
+- text: 2E
+  at:
+  - 541
+  - 2311
+  halign: center
+- text: 2F
+  at:
+  - 541
+  - 2358
+  halign: center
+- text: 2G
+  at:
+  - 541
+  - 2405
+  halign: center
+- text: 2H
+  at:
+  - 541
+  - 2453
+  halign: center
+- text: J-01
+  at:
+  - 516
+  - 1648
+  halign: left
+- text: (1996)
+  at:
+  - 638
+  - 1650
+  halign: left
+- text: J2-01
+  at:
+  - 516
+  - 1684
+  halign: left
+- text: (1997)
+  at:
+  - 638
+  - 1685
+  halign: left
+- text: J-02
+  at:
+  - 516
+  - 2497
+  halign: left
+- text: (1996)
+  at:
+  - 638
+  - 2500
+  halign: left
+- text: J2-02
+  at:
+  - 516
+  - 2536
+  halign: left
+- text: (1997)
+  at:
+  - 638
+  - 2535
+  halign: left
+- text: POWER ANTENNA SYSTEM
+  at:
+  - 885
+  - 1151
+  halign: left
+- text: INTERIOR LIGHTS SYSTEM
+  at:
+  - 885
+  - 1198
+  halign: left
+- text: INSTRUMENT
+  at:
+  - 880
+  - 1324
+  halign: left
+- text: CLUSTER SYSTEM
+  at:
+  - 880
+  - 1358
+  halign: left
+- text: (VEHICLE SPEED
+  at:
+  - 880
+  - 1395
+  halign: left
+- text: SENSOR)
+  at:
+  - 880
+  - 1430
+  halign: left
+- text: PASSENGER'S LEFT
+  at:
+  - 2158
+  - 580
+  halign: right
+- text: HEADREST SPEAKER
+  at:
+  - 2158
+  - 615
+  halign: right
+- text: PASSENGER'S RIGHT
+  at:
+  - 2158
+  - 864
+  halign: right
+- text: HEADREST SPEAKER
+  at:
+  - 2158
+  - 898
+  halign: right
+- text: DRIVER'S RIGHT
+  at:
+  - 2158
+  - 1146
+  halign: right
+- text: HEADREST SPEAKER
+  at:
+  - 2158
+  - 1182
+  halign: right
+- text: DRIVER'S LEFT
+  at:
+  - 2158
+  - 1430
+  halign: right
+- text: HEADREST SPEAKER
+  at:
+  - 2158
+  - 1465
+  halign: right
+- text: LEFT DOOR
+  at:
+  - 2158
+  - 1714
+  halign: right
+- text: WOOFER
+  at:
+  - 2158
+  - 1748
+  halign: right
+- text: LEFT DOOR
+  at:
+  - 2158
+  - 1998
+  halign: right
+- text: TWEETER
+  at:
+  - 2158
+  - 2032
+  halign: right
+- text: RIGHT DOOR
+  at:
+  - 2158
+  - 2280
+  halign: right
+- text: WOOFER
+  at:
+  - 2158
+  - 2316
+  halign: right
+- text: RIGHT DOOR
+  at:
+  - 2158
+  - 2565
+  halign: right
+- text: TWEETER
+  at:
+  - 2158
+  - 2600
+  halign: right
+wires:
+- id: w_cigar_feed_top
+  from:
+  - 793
+  - 584
+  to: cigar_fuse.top
+  verified: false
+- id: w_cigar_fuse_out
+  from: cigar_fuse.bottom
+  to: splice:sp_cigar
+  color: L/B
+  verified: false
+- id: w_cigar_to_1a
+  from: splice:sp_cigar
+  to: audio_unit.pin_1a
+  color: L/B
+  waypoints:
+  - - 793
+    - 1010
+  verified: false
+- id: w_room_feed_top
+  from:
+  - 1077
+  - 584
+  to: room_fuse.top
+  verified: false
+- id: w_room_fuse_out
+  from: room_fuse.bottom
+  to: splice:sp_room
+  color: L/R
+  verified: false
+- id: w_room_to_1c
+  from: splice:sp_room
+  to: audio_unit.pin_1c
+  color: L/R
+  waypoints:
+  - - 1077
+    - 1104
+  verified: false
+- id: w_1d
+  from: audio_unit.pin_1d
+  to:
+  - 868
+  - 1151
+  color: LG/Y
+  verified: false
+- id: w_1e
+  from: audio_unit.pin_1e
+  to:
+  - 868
+  - 1198
+  color: R/B
+  verified: false
+- id: w_1h
+  from: audio_unit.pin_1h
+  to:
+  - 868
+  - 1341
+  color: G/R
+  verified: false
+- id: w_1k
+  from: audio_unit.pin_1k
+  to: splice:sp_1502
+  color: R/Y
+  waypoints:
+  - - 1502
+    - 1481
+  verified: false
+- id: w_pl_ry
+  from: splice:sp_1502
+  to: speaker_passenger_left.upper
+  color: R/Y
+  waypoints:
+  - - 1502
+    - 679
+  verified: false
+- id: w_dr_ry
+  from: splice:sp_1502
+  to: speaker_driver_right.upper
+  color: R/Y
+  verified: false
+- id: w_1l
+  from: audio_unit.pin_1l
+  to: splice:sp_1598
+  color: L/O
+  waypoints:
+  - - 1598
+    - 1528
+  verified: false
+- id: w_pl_lo
+  from: splice:sp_1598
+  to: speaker_passenger_left.lower
+  color: L/O
+  waypoints:
+  - - 1598
+    - 772
+  verified: false
+- id: w_dr_lo
+  from: splice:sp_1598
+  to: speaker_driver_right.lower
+  color: L/O
+  verified: false
+- id: w_1m
+  from: audio_unit.pin_1m
+  to: splice:sp_1692
+  color: R/L
+  waypoints:
+  - - 1692
+    - 1575
+  verified: false
+- id: w_pr_rl
+  from: splice:sp_1692
+  to: speaker_passenger_right.upper
+  color: R/L
+  waypoints:
+  - - 1692
+    - 961
+  verified: false
+- id: w_dl_rl
+  from: splice:sp_1692
+  to: speaker_driver_left.upper
+  color: R/L
+  verified: false
+- id: w_1n
+  from: audio_unit.pin_1n
+  to: splice:sp_1787
+  color: L/W
+  verified: false
+- id: w_pr_lw
+  from: splice:sp_1787
+  to: speaker_passenger_right.lower
+  color: L/W
+  waypoints:
+  - - 1787
+    - 1057
+  verified: false
+- id: w_dl_lw
+  from: splice:sp_1787
+  to: speaker_driver_left.lower
+  color: L/W
+  verified: false
+- id: w_2a
+  from: audio_unit.pin_2a
+  to: splice:sp_1645_a
+  color: R/G
+  waypoints:
+  - - 1645
+    - 2142
+  verified: false
+- id: w_lw_rg
+  from: splice:sp_1645_a
+  to: speaker_left_woofer.upper
+  color: R/G
+  waypoints:
+  - - 1645
+    - 1813
+  verified: false
+- id: w_lt_rg
+  from: splice:sp_1645_a
+  to: speaker_left_tweeter.upper
+  color: R/G
+  verified: false
+- id: w_2b
+  from: audio_unit.pin_2b
+  to: splice:sp_1738_a
+  color: R/W
+  verified: false
+- id: w_lw_rw
+  from: splice:sp_1738_a
+  to: speaker_left_woofer.lower
+  color: R/W
+  waypoints:
+  - - 1738
+    - 1907
+  verified: false
+- id: w_lt_rw
+  from: splice:sp_1738_a
+  to: speaker_left_tweeter.lower
+  color: R/W
+  verified: false
+- id: w_2f_audio
+  from: audio_unit.pin_2f
+  to:
+  - 826
+  - 2380
+  color: L/Y
+  verified: false
+- id: w_2f_out
+  from:
+  - 839
+  - 2380
+  to: splice:sp_1738_b
+  color: R/G
+  verified: false
+- id: w_rw_rg
+  from: splice:sp_1738_b
+  to: speaker_right_woofer.upper
+  color: R/G
+  verified: false
+- id: w_rt_rg
+  from: splice:sp_1738_b
+  to: speaker_right_tweeter.upper
+  color: R/G
+  waypoints:
+  - - 1738
+    - 2662
+  verified: false
+- id: w_2h_audio
+  from: audio_unit.pin_2h
+  to:
+  - 826
+  - 2475
+  color: L
+  verified: false
+- id: w_2h_out
+  from:
+  - 839
+  - 2475
+  to: splice:sp_1645_b
+  color: R/W
+  verified: false
+- id: w_rw_rw
+  from: splice:sp_1645_b
+  to: speaker_right_woofer.lower
+  color: R/W
+  verified: false
+- id: w_rt_rw
+  from: splice:sp_1645_b
+  to: speaker_right_tweeter.lower
+  color: R/W
+  waypoints:
+  - - 1645
+    - 2760
+  verified: false
+crossings:
+- wires:
+  - w_pl_lo
+  - w_dr_ry
+  at:
+  - 1598
+  - 1246
+- wires:
+  - w_pr_rl
+  - w_dr_ry
+  at:
+  - 1692
+  - 1246
+- wires:
+  - w_pr_lw
+  - w_dr_ry
+  at:
+  - 1787
+  - 1246
+- wires:
+  - w_pr_rl
+  - w_dr_lo
+  at:
+  - 1692
+  - 1341
+- wires:
+  - w_pr_lw
+  - w_dr_lo
+  at:
+  - 1787
+  - 1341
+- wires:
+  - w_pr_lw
+  - w_dl_rl
+  at:
+  - 1787
+  - 1528
+- wires:
+  - w_lw_rw
+  - w_lt_rg
+  at:
+  - 1738
+  - 2097
+- wires:
+  - w_rt_rg
+  - w_rw_rw
+  at:
+  - 1738
+  - 2475
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle, x=645-1196, y=584-710) containing CIGAR FUSE 2 15A and ROOM FUSE 1 10A; its caption FUSE BLOCK / (LEFT SIDE / OF DASH) is transcribed in labels and the two fuses are modelled as fuse internals
+  where: top-left of diagram, x=645-1196, y=584-710
+  why: schema v2 boxes are drawn as a solid line; no dashed enclosure style
+- what: 'Arrowheads: three filled right-pointing destination/system arrowheads at wire tips (868,1151) POWER ANTENNA SYSTEM, (868,1198) INTERIOR LIGHTS SYSTEM, (868,1341) INSTRUMENT CLUSTER SYSTEM; two up-pointing power-source arrowheads at the FUSE BLOCK top border (793,584) and (1077,584); two down-pointing arrowheads through the FUSE BLOCK bottom border (793,709) and (1077,709)'
+  where: at x~841-868, y=1151/1198/1341 and at the FUSE BLOCK top/bottom borders x=793 and x=1077
+  why: schema v2 has no arrowhead decoration; wires end/start at bare coordinates at the arrow tips/borders
+- what: 'Inline semicircular connector-half (cup) / terminal-bracket symbols: two cups below the FUSE BLOCK bottom border at x=793 and x=1077 (y~717-729); curly terminal brackets at each AUDIO UNIT right-edge pin (x~494-510, all 22 pins); semicircular terminal cups at every SPEAKER left-edge pin (16 terminals, x~2070-2084); and two inline paired two-half connectors mid-wire on 2F and 2H at (left half x~816-826 / right half x~832-842, y=2380) and (same x, y=2475)'
+  where: FUSE BLOCK bottom (x=793/1077), AUDIO UNIT right edge (x~494-510), speaker left edges (x~2070-2084), and mid-wire at x~826/839 on y=2380 and y=2475
+  why: 'Mitchell connector halves carry no printed connector ID/reference code; schema v2 connectors require an id and model chevron connector occurrences. The cups are inline decoration, not separate electrical nodes: boundary cups are passed through by the continuous wires, and the two mid-wire two-half connectors on 2F and 2H split the colour-changing conductors into separate wires ending at bare coordinates [826,2380]/[839,2380] and [826,2475]/[839,2475]'
+- what: 'Speaker symbol art: flared cone/wedge to the right of each speaker rectangle (8 speakers, x~2085-2186) and the internal voice-coil curly loop with two horizontal leads inside each rectangle'
+  where: all 8 speaker symbols on the right side of the diagram (rectangles x=2085-2159)
+  why: schema v2 has no speaker symbol type; each speaker is modelled as a box component covering its rectangle only, with upper/lower pins for the two terminals
+- what: Dashed line style of the two fuse-feed leads below the FUSE BLOCK (x=793 and x=1077, y~729-846) and of the FUSE BLOCK border segments; leads are modelled as plain solid wires
+  where: x=793 and x=1077, y~729-846
+  why: schema v2 wires have a single solid line style; Mitchell's dashed lead convention is not representable

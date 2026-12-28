@@ -1,0 +1,1211 @@
+schema: 2
+page:
+  id: instrument-cluster-c-a
+  title: Instrument Cluster (C-A)
+  source_page: 3436
+  image_size:
+  - 2050
+  - 1536
+  status: partial
+  verified: false
+splices:
+- id: sp_feed
+  at:
+  - 425
+  - 290
+  radius: 8
+- id: sp_bus_tach
+  at:
+  - 488
+  - 403
+  radius: 6
+- id: sp_bus_fuel
+  at:
+  - 700
+  - 402
+  radius: 6
+- id: sp_bus_wtemp
+  at:
+  - 993
+  - 400
+  radius: 6
+- id: sp_bus_oil
+  at:
+  - 1305
+  - 399
+  radius: 6
+- id: sp_bus_eng
+  at:
+  - 1683
+  - 398
+  radius: 6
+- id: sp_bus_r1
+  at:
+  - 1808
+  - 402
+  radius: 6
+- id: sp_bus_r2
+  at:
+  - 1868
+  - 401
+  radius: 6
+- id: sp_bus_charge
+  at:
+  - 1975
+  - 400
+  radius: 6
+- id: sp_gb_fuel
+  at:
+  - 741
+  - 569
+  radius: 6
+- id: sp_gb_wtemp
+  at:
+  - 1035
+  - 569
+  radius: 6
+- id: sp_gb_oil
+  at:
+  - 1243
+  - 569
+  radius: 6
+- id: sp_rb_r2
+  at:
+  - 1868
+  - 587
+  radius: 6
+- id: sp_rb_charge
+  at:
+  - 1975
+  - 588
+  radius: 6
+- id: sp_gnd_wtemp
+  at:
+  - 953
+  - 1466
+  radius: 15
+- id: sp_gnd_oil
+  at:
+  - 1368
+  - 1466
+  radius: 15
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 23
+  - 43
+  - 152
+  - 105
+  pins:
+    neg:
+    - 52
+    - 92
+    pos:
+    - 125
+    - 92
+- id: ignition_switch
+  type: box
+  name: IGNITIO SWITCH
+  label_lines:
+  - IGNITIO
+  - SWITCH
+  label_position: right
+  box:
+  - 1652
+  - 122
+  - 1912
+  - 247
+  pins:
+    b1:
+    - 1823
+    - 122
+    ig1:
+    - 1805
+    - 247
+- id: instrument_cluster
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 83
+  - 356
+  - 2049
+  - 716
+- id: tachometer
+  type: motor
+  name: TACHOMETER
+  label_lines:
+  - TACHOMETER
+  label_position: below
+  center:
+  - 488
+  - 486
+  radius: 57
+  pins:
+    top:
+    - 488
+    - 431
+    bottom_left:
+    - 447
+    - 526
+    bottom_right:
+    - 528
+    - 526
+- id: fuel_gauge
+  type: box
+  name: FUEL GAUGE
+  label_position: none
+  box:
+  - 649
+  - 441
+  - 778
+  - 533
+  pins:
+    top:
+    - 700
+    - 441
+    bottom_left:
+    - 697
+    - 533
+    bottom_right:
+    - 741
+    - 533
+- id: water_temp_gauge
+  type: box
+  name: WATER TEMPERATURE GAUGE
+  label_position: none
+  box:
+  - 860
+  - 439
+  - 1089
+  - 531
+  pins:
+    top:
+    - 993
+    - 439
+    bottom_left:
+    - 952
+    - 531
+    bottom_right:
+    - 1036
+    - 531
+- id: oil_pressure_gauge
+  type: box
+  name: OIL PRESSURE GAUGE
+  label_position: none
+  box:
+  - 1208
+  - 438
+  - 1400
+  - 530
+  pins:
+    top:
+    - 1305
+    - 438
+    bottom_left:
+    - 1243
+    - 530
+    bottom_right:
+    - 1367
+    - 530
+- id: water_temp_sender
+  type: box
+  name: WATER TEMPERATURE SENDER UNIT
+  label_lines:
+  - WATER
+  - TEMPERATURE
+  - SENDER
+  - UNIT
+  label_position: right
+  box:
+  - 929
+  - 1338
+  - 978
+  - 1432
+- id: oil_pressure_switch
+  type: box
+  name: OIL PRESSURE SWITCH
+  label_lines:
+  - OIL
+  - PRESSURE
+  - SWITCH
+  label_position: right
+  box:
+  - 1346
+  - 1347
+  - 1391
+  - 1428
+  pins:
+    top:
+    - 1369
+    - 1347
+    bottom:
+    - 1369
+    - 1428
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 532
+    - 88
+    right:
+    - 623
+    - 88
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    left:
+    - 1244
+    - 288
+    right:
+    - 1301
+    - 288
+- id: r_def_lamp
+  type: lamp
+  name: R. DEF
+  rating: 1.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 220
+    - 441
+    bottom:
+    - 220
+    - 533
+- id: eng_check_lamp
+  type: lamp
+  name: ENG CHECK
+  rating: 1.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1683
+    - 437
+    bottom:
+    - 1683
+    - 529
+- id: charge_lamp
+  type: lamp
+  name: CHARGE
+  rating: 1.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1975
+    - 437
+    bottom:
+    - 1975
+    - 528
+- id: r1
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1808
+    - 462
+    bottom:
+    - 1808
+    - 504
+- id: r2
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1868
+    - 462
+    bottom:
+    - 1868
+    - 504
+- id: d1
+  type: diode
+  part_of: instrument_cluster
+  pins:
+    anode:
+    - 1975
+    - 633
+    cathode:
+    - 1975
+    - 650
+- id: wtemp_thermistor
+  type: resistor
+  part_of: water_temp_sender
+  pins:
+    top:
+    - 952
+    - 1338
+    bottom:
+    - 952
+    - 1432
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 380
+  - 88
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 772
+  - 88
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1823
+  - 105
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1805
+  - 268
+  boxed: true
+- id: X-20
+  axis: h
+  at:
+  - 782
+  - 289
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1141
+  - 288
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1402
+  - 287
+  boxed: true
+- id: C-02a
+  label: C-02
+  axis: v
+  at:
+  - 220
+  - 341
+- id: C-02b
+  label: C-02
+  axis: v
+  at:
+  - 220
+  - 734
+- id: C-01a
+  label: C-01
+  axis: v
+  at:
+  - 426
+  - 341
+- id: C-01b
+  label: C-01
+  axis: v
+  at:
+  - 447
+  - 734
+- id: X-23a
+  label: X-23
+  axis: v
+  at:
+  - 447
+  - 910
+  boxed: true
+- id: X-21
+  axis: v
+  at:
+  - 697
+  - 910
+  boxed: true
+- id: X-23b
+  label: X-23
+  axis: v
+  at:
+  - 952
+  - 910
+  boxed: true
+- id: X-14
+  axis: v
+  at:
+  - 952
+  - 1104
+  boxed: true
+- id: X-09
+  axis: v
+  at:
+  - 1368
+  - 1104
+  boxed: true
+- id: C-03
+  axis: v
+  at:
+  - 952
+  - 1320
+- id: C-04
+  axis: v
+  at:
+  - 1369
+  - 1330
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 52
+    - 1446
+    right:
+    - 88
+    - 1470
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 1244
+  - 1466
+  radius: 23
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 1290
+  - 1466
+  radius: 23
+offpages: []
+labels:
+- text: BATTERY
+  at:
+  - 87
+  - 22
+  halign: center
+- text: MAIN FUSE BLOCK
+  at:
+  - 575
+  - 22
+  halign: center
+- text: MAIN
+  at:
+  - 578
+  - 59
+  halign: center
+- text: 80A
+  at:
+  - 576
+  - 115
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1270
+  - 225
+  halign: center
+- text: METER
+  at:
+  - 1272
+  - 258
+  halign: center
+- text: 15A
+  at:
+  - 1274
+  - 318
+  halign: center
+- text: D
+  at:
+  - 1698
+  - 138
+  halign: center
+- text: B2
+  at:
+  - 1739
+  - 147
+  halign: center
+- text: C
+  at:
+  - 1802
+  - 139
+  halign: center
+- text: B1
+  at:
+  - 1842
+  - 149
+  halign: center
+- text: ST
+  at:
+  - 1672
+  - 172
+  halign: center
+- text: 'OFF'
+  at:
+  - 1885
+  - 172
+  halign: center
+- text: 'OFF'
+  at:
+  - 1756
+  - 209
+  halign: center
+- text: IG2
+  at:
+  - 1692
+  - 228
+  halign: center
+- text: IG1
+  at:
+  - 1828
+  - 228
+  halign: center
+- text: ACC
+  at:
+  - 1882
+  - 228
+  halign: center
+- text: 2K
+  at:
+  - 394
+  - 377
+  halign: center
+- text: 1H
+  at:
+  - 422
+  - 695
+  halign: center
+- text: 1A
+  at:
+  - 672
+  - 697
+  halign: center
+- text: 2L
+  at:
+  - 920
+  - 694
+  halign: center
+- text: 2J
+  at:
+  - 1217
+  - 694
+  halign: center
+- text: 2B
+  at:
+  - 1340
+  - 692
+  halign: center
+- text: 1C
+  at:
+  - 1658
+  - 692
+  halign: center
+- text: 1G
+  at:
+  - 1951
+  - 692
+  halign: center
+- text: R. DEF
+  at:
+  - 220
+  - 474
+  halign: center
+- text: 1.4W
+  at:
+  - 220
+  - 501
+  halign: center
+- text: FUEL
+  at:
+  - 713
+  - 472
+  halign: center
+- text: GAUGE
+  at:
+  - 713
+  - 501
+  halign: center
+- text: WATER
+  at:
+  - 975
+  - 458
+  halign: center
+- text: TEMPERATURE
+  at:
+  - 975
+  - 480
+  halign: center
+- text: GAUGE
+  at:
+  - 975
+  - 503
+  halign: center
+- text: OIL
+  at:
+  - 1304
+  - 455
+  halign: center
+- text: PRESSURE
+  at:
+  - 1304
+  - 478
+  halign: center
+- text: GAUGE
+  at:
+  - 1304
+  - 501
+  halign: center
+- text: ENG
+  at:
+  - 1683
+  - 451
+  halign: center
+- text: CHECK
+  at:
+  - 1683
+  - 473
+  halign: center
+- text: 1.4W
+  at:
+  - 1683
+  - 496
+  halign: center
+- text: CHARGE
+  at:
+  - 1974
+  - 451
+  halign: center
+- text: 1.4W
+  at:
+  - 1974
+  - 496
+  halign: center
+- text: TACHOMETER
+  at:
+  - 562
+  - 588
+  halign: center
+- text: D
+  at:
+  - 975
+  - 876
+  halign: center
+- text: D
+  at:
+  - 975
+  - 1068
+  halign: center
+- text: '62'
+  at:
+  - 220
+  - 1025
+  halign: center
+- text: REAR WINDOW
+  at:
+  - 202
+  - 1070
+  halign: center
+- text: DEFROSTER
+  at:
+  - 184
+  - 1100
+  halign: center
+- text: SWITCH
+  at:
+  - 157
+  - 1126
+  halign: center
+- text: (SECTION I-2)
+  at:
+  - 220
+  - 1150
+  halign: center
+- text: OPTION
+  at:
+  - 212
+  - 1206
+  halign: center
+- text: '4'
+  at:
+  - 447
+  - 1302
+  halign: center
+- text: ENGINE
+  at:
+  - 369
+  - 1347
+  halign: center
+- text: CONTROL
+  at:
+  - 378
+  - 1374
+  halign: center
+- text: MODULE (ECM)
+  at:
+  - 417
+  - 1402
+  halign: center
+- text: (SECTION B-1a)
+  at:
+  - 444
+  - 1434
+  halign: center
+- text: '27'
+  at:
+  - 697
+  - 1302
+  halign: center
+- text: FUEL GAUGE
+  at:
+  - 726
+  - 1348
+  halign: center
+- text: SENDER UNIT
+  at:
+  - 733
+  - 1374
+  halign: center
+- text: (SECTION B-2)
+  at:
+  - 751
+  - 1402
+  halign: center
+- text: '22'
+  at:
+  - 1684
+  - 1209
+  halign: center
+- text: ENGINE
+  at:
+  - 1610
+  - 1254
+  halign: center
+- text: CONTROL
+  at:
+  - 1613
+  - 1282
+  halign: center
+- text: MODULE (ECM)
+  at:
+  - 1652
+  - 1310
+  halign: center
+- text: (SECTION B-1c)
+  at:
+  - 1685
+  - 1334
+  halign: center
+- text: '3'
+  at:
+  - 1976
+  - 1208
+  halign: center
+- text: GENERATOR
+  at:
+  - 1922
+  - 1254
+  halign: center
+- text: (SECTION A-
+  at:
+  - 1950
+  - 1282
+  halign: center
+wires:
+- id: w_bat_pos
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_out
+  from: main_fuse.right
+  to: ignition_switch.b1
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1823
+    - 85
+  verified: false
+- id: w_ign_out
+  from: ignition_switch.ig1
+  to: meter_fuse.right
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  - X-04b
+  waypoints:
+  - - 1805
+    - 287
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.left
+  to: splice:sp_feed
+  color: B/Y
+  zones:
+  - zone: F
+    after: X-04a
+    until: X-20
+  - zone: I
+    after: X-20
+  connectors:
+  - X-04a
+  - X-20
+  verified: false
+- id: w_feed_def
+  from: splice:sp_feed
+  to: r_def_lamp.top
+  connectors:
+  - C-02a
+  waypoints:
+  - - 220
+    - 290
+  verified: false
+- id: w_feed_bus
+  from: splice:sp_feed
+  to: splice:sp_bus_tach
+  connectors:
+  - C-01a
+  waypoints:
+  - - 426
+    - 404
+  verified: false
+- id: w_bat_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_bus_2
+  from: splice:sp_bus_tach
+  to: splice:sp_bus_fuel
+  verified: false
+- id: w_bus_3
+  from: splice:sp_bus_fuel
+  to: splice:sp_bus_wtemp
+  verified: false
+- id: w_bus_4
+  from: splice:sp_bus_wtemp
+  to: splice:sp_bus_oil
+  verified: false
+- id: w_bus_5
+  from: splice:sp_bus_oil
+  to: splice:sp_bus_eng
+  verified: false
+- id: w_bus_6
+  from: splice:sp_bus_eng
+  to: splice:sp_bus_r1
+  verified: false
+- id: w_bus_7
+  from: splice:sp_bus_r1
+  to: splice:sp_bus_r2
+  verified: false
+- id: w_bus_8
+  from: splice:sp_bus_r2
+  to: splice:sp_bus_charge
+  verified: false
+- id: w_bus_9
+  from: splice:sp_bus_charge
+  to:
+  - 2049
+  - 400
+  verified: false
+- id: w_tach_top
+  from: splice:sp_bus_tach
+  to: tachometer.top
+  verified: false
+- id: w_fuel_top
+  from: splice:sp_bus_fuel
+  to: fuel_gauge.top
+  verified: false
+- id: w_wtemp_top
+  from: splice:sp_bus_wtemp
+  to: water_temp_gauge.top
+  verified: false
+- id: w_oil_top
+  from: splice:sp_bus_oil
+  to: oil_pressure_gauge.top
+  verified: false
+- id: w_eng_top
+  from: splice:sp_bus_eng
+  to: eng_check_lamp.top
+  verified: false
+- id: w_r1_top
+  from: splice:sp_bus_r1
+  to: r1.top
+  verified: false
+- id: w_r2_top
+  from: splice:sp_bus_r2
+  to: r2.top
+  verified: false
+- id: w_charge_top
+  from: splice:sp_bus_charge
+  to: charge_lamp.top
+  verified: false
+- id: w_gb_1
+  from: tachometer.bottom_right
+  to: splice:sp_gb_fuel
+  waypoints:
+  - - 528
+    - 569
+  verified: false
+- id: w_gb_2
+  from: splice:sp_gb_fuel
+  to: splice:sp_gb_wtemp
+  verified: false
+- id: w_gb_3
+  from: splice:sp_gb_wtemp
+  to: splice:sp_gb_oil
+  verified: false
+- id: w_fuel_br
+  from: fuel_gauge.bottom_right
+  to: splice:sp_gb_fuel
+  verified: false
+- id: w_wtemp_br
+  from: water_temp_gauge.bottom_right
+  to: splice:sp_gb_wtemp
+  verified: false
+- id: w_oil_bl_1
+  from: oil_pressure_gauge.bottom_left
+  to: splice:sp_gb_oil
+  verified: false
+- id: w_rb_1
+  from: r1.bottom
+  to: splice:sp_rb_r2
+  waypoints:
+  - - 1808
+    - 587
+  verified: false
+- id: w_rb_2
+  from: splice:sp_rb_r2
+  to: splice:sp_rb_charge
+  verified: false
+- id: w_r2_bot
+  from: r2.bottom
+  to: splice:sp_rb_r2
+  verified: false
+- id: w_charge_bot
+  from: charge_lamp.bottom
+  to: splice:sp_rb_charge
+  verified: false
+- id: w_diode_in
+  from: splice:sp_rb_charge
+  to: d1.anode
+  verified: false
+- id: w_diode_out
+  from: d1.cathode
+  to:
+  - 1976
+  - 1185
+  color: W/B
+  zones:
+  - zone: I
+    after: C-01b
+  - zone: F
+  connectors:
+  - C-01b
+  verified: false
+- id: w_ldef
+  from: r_def_lamp.bottom
+  to:
+  - 220
+  - 1000
+  color: L/R
+  zones:
+  - zone: I
+    after: C-02b
+  connectors:
+  - C-02b
+  verified: false
+- id: w_bw
+  from: tachometer.bottom_left
+  to:
+  - 447
+  - 1243
+  color: B/W
+  zones:
+  - zone: I
+    after: C-01b
+  - zone: F
+    after: X-23a
+  connectors:
+  - C-01b
+  - X-23a
+  verified: false
+- id: w_y
+  from: fuel_gauge.bottom_left
+  to:
+  - 697
+  - 1279
+  color: Y
+  zones:
+  - zone: I
+    after: C-01b
+  - zone: F
+    after: X-21
+  connectors:
+  - C-01b
+  - X-21
+  verified: false
+- id: w_bl
+  from: water_temp_gauge.bottom_left
+  to: wtemp_thermistor.top
+  color: B/L
+  zones:
+  - zone: I
+    after: C-01b
+  - zone: F
+    after: X-23b
+  - zone: INJ
+    after: X-14
+  connectors:
+  - C-01b
+  - X-23b
+  - X-14
+  - C-03
+  verified: false
+- id: w_b_2j
+  from: splice:sp_gb_oil
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+    after: C-01b
+  connectors:
+  - C-01b
+  verified: false
+- id: w_yr
+  from: oil_pressure_gauge.bottom_right
+  to: oil_pressure_switch.top
+  color: Y/R
+  zones:
+  - zone: I
+    after: C-01b
+  - zone: F
+  - zone: E
+    after: X-09
+  connectors:
+  - C-01b
+  - X-09
+  - C-04
+  verified: false
+- id: w_yb
+  from: eng_check_lamp.bottom
+  to:
+  - 1684
+  - 1185
+  color: Y/B
+  zones:
+  - zone: I
+    after: C-01b
+  - zone: F
+  connectors:
+  - C-01b
+  verified: false
+- id: w_wtemp_sender_bot
+  from: wtemp_thermistor.bottom
+  to: splice:sp_gnd_wtemp
+  verified: false
+- id: w_oilps_bot
+  from: oil_pressure_switch.bottom
+  to: splice:sp_gnd_oil
+  verified: false
+- id: w_gnd_rail_1
+  from: ground:G.right
+  to: splice:sp_gnd_wtemp
+  verified: false
+- id: w_gnd_rail_2
+  from: splice:sp_gnd_wtemp
+  to: ground:7
+  verified: false
+- id: w_gnd_rail_3
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w_gnd_rail_4
+  from: ground:8
+  to: splice:sp_gnd_oil
+  verified: false
+- id: w_gnd_rail_5
+  from: splice:sp_gnd_oil
+  to:
+  - 2049
+  - 1466
+  verified: false
+crossings:
+- wires:
+  - w_gb_1
+  - w_y
+  at:
+  - 696
+  - 569
+- wires:
+  - w_gb_2
+  - w_bl
+  at:
+  - 952
+  - 569
+unreadable:
+- where: right edge, x 2047-2049, y 158-180 (first line of the caption right of the ignition switch box)
+  note: The first line of the switch caption is cut by the clipped right edge; the visible text reads "IGNITIO" followed by the left strokes of one clipped glyph. It was not completed to "IGNITION" (caption recorded as "IGNITIO" / "SWITCH").
+- where: right edge, x 2047-2049, y 1268-1296 (second line of the GENERATOR off-page caption)
+  note: Second caption line is cut after "(SECTION A-" with a fragment of the next glyph at the image edge; the section suffix was not guessed (recorded as "(SECTION A-").
+- where: 'beside the B/L wire (x~968-982): y 866-885 and y 1058-1078'
+  note: Two legible single-letter "D" marks are printed to the right of the B/L wire, one between the "(I)" label and the X-23b chevron, one between the "(F)" label and the X-14 chevron. Both glyphs are legible and recorded as `labels` ("D"), but their meaning (not a legend colour code, not a bracketed zone) is not determinable from this image; they were not used as a wire colour or zone.
+omitted:
+- what: Right-hand part of the instrument-cluster enclosure (right border) and everything inside it to the right of x=2050 (any further gauges, lamps, resistors, diodes, wires, connectors, captions such as the cluster title)
+  where: 'instrument_cluster box: left edge x~83, top edge y~352-359, bottom edge y~711-719, running to the clipped edge at x=2049'
+  why: source image clipped at right edge
+- what: Continuation of the 2K top bus beyond the image edge and whatever it feeds
+  where: w_bus_9 from splice sp_bus_charge (1975,400) to the clipped edge at x=2049, y~400
+  why: source image clipped at right edge
+- what: Continuation of the C-01 connector body (dashed link lines) along the cluster bottom edge and any further C-01b chevrons/wires to the right of x=2050
+  where: dashed lines y~724-742 from the C-01b chevrons (x 447-1975) to the clipped edge at x=2049
+  why: source image clipped at right edge (link lines themselves are also not modelled in schema v2)
+- what: 'Unlabelled multi-wire connector on the Y/R (x~1368), Y/B (x~1683) and W/B (x~1975) wires: chevrons at approx (1368,905), (1683,905), (1975,905) joined by horizontal dashed link lines at y~900 and y~910 running to the clipped right edge; its printed label is not visible'
+  where: y~900-916, x 1367-2049 (between the (I) and (F) zone labels of the three wires)
+  why: the connector id label is clipped off / not visible, so it cannot be declared in `connectors` without guessing; it is the printed I/F zone boundary on w_yr, w_yb, w_wb
+- what: Exact span boundary between printed zones I and F on wires w_yr, w_yb and w_wb
+  where: on the Y/R, Y/B and W/B vertical wires at the unlabelled dashed connector (y~902)
+  why: zone entries can only be bounded by declared connector occurrence ids; the boundary connector has no visible id, so the F zone entries are left without a bound
+- what: Continuation of the bottom ground rail beyond the image edge and any further grounds/connections on it
+  where: w_gnd_rail_5 from splice sp_gnd_oil (1368,1466) to the clipped edge at x=2049, y~1466
+  why: source image clipped at right edge
+- what: 'Cut-off caption text: (1) first line of the switch caption right of the ignition switch box; (2) second line of the GENERATOR destination caption'
+  where: (1) x 1922-2049, y 158-180; (2) x 1850-2049, y 1268-1296
+  why: source image clipped at right edge (visible fragments stored in `labels` / `unreadable`)
+- what: 'Five vertical off-page references: 62 (down arrow, circle 62), 4 (up arrow, circle 4), 27 (down arrow, circle 27), 22 (down arrow, circle 22) and 3 (down arrow, circle 3); their filled arrowheads, numbered circles and full destination captions'
+  where: x~220 y~958-1048 (62); x~447 y~1243-1327 (4); x~697 y~1240-1326 (27); x~1684 y~1150-1231 (22); x~1976 y~1150-1230 (3)
+  why: schema v2 offpage.direction allows only left|right, not up/down; wires end at bare coordinates at the arrow tips ([220,1000], [447,1243], [697,1279], [1684,1185], [1976,1185]) and circle numbers/destination captions are in `labels`
+- what: IGNITION SWITCH internal mechanical multi-position contact symbol (contact arms, pivots, wiper dashed arcs and the D / B2 / C / B1 / ST / IG2 / IG1 / ACC / OFF nodes)
+  where: inside ignition_switch box [1652,122,1912,247]
+  why: schema v2 `contact` internals require closes_when.coil and this is a key-operated multi-position mechanical switch; only the two externally wired nodes (b1 = C/B1 top stem, ig1 = IG1 bottom stem) are declared as pins and captions are in `labels`
+- what: Indicator-lamp rectangles around R. DEF 1.4W [129,441,310,533], ENG CHECK 1.4W [1618,437,1747,529] and CHARGE 1.4W [1911,437,2038,528]
+  where: inside instrument_cluster, the three 1.4W indicator boxes
+  why: schema v2 `lamp` internals carry name/rating and pins but no box geometry; the rectangles cannot be drawn, the lamps are modelled with pins on the rectangle borders
+- what: 'TACHOMETER dial details: circular scale with tick marks and pointer needle'
+  where: circle centre (488,486), radius ~57, inside instrument_cluster
+  why: schema v2 has no gauge/dial symbol type; the dial is modelled as the only round component type (`motor`) with the three wired stems as pins, and the TACHOMETER caption is a label
+- what: Oil pressure switch internal mechanical switch symbol (two contact dots at approx (1369,1366) and (1369,1412) joined by a slanted blade)
+  where: inside oil_pressure_switch box [1346,1347,1391,1428]
+  why: schema v2 `contact` internals require closes_when.coil and this switch has no coil; only the box and its top/bottom pins are declared
+- what: Diagonal arrow across the thermistor zigzag (temperature-dependence mark) inside the WATER TEMPERATURE SENDER UNIT rectangle
+  where: inside water_temp_sender box [929,1338,978,1432]
+  why: schema v2 `resistor` internal draws a plain zigzag without the diagonal arrow
+- what: Dashed rectangle around the REAR WINDOW DEFROSTER SWITCH OPTION off-page box
+  where: dashed enclosure [75, 942, 355, 1207] around the 62 arrow/circle and captions
+  why: schema v2 has no dashed-box / annotation-enclosure primitive; the enclosure texts are in `labels`
+- what: Dashed connector link lines and chevron direction for C-01b (and the y~902 connector)
+  where: cluster bottom edge y~724-742, x 447-2049; and y~900-916, x 1367-2049
+  why: dashed multi-wire connector link lines and chevron direction are not modelled in schema v2
+- what: Printed caption/title for the instrument-cluster enclosure (if any)
+  where: not visible in the visible area; may lie beyond the clipped right edge
+  why: no caption is visible in this clipped image; component name left blank rather than guessed

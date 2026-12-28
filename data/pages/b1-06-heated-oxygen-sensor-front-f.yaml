@@ -1,0 +1,62 @@
+schema: 2
+page:
+  id: b1-06-heated-oxygen-sensor-front-f
+  title: B1-06 Heated Oxygen Sensor (Front) (F)
+  source_page: 3447
+  image_size:
+  - 224
+  - 212
+  status: partial
+  verified: false
+components:
+- id: heated_oxygen_sensor_front
+  type: box
+  name: HEATED OXYGEN SENSOR (FRONT)
+  box:
+  - 19
+  - 16
+  - 187
+  - 194
+  label_position: none
+labels:
+- text: B/Y
+  at:
+  - 66
+  - 78
+  size: 20
+  halign: center
+- text: R/L
+  at:
+  - 140
+  - 78
+  size: 20
+  halign: center
+- text: B
+  at:
+  - 67
+  - 133
+  size: 20
+  halign: center
+- text: B/L
+  at:
+  - 140
+  - 133
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Connector housing drawing: rounded outer housing outline with rounded corners and thick border stroke (only the plain rectangle [19, 16, 187, 194] is carried by the `box` component)'
+  where: outer housing walls at x≈19–22 (left), x≈184–187 (right), y≈16–20 (top), y≈190–194 (bottom); corner arcs of roughly 36 px radius (top straight run x≈55–154 at y≈18; left wall straight run y≈41–171 at x≈21)
+  why: Schema v2 `box` components are square-cornered rectangles only; the rounded corners and heavy stroke of the housing are not expressible.
+- what: 'Five external locating tabs on the housing: two top tabs, left and right side tabs, and one bottom-centre tab'
+  where: top tabs x≈66–82 and x≈126–142, y≈6–17; left tab x≈8–19, y≈76–93; right tab x≈187–198, y≈76–93; bottom tab x≈96–112, y≈194–205
+  why: Schema v2 has no tab / notch element for component housings.
+- what: Inner rounded contour (seal / gasket line) running behind the cavity box
+  where: rounded rectangle ≈ [43, 35, 164, 176]; visible as horizontal bands y≈35–38 (x≈52–157) above the cavity box and y≈172–176 (x≈47–159) below it, with side segments at x≈43–46 and x≈162–164
+  why: Non-electrical housing art; schema v2 has no element for an inner seal contour.
+- what: 2x2 cavity box and its internal dividers (vertical and horizontal)
+  where: 'cavity box [29, 49, 178, 162]; vertical divider x≈103–105, horizontal divider y≈104–106; cells: upper-left x≈31–103 y≈52–104 (B/Y), upper-right x≈105–176 y≈52–104 (R/L), lower-left x≈31–103 y≈106–159 (B), lower-right x≈105–176 y≈106–159 (B/L)'
+  why: Schema v2 has no connector-face / cavity-grid element; connectors[] models an inline chevron on a wire run only. The four legible cavity colour codes are transcribed as free-standing labels at their measured centres; the grid art itself is not represented, and no connector or pin is invented.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 224x212 image; the only printed content is the housing drawing and the four cavity codes B/Y, R/L, B, B/L
+  why: The "B1-06 Heated Oxygen Sensor (Front) (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); the cavity-to-terminal mapping is not inferred.

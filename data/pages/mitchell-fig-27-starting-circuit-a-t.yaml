@@ -1,0 +1,636 @@
+schema: 2
+page:
+  id: mitchell-fig-27-starting-circuit-a-t
+  title: 'Fig. 27: Starting Circuit, A/T'
+  source_page: 28
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_wht
+  at:
+  - 652
+  - 1105
+- id: sp_blkred
+  at:
+  - 794
+  - 1625
+- id: sp_vio
+  at:
+  - 1125
+  - 1718
+- id: sp_blkblu_start
+  at:
+  - 1928
+  - 1152
+- id: sp_blkblu_mid
+  at:
+  - 1456
+  - 1766
+- id: sp_starter_st
+  at:
+  - 794
+  - 2522
+- id: sp_starter_bus
+  at:
+  - 794
+  - 2710
+- id: sp_starter_motor
+  at:
+  - 1171
+  - 2689
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  label_position: none
+  box:
+  - 378
+  - 2248
+  - 454
+  - 2466
+  pins:
+    neg:
+    - 415
+    - 2478
+    pos:
+    - 415
+    - 2232
+- id: starter_motor
+  type: box
+  name: STARTER MOTOR
+  label_position: none
+  box:
+  - 603
+  - 2490
+  - 1220
+  - 2758
+  pins:
+    main:
+    - 746
+    - 2474
+    st:
+    - 794
+    - 2474
+- id: starter_motor_m
+  type: motor
+  name: M
+  label_position: none
+  center:
+  - 1102
+  - 2583
+  radius: 29
+  pins:
+    left:
+    - 1064
+    - 2585
+    right:
+    - 1142
+    - 2583
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN FUSE
+  rating: 80A
+  pins:
+    top:
+    - 653
+    - 575
+    bottom:
+    - 653
+    - 629
+- id: st_sign_fuse
+  type: fuse
+  name: ST SIGN FUSE
+  rating: 10A
+  pins:
+    top:
+    - 842
+    - 575
+    bottom:
+    - 842
+    - 629
+- id: starter_pullin_coil
+  type: coil
+  part_of: starter_motor
+  pins:
+    top:
+    - 794
+    - 2586
+    bottom:
+    - 794
+    - 2663
+- id: starter_holdin_coil
+  type: coil
+  part_of: starter_motor
+  pins:
+    top:
+    - 936
+    - 2586
+    bottom:
+    - 936
+    - 2663
+- id: starter_field_coil
+  type: coil
+  part_of: starter_motor
+  pins:
+    top:
+    - 1024
+    - 2585
+    bottom:
+    - 1030
+    - 2663
+- id: starter_contact
+  type: contact
+  part_of: starter_motor
+  state: open
+  closes_when:
+    coil: starter_pullin_coil
+    state: energized
+  pins:
+    in:
+    - 746
+    - 2584
+    out:
+    - 700
+    - 2664
+labels:
+- text: MAIN FUSE
+  at:
+  - 1046
+  - 547.5
+  halign: left
+- text: BLOCK
+  at:
+  - 1046
+  - 582
+  halign: left
+- text: (RIGHT REAR
+  at:
+  - 1046
+  - 619.5
+  halign: left
+- text: CORNER OF
+  at:
+  - 1046
+  - 650.5
+  halign: left
+- text: ENGINE COMPT)
+  at:
+  - 1046
+  - 688.5
+  halign: left
+- text: IGNITION
+  at:
+  - 2000
+  - 621
+  halign: left
+- text: SWITCH
+  at:
+  - 2000
+  - 655.5
+  halign: left
+- text: 'OFF'
+  at:
+  - 1662
+  - 685
+  halign: center
+- text: ACC
+  at:
+  - 1718
+  - 748
+  halign: center
+- text: RUN
+  at:
+  - 1857
+  - 750
+  halign: center
+- text: START
+  at:
+  - 1905
+  - 682
+  halign: center
+- text: TRANSMISSION
+  at:
+  - 1825
+  - 1429
+  halign: right
+- text: RANGE SWITCH
+  at:
+  - 1825
+  - 1464.5
+  halign: right
+- text: (TRANSMISSION)
+  at:
+  - 1825
+  - 1501
+  halign: right
+- text: P/N
+  at:
+  - 1886.5
+  - 1455.5
+  halign: center
+- text: 1C
+  at:
+  - 1075
+  - 2046.5
+  halign: center
+- text: ENGINE CONTROL
+  at:
+  - 1121
+  - 2251
+  halign: center
+- text: MODULE
+  at:
+  - 1121
+  - 2285.5
+  halign: center
+- text: (1995, 1996)
+  at:
+  - 1121
+  - 2322
+  halign: center
+- text: (BELOW
+  at:
+  - 1121
+  - 2357.5
+  halign: center
+- text: PASSENGER'S
+  at:
+  - 1121
+  - 2388.5
+  halign: center
+- text: SEAT)
+  at:
+  - 1121
+  - 2426
+  halign: center
+- text: 2B
+  at:
+  - 1404.5
+  - 2046.5
+  halign: center
+- text: TRANSMISSION
+  at:
+  - 1455.5
+  - 2251
+  halign: center
+- text: CONTROL
+  at:
+  - 1455.5
+  - 2285.5
+  halign: center
+- text: MODULE
+  at:
+  - 1455.5
+  - 2320
+  halign: center
+- text: (LEFT SIDE
+  at:
+  - 1455.5
+  - 2357.5
+  halign: center
+- text: OF I/P)
+  at:
+  - 1455.5
+  - 2391.5
+  halign: center
+- text: J
+  at:
+  - 1700
+  - 2046.5
+  halign: center
+- text: CRUISE
+  at:
+  - 1739.5
+  - 2251
+  halign: center
+- text: CONTROL
+  at:
+  - 1739.5
+  - 2285.5
+  halign: center
+- text: UNIT
+  at:
+  - 1739.5
+  - 2320
+  halign: center
+- text: (LEFT KICK
+  at:
+  - 1739.5
+  - 2357.5
+  halign: center
+- text: PANEL)
+  at:
+  - 1739.5
+  - 2391.5
+  halign: center
+- text: 1I
+  at:
+  - 2026.5
+  - 2046.5
+  halign: center
+- text: INSTRUMENT
+  at:
+  - 2071
+  - 2251
+  halign: center
+- text: CLUSTER
+  at:
+  - 2071
+  - 2285.5
+  halign: center
+- text: NCA
+  at:
+  - 394.5
+  - 2540
+  halign: center
+- text: STARTER MOTOR
+  at:
+  - 915.5
+  - 2790
+  halign: center
+wires:
+- id: w_batt_pos
+  from: battery.pos
+  to: starter_motor.main
+  waypoints:
+  - - 415
+    - 2144
+  - - 699
+    - 2144
+  - - 699
+    - 2434
+  color: B
+  verified: false
+- id: w_batt_neg
+  from: battery.neg
+  to:
+  - 415
+  - 2654
+  verified: false
+- id: w_main_in
+  from: main_fuse.top
+  to: starter_motor.main
+  waypoints:
+  - - 653
+    - 553
+  - - 604
+    - 553
+  - - 604
+    - 1151
+  - - 746
+    - 1151
+  color: B
+  verified: false
+- id: w_main_fuse_out
+  from: main_fuse.bottom
+  to: splice:sp_wht
+  color: W
+  verified: false
+- id: w_wht_to_ign
+  from: splice:sp_wht
+  to:
+  - 1787
+  - 584
+  waypoints:
+  - - 1550
+    - 1105
+  - - 1550
+    - 538
+  - - 1787
+    - 538
+  color: W
+  verified: false
+- id: w_stsign_in_top
+  from: st_sign_fuse.top
+  to: splice:sp_blkred
+  waypoints:
+  - - 842
+    - 553
+  - - 794
+    - 553
+  color: B/R
+  verified: false
+- id: w_blkred_starter
+  from: splice:sp_blkred
+  to: starter_motor.st
+  color: B/R
+  verified: false
+- id: w_blkred_range
+  from: splice:sp_blkred
+  to:
+  - 1978
+  - 1579
+  waypoints:
+  - - 1978
+    - 1625
+  color: B/R
+  verified: false
+- id: w_vio_fuse_to_splice
+  from: st_sign_fuse.bottom
+  to: splice:sp_vio
+  waypoints:
+  - - 842
+    - 1718
+  color: V
+  verified: false
+- id: w_vio_ecm
+  from: splice:sp_vio
+  to:
+  - 1125
+  - 2048
+  color: V
+  verified: false
+- id: w_vio_cluster
+  from: splice:sp_vio
+  to:
+  - 2071
+  - 2048
+  waypoints:
+  - - 2071
+    - 1718
+  color: V
+  verified: false
+- id: w_ign_blkblu
+  from:
+  - 1927
+  - 822
+  to: splice:sp_blkblu_start
+  color: B/L
+  verified: false
+- id: w_blkblu_range
+  from: splice:sp_blkblu_start
+  to:
+  - 1927
+  - 1387
+  color: B/L
+  verified: false
+- id: w_blkblu_to_mid
+  from: splice:sp_blkblu_start
+  to: splice:sp_blkblu_mid
+  waypoints:
+  - - 1456
+    - 1152
+  color: B/L
+  verified: false
+- id: w_blkblu_tcm
+  from: splice:sp_blkblu_mid
+  to:
+  - 1456
+  - 2048
+  color: B/L
+  verified: false
+- id: w_blkblu_cruise
+  from: splice:sp_blkblu_mid
+  to:
+  - 1738
+  - 2048
+  waypoints:
+  - - 1738
+    - 1766
+  color: B/L
+  verified: false
+- id: w_starter_main_lead
+  from: starter_motor.main
+  to: starter_contact.in
+  verified: false
+- id: w_starter_st_lead
+  from: starter_motor.st
+  to: splice:sp_starter_st
+  verified: false
+- id: w_starter_pullin_top
+  from: splice:sp_starter_st
+  to: starter_pullin_coil.top
+  verified: false
+- id: w_starter_holdin_top
+  from: splice:sp_starter_st
+  to: starter_holdin_coil.top
+  waypoints:
+  - - 936
+    - 2522
+  verified: false
+- id: w_starter_contact_out
+  from: starter_contact.out
+  to: splice:sp_starter_bus
+  waypoints:
+  - - 700
+    - 2710
+  verified: false
+- id: w_starter_pullin_bottom
+  from: splice:sp_starter_bus
+  to: starter_pullin_coil.bottom
+  verified: false
+- id: w_starter_field_bottom
+  from: splice:sp_starter_bus
+  to: starter_field_coil.bottom
+  waypoints:
+  - - 1030
+    - 2710
+  verified: false
+- id: w_starter_field_top
+  from: starter_field_coil.top
+  to: starter_motor_m.left
+  verified: false
+- id: w_starter_motor_right
+  from: starter_motor_m.right
+  to: splice:sp_starter_motor
+  waypoints:
+  - - 1171
+    - 2583
+  verified: false
+- id: w_starter_holdin_bottom
+  from: starter_holdin_coil.bottom
+  to: splice:sp_starter_motor
+  waypoints:
+  - - 936
+    - 2689
+  verified: false
+- id: w_starter_ground
+  from: splice:sp_starter_motor
+  to:
+  - 1171
+  - 2750
+  verified: false
+crossings:
+- wires:
+  - w_wht_to_ign
+  - w_stsign_in_top
+  at:
+  - 794
+  - 1105
+- wires:
+  - w_wht_to_ign
+  - w_vio_fuse_to_splice
+  at:
+  - 842
+  - 1105
+- wires:
+  - w_blkred_range
+  - w_vio_fuse_to_splice
+  at:
+  - 842
+  - 1625
+- wires:
+  - w_blkred_range
+  - w_blkblu_to_mid
+  at:
+  - 1456
+  - 1625
+- wires:
+  - w_vio_cluster
+  - w_blkblu_to_mid
+  at:
+  - 1456
+  - 1718
+- wires:
+  - w_starter_holdin_bottom
+  - w_starter_field_bottom
+  at:
+  - 1030
+  - 2689
+omitted:
+- what: Dashed MAIN FUSE BLOCK enclosure; its caption MAIN FUSE / BLOCK / (RIGHT REAR / CORNER OF / ENGINE COMPT) is transcribed as labels
+  where: box [550, 536, 1024, 664], top-left of diagram
+  why: schema v2 box has only a solid outline; no dashed enclosure style. Its two fuses (MAIN FUSE 80A, ST SIGN FUSE 10A) are transcribed as internals
+- what: Dashed IGNITION SWITCH enclosure (dashed rectangle)
+  where: box [1607, 604, 1974, 804], upper right
+  why: schema v2 box has only a solid outline; no dashed enclosure style. Caption IGNITION / SWITCH and position captions OFF, ACC, RUN, START are in labels; wires end at bare cup coordinates [1787,584] and [1927,822]
+- what: 'IGNITION SWITCH internal mechanical multi-position switch mechanism: top contact dot (1786,640) with upward entry arrow, blade down-left to square contact (1721,703) with arrowhead, ACC dot (1763,728), RUN dot (1811,728), START square contact (1852,703) and its lead right/down to the bottom exit arrow'
+  where: inside dashed box [1607, 604, 1974, 804]
+  why: coil-less mechanical key switch cannot be a schema `contact` (requires closes_when.coil); only its printed captions are represented (labels) and the external WHT / BLK/BLU wires end at the enclosure boundary
+- what: Dashed TRANSMISSION RANGE SWITCH enclosure (dashed rectangle)
+  where: box [1823, 1405, 2058, 1559], middle right
+  why: schema v2 box has only a solid outline; no dashed enclosure style. Caption TRANSMISSION / RANGE SWITCH / (TRANSMISSION) and P/N are in labels; wires end at bare cup coordinates [1927,1387] and [1978,1579]
+- what: 'TRANSMISSION RANGE SWITCH internal mechanical switch: P/N contact dot (1930,1443) on the top entry lead, right contact dot (2022,1443), pivot dot (1976,1522) on the bottom exit lead, and the diagonal switch blade with arrowhead between pivot and right contact'
+  where: inside dashed box [1823, 1405, 2058, 1559]
+  why: coil-less mechanical transmission range switch cannot be a schema `contact`; its two external conductors stop at the enclosure boundary (top arrow/cup and bottom arrow/cup) and the P/N caption is in labels
+- what: Dashed ENGINE CONTROL MODULE enclosure (empty dashed box; pin code 1C printed at its top-left)
+  where: box [1071, 2066, 1179, 2222]; caption lines below in labels
+  why: schema v2 box has only a solid outline; no dashed enclosure style. The VIO wire ends at bare coordinate [1125,2048] above its top cup and the pin code 1C and caption lines are in labels
+- what: Dashed TRANSMISSION CONTROL MODULE enclosure (empty dashed box; pin code 2B printed at its top-left)
+  where: box [1401, 2066, 1509, 2222]; caption lines below in labels
+  why: schema v2 box has only a solid outline; no dashed enclosure style. The BLK/BLU wire ends at bare coordinate [1456,2048] above its top cup and the pin code 2B and caption lines are in labels
+- what: Dashed CRUISE CONTROL UNIT enclosure (empty dashed box; pin code J printed at its top-left)
+  where: box [1685, 2066, 1794, 2222]; caption lines below in labels
+  why: schema v2 box has only a solid outline; no dashed enclosure style. The BLK/BLU wire ends at bare coordinate [1738,2048] above its top cup and the pin code J and caption lines are in labels
+- what: Dashed INSTRUMENT CLUSTER enclosure (empty dashed box; pin code 1I printed at its top-left)
+  where: box [2015, 2066, 2125, 2222]; caption lines below in labels
+  why: schema v2 box has only a solid outline; no dashed enclosure style. The VIO wire ends at bare coordinate [2071,2048] above its top cup and the pin code 1I and caption lines are in labels
+- what: 'Assembly-boundary semicircular connector-half (cup) symbols and entry/exit arrowheads: MAIN FUSE BLOCK bottom x4 (x=604, 653, 794, 842, arrows pointing down at y~657 and cups y~665-680); IGNITION SWITCH top (x=1787, y~584-625) and bottom (x=1927, y~795-822); TRANSMISSION RANGE SWITCH top (x=1927, y~1387-1420) and bottom (x=1978, y~1545-1579); module top cups at x=1125, 1456, 1738, 2071 (y~2049-2062); STARTER MOTOR top cups/arrows at x=746 and 794 (y~2474-2509)'
+  where: at the listed enclosure and component boundaries throughout the diagram
+  why: Mitchell terminal cups and arrowheads carry no printed connector IDs and schema v2 has no arrowhead/cup decoration; wires end at the specified bare coordinates or solid-box pins
+- what: STARTER MOTOR internal mechanical switch blade drawn from pivot dot (700,2664) up-left to blade-tip dot (653,2584), with arrowhead near the tip, plus the horizontal dashed mechanical-link line at y~2624-2625 from x~686 to 1031 crossing all three windings
+  where: inside starter_motor box [603, 2490, 1220, 2758]
+  why: the drawn switch blade is open (tip on the unconnected dot at (653,2584), not the fixed contact (746,2584)); the electrical switch is modelled as contact internal starter_contact (state open, closes_when starter_pullin_coil) with pins at the fixed contact and pivot, and the dashed mechanical-link/blade-tip art has no schema element
+- what: Unlabelled battery chassis-ground glyph (filled dot with three decreasing horizontal bars) at the bottom of the NCA cable
+  where: dot at (415.5,2664) spanning y 2654-2672; bars x 396-435 at y 2673-2675, x 403-427 at y 2680-2683, x 411-420 at y 2688-2690 (wire w_batt_neg ends at bare [415,2654])
+  why: no printed Mitchell ground code; schema ground ids are the printed ground codes and conventions model coded point grounds only (cf. mitchell-fig-20 battery ground glyph)
+- what: Unlabelled STARTER MOTOR case chassis-ground glyph (filled dot on the bottom box border with three decreasing horizontal bars below the box)
+  where: dot at (1170,2758) spanning y 2750-2765; bars x 1150-1190 at y 2766-2769, x 1158-1182 at y 2774-2776, x 1166-1174 at y 2782-2784 (wire w_starter_ground ends at bare [1171,2750])
+  why: no printed Mitchell ground code; schema ground ids are the printed ground codes and conventions model coded point grounds only
+- what: Dashed line style of the WHT conductor span from the MAIN FUSE BLOCK bottom (y=664) down to splice sp_wht (y=1105) at x=652
+  where: x=652, y 664-1105 (part of wire w_main_fuse_out)
+  why: schema v2 wires have no dashed-line-style field; the conductor is one solid wire to the splice

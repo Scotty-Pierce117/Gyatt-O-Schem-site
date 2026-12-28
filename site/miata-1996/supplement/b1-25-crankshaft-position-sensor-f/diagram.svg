@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 146" width="288" height="146" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect class="background" x="0" y="0" width="288" height="146" fill="#ffffff"/>
+  <g class="visual-layer">
+    <polygon class="el" data-kind="component" data-id="crankshaft_position_sensor" points="19,18 260,18 260,140 19,140" fill="none" stroke="#141414" stroke-width="4.72" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="el" data-kind="label" data-id="label-0" x="65" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">Y/W</text>
+    <text class="el" data-kind="label" data-id="label-1" x="139" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">Y/B</text>
+    <text class="el" data-kind="label" data-id="label-2" x="212" y="80" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">B/LG</text>
+  </g>
+  <g class="hit-layer">
+    <g class="hit" data-kind="component" data-id="crankshaft_position_sensor"><rect x="12.64" y="11.64" width="253.72" height="134.72" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-0"><rect x="37.39" y="59.03" width="55.22" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-1"><rect x="111.39" y="59.03" width="55.22" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-2"><rect x="176.61" y="60.03" width="70.78" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+  </g>
+</svg>

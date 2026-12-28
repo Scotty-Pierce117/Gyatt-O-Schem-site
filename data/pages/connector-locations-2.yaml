@@ -1,0 +1,511 @@
+schema: 2
+page:
+  id: connector-locations-2
+  title: Connector Locations 2
+  source_page: 3447
+  image_size:
+  - 2050
+  - 1632
+  status: partial
+  verified: false
+labels:
+- text: '[BLACK]'
+  at:
+  - 194
+  - 171
+  size: 16
+  halign: left
+- text: PURGE
+  at:
+  - 194
+  - 192
+  size: 16
+  halign: left
+- text: SOLENOID
+  at:
+  - 194
+  - 214
+  size: 16
+  halign: left
+- text: VALVE
+  at:
+  - 194
+  - 238
+  size: 16
+  halign: left
+- text: B1-09
+  at:
+  - 194
+  - 266
+  size: 20
+  halign: left
+- text: EGR
+  at:
+  - 74
+  - 274
+  size: 16
+  halign: left
+- text: SOLENOID
+  at:
+  - 74
+  - 296
+  size: 16
+  halign: left
+- text: VALVE(VENT)
+  at:
+  - 74
+  - 319
+  size: 16
+  halign: left
+- text: B1-08
+  at:
+  - 74
+  - 347
+  size: 20
+  halign: left
+- text: '[BLACK]'
+  at:
+  - 4
+  - 385
+  size: 16
+  halign: left
+- text: PRC
+  at:
+  - 4
+  - 404
+  size: 16
+  halign: left
+- text: SOLENOID
+  at:
+  - 4
+  - 426
+  size: 16
+  halign: left
+- text: VALVE
+  at:
+  - 4
+  - 447
+  size: 16
+  halign: left
+- text: B1-11
+  at:
+  - 4
+  - 476
+  size: 20
+  halign: left
+- text: IDLE AIR
+  at:
+  - 39
+  - 522
+  size: 16
+  halign: left
+- text: CONTROL
+  at:
+  - 39
+  - 543
+  size: 16
+  halign: left
+- text: VALVE
+  at:
+  - 39
+  - 564
+  size: 16
+  halign: left
+- text: B1-10
+  at:
+  - 39
+  - 592
+  size: 20
+  halign: left
+- text: EGR
+  at:
+  - 360
+  - 117
+  size: 16
+  halign: left
+- text: BOOST
+  at:
+  - 360
+  - 138
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 360
+  - 159
+  size: 16
+  halign: left
+- text: B1-24
+  at:
+  - 360
+  - 188
+  size: 20
+  halign: left
+- text: '[BLACK]'
+  at:
+  - 517
+  - 66
+  size: 16
+  halign: left
+- text: EGR
+  at:
+  - 517
+  - 85
+  size: 16
+  halign: left
+- text: SOLENOID
+  at:
+  - 517
+  - 106
+  size: 16
+  halign: left
+- text: VALVE(VACUUM)
+  at:
+  - 517
+  - 129
+  size: 16
+  halign: left
+- text: B1-07
+  at:
+  - 517
+  - 157
+  size: 20
+  halign: left
+- text: EGR VALVE
+  at:
+  - 782
+  - 129
+  size: 16
+  halign: left
+- text: POSITION
+  at:
+  - 782
+  - 151
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 782
+  - 171
+  size: 16
+  halign: left
+- text: B1-19
+  at:
+  - 782
+  - 201
+  size: 20
+  halign: left
+- text: '[BLACK]'
+  at:
+  - 944
+  - 217
+  size: 16
+  halign: left
+- text: (F) - (INJ)
+  at:
+  - 944
+  - 237
+  size: 16
+  halign: left
+- text: X-14
+  at:
+  - 1006
+  - 259
+  size: 20
+  halign: center
+- text: ENGINE
+  at:
+  - 1120
+  - 264
+  size: 16
+  halign: left
+- text: COOLANT
+  at:
+  - 1120
+  - 286
+  size: 16
+  halign: left
+- text: TEMPERATURE
+  at:
+  - 1120
+  - 308
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 1120
+  - 328
+  size: 16
+  halign: left
+- text: B1-18
+  at:
+  - 1120
+  - 358
+  size: 20
+  halign: left
+- text: CAMSHAFT
+  at:
+  - 1310
+  - 365
+  size: 16
+  halign: left
+- text: POSITION
+  at:
+  - 1310
+  - 386
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 1310
+  - 407
+  size: 16
+  halign: left
+- text: B1-16
+  at:
+  - 1310
+  - 437
+  size: 20
+  halign: left
+- text: B1-20
+  at:
+  - 84
+  - 995
+  size: 20
+  halign: left
+- text: THROTTLE
+  at:
+  - 84
+  - 1016
+  size: 16
+  halign: left
+- text: POSITION
+  at:
+  - 84
+  - 1038
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 84
+  - 1059
+  size: 16
+  halign: left
+- text: B1-12
+  at:
+  - 308
+  - 1234
+  size: 20
+  halign: left
+- text: FUEL
+  at:
+  - 307
+  - 1255
+  size: 16
+  halign: left
+- text: INJECTOR
+  at:
+  - 307
+  - 1277
+  size: 16
+  halign: left
+- text: NO.1
+  at:
+  - 307
+  - 1298
+  size: 16
+  halign: left
+- text: B1-13
+  at:
+  - 498
+  - 1321
+  size: 20
+  halign: left
+- text: FUEL
+  at:
+  - 498
+  - 1341
+  size: 16
+  halign: left
+- text: INJECTOR
+  at:
+  - 498
+  - 1363
+  size: 16
+  halign: left
+- text: NO.2
+  at:
+  - 498
+  - 1385
+  size: 16
+  halign: left
+- text: B1-14
+  at:
+  - 924
+  - 1355
+  size: 20
+  halign: left
+- text: FUEL
+  at:
+  - 924
+  - 1376
+  size: 16
+  halign: left
+- text: INJECTOR
+  at:
+  - 924
+  - 1396
+  size: 16
+  halign: left
+- text: NO.3
+  at:
+  - 924
+  - 1416
+  size: 16
+  halign: left
+- text: B1-15
+  at:
+  - 1116
+  - 1322
+  size: 20
+  halign: left
+- text: FUEL
+  at:
+  - 1116
+  - 1344
+  size: 16
+  halign: left
+- text: INJECTOR
+  at:
+  - 1116
+  - 1366
+  size: 16
+  halign: left
+- text: NO.4
+  at:
+  - 1116
+  - 1387
+  size: 16
+  halign: left
+- text: B1-17
+  at:
+  - 1321
+  - 1229
+  size: 20
+  halign: left
+- text: MASS
+  at:
+  - 1321
+  - 1250
+  size: 16
+  halign: left
+- text: AIR FLOW
+  at:
+  - 1321
+  - 1270
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 1321
+  - 1291
+  size: 16
+  halign: left
+- text: (INCLUDE
+  at:
+  - 1321
+  - 1314
+  size: 16
+  halign: left
+- text: INTAKE AIR
+  at:
+  - 1321
+  - 1336
+  size: 16
+  halign: left
+- text: TEMPERATURE
+  at:
+  - 1321
+  - 1358
+  size: 16
+  halign: left
+- text: SENSOR)
+  at:
+  - 1321
+  - 1379
+  size: 16
+  halign: left
+- text: (F) - (F2)
+  at:
+  - 1717
+  - 1126
+  size: 16
+  halign: left
+- text: X-16
+  at:
+  - 1778
+  - 1147
+  size: 20
+  halign: center
+- text: (F) - (F2)
+  at:
+  - 1643
+  - 1202
+  size: 16
+  halign: left
+- text: X-17
+  at:
+  - 1704
+  - 1225
+  size: 20
+  halign: center
+- text: X-18
+  at:
+  - 1590
+  - 1349
+  size: 20
+  halign: center
+- text: (F) - (F2)
+  at:
+  - 1530
+  - 1385
+  size: 16
+  halign: left
+- text: '3'
+  at:
+  - 248
+  - 1151
+  size: 16
+  halign: center
+wires: []
+omitted:
+- what: 'Any connector (`connectors[]`) or wire (`wires[]`) entries for the printed connector ids: the page draws only location callouts, with no wire runs, chevrons, harness symbols or electrical connections'
+  where: whole page
+  why: schema v2 `connectors` require an `axis` (chevron direction on a wire run) and are meant to be passed by wires; declaring them here would invent wires/chevrons/connections that are not in the source
+- what: Main under-hood / engine-bay pictorial illustration (engine top view, car body outline, harness routing, connectors and components line art)
+  where: left/centre of page, x≈182-1405, y≈405-1165
+  why: schema v2 has no pictorial-illustration or harness-routing element; the drawing shows no schematic electrical connections
+- what: Partial upper-right detail illustration (small mechanical/harness drawing with connectors and two round elements), cut off at the right edge; no callout labels or leader lines are visible for it in the readable area
+  where: upper right, x≈1756-2050, y≈367-775 (clipped at x=2049)
+  why: schema v2 has no pictorial-illustration element; source image clipped at right edge
+- what: Partial lower-right detail illustration (body panel / side-view detail with grommet and wiring/connector art), cut off at the right edge
+  where: lower right, x≈1670-2050, y≈1115-1630 (clipped at x=2049)
+  why: schema v2 has no pictorial-illustration element; source image clipped at right edge
+- what: 'Straight leader lines (no arrowheads) from every callout to its location in the drawings: B1-07, B1-08, B1-09, B1-10, B1-11, B1-12, B1-13, B1-14, B1-15, B1-16, B1-17, B1-18, B1-19, B1-20, B1-24, X-14 and numbered circle 3 (into the main illustration), and X-16, X-17, X-18 (into the lower-right detail illustration, converging on the connector drawn at approx [1935, 1310])'
+  where: between the callout labels and the illustrations; X-14's leader leaves the bottom of its box at approx [1000, 280] and runs down-left into the main illustration
+  why: schema v2 has no leader-line / callout-pointer element; the labels are recorded at their printed positions only
+- what: Rectangular frames drawn around the boxed connector labels X-14, X-16, X-17, X-18
+  where: 'frames approx: X-14 [942,241,1071,277]; X-16 [1715,1129,1842,1165]; X-17 [1640,1206,1769,1243]; X-18 [1527,1331,1654,1367]'
+  why: schema v2 `labels` carry no frame/box attribute; the boxed callouts are transcribed as plain text labels
+- what: Circle outline around the numbered callout digit 3
+  where: circle centred ≈[248, 1143], radius ≈16 px
+  why: schema v2 has no circled-number callout element; the digit is transcribed as a label
+- what: Remainder of the clipped upper-right detail illustration and any labels/callouts that may belong to it (none visible in the readable area)
+  where: x >= 2049, y≈360-780; plus the blank region to the left of the drawing, x≈1450-1756
+  why: source image clipped at right edge
+- what: Remainder of the clipped lower-right detail illustration and any further labels/callouts/leaders beyond the right edge
+  where: x >= 2049, y≈1110-1632
+  why: source image clipped at right edge
+- what: 'All material beyond the right edge of the image: continuation of both right-hand detail drawings and any further labels, callouts or numbered circles that may lie in the clipped region'
+  where: x >= 2049 (right edge), full page height
+  why: source image clipped at right edge

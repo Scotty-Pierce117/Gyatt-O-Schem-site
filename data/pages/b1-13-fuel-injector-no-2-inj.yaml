@@ -1,0 +1,50 @@
+schema: 2
+page:
+  id: b1-13-fuel-injector-no-2-inj
+  title: B1-13 Fuel Injector No.2 (INJ)
+  source_page: 3447
+  image_size:
+  - 208
+  - 106
+  status: partial
+  verified: false
+components:
+- id: fuel_injector_no_2
+  type: box
+  name: FUEL INJECTOR NO.2
+  box:
+  - 10
+  - 42
+  - 188
+  - 99
+  label_position: none
+labels:
+- text: Y/B
+  at:
+  - 62
+  - 70
+  size: 20
+  halign: center
+- text: W/R
+  at:
+  - 135
+  - 70
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: Raised trapezoidal top hood / latch protrusion on the top wall, carrying a crossed-square (X) box (outer frame with interior X diagonals)
+  where: trapezoid base on the top wall y 42 from x 43 to x 154, sloping sides up to the flat top y 5-7 at x 60-136; crossed box x 84-114, y 28-42 (top border rows 28-30, side walls x 84-86 and x 111-114, diagonals crossing at ~(99, 35))
+  why: Schema v2 has no tab / hood / latch element for component housings; the `box` component carries only the plain main-body rectangle. The crossed box is a non-text drawing mark (same X-in-box motif as the latch marks on b1-03 and b1-10), so it is not transcribed as a label.
+- what: Bevelled / chamfered left and right end ears and heavy wall strokes of the main housing body (only the plain rectangle [10, 42, 188, 99] is carried by the `box` component)
+  where: left ear outer wall x 10-12, y 50-92, top bevel (24, 42) to (10, 51), bottom bevel (24, 98) to (10, 90); right ear outer wall x 185-188, y 50-92, top bevel (174, 42) to (188, 52), bottom bevel (174, 98) to (188, 90); body walls x 24-26 (left), x 171-174 (right), y 42-44 (top), y 96-99 (bottom)
+  why: Schema v2 `box` components are square-cornered plain rectangles; the 45-degree end bevels and heavy 3-4 px wall strokes are not expressible.
+- what: Full-height vertical cavity divider wall splitting the housing interior into two cavities
+  where: x 97-100, y 42-99 (left cavity interior x 27-96, y 45-95; right cavity interior x 101-170, y 45-95)
+  why: Schema v2 has no element for internal dividers of a connector-face / component box.
+- what: Cavity / terminal pin positions and their wire-colour assignments (two side-by-side cavities, one colour code per cavity)
+  where: left cavity x ~27-96, y ~45-95 (Y/B); right cavity x ~101-170, y ~45-95 (W/R)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule, so the two legible cavity colour codes are kept as free-standing `labels` and no electrical connection or terminal mapping is inferred.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 208x106 image; the only printed text is the two cavity codes Y/B and W/R (all margins blank; rows 0-3 and 101-105 and cols 0-8 and 189-207 carry no ink)
+  why: The "B1-13 Fuel Injector No.2 (INJ)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices, off-page references or crossings are drawn, so `wires` is empty and no component `pins` are declared; the cavity-to-terminal mapping is not inferred.

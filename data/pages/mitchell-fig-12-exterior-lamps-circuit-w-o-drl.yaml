@@ -1,0 +1,2075 @@
+schema: 2
+page:
+  id: mitchell-fig-12-exterior-lamps-circuit-w-o-drl
+  title: 'Fig. 12: Exterior Lamps Circuit, W/O DRL'
+  source_page: 13
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_tail
+  at:
+  - 1045
+  - 1103
+- id: sp_gblk
+  at:
+  - 780
+  - 1579
+- id: sp_gwht
+  at:
+  - 806
+  - 1712
+- id: sp_jc02_2
+  at:
+  - 1045
+  - 1778
+- id: sp_grn_brk
+  at:
+  - 1602
+  - 1155
+- id: sp_red_main
+  at:
+  - 1311
+  - 1554
+- id: sp_int
+  at:
+  - 1444
+  - 1554
+- id: sp_cl_2d
+  at:
+  - 506
+  - 1818
+- id: sp_hazblk
+  at:
+  - 673
+  - 1818
+- id: sp_haz_grn
+  at:
+  - 726
+  - 1978
+- id: sp_gwh_grn
+  at:
+  - 886
+  - 2004
+- id: sp_brk1
+  at:
+  - 1602
+  - 1898
+- id: sp_brk2
+  at:
+  - 1816
+  - 1898
+- id: sp_brk_blk1
+  at:
+  - 1816
+  - 2084
+- id: sp_brk_blk2
+  at:
+  - 2028
+  - 2084
+- id: sp_haz_rear
+  at:
+  - 886
+  - 2189
+- id: sp_pk_754
+  at:
+  - 753
+  - 2429
+- id: sp_park_feed
+  at:
+  - 912
+  - 2429
+- id: sp_pk_1071
+  at:
+  - 1071
+  - 2429
+- id: sp_pb_1391
+  at:
+  - 1391
+  - 2429
+- id: sp_pb_1708
+  at:
+  - 1708
+  - 2429
+- id: sp_pb_1869
+  at:
+  - 1868
+  - 2429
+- id: sp_rear_marker
+  at:
+  - 1708
+  - 2507
+- id: sp_rm_bot
+  at:
+  - 1549
+  - 2641
+- id: sp_rfmarker
+  at:
+  - 1071
+  - 2640
+- id: sp_jc01
+  at:
+  - 593
+  - 2732
+- id: sp_blk_1391
+  at:
+  - 1391
+  - 2719
+- id: sp_blk_1549
+  at:
+  - 1549
+  - 2719
+- id: sp_blk_1869
+  at:
+  - 1868
+  - 2719
+- id: sp_g407_bot
+  at:
+  - 1444
+  - 2773
+components:
+- id: flasher_unit
+  type: box
+  name: FLASHER UNIT
+  label_position: none
+  box:
+  - 366
+  - 736
+  - 451
+  - 965
+  pins:
+    blk_red:
+    - 451
+    - 757
+    grn_wht:
+    - 451
+    - 784
+    grn_red:
+    - 451
+    - 810
+    grn_yel:
+    - 451
+    - 837
+    grn_blk:
+    - 451
+    - 864
+    org:
+    - 451
+    - 890
+    blk:
+    - 451
+    - 943
+- id: turn_switch
+  type: box
+  name: TURN SWITCH
+  label_position: none
+  box:
+  - 366
+  - 1155
+  - 504
+  - 1279
+  pins:
+    common:
+    - 504
+    - 1182
+    right:
+    - 504
+    - 1209
+    left:
+    - 504
+    - 1261
+- id: hazard_switch
+  type: box
+  name: HAZARD WARNING SWITCH
+  label_position: none
+  box:
+  - 372
+  - 1403
+  - 447
+  - 1490
+  pins:
+    top:
+    - 408
+    - 1403
+    bottom:
+    - 433
+    - 1490
+- id: headlight_switch
+  type: box
+  name: HEADLIGHT SWITCH
+  label_position: none
+  box:
+  - 964
+  - 1481
+  - 1150
+  - 1627
+  pins:
+    top:
+    - 1045
+    - 1481
+    bottom:
+    - 1045
+    - 1627
+- id: brake_switch
+  type: box
+  name: BRAKE SWITCH
+  label_position: none
+  box:
+  - 1538
+  - 900
+  - 1614
+  - 986
+  pins:
+    top:
+    - 1576
+    - 900
+    bottom:
+    - 1602
+    - 986
+- id: tns_relay
+  type: box
+  name: TNS RELAY
+  label_position: none
+  box:
+  - 988
+  - 1219
+  - 1379
+  - 1304
+internals:
+- id: hazard_fuse
+  type: fuse
+  name: HAZARD FUSE
+  rating: 15A
+  pins:
+    top:
+    - 700
+    - 566
+    bottom:
+    - 700
+    - 598
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 832
+    - 566
+    bottom:
+    - 832
+    - 598
+- id: tail_fuse
+  type: fuse
+  name: TAIL FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1045
+    - 566
+    bottom:
+    - 1045
+    - 598
+- id: stop_fuse
+  type: fuse
+  name: STOP FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1576
+    - 566
+    bottom:
+    - 1576
+    - 598
+- id: tns_relay_coil
+  type: coil
+  name: TNS RELAY
+  part_of: tns_relay
+  pins:
+    top:
+    - 1045
+    - 1233
+    bottom:
+    - 1045
+    - 1291
+- id: tns_relay_resistor
+  type: resistor
+  part_of: tns_relay
+  pins:
+    top:
+    - 1002
+    - 1233
+    bottom:
+    - 1002
+    - 1291
+- id: tns_relay_contact
+  type: contact
+  part_of: tns_relay
+  state: open
+  closes_when:
+    coil: tns_relay_coil
+    state: energized
+  pins:
+    in:
+    - 1337
+    - 1240
+    out:
+    - 1311
+    - 1284
+- id: left_turn_ind
+  type: lamp
+  name: LEFT TURN IND
+  pins:
+    top:
+    - 461
+    - 1608
+    bottom:
+    - 461
+    - 1658
+- id: right_turn_ind
+  type: lamp
+  name: RIGHT TURN IND
+  pins:
+    top:
+    - 461
+    - 1744
+    bottom:
+    - 461
+    - 1796
+- id: left_front_hazard
+  type: lamp
+  name: LEFT FRONT TURN/HAZARD LIGHT
+  pins:
+    top:
+    - 408
+    - 2080
+    bottom:
+    - 408
+    - 2130
+- id: right_front_hazard
+  type: lamp
+  name: RIGHT FRONT TURN/HAZARD LIGHT
+  pins:
+    top:
+    - 567
+    - 2080
+    bottom:
+    - 567
+    - 2130
+- id: left_rear_hazard
+  type: lamp
+  name: LEFT REAR TURN/HAZARD LIGHT
+  pins:
+    top:
+    - 726
+    - 2080
+    bottom:
+    - 726
+    - 2130
+- id: right_rear_hazard
+  type: lamp
+  name: RIGHT REAR TURN/HAZARD LIGHT
+  pins:
+    top:
+    - 886
+    - 2080
+    bottom:
+    - 886
+    - 2130
+- id: left_brake_light
+  type: lamp
+  name: LEFT BRAKE LIGHT
+  pins:
+    top:
+    - 1602
+    - 1976
+    bottom:
+    - 1602
+    - 2024
+- id: right_brake_light
+  type: lamp
+  name: RIGHT BRAKE LIGHT
+  pins:
+    top:
+    - 1816
+    - 1976
+    bottom:
+    - 1816
+    - 2024
+- id: high_mount_brake_light
+  type: lamp
+  name: HIGH-MOUNT BRAKE LIGHT
+  pins:
+    top:
+    - 2028
+    - 1976
+    bottom:
+    - 2028
+    - 2024
+- id: left_park_light
+  type: lamp
+  name: LEFT PARK LIGHT
+  pins:
+    top:
+    - 593
+    - 2504
+    bottom:
+    - 593
+    - 2555
+- id: right_park_light
+  type: lamp
+  name: RIGHT PARK LIGHT
+  pins:
+    top:
+    - 753
+    - 2504
+    bottom:
+    - 753
+    - 2555
+- id: left_front_marker_light
+  type: lamp
+  name: LEFT FRONT SIDE MARKER LIGHT
+  pins:
+    top:
+    - 912
+    - 2504
+    bottom:
+    - 912
+    - 2555
+- id: right_front_marker_light
+  type: lamp
+  name: RIGHT FRONT SIDE MARKER LIGHT
+  pins:
+    top:
+    - 1071
+    - 2504
+    bottom:
+    - 1071
+    - 2555
+- id: left_license_light
+  type: lamp
+  name: LEFT LICENSE LIGHT
+  pins:
+    top:
+    - 1231
+    - 2583
+    bottom:
+    - 1231
+    - 2633
+- id: right_license_light
+  type: lamp
+  name: RIGHT LICENSE LIGHT
+  pins:
+    top:
+    - 1391
+    - 2583
+    bottom:
+    - 1391
+    - 2633
+- id: left_rear_marker_light
+  type: lamp
+  name: LEFT REAR SIDE MARKER LIGHT
+  pins:
+    top:
+    - 1549
+    - 2553
+    bottom:
+    - 1549
+    - 2607
+- id: right_rear_marker_light
+  type: lamp
+  name: RIGHT REAR SIDE MARKER LIGHT
+  pins:
+    top:
+    - 1708
+    - 2553
+    bottom:
+    - 1708
+    - 2607
+- id: left_taillight
+  type: lamp
+  name: LEFT TAILIGHT
+  pins:
+    top:
+    - 1868
+    - 2583
+    bottom:
+    - 1868
+    - 2633
+- id: right_taillight
+  type: lamp
+  name: RIGHT TAILIGHT
+  pins:
+    top:
+    - 2081
+    - 2583
+    bottom:
+    - 2081
+    - 2633
+grounds:
+- id: G202
+  kind: point
+  at:
+  - 540
+  - 1044
+  radius: 22
+- id: G202b
+  kind: point
+  at:
+  - 1045
+  - 1810
+  radius: 22
+- id: G201
+  kind: point
+  at:
+  - 673
+  - 1901
+  radius: 22
+- id: G201b
+  kind: point
+  at:
+  - 567
+  - 2327
+  radius: 22
+- id: G201c
+  kind: point
+  at:
+  - 1071
+  - 2750
+  radius: 22
+- id: G407
+  kind: point
+  at:
+  - 886
+  - 2327
+  radius: 22
+- id: G407b
+  kind: point
+  at:
+  - 2028
+  - 2274
+  radius: 22
+- id: G407c
+  kind: point
+  at:
+  - 1336
+  - 2773
+  radius: 22
+- id: G104
+  kind: point
+  at:
+  - 593
+  - 2766
+  radius: 22
+labels:
+- text: HOT AT
+  at:
+  - 700
+  - 511
+  halign: center
+- text: ALL TIMES
+  at:
+  - 698
+  - 530
+  halign: center
+- text: HOT IN RUN
+  at:
+  - 832
+  - 511
+  halign: center
+- text: AND START
+  at:
+  - 832
+  - 530
+  halign: center
+- text: HOT AT ALL TIMES
+  at:
+  - 1045
+  - 531
+  halign: center
+- text: HOT AT ALL TIMES
+  at:
+  - 1576
+  - 531
+  halign: center
+- text: FUSE
+  at:
+  - 1693
+  - 550
+  halign: left
+- text: BLOCK
+  at:
+  - 1693
+  - 571
+  halign: left
+- text: (BEHIND
+  at:
+  - 1693
+  - 589
+  halign: left
+- text: LEFT SIDE
+  at:
+  - 1693
+  - 608
+  halign: left
+- text: OF DASH)
+  at:
+  - 1693
+  - 628
+  halign: left
+- text: FLASHER
+  at:
+  - 369
+  - 980
+  halign: left
+- text: UNIT
+  at:
+  - 369
+  - 999
+  halign: left
+- text: (BEHIND
+  at:
+  - 369
+  - 1018
+  halign: left
+- text: LEFT SIDE
+  at:
+  - 369
+  - 1036
+  halign: left
+- text: OF DASH)
+  at:
+  - 369
+  - 1058
+  halign: left
+- text: JC-02
+  at:
+  - 572
+  - 987
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 572
+  - 1007
+  halign: left
+- text: OF I/P)
+  at:
+  - 572
+  - 1026
+  halign: left
+- text: TURN SWITCH
+  at:
+  - 367
+  - 1294
+  halign: left
+- text: RIGHT
+  at:
+  - 441
+  - 1199
+  halign: left
+- text: LEFT
+  at:
+  - 441
+  - 1252
+  halign: left
+- text: HAZARD
+  at:
+  - 453
+  - 1410
+  halign: left
+- text: WARNING
+  at:
+  - 452
+  - 1430
+  halign: left
+- text: SWITCH
+  at:
+  - 453
+  - 1449
+  halign: left
+- text: INSTRUMENT
+  at:
+  - 356
+  - 1860
+  halign: left
+- text: CLUSTER
+  at:
+  - 356
+  - 1878
+  halign: left
+- text: LEFT
+  at:
+  - 425
+  - 1614
+  halign: right
+- text: TURN
+  at:
+  - 424
+  - 1633
+  halign: right
+- text: IND
+  at:
+  - 424
+  - 1652
+  halign: right
+- text: RIGHT
+  at:
+  - 425
+  - 1746
+  halign: right
+- text: TURN
+  at:
+  - 424
+  - 1766
+  halign: right
+- text: IND
+  at:
+  - 424
+  - 1785
+  halign: right
+- text: 2A
+  at:
+  - 542
+  - 1596
+  halign: left
+  size: 12
+- text: 2C
+  at:
+  - 538
+  - 1728
+  halign: left
+  size: 12
+- text: 2D
+  at:
+  - 539
+  - 1841
+  halign: left
+  size: 12
+- text: (RIGHT SIDE
+  at:
+  - 692
+  - 1861
+  halign: left
+- text: OF I/P)
+  at:
+  - 692
+  - 1880
+  halign: left
+- text: HEADLIGHT
+  at:
+  - 1160
+  - 1489
+  halign: left
+- text: SWITCH
+  at:
+  - 1160
+  - 1508
+  halign: left
+- text: PARK
+  at:
+  - 1055
+  - 1513
+  halign: left
+- text: 'OFF'
+  at:
+  - 978
+  - 1534
+  halign: left
+- text: HEAD
+  at:
+  - 1082
+  - 1534
+  halign: left
+- text: JC-02
+  at:
+  - 1075
+  - 1755
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 1075
+  - 1774
+  halign: left
+- text: OF I/P)
+  at:
+  - 1077
+  - 1792
+  halign: left
+- text: TNS RELAY
+  at:
+  - 1391
+  - 1226
+  halign: left
+- text: (LEFT REAR
+  at:
+  - 1391
+  - 1245
+  halign: left
+- text: OF ENGINE
+  at:
+  - 1391
+  - 1264
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1391
+  - 1284
+  halign: left
+- text: ENGINE
+  at:
+  - 1444
+  - 1403
+  halign: center
+- text: CONTROLS
+  at:
+  - 1444
+  - 1422
+  halign: center
+- text: SYSTEM
+  at:
+  - 1444
+  - 1441
+  halign: center
+- text: INTERIOR
+  at:
+  - 1443
+  - 1661
+  halign: center
+- text: LIGHTS
+  at:
+  - 1443
+  - 1680
+  halign: center
+- text: SYSTEM
+  at:
+  - 1443
+  - 1700
+  halign: center
+- text: BRAKE
+  at:
+  - 1629
+  - 908
+  halign: left
+- text: SWITCH
+  at:
+  - 1629
+  - 928
+  halign: left
+- text: (ON BRACKET,
+  at:
+  - 1628
+  - 948
+  halign: left
+- text: ABOVE BRAKE PEDAL)
+  at:
+  - 1628
+  - 966
+  halign: left
+- text: ENGINE CONTROLS
+  at:
+  - 1754
+  - 1127
+  halign: left
+- text: SHIFT INTERLOCK
+  at:
+  - 1754
+  - 1147
+  halign: left
+- text: ANTI-LOCK BRAKES
+  at:
+  - 1753
+  - 1166
+  halign: left
+- text: CRUISE CONTROL
+  at:
+  - 1754
+  - 1185
+  halign: left
+- text: LEFT
+  at:
+  - 444
+  - 2069
+  halign: left
+- text: FRONT
+  at:
+  - 444
+  - 2089
+  halign: left
+- text: TURN/
+  at:
+  - 444
+  - 2108
+  halign: left
+- text: HAZARD
+  at:
+  - 444
+  - 2127
+  halign: left
+- text: LIGHT
+  at:
+  - 444
+  - 2147
+  halign: left
+- text: RIGHT
+  at:
+  - 603
+  - 2069
+  halign: left
+- text: FRONT
+  at:
+  - 603
+  - 2089
+  halign: left
+- text: TURN/
+  at:
+  - 603
+  - 2108
+  halign: left
+- text: HAZARD
+  at:
+  - 603
+  - 2127
+  halign: left
+- text: LIGHT
+  at:
+  - 603
+  - 2147
+  halign: left
+- text: LEFT
+  at:
+  - 763
+  - 2069
+  halign: left
+- text: REAR
+  at:
+  - 763
+  - 2089
+  halign: left
+- text: TURN/
+  at:
+  - 763
+  - 2108
+  halign: left
+- text: HAZARD
+  at:
+  - 763
+  - 2127
+  halign: left
+- text: LIGHT
+  at:
+  - 763
+  - 2147
+  halign: left
+- text: RIGHT
+  at:
+  - 922
+  - 2069
+  halign: left
+- text: REAR
+  at:
+  - 922
+  - 2089
+  halign: left
+- text: TURN/
+  at:
+  - 922
+  - 2108
+  halign: left
+- text: HAZARD
+  at:
+  - 922
+  - 2127
+  halign: left
+- text: LIGHT
+  at:
+  - 922
+  - 2147
+  halign: left
+- text: (RIGHT SIDE
+  at:
+  - 453
+  - 2340
+  halign: left
+- text: OF I/P)
+  at:
+  - 500
+  - 2358
+  halign: left
+- text: (CENTER REAR
+  at:
+  - 750
+  - 2347
+  halign: left
+- text: OF TRUNK)
+  at:
+  - 785
+  - 2366
+  halign: left
+- text: LEFT
+  at:
+  - 1639
+  - 1991
+  halign: left
+- text: BRAKE LIGHT
+  at:
+  - 1639
+  - 2010
+  halign: left
+- text: RIGHT
+  at:
+  - 1851
+  - 1991
+  halign: left
+- text: BRAKE LIGHT
+  at:
+  - 1851
+  - 2010
+  halign: left
+- text: HIGH-
+  at:
+  - 2066
+  - 1982
+  halign: left
+- text: MOUNT
+  at:
+  - 2066
+  - 2000
+  halign: left
+- text: BRAKE LIGHT
+  at:
+  - 2066
+  - 2019
+  halign: left
+- text: (CENTER REAR
+  at:
+  - 2024
+  - 2321
+  halign: center
+- text: OF TRUNK)
+  at:
+  - 2027
+  - 2339
+  halign: center
+- text: LEFT
+  at:
+  - 630
+  - 2510
+  halign: left
+- text: PARK
+  at:
+  - 630
+  - 2529
+  halign: left
+- text: LIGHT
+  at:
+  - 630
+  - 2549
+  halign: left
+- text: RIGHT
+  at:
+  - 789
+  - 2510
+  halign: left
+- text: PARK
+  at:
+  - 789
+  - 2529
+  halign: left
+- text: LIGHT
+  at:
+  - 789
+  - 2549
+  halign: left
+- text: LEFT
+  at:
+  - 949
+  - 2494
+  halign: left
+- text: FRONT
+  at:
+  - 949
+  - 2513
+  halign: left
+- text: SIDE
+  at:
+  - 949
+  - 2532
+  halign: left
+- text: MARKER
+  at:
+  - 949
+  - 2552
+  halign: left
+- text: LIGHT
+  at:
+  - 949
+  - 2571
+  halign: left
+- text: RIGHT
+  at:
+  - 1108
+  - 2494
+  halign: left
+- text: FRONT
+  at:
+  - 1108
+  - 2513
+  halign: left
+- text: SIDE
+  at:
+  - 1108
+  - 2534
+  halign: left
+- text: MARKER
+  at:
+  - 1108
+  - 2552
+  halign: left
+- text: LIGHT
+  at:
+  - 1108
+  - 2571
+  halign: left
+- text: JC-01
+  at:
+  - 645
+  - 2707
+  halign: left
+- text: (REAR OF LEFT
+  at:
+  - 645
+  - 2729
+  halign: left
+- text: FRONT FENDER)
+  at:
+  - 645
+  - 2751
+  halign: left
+- text: (RIGHT SIDE
+  at:
+  - 958
+  - 2763
+  halign: left
+- text: OF I/P)
+  at:
+  - 1005
+  - 2782
+  halign: left
+- text: LEFT
+  at:
+  - 1266
+  - 2588
+  halign: left
+- text: LICENSE
+  at:
+  - 1266
+  - 2608
+  halign: left
+- text: LIGHT
+  at:
+  - 1266
+  - 2627
+  halign: left
+- text: RIGHT
+  at:
+  - 1426
+  - 2588
+  halign: left
+- text: LICENSE
+  at:
+  - 1426
+  - 2608
+  halign: left
+- text: LIGHT
+  at:
+  - 1426
+  - 2626
+  halign: left
+- text: LEFT
+  at:
+  - 1585
+  - 2547
+  halign: left
+- text: REAR
+  at:
+  - 1585
+  - 2566
+  halign: left
+- text: SIDE
+  at:
+  - 1585
+  - 2585
+  halign: left
+- text: MARKER
+  at:
+  - 1585
+  - 2605
+  halign: left
+- text: LIGHT
+  at:
+  - 1585
+  - 2624
+  halign: left
+- text: RIGHT
+  at:
+  - 1745
+  - 2547
+  halign: left
+- text: REAR
+  at:
+  - 1745
+  - 2566
+  halign: left
+- text: SIDE
+  at:
+  - 1745
+  - 2585
+  halign: left
+- text: MARKER
+  at:
+  - 1745
+  - 2605
+  halign: left
+- text: LIGHT
+  at:
+  - 1745
+  - 2624
+  halign: left
+- text: LEFT
+  at:
+  - 1905
+  - 2601
+  halign: left
+- text: TAILIGHT
+  at:
+  - 1905
+  - 2619
+  halign: left
+- text: RIGHT
+  at:
+  - 2116
+  - 2601
+  halign: left
+- text: TAILLIGHT
+  at:
+  - 2116
+  - 2619
+  halign: left
+- text: (CENTER REAR
+  at:
+  - 1248
+  - 2791
+  halign: center
+- text: OF TRUNK)
+  at:
+  - 1266
+  - 2811
+  halign: center
+- text: NCA
+  at:
+  - 1711
+  - 1887
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1898
+  - 2073
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 862
+  - 2417
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 995
+  - 2417
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1472
+  - 2417
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1791
+  - 2417
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1683
+  - 2490
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1525
+  - 2531
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1685
+  - 2537
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1527
+  - 2627
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1685
+  - 2631
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1527
+  - 2659
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1472
+  - 2709
+  halign: center
+  size: 11
+- text: NCA
+  at:
+  - 1791
+  - 2709
+  halign: center
+  size: 11
+wires:
+- id: w_hazard_feed
+  from: hazard_fuse.top
+  to:
+  - 700
+  - 545
+  verified: false
+- id: w_meter_feed
+  from: meter_fuse.top
+  to:
+  - 832
+  - 545
+  verified: false
+- id: w_tail_feed
+  from: tail_fuse.top
+  to:
+  - 1045
+  - 545
+  verified: false
+- id: w_stop_feed
+  from: stop_fuse.top
+  to:
+  - 1576
+  - 545
+  verified: false
+- id: w_hazard_out
+  from: hazard_fuse.bottom
+  to: flasher_unit.blk_red
+  color: B/R
+  waypoints:
+  - - 700
+    - 757
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.bottom
+  to: turn_switch.common
+  color: B/Y
+  waypoints:
+  - - 832
+    - 1182
+  verified: false
+- id: w_tail_out
+  from: tail_fuse.bottom
+  to: splice:sp_tail
+  color: W/L
+  verified: false
+- id: w_stop_out
+  from: stop_fuse.bottom
+  to: brake_switch.top
+  color: W/G
+  verified: false
+- id: w_tail_to_coil
+  from: splice:sp_tail
+  to: tns_relay_coil.top
+  color: W/L
+  verified: false
+- id: w_tail_to_contact
+  from: splice:sp_tail
+  to: tns_relay_contact.in
+  color: W/L
+  waypoints:
+  - - 1337
+    - 1103
+  verified: false
+- id: w_flasher_gwht
+  from: flasher_unit.grn_wht
+  to: splice:sp_gwht
+  color: G/W
+  waypoints:
+  - - 806
+    - 784
+  verified: false
+- id: w_flasher_gred
+  from: flasher_unit.grn_red
+  to: turn_switch.right
+  color: G/R
+  waypoints:
+  - - 701
+    - 810
+  - - 701
+    - 1209
+  verified: false
+- id: w_flasher_gyel
+  from: flasher_unit.grn_yel
+  to: turn_switch.left
+  color: G/Y
+  waypoints:
+  - - 726
+    - 837
+  - - 726
+    - 1261
+  verified: false
+- id: w_flasher_gblk
+  from: flasher_unit.grn_blk
+  to: splice:sp_gblk
+  color: G/B
+  waypoints:
+  - - 780
+    - 864
+  verified: false
+- id: w_flasher_org
+  from: flasher_unit.org
+  to: hazard_switch.top
+  color: O
+  waypoints:
+  - - 754
+    - 890
+  - - 754
+    - 1367
+  - - 408
+    - 1367
+  verified: false
+- id: w_flasher_blk
+  from: flasher_unit.blk
+  to: ground:G202
+  color: B
+  waypoints:
+  - - 540
+    - 943
+  verified: false
+- id: w_cl_left_top
+  from: left_turn_ind.top
+  to: splice:sp_gblk
+  color: G/B
+  waypoints:
+  - - 461
+    - 1579
+  verified: false
+- id: w_cl_right_top
+  from: right_turn_ind.top
+  to: splice:sp_gwht
+  color: G/W
+  waypoints:
+  - - 461
+    - 1712
+  verified: false
+- id: w_cl_left_bot
+  from: left_turn_ind.bottom
+  to: splice:sp_cl_2d
+  waypoints:
+  - - 461
+    - 1684
+  - - 506
+    - 1684
+  verified: false
+- id: w_cl_right_bot
+  from: right_turn_ind.bottom
+  to: splice:sp_cl_2d
+  waypoints:
+  - - 461
+    - 1818
+  verified: false
+- id: w_cl_2d_out
+  from: splice:sp_cl_2d
+  to: splice:sp_hazblk
+  color: B
+  verified: false
+- id: w_hazard_blk
+  from: hazard_switch.bottom
+  to: splice:sp_hazblk
+  color: B
+  waypoints:
+  - - 433
+    - 1525
+  - - 673
+    - 1525
+  verified: false
+- id: w_hazblk_gnd
+  from: splice:sp_hazblk
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_tns_ltgrn
+  from: tns_relay_coil.bottom
+  to: headlight_switch.top
+  color: LG
+  verified: false
+- id: w_headlight_blk
+  from: headlight_switch.bottom
+  to: splice:sp_jc02_2
+  color: B
+  verified: false
+- id: w_jc02_2_gnd
+  from: splice:sp_jc02_2
+  to: ground:G202b
+  verified: false
+- id: w_tns_res_top
+  from: tns_relay_resistor.top
+  to: tns_relay_coil.top
+  verified: false
+- id: w_tns_res_bot
+  from: tns_relay_resistor.bottom
+  to: tns_relay_coil.bottom
+  verified: false
+- id: w_tns_red_1
+  from: tns_relay_contact.out
+  to: splice:sp_red_main
+  color: R/B
+  verified: false
+- id: w_tns_red_2
+  from: splice:sp_red_main
+  to: splice:sp_park_feed
+  color: R/B
+  waypoints:
+  - - 1311
+    - 2377
+  - - 912
+    - 2377
+  verified: false
+- id: w_red_branch
+  from: splice:sp_red_main
+  to: splice:sp_int
+  color: R/B
+  verified: false
+- id: w_red_eng_arrow
+  from: splice:sp_int
+  to:
+  - 1444
+  - 1458
+  color: R/B
+  verified: false
+- id: w_red_int_arrow
+  from: splice:sp_int
+  to:
+  - 1444
+  - 1647
+  color: R/B
+  verified: false
+- id: w_grn_brake
+  from: brake_switch.bottom
+  to: splice:sp_grn_brk
+  color: G
+  verified: false
+- id: w_grn_branch_arrow
+  from: splice:sp_grn_brk
+  to:
+  - 1724
+  - 1155
+  color: G
+  verified: false
+- id: w_grn_down
+  from: splice:sp_grn_brk
+  to: splice:sp_brk1
+  color: G
+  verified: false
+- id: w_brk_left
+  from: splice:sp_brk1
+  to: left_brake_light.top
+  color: G
+  verified: false
+- id: w_brk_nca
+  from: splice:sp_brk1
+  to: splice:sp_brk2
+  verified: false
+- id: w_brk_right
+  from: splice:sp_brk2
+  to: right_brake_light.top
+  color: G
+  verified: false
+- id: w_brk_high
+  from: splice:sp_brk2
+  to: high_mount_brake_light.top
+  color: G
+  waypoints:
+  - - 2028
+    - 1898
+  verified: false
+- id: w_brk_blk_left
+  from: left_brake_light.bottom
+  to: splice:sp_brk_blk1
+  color: B
+  waypoints:
+  - - 1602
+    - 2084
+  verified: false
+- id: w_brk_blk_right
+  from: right_brake_light.bottom
+  to: splice:sp_brk_blk1
+  color: B
+  verified: false
+- id: w_brk_blk_nca
+  from: splice:sp_brk_blk1
+  to: splice:sp_brk_blk2
+  verified: false
+- id: w_brk_blk_high
+  from: high_mount_brake_light.bottom
+  to: splice:sp_brk_blk2
+  color: B
+  verified: false
+- id: w_brk_gnd
+  from: splice:sp_brk_blk2
+  to: ground:G407b
+  color: B
+  verified: false
+- id: w_lf_haz_top
+  from: left_front_hazard.top
+  to: splice:sp_haz_grn
+  color: G/O
+  waypoints:
+  - - 408
+    - 1978
+  verified: false
+- id: w_lr_haz_top
+  from: splice:sp_haz_grn
+  to: left_rear_hazard.top
+  color: G/B
+  verified: false
+- id: w_gblk_loop
+  from: splice:sp_haz_grn
+  to: splice:sp_gblk
+  color: G/B
+  waypoints:
+  - - 913
+    - 1978
+  - - 913
+    - 1579
+  verified: false
+- id: w_rf_haz_top
+  from: right_front_hazard.top
+  to: splice:sp_gwh_grn
+  color: G/Y
+  waypoints:
+  - - 567
+    - 2004
+  verified: false
+- id: w_rr_haz_top
+  from: splice:sp_gwh_grn
+  to: right_rear_hazard.top
+  color: G/W
+  verified: false
+- id: w_gwht_loop
+  from: splice:sp_gwh_grn
+  to: splice:sp_gwht
+  color: G/W
+  waypoints:
+  - - 886
+    - 1712
+  verified: false
+- id: w_lf_haz_blk
+  from: left_front_hazard.bottom
+  to: splice:sp_jc01
+  color: B
+  waypoints:
+  - - 408
+    - 2667
+  - - 566
+    - 2667
+  - - 566
+    - 2732
+  verified: false
+- id: w_rf_haz_blk
+  from: right_front_hazard.bottom
+  to: ground:G201b
+  color: B
+  verified: false
+- id: w_lr_haz_blk
+  from: left_rear_hazard.bottom
+  to: splice:sp_haz_rear
+  color: B
+  waypoints:
+  - - 726
+    - 2189
+  verified: false
+- id: w_rr_haz_blk
+  from: right_rear_hazard.bottom
+  to: splice:sp_haz_rear
+  color: B
+  verified: false
+- id: w_haz_rear_gnd
+  from: splice:sp_haz_rear
+  to: ground:G407
+  color: B
+  verified: false
+- id: w_park_bus_left
+  from: splice:sp_pk_754
+  to: left_park_light.top
+  color: R/B
+  waypoints:
+  - - 593
+    - 2429
+  verified: false
+- id: w_park_bus_a
+  from: splice:sp_pk_754
+  to: splice:sp_park_feed
+  verified: false
+- id: w_park_right
+  from: splice:sp_pk_754
+  to: right_park_light.top
+  color: R/B
+  verified: false
+- id: w_park_bus_b
+  from: splice:sp_park_feed
+  to: splice:sp_pk_1071
+  verified: false
+- id: w_marker_lf
+  from: splice:sp_park_feed
+  to: left_front_marker_light.top
+  color: R/B
+  verified: false
+- id: w_marker_rf
+  from: splice:sp_pk_1071
+  to: right_front_marker_light.top
+  color: R/B
+  verified: false
+- id: w_lp_blk
+  from: left_park_light.bottom
+  to: splice:sp_jc01
+  color: B
+  verified: false
+- id: w_lfm_blk
+  from: left_front_marker_light.bottom
+  to: splice:sp_jc01
+  color: B
+  waypoints:
+  - - 912
+    - 2667
+  - - 620
+    - 2667
+  - - 620
+    - 2732
+  verified: false
+- id: w_jc01_gnd
+  from: splice:sp_jc01
+  to: ground:G104
+  color: B
+  verified: false
+- id: w_rp_blk
+  from: right_park_light.bottom
+  to: splice:sp_rfmarker
+  color: B
+  waypoints:
+  - - 753
+    - 2640
+  verified: false
+- id: w_rfm_blk
+  from: right_front_marker_light.bottom
+  to: splice:sp_rfmarker
+  color: B
+  verified: false
+- id: w_rfm_gnd
+  from: splice:sp_rfmarker
+  to: ground:G201c
+  color: B
+  verified: false
+- id: w_red_2401
+  from: splice:sp_pk_1071
+  to: splice:sp_pb_1708
+  color: R/B
+  waypoints:
+  - - 1071
+    - 2401
+  - - 1708
+    - 2401
+  verified: false
+- id: w_parkb_left
+  from: left_license_light.top
+  to: splice:sp_pb_1391
+  color: R/B
+  waypoints:
+  - - 1231
+    - 2429
+  verified: false
+- id: w_parkb_1391_1708
+  from: splice:sp_pb_1391
+  to: splice:sp_pb_1708
+  verified: false
+- id: w_parkb_1708_1869
+  from: splice:sp_pb_1708
+  to: splice:sp_pb_1869
+  verified: false
+- id: w_parkb_right
+  from: splice:sp_pb_1869
+  to: right_taillight.top
+  color: R/B
+  waypoints:
+  - - 2081
+    - 2429
+  verified: false
+- id: w_license_right
+  from: splice:sp_pb_1391
+  to: right_license_light.top
+  color: R/B
+  verified: false
+- id: w_taillight_left
+  from: splice:sp_pb_1869
+  to: left_taillight.top
+  color: R/B
+  verified: false
+- id: w_rear_marker_feed
+  from: splice:sp_pb_1708
+  to: splice:sp_rear_marker
+  color: R/B
+  verified: false
+- id: w_rear_marker_l
+  from: splice:sp_rear_marker
+  to: left_rear_marker_light.top
+  waypoints:
+  - - 1549
+    - 2507
+  verified: false
+- id: w_rear_marker_r
+  from: splice:sp_rear_marker
+  to: right_rear_marker_light.top
+  verified: false
+- id: w_rm_bot_l
+  from: left_rear_marker_light.bottom
+  to: splice:sp_rm_bot
+  verified: false
+- id: w_rm_bot_r
+  from: right_rear_marker_light.bottom
+  to: splice:sp_rm_bot
+  waypoints:
+  - - 1708
+    - 2641
+  verified: false
+- id: w_rm_bot_drop
+  from: splice:sp_rm_bot
+  to: splice:sp_blk_1549
+  color: B
+  verified: false
+- id: w_blk_ll
+  from: left_license_light.bottom
+  to: splice:sp_blk_1391
+  color: B
+  waypoints:
+  - - 1231
+    - 2719
+  verified: false
+- id: w_blk_bus_a
+  from: splice:sp_blk_1391
+  to: splice:sp_blk_1549
+  verified: false
+- id: w_blk_rl
+  from: right_license_light.bottom
+  to: splice:sp_blk_1391
+  color: B
+  verified: false
+- id: w_blk_bus_b
+  from: splice:sp_blk_1549
+  to: splice:sp_blk_1869
+  verified: false
+- id: w_blk_lt
+  from: left_taillight.bottom
+  to: splice:sp_blk_1869
+  color: B
+  verified: false
+- id: w_blk_rt
+  from: right_taillight.bottom
+  to: splice:sp_blk_1869
+  color: B
+  waypoints:
+  - - 2081
+    - 2719
+  verified: false
+- id: w_blk_g407c
+  from: splice:sp_blk_1549
+  to: splice:sp_g407_bot
+  color: B
+  waypoints:
+  - - 1549
+    - 2773
+  verified: false
+- id: w_g407c_ground
+  from: splice:sp_g407_bot
+  to: ground:G407c
+  color: B
+  verified: false
+crossings:
+- wires:
+  - w_cl_left_top
+  - w_hazard_blk
+  at:
+  - 673
+  - 1579
+- wires:
+  - w_cl_right_top
+  - w_cl_left_bot
+  at:
+  - 506
+  - 1712
+- wires:
+  - w_cl_right_top
+  - w_hazard_blk
+  at:
+  - 673
+  - 1712
+- wires:
+  - w_flasher_gred
+  - w_flasher_gyel
+  at:
+  - 701
+  - 837
+- wires:
+  - w_flasher_gred
+  - w_flasher_gblk
+  at:
+  - 701
+  - 864
+- wires:
+  - w_flasher_gred
+  - w_flasher_org
+  at:
+  - 701
+  - 890
+- wires:
+  - w_flasher_gyel
+  - w_flasher_gblk
+  at:
+  - 726
+  - 864
+- wires:
+  - w_flasher_gyel
+  - w_flasher_org
+  at:
+  - 726
+  - 890
+- wires:
+  - w_flasher_gwht
+  - w_gblk_loop
+  at:
+  - 806
+  - 1579
+- wires:
+  - w_meter_out
+  - w_flasher_gred
+  at:
+  - 701
+  - 1182
+- wires:
+  - w_meter_out
+  - w_flasher_gyel
+  at:
+  - 726
+  - 1182
+- wires:
+  - w_meter_out
+  - w_flasher_org
+  at:
+  - 754
+  - 1182
+- wires:
+  - w_meter_out
+  - w_flasher_gblk
+  at:
+  - 780
+  - 1182
+- wires:
+  - w_meter_out
+  - w_flasher_gwht
+  at:
+  - 806
+  - 1182
+- wires:
+  - w_gblk_loop
+  - w_gwht_loop
+  at:
+  - 886
+  - 1978
+- wires:
+  - w_lr_haz_top
+  - w_rf_haz_top
+  at:
+  - 726
+  - 2004
+- wires:
+  - w_lfm_blk
+  - w_rp_blk
+  at:
+  - 912
+  - 2640
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle around the four 15A fuses); caption FUSE / BLOCK / (BEHIND / LEFT SIDE / OF DASH) transcribed as labels
+  where: box [669, 545, 1683, 616], top of diagram
+  why: schema v2 boxes are drawn solid; no dashed enclosure style
+- what: Dashed JC-02 enclosure below FLASHER UNIT (contains one upward entry arrow and the G202 ground glyph); caption JC-02 / (LEFT SIDE / OF I/P) transcribed as labels
+  where: box [514, 980, 568, 1040], upper left
+  why: schema v2 boxes are drawn solid; no dashed enclosure style (wire w_flasher_blk passes through to ground:G202)
+- what: Dashed JC-02 enclosure below HEADLIGHT SWITCH (contains one upward entry arrow, the filled junction dot at (1045,1778) modelled as splice sp_jc02_2, and the G202 ground glyph at the bottom border); caption JC-02 / (LEFT SIDE / OF I/P) transcribed as labels
+  where: box [1017, 1748, 1071, 1808], center left
+  why: schema v2 boxes are drawn solid; no dashed enclosure style (wire w_headlight_blk runs through to sp_jc02_2 and w_jc02_2_gnd continues to ground:G202b)
+- what: Dashed JC-01 enclosure (contains three entry arrows, the internal junction dot modelled as splice sp_jc01, and the G104 ground glyph); caption JC-01 / (REAR OF LEFT / FRONT FENDER) transcribed as labels
+  where: box [541, 2703, 646, 2763], bottom left
+  why: schema v2 boxes are drawn solid; no dashed enclosure style
+- what: Dashed INSTRUMENT CLUSTER enclosure (contains the two turn indicator lamps, internal wiring and terminal cups 2A/2C/2D); caption INSTRUMENT / CLUSTER and pin codes 2A/2C/2D transcribed as labels
+  where: box [355, 1553, 532, 1844], middle left
+  why: schema v2 boxes are drawn solid; no dashed enclosure style; lamps and internal wires are transcribed individually
+- what: Dashed TURN SWITCH enclosure (source draws the switch assembly box dashed); represented by solid box component turn_switch
+  where: box [366, 1155, 504, 1279], middle left
+  why: schema v2 box component has no dashed outline style
+- what: Dashed HEADLIGHT SWITCH enclosure (source draws the switch assembly box dashed); represented by solid box component headlight_switch
+  where: box [964, 1481, 1150, 1627], middle
+  why: schema v2 box component has no dashed outline style
+- what: 'TURN SWITCH internal switch mechanism: common pivot dot at (381,1234) with arrow pointing right, RIGHT contact dot at (426,1209), LEFT contact dot at (426,1261), internal connecting lines from the three right-edge cups, and the drawn open switch blades'
+  where: inside turn_switch box [366, 1155, 504, 1279]
+  why: coil-less mechanical switch; schema v2 contact requires closes_when.coil; electrically connected wire terminals are the box pins common/right/left and the position captions RIGHT/LEFT are in labels
+- what: 'HAZARD WARNING SWITCH internal switch mechanism: top contact dot (~408,1426), lower-left contact dot (~386,1467), lower-right contact dot (~434,1484), switch blade, and top/bottom entry arrows'
+  where: inside hazard_switch box [372, 1403, 447, 1490]
+  why: coil-less mechanical switch; schema v2 contact requires closes_when.coil; wire terminals are the box pins top/bottom
+- what: 'HEADLIGHT SWITCH internal switch mechanism: PARK contact dot (1045,1529), HEAD contact square (~1072,1531), OFF contact square (~1021,1531), pivot dot (1045,1575), switch blade resting on OFF, internal link PARK-HEAD, and entry/exit arrows'
+  where: inside headlight_switch box [964, 1481, 1150, 1627]
+  why: coil-less mechanical switch; schema v2 contact requires closes_when.coil; wire terminals are the box pins top/bottom and the position captions PARK/OFF/HEAD are in labels
+- what: 'BRAKE SWITCH internal switch mechanism: top contact dot (~1576,925), lower-left contact dot (~1548,965), lower-right contact dot (~1601,965), switch blade drawn from the top dot to the lower-left dot, and entry/exit arrows'
+  where: inside brake_switch box [1538, 900, 1614, 986]
+  why: coil-less mechanical switch; schema v2 contact requires closes_when.coil; wire terminals are the box pins top/bottom
+- what: TNS RELAY internal dashed mechanical-link line from the coil midpoint (~1055,1262) to the contact blade, the drawn contact blade line and moving-contact pad(s), and the drawn terminal dots at the relay coil/resistor/contact pins
+  where: inside tns_relay box [988, 1219, 1379, 1304]
+  why: schematic linkage/blade art; the relay is modelled with coil tns_relay_coil, resistor tns_relay_resistor and contact tns_relay_contact internals
+- what: 'Outbound destination arrowheads and grouping brace: right-pointing arrowhead at tip [1724,1155] plus the curly brace (~x=1737-1743, y~1120-1200) for the four-line destination block ENGINE CONTROLS / SHIFT INTERLOCK / ANTI-LOCK BRAKES / CRUISE CONTROL; up arrowhead at tip [1444,1458] to ENGINE CONTROLS SYSTEM; down arrowhead at tip [1444,1647] to INTERIOR LIGHTS SYSTEM; four upward arrowheads at the FUSE BLOCK top border (x=700, 832, 1045, 1576 at y=545) and four downward arrowheads at the FUSE BLOCK bottom border (same x, y~611-616) for the fuse feeds'
+  where: brake-switch GRN branch (x~1712-1724, y=1155); TNS RED/BLK branch at x=1444, y=1458-1647; FUSE BLOCK top/bottom borders
+  why: schema offpage requires an integer reference not printed by Mitchell; wires end at the bare arrow-tip coordinates / fuse-border coordinates and destination texts are plain labels
+- what: 'Unlabelled inline cup / terminal / fuse-holder marks: right-edge cups of FLASHER UNIT (7 wired pins plus one unused cup at y~917), TURN SWITCH (3), fuse-holder cups and arrowheads at all four fuses (top y~545-566 and bottom y~598-625), HAZARD WARNING SWITCH top/bottom cups, HEADLIGHT SWITCH top/bottom cups, BRAKE SWITCH top/bottom cups, TNS RELAY box-edge terminal cups — coil top (1045,1219), coil bottom (1045,1304), contact top (1337,1219), contact bottom (1311,1304) — JC-01 top (3), JC-02 #1 top, JC-02 #2 top, INSTRUMENT CLUSTER 2A/2C/2D chevrons and cups, terminal cups at the top and bottom of all 19 lamp symbols, and facing cup-pair inline connectors at x~597-602 on y=1978 and y=2004, at x=1708 y~2470-2479, and at x=1549 y~2677-2686'
+  where: at wire ends and component/lamp/box boundaries throughout the diagram, including the TNS RELAY box [988,1219,1379,1304] top/bottom edges
+  why: Mitchell cup/chevron terminal marks carry no printed IDs and schema v2 connectors require an id and chevron occurrence; wires are drawn as continuous conductors through the inline cup pairs (the isolated unused flasher cup at y~917 has no conductor)
+- what: Harness-side printed colour labels GRN/BLK (left front turn/hazard lamp lead, ~x=590-650, y~1965) and GRN/WHT (right front turn/hazard lamp lead, ~x=720-780, y~1993) printed on the far side of the unlabelled inline cup pairs at x~597-602; lamp-side colours GRN/ORG and GRN/YEL are stored in wire.color on w_lf_haz_top and w_rf_haz_top
+  where: front turn/hazard lamp leads, y=1978 and y=2004, x~567-727
+  why: schema v2 allows one colour per wire and Mitchell inline cup connectors have no printed IDs for connectors[]; each conductor is modelled as one wire with the lamp-side printed colour and the second printed colour is recorded here
+- what: 'Dashed / non-standard wire line styles: BLK/YEL meter-fuse output (x=832, y 625-741), WHT/GRN stop-fuse output (x=1576, y 625-741), braided/dashed GRN brake-switch branch to ENGINE CONTROLS arrow (y=1155, x 1612-1707), BLK hazard-switch to G201 (x=673, y 1830-1886), BLK right front hazard lamp to G201 (x=567, y 2228-2310), BLK right rear hazard lamp to G407 (x=886, y 2280-2309), BLK right front marker to G201 (x=1071, y 2652-2735), dashed BLK horizontal to G407 (y=2773, x 1349-1437), BLK high-mount brake to G407b below the isolated dot (x=2028, y 2175-2257), and hollow/double-line style on the RIGHT LICENSE LIGHT feed (x=1391, y 2439-2577)'
+  where: as listed
+  why: schema v2 wires have no dashed or hollow line style; connectivity and printed colours are preserved and all wires are drawn solid
+- what: 'Five isolated filled junction dots on wires with no joining conductor on this page: (832,758) on w_meter_out, (1576,758) on w_stop_out, (567,2217) on w_rf_haz_blk, (886,2270) on w_haz_rear_gnd, (2028,2165) on w_brk_gnd'
+  where: as listed (BLK/YEL meter feed at x=832; WHT/GRN stop feed at x=1576; right front hazard BLK return at x=567; right rear hazard BLK return at x=886; high-mount brake BLK return at x=2028)
+  why: schema v2 splices must join at least two wires; these dots sit on a single conductor with no branch or other wire on this page
+unreadable: []

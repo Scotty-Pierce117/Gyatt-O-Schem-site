@@ -1,0 +1,846 @@
+schema: 2
+page:
+  id: control-system-diagram-1
+  title: Control System Diagram 1
+  source_page: 3446
+  image_size:
+  - 1796
+  - 1056
+  status: partial
+  verified: false
+components:
+- id: fuel_filter_high
+  type: box
+  name: FUEL FILTER
+  label_lines:
+  - FUEL FILTER
+  - (HIGH PRESSURE SIDE)
+  label_position: above
+  box:
+  - 264
+  - 121
+  - 305
+  - 150
+  pins:
+    left:
+    - 264
+    - 137
+    right:
+    - 305
+    - 137
+- id: check_valve_three_way
+  type: box
+  name: CHECK VALVE
+  label_lines:
+  - CHECK VALVE
+  - (THREE-WAY)
+  label_position: left
+  box:
+  - 298
+  - 263
+  - 331
+  - 286
+  pins:
+    left:
+    - 298
+    - 274
+    right:
+    - 331
+    - 274
+    top:
+    - 315
+    - 263
+- id: check_valve_two_way
+  type: box
+  name: CHECK VALVE
+  label_lines:
+  - CHECK VALVE
+  - (TWO-WAY)
+  label_position: above
+  box:
+  - 339
+  - 263
+  - 372
+  - 285
+  pins:
+    left:
+    - 339
+    - 274
+    right:
+    - 372
+    - 274
+- id: pressure_regulator
+  type: box
+  name: PRESSURE REGULATOR
+  label_lines:
+  - PRESSURE
+  - REGULATOR
+  label_position: above
+  box:
+  - 538
+  - 362
+  - 573
+  - 398
+  pins:
+    top:
+    - 555
+    - 362
+    right:
+    - 573
+    - 385
+    bottom:
+    - 553
+    - 397
+- id: purge_solenoid_valve
+  type: box
+  name: PURGE SOLENOID VALVE
+  label_lines:
+  - PURGE
+  - SOLENOID
+  - VALVE
+  label_position: right
+  box:
+  - 1104
+  - 74
+  - 1124
+  - 126
+  pins:
+    top:
+    - 1114
+    - 74
+    left_upper:
+    - 1104
+    - 101
+    left_lower:
+    - 1109
+    - 115
+- id: prc_solenoid_valve
+  type: box
+  name: PRC SOLENOID VALVE
+  label_lines:
+  - PRC
+  - SOLENOID
+  - VALVE
+  label_position: left
+  box:
+  - 1039
+  - 297
+  - 1057
+  - 340
+  pins:
+    top:
+    - 1044
+    - 297
+    left:
+    - 1039
+    - 316
+    bottom:
+    - 1047
+    - 340
+- id: fuel_pump
+  type: box
+  name: FUEL PUMP
+  label_position: below
+  box:
+  - 176
+  - 466
+  - 209
+  - 494
+  pins:
+    top:
+    - 193
+    - 466
+    right:
+    - 209
+    - 479
+    bottom:
+    - 187
+    - 494
+- id: fuel_filter_low
+  type: box
+  name: FUEL FILTER
+  label_lines:
+  - FUEL FILTER
+  - (LOW PRESSURE SIDE)
+  label_position: below
+  box:
+  - 221
+  - 467
+  - 245
+  - 493
+  pins:
+    left:
+    - 221
+    - 479
+- id: fuel_vapor_valve
+  type: box
+  name: FUEL VAPOR VALVE
+  label_lines:
+  - FUEL
+  - VAPOR
+  - VALVE
+  label_position: right
+  box:
+  - 236
+  - 402
+  - 252
+  - 419
+  pins:
+    top:
+    - 244
+    - 402
+- id: charcoal_canister
+  type: box
+  name: CHARCOAL CANISTER
+  label_lines:
+  - CHARCOAL
+  - CANISTER
+  label_position: below
+  box:
+  - 449
+  - 375
+  - 496
+  - 440
+  pins:
+    top_left:
+    - 466
+    - 375
+    top_right:
+    - 477
+    - 375
+- id: fuel_injector
+  type: box
+  name: FUEL INJECTOR
+  label_lines:
+  - FUEL
+  - INJECTOR
+  label_position: right
+  box:
+  - 796
+  - 552
+  - 830
+  - 594
+  pins:
+    top_feed:
+    - 825
+    - 552
+    top_diagonal:
+    - 819
+    - 552
+    side:
+    - 830
+    - 558
+- id: throttle_position_sensor
+  type: box
+  name: THROTTLE POSITION SENSOR
+  label_lines:
+  - THROTTLE
+  - POSITION SENSOR
+  - (CLOSED THROTTLE
+  - POSITION SWITCH)
+  label_position: above
+  box:
+  - 1150
+  - 560
+  - 1200
+  - 604
+  pins:
+    lead_1:
+    - 1153
+    - 560
+    lead_2:
+    - 1187
+    - 560
+- id: mass_air_flow_sensor
+  type: box
+  name: MASS AIR FLOW SENSOR
+  label_position: above
+  box:
+  - 1400
+  - 562
+  - 1484
+  - 616
+  pins:
+    lead:
+    - 1410
+    - 562
+- id: intake_air_temperature_sensor
+  type: box
+  name: INTAKE AIR TEMPERATURE SENSOR
+  label_lines:
+  - INTAKE AIR
+  - TEMPERATURE SENSOR
+  label_position: right
+  box:
+  - 1444
+  - 543
+  - 1460
+  - 568
+  pins:
+    lead:
+    - 1451
+    - 545
+- id: air_filter
+  type: box
+  name: AIR FILTER
+  label_lines:
+  - AIR
+  - FILTER
+  label_position: left
+  box:
+  - 1437
+  - 641
+  - 1462
+  - 662
+  pins:
+    bottom:
+    - 1448
+    - 662
+- id: air_valve
+  type: box
+  name: AIR VALVE
+  label_lines:
+  - AIR
+  - VALVE
+  label_position: right
+  box:
+  - 1218
+  - 604
+  - 1250
+  - 665
+  pins:
+    side:
+    - 1250
+    - 664
+- id: idle_air_control_valve
+  type: box
+  name: IDLE AIR CONTROL VALVE
+  label_lines:
+  - IDLE AIR
+  - CONTROL VALVE
+  label_position: below
+  box:
+  - 1206
+  - 665
+  - 1246
+  - 717
+- id: heated_oxygen_sensor_rear
+  type: box
+  name: HEATED OXYGEN SENSOR (REAR)
+  label_lines:
+  - HEATED OXYGEN
+  - SENSOR (REAR)
+  label_position: left
+  box:
+  - 133
+  - 786
+  - 152
+  - 812
+- id: heated_oxygen_sensor_front
+  type: box
+  name: HEATED OXYGEN SENSOR (FRONT)
+  label_lines:
+  - HEATED
+  - OXYGEN
+  - SENSOR (FRONT)
+  label_position: left
+  box:
+  - 457
+  - 657
+  - 507
+  - 678
+- id: three_way_catalytic_converter
+  type: box
+  name: THREE WAY CATALYTIC CONVERTER
+  label_lines:
+  - THREE WAY
+  - CATALYTIC
+  - CONVERTER
+  label_position: below
+  box:
+  - 217
+  - 796
+  - 333
+  - 882
+  pins:
+    left:
+    - 217
+    - 837
+    right:
+    - 333
+    - 840
+- id: crankshaft_position_sensor
+  type: box
+  name: CRANKSHAFT POSITION SENSOR
+  label_position: below
+  box:
+  - 660
+  - 757
+  - 691
+  - 783
+- id: engine_coolant_temperature_sensor
+  type: box
+  name: ENGINE COOLANT TEMPERATURE SENSOR
+  label_lines:
+  - ENGINE COOLANT
+  - TEMPERATURE SENSOR
+  label_position: below
+  box:
+  - 633
+  - 675
+  - 670
+  - 705
+- id: camshaft_position_sensor
+  type: box
+  name: CAMSHAFT POSITION SENSOR
+  label_lines:
+  - CAMSHAFT
+  - POSITION
+  - SENSOR
+  label_position: below
+  box:
+  - 1407
+  - 10
+  - 1469
+  - 71
+  pins:
+    lead_upper:
+    - 1469
+    - 26
+    lead_lower:
+    - 1469
+    - 57
+- id: egr_valve
+  type: box
+  name: EGR VALVE
+  label_position: below
+  box:
+  - 1539
+  - 809
+  - 1592
+  - 862
+  pins:
+    top_left:
+    - 1556
+    - 810
+    left:
+    - 1545
+    - 841
+    right:
+    - 1592
+    - 841
+    bottom:
+    - 1567
+    - 862
+- id: egr_valve_position_sensor
+  type: box
+  name: EGR VALVE POSITION SENSOR
+  label_lines:
+  - EGR VALVE
+  - POSITION
+  - SENSOR
+  label_position: right
+  box:
+  - 1555
+  - 785
+  - 1576
+  - 809
+  pins:
+    top:
+    - 1565
+    - 785
+- id: egr_boost_sensor
+  type: box
+  name: EGR BOOST SENSOR
+  label_lines:
+  - EGR BOOST
+  - SENSOR
+  label_position: below
+  box:
+  - 1629
+  - 772
+  - 1726
+  - 807
+  pins:
+    port_left:
+    - 1643
+    - 807
+    port_right:
+    - 1706
+    - 807
+- id: egr_solenoid_valve_vacuum
+  type: box
+  name: EGR SOLENOID VALVE
+  label_lines:
+  - EGR
+  - SOLENOID
+  - VALVE
+  - (VACUUM)
+  label_position: below
+  box:
+  - 1341
+  - 699
+  - 1391
+  - 752
+  pins:
+    outlet:
+    - 1388
+    - 752
+    side:
+    - 1363
+    - 738
+- id: egr_solenoid_valve_vent
+  type: box
+  name: EGR SOLENOID VALVE
+  label_lines:
+  - EGR
+  - SOLENOID
+  - VALVE
+  - (VENT)
+  label_position: below
+  box:
+  - 1405
+  - 699
+  - 1459
+  - 752
+  pins:
+    top:
+    - 1448
+    - 699
+    outlet:
+    - 1410
+    - 752
+    side:
+    - 1437
+    - 738
+wires:
+- id: w1
+  from: fuel_pump.top
+  to: fuel_filter_high.left
+  waypoints:
+  - - 193
+    - 137
+  verified: false
+- id: w2
+  from: fuel_filter_high.right
+  to: fuel_injector.top_feed
+  waypoints:
+  - - 825
+    - 137
+  verified: false
+- id: w3
+  from: fuel_vapor_valve.top
+  to: check_valve_three_way.left
+  waypoints:
+  - - 244
+    - 274
+  verified: false
+- id: w4
+  from: check_valve_three_way.right
+  to: check_valve_two_way.left
+  verified: false
+- id: w5
+  from: check_valve_three_way.top
+  to:
+  - 405
+  - 274
+  waypoints:
+  - - 315
+    - 250
+  - - 405
+    - 250
+  verified: false
+- id: w6
+  from: check_valve_two_way.right
+  to: charcoal_canister.top_left
+  waypoints:
+  - - 466
+    - 274
+  verified: false
+- id: w7
+  from: charcoal_canister.top_right
+  to: purge_solenoid_valve.left_upper
+  waypoints:
+  - - 477
+    - 102
+  verified: false
+- id: w8
+  from: purge_solenoid_valve.top
+  to:
+  - 1114
+  - 25
+  verified: false
+- id: w9
+  from: purge_solenoid_valve.left_lower
+  to:
+  - 1083
+  - 532
+  waypoints:
+  - - 1083
+    - 119
+  verified: false
+- id: w10
+  from: pressure_regulator.top
+  to: prc_solenoid_valve.left
+  waypoints:
+  - - 555
+    - 316
+  verified: false
+- id: w11
+  from: prc_solenoid_valve.top
+  to:
+  - 1043
+  - 245
+  verified: false
+- id: w12
+  from: prc_solenoid_valve.bottom
+  to:
+  - 1047
+  - 532
+  verified: false
+- id: w13
+  from: pressure_regulator.right
+  to: fuel_injector.top_diagonal
+  waypoints:
+  - - 723
+    - 385
+  verified: false
+- id: w14
+  from:
+  - 290
+  - 477
+  to: pressure_regulator.bottom
+  waypoints:
+  - - 553
+    - 477
+  verified: false
+- id: w15
+  from: fuel_pump.bottom
+  to:
+  - 187
+  - 549
+  verified: false
+- id: w16
+  from: fuel_pump.right
+  to: fuel_filter_low.left
+  verified: false
+- id: w17
+  from:
+  - 689
+  - 522
+  to:
+  - 1297
+  - 563
+  waypoints:
+  - - 689
+    - 189
+  - - 1297
+    - 189
+  verified: false
+- id: w18
+  from: throttle_position_sensor.lead_1
+  to:
+  - 1153
+  - 508
+  verified: false
+- id: w19
+  from: throttle_position_sensor.lead_2
+  to:
+  - 1187
+  - 508
+  verified: false
+- id: w20
+  from: mass_air_flow_sensor.lead
+  to:
+  - 1410
+  - 505
+  verified: false
+- id: w21
+  from: intake_air_temperature_sensor.lead
+  to:
+  - 1451
+  - 505
+  verified: false
+- id: w22
+  from: air_valve.side
+  to:
+  - 1270
+  - 664
+  verified: false
+- id: w35
+  from: fuel_injector.side
+  to:
+  - 859
+  - 559
+  verified: false
+- id: w23
+  from: air_filter.bottom
+  to: egr_solenoid_valve_vent.top
+  verified: false
+- id: w24
+  from:
+  - 1083
+  - 617
+  to: egr_solenoid_valve_vacuum.outlet
+  waypoints:
+  - - 1083
+    - 810
+  - - 1388
+    - 810
+  verified: false
+- id: w25
+  from: egr_solenoid_valve_vent.outlet
+  to: egr_valve.top_left
+  waypoints:
+  - - 1410
+    - 810
+  verified: false
+- id: w26
+  from:
+  - 1061
+  - 617
+  to: egr_valve.left
+  waypoints:
+  - - 1061
+    - 841
+  verified: false
+- id: w27
+  from: egr_valve.right
+  to: egr_boost_sensor.port_left
+  waypoints:
+  - - 1643
+    - 841
+  verified: false
+- id: w28
+  from: egr_boost_sensor.port_right
+  to:
+  - 1743
+  - 838
+  waypoints:
+  - - 1706
+    - 838
+  verified: false
+- id: w29
+  from: egr_valve_position_sensor.top
+  to:
+  - 1565
+  - 743
+  verified: false
+- id: w32
+  from: egr_valve.bottom
+  to:
+  - 581
+  - 622
+  waypoints:
+  - - 1567
+    - 897
+  - - 581
+    - 897
+  verified: false
+- id: w36
+  from: egr_solenoid_valve_vacuum.side
+  to: egr_solenoid_valve_vent.side
+  verified: false
+- id: w33
+  from: camshaft_position_sensor.lead_upper
+  to:
+  - 1496
+  - 26
+  verified: false
+- id: w34
+  from: camshaft_position_sensor.lead_lower
+  to:
+  - 1496
+  - 57
+  verified: false
+- id: w30
+  from:
+  - 60
+  - 837
+  to: three_way_catalytic_converter.left
+  verified: false
+- id: w31
+  from: three_way_catalytic_converter.right
+  to:
+  - 665
+  - 602
+  waypoints:
+  - - 453
+    - 840
+  - - 453
+    - 602
+  verified: false
+crossings:
+- wires:
+  - w2
+  - w7
+  at:
+  - 477
+  - 137
+- wires:
+  - w2
+  - w10
+  at:
+  - 825
+  - 316
+- wires:
+  - w2
+  - w17
+  at:
+  - 825
+  - 189
+- wires:
+  - w9
+  - w17
+  at:
+  - 1083
+  - 189
+- wires:
+  - w10
+  - w17
+  at:
+  - 689
+  - 316
+- wires:
+  - w13
+  - w17
+  at:
+  - 689
+  - 385
+unreadable:
+- where: 'Fuel line tee at [405,274]: the arch from the three-way check valve top port merges into the pipe between the two-way check valve and the charcoal canister'
+  note: 'Dot-less T-join: the merge is drawn as thick pipe walls with no junction dot. Per the crossing rule it is treated as not connected (w5 ends at the bare coordinate [405,274] which lies on w6). Needs human confirmation that this is a real pipe junction.'
+- where: 'EGR pipe take-off at [581,622]: the EGR pipe joins the underside of the exhaust pipe'
+  note: 'Dot-less T-join: the pipe is drawn merging into the exhaust-pipe lower wall with no dot. Per the crossing rule it is treated as not connected: w32 ends at the bare coordinate [581,622], the underside wall of the exhaust tube, which is 20 px below w31''s modelled centreline (the thick-walled exhaust tube is represented by w31 along its centreline at y=602, spanning y≈582-622). Needs human confirmation that this is a real pipe junction.'
+- where: '13 asterisk (*) markers at the ends of lead lines: purge solenoid valve top, PRC solenoid valve top, fuel pump bottom, fuel injector side, throttle position sensor (two leads), mass air flow sensor, intake air temperature sensor, camshaft position sensor (two leads), air valve side, EGR valve position sensor top, EGR boost sensor right port'
+  note: The asterisk symbol is not explained anywhere on the page (there is no title, legend or key block); the lead lines are transcribed only as open wires ending at the marker positions. The meaning is unknown and was not guessed.
+- where: THROTTLE POSITION SENSOR area around [1150,560]-[1200,604]
+  note: 'No distinct sensor outline is drawn: the label leader points into the throttle-body/throat outline and the two asterisk leads touch the intake-duct top wall. The component box is an approximate area marker only.'
+omitted:
+- what: Fuel tank outline with filler neck and cap (pictorial art)
+  where: left side, about [62,340]-[290,505]
+  why: Unlabelled pictorial assembly with no schema type; hoses attach at bare coordinates (e.g. [290,477]) and the in-tank pump/filter are transcribed as separate components.
+- what: Engine cutaway art (cylinder, piston, connecting rod, crankshaft, block, oil pan)
+  where: lower centre, about [640,520]-[805,845]
+  why: Unlabelled pictorial artwork with no schema type; hoses, EGR pipe and exhaust pipe terminate at bare coordinates on its outline.
+- what: 'Intake assembly art: intake manifold/plenum and runners, throttle body casting, idle-air passages, air-metering duct, air cleaner housing with diagonal filter element and inlet snorkel'
+  where: right-centre, about [665,520]-[1690,720]
+  why: Unlabelled pictorial assembly with chambers and branches, not a single connection line; cannot be represented honestly as wires. Sensors/valves mounted on it are transcribed as components and the hoses/leads reach bare coordinates on its walls.
+- what: Asterisk (*) glyphs themselves (13 markers)
+  where: at the end of each asterisk-marked lead line (see unreadable)
+  why: No schema symbol for the marker; the lead lines are transcribed as wires ending at the marker positions.
+- what: Label leader lines and arrows
+  where: from each printed text label to its symbol, across the page
+  why: Annotation pointers, not connections or wires.
+- what: Charcoal canister vent arrow below the canister
+  where: about [472,441]-[472,465]
+  why: Pictorial downward arrow (open vent marker), not a line to a component; no label text attached.
+- what: Small plug-like bumps on top of both EGR solenoid valve bodies (possible connector/coil housings)
+  where: about [1358,699]-[1378,714] and [1423,699]-[1440,715]
+  why: Unlabelled pictorial shapes with no connecting line or printed id; not guessed.
+- what: Pictorial detail inside component symbols (camshaft sensor face circles, catalytic converter X-baffles, piston rings, IACV hatching, fuel-injector spray shape, etc.)
+  where: inside transcribed component boxes
+  why: Symbol interior artwork; components are represented by boxes only.
+- what: Double-wall thickness of the exhaust pipe
+  where: exhaust tube from [60,837] through the catalytic converter to the engine at [665,602]
+  why: The pipe is transcribed as single-line wires (w30, w31) along its centreline; the inner/outer wall detail is not representable.

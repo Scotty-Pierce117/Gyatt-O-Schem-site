@@ -1,0 +1,1107 @@
+schema: 2
+page:
+  id: engine-control-system
+  title: Engine Control System
+  source_page: 3447
+  image_size:
+  - 2050
+  - 1488
+  status: partial
+  verified: false
+splices:
+- id: sp_dlc
+  at:
+  - 451
+  - 274
+  radius: 8
+- id: sp_gy_f2
+  at:
+  - 157
+  - 794
+  radius: 8
+- id: sp_sh_4e_top
+  at:
+  - 619
+  - 794
+  radius: 8
+- id: sp_sh_4h_top
+  at:
+  - 738
+  - 794
+  radius: 8
+- id: sp_bf
+  at:
+  - 313
+  - 948
+  radius: 8
+- id: sp_sh_4e_mid
+  at:
+  - 619
+  - 948
+  radius: 8
+- id: sp_sh_4h_mid
+  at:
+  - 738
+  - 948
+  radius: 8
+- id: sp_scr
+  at:
+  - 485
+  - 1068
+  radius: 8
+- id: sp_sh_4e_low
+  at:
+  - 619
+  - 1189
+  radius: 8
+- id: sp_sh_4h_low
+  at:
+  - 738
+  - 1189
+  radius: 8
+- id: sp_sh_4e_bot
+  at:
+  - 619
+  - 1281
+  radius: 8
+- id: sp_sh_4h_bot
+  at:
+  - 738
+  - 1281
+  radius: 8
+- id: sp_x35
+  at:
+  - 312
+  - 1187
+  radius: 9
+components:
+- id: ecm
+  type: box
+  name: ENGINE CONTROL MODULE (ECM)
+  label_position: none
+  box:
+  - 44
+  - 601
+  - 2050
+  - 742
+  pins:
+    1c:
+    - 202
+    - 630
+    1d:
+    - 451
+    - 630
+    1i:
+    - 810
+    - 630
+    1a:
+    - 1016
+    - 630
+    1p:
+    - 1329
+    - 630
+    1k:
+    - 1643
+    - 630
+    1g:
+    - 1957
+    - 630
+    4e:
+    - 633
+    - 713
+    4h:
+    - 752
+    - 713
+    1h:
+    - 926
+    - 713
+    1m:
+    - 1094
+    - 713
+    1e:
+    - 1261
+    - 713
+    1q:
+    - 1427
+    - 713
+    1l:
+    - 1741
+    - 713
+    1t:
+    - 1899
+    - 713
+- id: crankshaft_position_sensor
+  type: box
+  name: CRANKSHAFT POSITION SENSOR
+  label_position: below
+  box:
+  - 456
+  - 1244
+  - 778
+  - 1382
+internals:
+- id: crank_coil
+  type: coil
+  part_of: crankshaft_position_sensor
+  pins:
+    a:
+    - 633
+    - 1327
+    b:
+    - 752
+    - 1327
+connectors:
+- id: X-16a
+  label: X-16
+  axis: v
+  at:
+  - 202
+  - 428
+  boxed: true
+- id: X-16b
+  label: X-16
+  axis: v
+  at:
+  - 157
+  - 936
+  boxed: true
+- id: X-18a
+  label: X-18
+  axis: v
+  at:
+  - 451
+  - 430
+  boxed: true
+- id: X-18b
+  label: X-18
+  axis: v
+  at:
+  - 633
+  - 912
+  boxed: true
+- id: X-18c
+  label: X-18
+  axis: v
+  at:
+  - 1741
+  - 912
+  boxed: true
+- id: X-17
+  axis: v
+  at:
+  - 926
+  - 912
+  boxed: true
+- id: B1-01a
+  label: B1-01
+  axis: v
+  at:
+  - 202
+  - 590
+- id: B1-01b
+  label: B1-01
+  axis: v
+  at:
+  - 633
+  - 758
+- id: B1-01c
+  label: B1-01
+  axis: v
+  at:
+  - 926
+  - 758
+- id: B1-01d
+  label: B1-01
+  axis: v
+  at:
+  - 1741
+  - 758
+- id: X-35a
+  label: X-35
+  axis: v
+  at:
+  - 157
+  - 1158
+  boxed: true
+- id: X-35b
+  label: X-35
+  axis: v
+  at:
+  - 313
+  - 1217
+  boxed: true
+- id: B1-25
+  axis: v
+  at:
+  - 485
+  - 1221
+grounds:
+- id: G
+  kind: harness
+  pins:
+    right:
+    - 88
+    - 1428
+- id: '3'
+  kind: point
+  number: 3
+  at:
+  - 312
+  - 1430
+  radius: 24
+labels:
+- text: STARTING SYSTEM
+  at:
+  - 203
+  - 78
+  halign: center
+- text: (SECTION A-1, 2)
+  at:
+  - 203
+  - 104
+  halign: center
+- text: DATA LINK
+  at:
+  - 394
+  - 45
+  halign: left
+- text: CONNECTOR-2
+  at:
+  - 394
+  - 73
+  halign: left
+- text: (SECTION U)
+  at:
+  - 405
+  - 100
+  halign: left
+- text: DATA LINK
+  at:
+  - 646
+  - 45
+  halign: left
+- text: CONNECTOR
+  at:
+  - 646
+  - 73
+  halign: left
+- text: (SECTION U)
+  at:
+  - 656
+  - 100
+  halign: left
+- text: COOLING FAN
+  at:
+  - 899
+  - 44
+  halign: left
+- text: RELAY
+  at:
+  - 899
+  - 73
+  halign: left
+- text: (SECTION B-3)
+  at:
+  - 899
+  - 100
+  halign: left
+- text: HEATER
+  at:
+  - 1223
+  - 45
+  halign: left
+- text: CONTROL UNIT
+  at:
+  - 1223
+  - 73
+  halign: left
+- text: (SECTION G)
+  at:
+  - 1234
+  - 100
+  halign: left
+- text: REFRIGERANT
+  at:
+  - 1545
+  - 34
+  halign: left
+- text: PRESSURE
+  at:
+  - 1545
+  - 58
+  halign: left
+- text: SWITCH
+  at:
+  - 1546
+  - 85
+  halign: left
+- text: (SECTION G)
+  at:
+  - 1556
+  - 111
+  halign: left
+- text: A/C RELAY
+  at:
+  - 1866
+  - 68
+  halign: left
+- text: (SECTION G)
+  at:
+  - 1871
+  - 98
+  halign: left
+- text: '2'
+  at:
+  - 202
+  - 152
+  halign: center
+- text: '11'
+  at:
+  - 451
+  - 152
+  halign: center
+- text: '10'
+  at:
+  - 687
+  - 152
+  halign: center
+- text: '12'
+  at:
+  - 810
+  - 152
+  halign: center
+- text: '13'
+  at:
+  - 1016
+  - 152
+  halign: center
+- text: '14'
+  at:
+  - 1329
+  - 152
+  halign: center
+- text: '15'
+  at:
+  - 1643
+  - 152
+  halign: center
+- text: '16'
+  at:
+  - 1957
+  - 152
+  halign: center
+- text: '20'
+  at:
+  - 926
+  - 1189
+  halign: center
+- text: '21'
+  at:
+  - 1094
+  - 1295
+  halign: center
+- text: '22'
+  at:
+  - 1261
+  - 1189
+  halign: center
+- text: '56'
+  at:
+  - 1427
+  - 1297
+  halign: center
+- text: '24'
+  at:
+  - 1741
+  - 1191
+  halign: center
+- text: '50'
+  at:
+  - 1899
+  - 1191
+  halign: center
+- text: TNS RELAY
+  at:
+  - 814
+  - 1232
+  halign: left
+- text: (SECTION E-1)
+  at:
+  - 817
+  - 1258
+  halign: left
+- text: VEHICLE
+  at:
+  - 980
+  - 1342
+  halign: left
+- text: SPEED SENSOR
+  at:
+  - 982
+  - 1368
+  halign: left
+- text: (SECTION C-b)
+  at:
+  - 984
+  - 1396
+  halign: left
+- text: INSTRUMENT
+  at:
+  - 1141
+  - 1228
+  halign: left
+- text: CLUSTER
+  at:
+  - 1141
+  - 1256
+  halign: left
+- text: (SECTION C-a)
+  at:
+  - 1150
+  - 1285
+  halign: left
+- text: BRAKE SWITCH
+  at:
+  - 1416
+  - 1342
+  halign: center
+- text: (SECTION F-2)
+  at:
+  - 1426
+  - 1369
+  halign: center
+- text: TRANSMISSIO
+  at:
+  - 1845
+  - 1245
+  halign: left
+- text: CONTROL MOD
+  at:
+  - 1847
+  - 1271
+  halign: left
+- text: (SECTION H-
+  at:
+  - 1855
+  - 1298
+  halign: left
+- text: AT
+  at:
+  - 1938
+  - 1468
+  halign: center
+- text: ENGINE CONTROL MODULE (ECM)
+  at:
+  - 1078
+  - 672
+  halign: center
+- text: CRANKSHAFT POSITION SENSOR
+  at:
+  - 618
+  - 1400
+  halign: center
+- text: 1C
+  at:
+  - 202
+  - 630
+  halign: center
+- text: 1D
+  at:
+  - 451
+  - 630
+  halign: center
+- text: 1I
+  at:
+  - 810
+  - 630
+  halign: center
+- text: 1A
+  at:
+  - 1016
+  - 630
+  halign: center
+- text: 1P
+  at:
+  - 1329
+  - 630
+  halign: center
+- text: 1K
+  at:
+  - 1643
+  - 630
+  halign: center
+- text: 1G
+  at:
+  - 1957
+  - 630
+  halign: center
+- text: 4E
+  at:
+  - 633
+  - 713
+  halign: center
+- text: 4H
+  at:
+  - 752
+  - 713
+  halign: center
+- text: 1H
+  at:
+  - 926
+  - 713
+  halign: center
+- text: 1M
+  at:
+  - 1094
+  - 713
+  halign: center
+- text: 1E
+  at:
+  - 1261
+  - 713
+  halign: center
+- text: 1Q
+  at:
+  - 1427
+  - 713
+  halign: center
+- text: 1L
+  at:
+  - 1741
+  - 713
+  halign: center
+- text: 1T
+  at:
+  - 1899
+  - 713
+  halign: center
+- text: V
+  at:
+  - 186
+  - 926
+  halign: center
+- text: N
+  at:
+  - 1311
+  - 399
+  halign: center
+- text: R
+  at:
+  - 949
+  - 892
+  halign: center
+- text: Q
+  at:
+  - 1243
+  - 893
+  halign: center
+- text: A
+  at:
+  - 333
+  - 1234
+  halign: center
+- text: SHIELD
+  at:
+  - 485
+  - 826
+  halign: center
+- text: WIRE
+  at:
+  - 473
+  - 852
+  halign: center
+- text: SHIELD
+  at:
+  - 481
+  - 1008
+  halign: center
+- text: WIRE
+  at:
+  - 465
+  - 1035
+  halign: center
+- text: <B>←AT
+  at:
+  - 221
+  - 1109
+  halign: center
+- text: E ←MT
+  at:
+  - 229
+  - 1136
+  halign: center
+- text: <G>←AT
+  at:
+  - 376
+  - 1109
+  halign: center
+- text: F ←MT
+  at:
+  - 381
+  - 1136
+  halign: center
+wires:
+- id: w_op2
+  from:
+  - 202
+  - 222
+  to: ecm.1c
+  color: V
+  zones:
+  - zone: F
+    until: X-16a
+  - zone: F2
+    after: X-16a
+  connectors:
+  - X-16a
+  - B1-01a
+  verified: false
+- id: w_op10
+  from:
+  - 687
+  - 220
+  to: splice:sp_dlc
+  waypoints:
+  - - 687
+    - 275
+  verified: false
+- id: w_op11
+  from:
+  - 451
+  - 220
+  to: splice:sp_dlc
+  verified: false
+- id: w_wb
+  from: splice:sp_dlc
+  to: ecm.1d
+  color: W/B
+  zones:
+  - zone: F
+    until: X-18a
+  - zone: F2
+    after: X-18a
+  connectors:
+  - X-18a
+  - B1-01a
+  verified: false
+- id: w_op12
+  from:
+  - 810
+  - 221
+  to: ecm.1i
+  color: LG/Y
+  zones:
+  - zone: F
+    until: X-18a
+  - zone: F2
+    after: X-18a
+  connectors:
+  - X-18a
+  - B1-01a
+  verified: false
+- id: w_op13
+  from:
+  - 1016
+  - 223
+  to: ecm.1a
+  color: B/G
+  zones:
+  - zone: F
+    until: X-18a
+  - zone: F2
+    after: X-18a
+  connectors:
+  - X-18a
+  - B1-01a
+  verified: false
+- id: w_op14
+  from:
+  - 1329
+  - 222
+  to: ecm.1p
+  color: L/O
+  zones:
+  - zone: F
+    until: X-18a
+  - zone: F2
+    after: X-18a
+  connectors:
+  - X-18a
+  - B1-01a
+  verified: false
+- id: w_op15
+  from:
+  - 1643
+  - 222
+  to: ecm.1k
+  color: LG/B
+  zones:
+  - zone: F
+    until: X-18a
+  - zone: F2
+    after: X-18a
+  connectors:
+  - X-18a
+  - B1-01a
+  verified: false
+- id: w_op16
+  from:
+  - 1957
+  - 223
+  to: ecm.1g
+  color: L/B
+  zones:
+  - zone: F
+    until: X-18a
+  - zone: F2
+    after: X-18a
+  connectors:
+  - X-18a
+  - B1-01a
+  verified: false
+- id: w_4e
+  from: ecm.4e
+  to: crank_coil.a
+  color: Y/B
+  zones:
+  - zone: F2
+    until: X-18b
+  - zone: F
+    after: X-18b
+  connectors:
+  - B1-01b
+  - X-18b
+  - B1-25
+  verified: false
+- id: w_4h
+  from: ecm.4h
+  to: crank_coil.b
+  color: Y/W
+  zones:
+  - zone: F2
+    until: X-18b
+  - zone: F
+    after: X-18b
+  connectors:
+  - B1-01b
+  - X-18b
+  - B1-25
+  verified: false
+- id: w_1h
+  from: ecm.1h
+  to:
+  - 926
+  - 1126
+  color: R/B
+  zones:
+  - zone: F2
+    until: X-17
+  - zone: F
+    after: X-17
+  connectors:
+  - B1-01c
+  - X-17
+  verified: false
+- id: w_1m
+  from: ecm.1m
+  to:
+  - 1094
+  - 1233
+  color: G/R
+  zones:
+  - zone: F2
+    until: X-17
+  - zone: F
+    after: X-17
+  connectors:
+  - B1-01c
+  - X-17
+  verified: false
+- id: w_1e
+  from: ecm.1e
+  to:
+  - 1261
+  - 1124
+  color: Y/B
+  zones:
+  - zone: F2
+    until: X-17
+  - zone: F
+    after: X-17
+  connectors:
+  - B1-01c
+  - X-17
+  verified: false
+- id: w_1q
+  from: ecm.1q
+  to:
+  - 1427
+  - 1238
+  color: G/B
+  zones:
+  - zone: F2
+    until: X-17
+  - zone: F
+    after: X-17
+  connectors:
+  - B1-01c
+  - X-17
+  verified: false
+- id: w_1l
+  from: ecm.1l
+  to:
+  - 1741
+  - 1124
+  color: BR/W
+  zones:
+  - zone: F2
+    until: X-18c
+  - zone: F
+    after: X-18c
+  connectors:
+  - B1-01d
+  - X-18c
+  verified: false
+- id: w_1t
+  from: ecm.1t
+  to:
+  - 1899
+  - 1124
+  color: G/L
+  zones:
+  - zone: F2
+    until: X-18c
+  - zone: F
+    after: X-18c
+  connectors:
+  - B1-01d
+  - X-18c
+  verified: false
+- id: w_blg1
+  from: splice:sp_gy_f2
+  to: splice:sp_x35
+  color: B/LG
+  zones:
+  - zone: F2
+    until: X-16b
+  - zone: F
+    after: X-16b
+  connectors:
+  - X-16b
+  - X-35a
+  waypoints:
+  - - 157
+    - 1187
+  verified: false
+- id: w_blg2
+  from: splice:sp_bf
+  to: splice:sp_x35
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - X-35a
+  verified: false
+- id: w_blg3
+  from: splice:sp_x35
+  to: ground:3
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - X-35b
+  verified: false
+- id: w_gy_f2_a
+  from: splice:sp_gy_f2
+  to: splice:sp_sh_4e_top
+  color: GY
+  zones:
+  - zone: F2
+  verified: false
+- id: w_gy_f2_b
+  from: splice:sp_sh_4e_top
+  to: splice:sp_sh_4h_top
+  color: GY
+  zones:
+  - zone: F2
+  verified: false
+- id: w_gy_f_a
+  from: splice:sp_bf
+  to: splice:sp_sh_4e_mid
+  color: GY
+  zones:
+  - zone: F
+  verified: false
+- id: w_gy_f_b
+  from: splice:sp_sh_4e_mid
+  to: splice:sp_sh_4h_mid
+  color: GY
+  zones:
+  - zone: F
+  verified: false
+- id: w_sh_4e_top
+  from:
+  - 619
+  - 780
+  to: splice:sp_sh_4e_top
+  verified: false
+- id: w_sh_4e_u1
+  from: splice:sp_sh_4e_top
+  to: splice:sp_sh_4e_mid
+  verified: false
+- id: w_sh_4e_u2
+  from: splice:sp_sh_4e_mid
+  to: splice:sp_sh_4e_low
+  verified: false
+- id: w_sh_4e_u3
+  from: splice:sp_sh_4e_low
+  to: splice:sp_sh_4e_bot
+  verified: false
+- id: w_sh_4e_bot
+  from: splice:sp_sh_4e_bot
+  to:
+  - 619
+  - 1327
+  verified: false
+- id: w_sh_4h_top
+  from:
+  - 738
+  - 780
+  to: splice:sp_sh_4h_top
+  verified: false
+- id: w_sh_4h_u1
+  from: splice:sp_sh_4h_top
+  to: splice:sp_sh_4h_mid
+  verified: false
+- id: w_sh_4h_u2
+  from: splice:sp_sh_4h_mid
+  to: splice:sp_sh_4h_low
+  verified: false
+- id: w_sh_4h_u3
+  from: splice:sp_sh_4h_low
+  to: splice:sp_sh_4h_bot
+  verified: false
+- id: w_sh_4h_bot
+  from: splice:sp_sh_4h_bot
+  to:
+  - 738
+  - 1328
+  verified: false
+- id: w_scr_feed
+  from: splice:sp_scr
+  to: splice:sp_sh_4e_low
+  waypoints:
+  - - 558
+    - 1069
+  - - 558
+    - 1189
+  verified: false
+- id: w_scr_f_ext
+  from: splice:sp_sh_4e_low
+  to: splice:sp_sh_4h_low
+  verified: false
+- id: w_scr_blg
+  from: splice:sp_scr
+  to:
+  - 485
+  - 1244
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - B1-25
+  verified: false
+- id: w_sh_in_h
+  from:
+  - 485
+  - 1244
+  to: splice:sp_sh_4e_bot
+  waypoints:
+  - - 485
+    - 1281
+  verified: false
+- id: w_sh_in_4e
+  from: splice:sp_sh_4e_bot
+  to: splice:sp_sh_4h_bot
+  verified: false
+- id: w_bus_1
+  from: ground:G.right
+  to: ground:3
+  verified: false
+- id: w_bus_2
+  from: ground:3
+  to:
+  - 2049
+  - 1432
+  verified: false
+crossings:
+- wires:
+  - w_gy_f2_b
+  - w_4e
+  at:
+  - 633
+  - 794
+- wires:
+  - w_gy_f_b
+  - w_4e
+  at:
+  - 633
+  - 948
+- wires:
+  - w_scr_f_ext
+  - w_4e
+  at:
+  - 633
+  - 1189
+- wires:
+  - w_sh_in_4e
+  - w_4e
+  at:
+  - 633
+  - 1281
+unreadable:
+- where: right edge x~2034-2050, y~688-730 (inside AT dashed enclosure, lower-row pin bubble)
+  note: Only the left arc of a lower-row ECM pin bubble and the leading digit "1" of its pin label are visible; the rest of the bubble and label lie beyond the clipped right edge. No pin is declared (no visible wire, incomplete label). Recorded in omitted as clipped.
+- where: right edge x~2027-2050, y~798-854 (AT enclosure, off-screen wire column labels)
+  note: 'Two stacked labels of the clipped wire column are cut off: a curved glyph fragment at x~2046-2050, y~800-819 (only part of one colour letter visible) and "(F" at x~2027-2050, y~824-851 (closing parenthesis and any further characters off-screen). No colour or zone recorded for the clipped wire.'
+- where: right edge x~2027-2050, y~1016-1068 (AT enclosure, off-screen wire column labels)
+  note: 'Lower stacked labels of the clipped wire column: a curved glyph fragment at y~1018-1034 (one colour letter cut) and "(F" at y~1040-1065 (closing parenthesis off-screen). No colour or zone recorded.'
+- where: right edge x~2028-2050, y~1170-1223 (below the clipped off-page triangle)
+  note: 'Off-page reference circle is clipped: only the leading digit "4" and the left arc of the circle are visible; the remaining digit(s) are off-screen, so the reference number is illegible and not transcribed as a label.'
+- where: right edge x~1845-2050, y~1236-1308 (caption under off-page refs 24/50)
+  note: 'Caption clipped mid-word: visible fragments "TRANSMISSIO", "CONTROL MOD", "(SECTION H-" (transcribed under labels as visible fragments); the word ends and the section suffix are cut off at the right edge.'
+- where: right edge x~2032-2050, y~745-775 and y~900-920 (AT enclosure connector rows)
+  note: Chevron arms of the off-screen wire column are partially visible at the B1-01 lower row (y~758) and the X-18 row (y~912); the associated wire itself lies at x>2050 and is not visible.
+omitted:
+- what: 'Everything to the right of the clipped edge (x >= 2050): the right continuation of the ENGINE CONTROL MODULE bar and its top/bottom edges, the clipped lower-row pin bubble ("1..."), the off-screen wire column inside the dashed AT enclosure (wires, their complete colour/zone labels, B1-01 / X-18 chevrons), the right end of the AT dashed enclosure and of the caption bracket under refs 24/50, the continuation of the top B1-01 line, the lower B1-01 / X-18 dashed connector lines and the bottom ground bus, the clipped off-page reference circle "4..." with its destination caption, and the tails of "TRANSMISSIO / CONTROL MOD / (SECTION H-"'
+  where: x >= 2050 across the full page height
+  why: source image clipped at right edge
+- what: 'Fifteen vertical-arrow off-page reference symbols (numbered circles r~23 with filled triangles): top row 2 (down triangle, circle centre ~(202,152), apex [202,222]), 11 (up, ~(451,152), base [451,220]), 10 (up, ~(687,152), base [687,220]), 12 (up, ~(810,152), base [810,221]), 13 (down, ~(1016,152), apex [1016,223]), 14 (up, ~(1329,152), base [1329,222]), 15 (up, ~(1643,152), base [1643,222]), 16 (down, ~(1957,152), apex [1957,223]); bottom row 20 (triangle above circle pointing up, apex [926,1126], circle ~(926,1189)), 21 (triangle pointing down, base [1094,1233], circle ~(1094,1295)), 22 (triangle pointing up, apex [1261,1124], circle ~(1261,1189)), 56 (triangle above circle pointing up, apex [1427,1238], base on circle top, circle ~(1427,1297)), 24 (triangle pointing down, base [1741,1124], circle ~(1741,1191)), 50 (triangle pointing down, base [1899,1124], circle ~(1899,1191)), and the clipped third bottom reference at the right edge (circle ~(2058,1191), triangle partially visible
+    y~1126-1169). Wires terminate at bare coordinates at the arrow tips/bases; circle numbers and destination captions are under `labels`.'
+  where: top row y~128-223 (x~178-1981); bottom row y~1124-1320 (x~900-2050)
+  why: schema v2 offpage.direction allows only left|right, but these arrows are vertical. Same handling as ec-at-control-system / antilock-brake-system-o-b.
+- what: Pin-bubble circles (r~24) around the ECM pin labels (top row centres y~630 at x=202,451,810,1016,1329,1643,1957; lower row centres y~713 at x=633,752,926, 1094,1261,1427,1741,1899) and the decorative S-curved left end of the ECM bar (x~12-46, y~601-742)
+  where: inside/around component ecm box [44,601,2050,742]
+  why: schema v2 component pins are coordinates only (no pin-bubble symbol); pin names are declared as keys on ecm and the printed bubble letters are recorded as free labels. The ECM bar outline is approximated by its bounding box.
+- what: 'Dashed connector bodies linking the chevrons of each connector occurrence: X-16a (single chevron, boxed label); X-18a top double-dashed line y~423-433 from x=451 through 810,1016,1329,1643,1957 to the clipped right edge; B1-01a double dashed y~583-596 from x~180 to the clipped right edge; B1-01b double dashed y~752-763 between 4E (633) and 4H (752); B1-01c double dashed y~752-763 from 1H (926) through 1M,1E to 1Q (1427); B1-01d double dashed y~752-763 from 1L (1741) through 1T (1899) to the clipped edge; X-18b double dashed y~905-919 from 4E (633) to 4H (752) ending at the X-18 box [778,893,867,927]; X-17 double dashed y~906-919 from 1H (926) through 1M,1E to 1Q (1427) ending at the X-17 box [1453,895,1542,927]; X-18c box [1626,895,1715,927] then double dashed y~906-919 through 1L (1741), 1T (1899) to the clipped edge; X-16b single chevron; X-35a double dashed y~1155-1164 between x=157 and x=313; X-35b single chevron; B1-25 double dashed y~1215-1227 from B/LG (485) through 4E (633)
+    to 4H (752); plus the boxed-label rectangles around X-16, X-18, X-17 and X-35 labels'
+  where: at each connector occurrence listed in `connectors`
+  why: schema v2 has no connector-body/chevron-link line element, and a connector occurrence has a single `at` coordinate even when it spans several wires.
+- what: 'Dashed "AT" enclosure boundary: top horizontal dashed line y~675-676 from x~1590 to the clipped right edge; left vertical dashed line x~1588-1590 from y~675 to y~1467; bottom horizontal dashed line y~1467 from x=1588 to the clipped right edge (the bottom ground bus crosses this boundary at ~(1588,1430) without a connection; the enclosure is a boundary, not a wire)'
+  where: 'AT enclosure: top y~675 x>=1590; left x~1588 y 675-1467; bottom y~1467 x>=1588'
+  why: schema v2 has no dashed enclosure/option-boundary element; the "AT" marker is recorded under `labels`, any content right of x=2050 under the clipped-edge entry.
+- what: 'Caption bracket lines: bracket under "DATA LINK CONNECTOR" caption (horizontal line y~122 from x~654 to 844 with short downward ticks at both ends); L-shaped bracket under off-page references 24/50/... (short vertical hook x~1707 y~1205- 1222 and horizontal line y~1222 from x=1707 to the clipped right edge)'
+  where: x~654-844 y~122-140; x~1707-2050 y~1205-1222
+  why: schema v2 has no bracket/leader element (offpage.bracket exists only on modelled offpages, which cannot be represented here because the arrows are vertical).
+- what: 'Shield-wire styling: the shield network wires w_gy_f2_a/b, w_gy_f_a/b, w_sh_4e_top/u1/u2/u3/bot, w_sh_4h_top/u1/u2/u3/bot, w_scr_feed, w_scr_f_ext, w_sh_in_h and w_sh_in_4e are drawn as dashed lines in the source; the shield verticals end as bare coordinates at [619,780] / [738,780] (top) and [619,1327] / [738,1328] (inside the crankshaft sensor box, near the coil pins); the B/LG shield-drain lead w_scr_blg is solid outside the box and becomes dashed inside the box (modelled as a bare end at the box top edge [485,1244] plus the separate dashed wire w_sh_in_h)'
+  where: shield network x~157-752, y~780-1328
+  why: schema v2 wires are plain solid lines (no dashed/solid style field); termination at the sensor enclosure / near the coil is recorded as bare-coordinate wire ends, not as electrical connections to the coil.
+- what: 'SHIELD WIRE annotation leader sets: upper caption (SHIELD / WIRE at ~[433-537, 813-867]) with two thin leader lines/arrowheads pointing to the dashed verticals near (619,870) and (738,820); lower caption (SHIELD / WIRE at ~[425-537, 997-1045]) with leaders/arrowheads pointing to the dashed verticals near (617, 1080) and (738,1090)'
+  where: x~420-745, y~810-1095 near the shield verticals
+  why: schema v2 has no annotation leader/arrow element; the SHIELD / WIRE captions are recorded under `labels`.
+- what: Crankshaft position sensor coil glyph (two/three turns between x~672 and x~708, y~1316-1345) with its L-shaped internal leads joining (633,1327) and (752,1327); the dashed shield junction dots at (619,1281) and (738,1281) are modelled as splices sp_sh_4e_bot / sp_sh_4h_bot
+  where: inside crankshaft_position_sensor box [456,1244,778,1382]
+  why: schema v2 internal coil carries only its two terminal pins and type; the exact coil glyph shape is not expressible.
+- what: 'Colour change across connector X-17 on wire w_1q: printed "G/B (F2)" above and "G (F)" below X-17'
+  where: wire w_1q, labels near (1427,820-840) and (1427,985-1030)
+  why: schema v2 wire.color holds one colour code per wire and connectors do not split a wire; the upstream colour G/B is recorded and both zones (F2, F) are recorded, the downstream colour G cannot be.

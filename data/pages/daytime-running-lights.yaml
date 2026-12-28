@@ -1,0 +1,833 @@
+schema: 2
+page:
+  id: daytime-running-lights
+  title: Canada Daytime Running Lights (DRL)
+  source_page: 3429
+  image_size:
+  - 1536
+  - 1488
+  status: partial
+  verified: false
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 30
+  - 28
+  - 162
+  - 96
+  pins:
+    neg:
+    - 57
+    - 80
+    pos:
+    - 132
+    - 79
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1112
+  - 114
+  - 1371
+  - 239
+  pins:
+    b2:
+    - 1178
+    - 142
+    ig2:
+    - 1178
+    - 208
+- id: drl_module
+  type: box
+  name: DAYTIME RUNNING LIGHT (DRL) CONTROL MODULE
+  box:
+  - 83
+  - 450
+  - 1508
+  - 800
+- id: drl_control_circuit
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 513
+  - 533
+  - 697
+  - 628
+  pins:
+    left_top:
+    - 513
+    - 557
+    left_bottom:
+    - 513
+    - 602
+    bottom_left:
+    - 560
+    - 628
+    bottom_right:
+    - 652
+    - 628
+    right_top:
+    - 697
+    - 556
+    right_mid:
+    - 697
+    - 579
+    right_bottom:
+    - 697
+    - 601
+- id: relay_1
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 1129
+  - 614
+  - 1277
+  - 708
+- id: relay_2
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 1304
+  - 614
+  - 1452
+  - 708
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 601
+    - 79
+    right:
+    - 690
+    - 79
+- id: wiper_fuse
+  type: fuse
+  name: WIPER
+  rating: 20A
+  pins:
+    left:
+    - 616
+    - 285
+    right:
+    - 673
+    - 285
+- id: d1
+  type: diode
+  part_of: drl_module
+  pins:
+    cathode:
+    - 138
+    - 672
+    anode:
+    - 138
+    - 690
+- id: d2
+  type: diode
+  part_of: drl_module
+  pins:
+    cathode:
+    - 229
+    - 672
+    anode:
+    - 229
+    - 690
+- id: d3
+  type: diode
+  part_of: drl_module
+  pins:
+    anode:
+    - 652
+    - 672
+    cathode:
+    - 652
+    - 688
+- id: d4
+  type: diode
+  part_of: drl_module
+  pins:
+    anode:
+    - 560
+    - 672
+    cathode:
+    - 560
+    - 688
+- id: d5
+  type: diode
+  part_of: drl_module
+  pins:
+    anode:
+    - 1056
+    - 654
+    cathode:
+    - 1056
+    - 671
+- id: d_h
+  type: diode
+  part_of: drl_module
+  pins:
+    anode:
+    - 477
+    - 735
+    cathode:
+    - 497
+    - 735
+- id: relay1_coil
+  type: coil
+  part_of: relay_1
+  pins:
+    top:
+    - 1166
+    - 614
+    bottom:
+    - 1166
+    - 708
+- id: relay1_contact
+  type: contact
+  part_of: relay_1
+  pins:
+    common:
+    - 1249
+    - 634
+    nc:
+    - 1231
+    - 689
+    'no':
+    - 1212
+    - 633
+  state: closed
+  closes_when:
+    coil: relay1_coil
+    state: energized
+- id: relay2_coil
+  type: coil
+  part_of: relay_2
+  pins:
+    top:
+    - 1341
+    - 614
+    bottom:
+    - 1341
+    - 708
+- id: relay2_contact
+  type: contact
+  part_of: relay_2
+  pins:
+    common:
+    - 1424
+    - 634
+    nc:
+    - 1405
+    - 689
+    'no':
+    - 1387
+    - 634
+  state: closed
+  closes_when:
+    coil: relay2_coil
+    state: energized
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 476
+  - 79
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 812
+  - 79
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 476
+  - 285
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 812
+  - 285
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1178
+  - 98
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1178
+  - 257
+  boxed: true
+- id: E-11a
+  label: E-11
+  axis: v
+  at:
+  - 148
+  - 435
+- id: E-11b
+  label: E-11
+  axis: v
+  at:
+  - 1405
+  - 818
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 57
+    - 1434
+    right:
+    - 92
+    - 1457
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 753
+  - 1457
+  radius: 23
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 799
+  - 1457
+  radius: 23
+offpages:
+- id: op_41
+  number: 41
+  at:
+  - 248
+  - 1329
+  direction: left
+  text:
+  - HEADLIGHT
+  - RELAY
+  - (SECTION E-1)
+splices:
+- id: sp_a
+  at:
+  - 138
+  - 735
+- id: sp_b
+  at:
+  - 560
+  - 735
+- id: sp_c1
+  at:
+  - 1166
+  - 735
+- id: sp_l1
+  at:
+  - 1056
+  - 496
+- id: sp_l2
+  at:
+  - 1212
+  - 496
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 643
+  - 13
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 651
+  - 226
+  halign: center
+- text: DAYTIME RUNNING LIGHT (DRL) CONTROL MODULE
+  at:
+  - 779
+  - 437
+  halign: center
+- text: D
+  at:
+  - 1157
+  - 132
+  halign: center
+- text: B2
+  at:
+  - 1200
+  - 141
+  halign: center
+- text: ST
+  at:
+  - 1131
+  - 166
+  halign: center
+- text: IG2
+  at:
+  - 1153
+  - 222
+  halign: center
+- text: 'OFF'
+  at:
+  - 1216
+  - 203
+  halign: center
+- text: C
+  at:
+  - 1262
+  - 131
+  halign: center
+- text: B1
+  at:
+  - 1306
+  - 141
+  halign: center
+- text: 'OFF'
+  at:
+  - 1348
+  - 164
+  halign: center
+- text: IG1
+  at:
+  - 1291
+  - 222
+  halign: center
+- text: ACC
+  at:
+  - 1343
+  - 223
+  halign: center
+- text: '37'
+  at:
+  - 348
+  - 1108
+  halign: center
+- text: INSTRUMENT
+  at:
+  - 302
+  - 1152
+  halign: center
+- text: CLUSTER
+  at:
+  - 274
+  - 1182
+  halign: center
+- text: (SECTION C-b)
+  at:
+  - 325
+  - 1210
+  halign: center
+- text: '36'
+  at:
+  - 560
+  - 1108
+  halign: center
+- text: PARKING
+  at:
+  - 542
+  - 1152
+  halign: center
+- text: BRAKE SWITCH
+  at:
+  - 592
+  - 1182
+  halign: center
+- text: (SECTION C-b)
+  at:
+  - 596
+  - 1210
+  halign: center
+- text: '42'
+  at:
+  - 909
+  - 1108
+  halign: center
+- text: '43'
+  at:
+  - 1056
+  - 1108
+  halign: center
+- text: FLASHER UNIT
+  at:
+  - 970
+  - 1152
+  halign: center
+- text: (SECTION F-1)
+  at:
+  - 982
+  - 1186
+  halign: center
+- text: '44'
+  at:
+  - 1231
+  - 1108
+  halign: center
+- text: '45'
+  at:
+  - 1405
+  - 1108
+  halign: center
+- text: TURN AND HAZARD
+  at:
+  - 1307
+  - 1152
+  halign: center
+- text: WARNING LIGHTS
+  at:
+  - 1295
+  - 1186
+  halign: center
+- text: (SECTION F-1)
+  at:
+  - 1295
+  - 1213
+  halign: center
+wires:
+- id: w_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w1
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w2
+  from: main_fuse.right
+  to: ignition_switch.b2
+  color: W
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1178
+    - 79
+  verified: false
+- id: w3a
+  from: wiper_fuse.left
+  to: splice:sp_l1
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-04a
+  - E-11a
+  waypoints:
+  - - 148
+    - 285
+  - - 148
+    - 496
+  verified: false
+- id: w3b
+  from: splice:sp_l1
+  to: splice:sp_l2
+  verified: false
+- id: w3c
+  from: splice:sp_l2
+  to: relay2_contact.no
+  waypoints:
+  - - 1387
+    - 496
+  verified: false
+- id: w_d5_up
+  from: splice:sp_l1
+  to: d5.anode
+  verified: false
+- id: w_v2
+  from: splice:sp_l2
+  to: relay1_contact.no
+  verified: false
+- id: w_br
+  from: wiper_fuse.right
+  to: ignition_switch.ig2
+  color: B/R
+  zones:
+  - zone: F
+  connectors:
+  - X-04b
+  - X-11b
+  waypoints:
+  - - 1178
+    - 285
+  verified: false
+- id: w_d5_down
+  from: d5.cathode
+  to: splice:sp_c1
+  waypoints:
+  - - 1056
+    - 735
+  verified: false
+- id: w_c1_coil1
+  from: splice:sp_c1
+  to: relay1_coil.bottom
+  verified: false
+- id: w_c1_coil2
+  from: splice:sp_c1
+  to: relay2_coil.bottom
+  waypoints:
+  - - 1341
+    - 735
+  verified: false
+- id: w_coil2_top
+  from: drl_control_circuit.right_top
+  to: relay2_coil.top
+  waypoints:
+  - - 1341
+    - 556
+  verified: false
+- id: w_coil1_top
+  from: drl_control_circuit.right_mid
+  to: relay1_coil.top
+  waypoints:
+  - - 1166
+    - 579
+  verified: false
+- id: w_gw
+  from: relay1_contact.common
+  to:
+  - 909
+  - 1046
+  color: G/W
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  waypoints:
+  - - 1249
+    - 601
+  - - 909
+    - 601
+  verified: false
+- id: w_gb
+  from: relay2_contact.common
+  to:
+  - 1056
+  - 1046
+  color: G/B
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  waypoints:
+  - - 1424
+    - 601
+  - - 1479
+    - 601
+  - - 1479
+    - 761
+  - - 1056
+    - 761
+  verified: false
+- id: w_gy
+  from: relay1_contact.nc
+  to:
+  - 1231
+  - 1085
+  color: G/Y
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  verified: false
+- id: w_go
+  from: relay2_contact.nc
+  to:
+  - 1405
+  - 1085
+  color: G/O
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  verified: false
+- id: w_b_gnd
+  from: drl_control_circuit.right_bottom
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  waypoints:
+  - - 751
+    - 601
+  verified: false
+- id: w_d1
+  from: drl_control_circuit.left_top
+  to: d1.cathode
+  waypoints:
+  - - 138
+    - 557
+  verified: false
+- id: w_d1_a
+  from: d1.anode
+  to: splice:sp_a
+  verified: false
+- id: w_d2
+  from: drl_control_circuit.left_bottom
+  to: d2.cathode
+  waypoints:
+  - - 229
+    - 602
+  verified: false
+- id: w_d2_a
+  from: d2.anode
+  to: splice:sp_a
+  waypoints:
+  - - 229
+    - 735
+  verified: false
+- id: w_wb
+  from: splice:sp_a
+  to: offpage:op_41
+  color: W/B
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  waypoints:
+  - - 138
+    - 1329
+  verified: false
+- id: w_d4_in
+  from: drl_control_circuit.bottom_left
+  to: d4.anode
+  verified: false
+- id: w_d4_out
+  from: d4.cathode
+  to: splice:sp_b
+  verified: false
+- id: w_r
+  from: splice:sp_b
+  to:
+  - 560
+  - 1085
+  color: R
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  verified: false
+- id: w_d3_in
+  from: drl_control_circuit.bottom_right
+  to: d3.anode
+  verified: false
+- id: w_d3_out
+  from: d3.cathode
+  to: splice:sp_b
+  waypoints:
+  - - 652
+    - 735
+  verified: false
+- id: w_dh_in
+  from:
+  - 348
+  - 1046
+  to: d_h.anode
+  color: L/Y
+  zones:
+  - zone: F
+  connectors:
+  - E-11b
+  waypoints:
+  - - 348
+    - 735
+  verified: false
+- id: w_dh_out
+  from: d_h.cathode
+  to: splice:sp_b
+  verified: false
+- id: w_gnd1
+  from: ground:G.right
+  to: ground:1
+  verified: false
+- id: w_gnd2
+  from: ground:2
+  to:
+  - 1518
+  - 1456
+  verified: false
+crossings:
+- wires:
+  - w_d5_up
+  - w_coil2_top
+  at:
+  - 1056
+  - 556
+- wires:
+  - w_d5_up
+  - w_coil1_top
+  at:
+  - 1056
+  - 579
+- wires:
+  - w_d5_up
+  - w_gw
+  at:
+  - 1056
+  - 601
+- wires:
+  - w_coil1_top
+  - w_gw
+  at:
+  - 1166
+  - 601
+- wires:
+  - w_v2
+  - w_coil2_top
+  at:
+  - 1212
+  - 556
+- wires:
+  - w_v2
+  - w_gw
+  at:
+  - 1212
+  - 601
+- wires:
+  - w_gy
+  - w_c1_coil2
+  at:
+  - 1231
+  - 735
+- wires:
+  - w_gy
+  - w_gb
+  at:
+  - 1231
+  - 761
+- wires:
+  - w_go
+  - w_gb
+  at:
+  - 1405
+  - 761
+omitted:
+- what: Off-page section references 36, 37, 42, 43, 44 and 45 (numbered circles, vertical arrowheads and the bracket bars over 42/43 and 44/45)
+  where: bottom of page, y 1040-1230, x 320-1445 (36 at x~560, 37 at x~348, 42 at x~909, 43 at x~1056, 44 at x~1231, 45 at x~1405)
+  why: schema v2 offpage.direction only allows left|right, but these arrows point down (36, 44, 45) or up (37, 42, 43) and cannot be expressed as offpages. Each wire ends at a bare coordinate at the arrow tip; circle numbers and destination captions are listed under labels.
+- what: IGNITION SWITCH internal contact symbol (B2 arm to OFF, B1 arm to OFF/IG1/ACC, ST stub, IG1 and ACC leads, internal junction dot, plus unwired terminals B1, ST, IG1, ACC)
+  where: inside component ignition_switch, x 1112-1371, y 114-239
+  why: 'schema v2 has no manual multi-position switch element: `contact` internals require closes_when.coil and the ignition switch has no coil. Only the two externally wired terminals (B2, IG2) are declared as component pins; the internal position/terminal text is listed under labels.'

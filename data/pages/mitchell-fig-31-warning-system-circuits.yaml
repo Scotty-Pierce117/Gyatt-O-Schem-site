@@ -1,0 +1,595 @@
+schema: 2
+page:
+  id: mitchell-fig-31-warning-system-circuits
+  title: 'Fig. 31: Warning System Circuits'
+  source_page: 32
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_meter_dot
+  at:
+  - 961
+  - 1319
+- id: sp_room_dot
+  at:
+  - 1768
+  - 1319
+- id: sp_blkyel
+  at:
+  - 961
+  - 1420
+- id: sp_blk_dot
+  at:
+  - 961
+  - 1923
+- id: sp_buckle_dot
+  at:
+  - 759
+  - 2076
+- id: sp_g402
+  at:
+  - 961
+  - 2151
+- id: sp_red_l
+  at:
+  - 1616
+  - 1772
+- id: sp_red_r
+  at:
+  - 1817
+  - 1772
+components:
+- id: timer_alarm_unit
+  type: box
+  name: TIMER AND ALARM UNIT
+  label_position: none
+  box:
+  - 274
+  - 1380
+  - 437
+  - 1712
+  pins:
+    blkyel:
+    - 437
+    - 1420
+    blk:
+    - 437
+    - 1470
+    bluyel:
+    - 437
+    - 1520
+    blugrn:
+    - 437
+    - 1570
+    redwht:
+    - 437
+    - 1621
+    bluwht:
+    - 437
+    - 1671
+- id: buckle_switch
+  type: box
+  name: BUCKLE SWITCH
+  label_position: none
+  box:
+  - 640
+  - 1741
+  - 782
+  - 1906
+  pins:
+    top:
+    - 710
+    - 1741
+    bottom:
+    - 759
+    - 1906
+- id: left_door_switch
+  type: box
+  name: LEFT DOOR SWITCH
+  label_position: none
+  box:
+  - 1749
+  - 2144
+  - 1891
+  - 2307
+  pins:
+    top:
+    - 1817
+    - 2144
+    gnd:
+    - 1868
+    - 2270
+- id: right_door_switch
+  type: box
+  name: RIGHT DOOR SWITCH
+  label_position: none
+  box:
+  - 2103
+  - 2144
+  - 2245
+  - 2307
+  pins:
+    top:
+    - 2171
+    - 2144
+    gnd:
+    - 2222
+    - 2270
+internals:
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 961
+    - 1108
+    bottom:
+    - 961
+    - 1165
+- id: room_fuse
+  type: fuse
+  name: ROOM FUSE
+  rating: 10A
+  pins:
+    top:
+    - 1768
+    - 1108
+    bottom:
+    - 1768
+    - 1165
+- id: seat_belt_ind
+  type: lamp
+  name: SEAT BELT IND
+  pins:
+    left:
+    - 1345
+    - 2126
+    right:
+    - 1435
+    - 2126
+grounds:
+- id: G407
+  kind: point
+  at:
+  - 759
+  - 2234
+  radius: 26
+- id: G402
+  kind: point
+  at:
+  - 961
+  - 2212
+  radius: 26
+- id: gnd_left_door
+  kind: point
+  at:
+  - 1869
+  - 2316
+  radius: 26
+- id: gnd_right_door
+  kind: point
+  at:
+  - 2222
+  - 2316
+  radius: 26
+labels:
+- text: HOT IN
+  at:
+  - 961
+  - 995
+  halign: center
+- text: RUN AND START
+  at:
+  - 961
+  - 1032
+  halign: center
+- text: HOT AT
+  at:
+  - 1768
+  - 995
+  halign: center
+- text: ALL TIMES
+  at:
+  - 1768
+  - 1031
+  halign: center
+- text: FUSE
+  at:
+  - 1954
+  - 1075
+  halign: left
+- text: BLOCK
+  at:
+  - 1954
+  - 1112
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 1954
+  - 1151
+  halign: left
+- text: PANEL)
+  at:
+  - 1954
+  - 1188
+  halign: left
+- text: TIMER AND
+  at:
+  - 275
+  - 1746
+  halign: left
+- text: ALARM UNIT
+  at:
+  - 275
+  - 1781
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 275
+  - 1816
+  halign: left
+- text: OF I/P)
+  at:
+  - 275
+  - 1854
+  halign: left
+- text: BUCKLE
+  at:
+  - 797
+  - 1751
+  halign: left
+- text: SWITCH
+  at:
+  - 797
+  - 1780
+  halign: left
+- text: (CENTER REAR
+  at:
+  - 502
+  - 2270
+  halign: left
+- text: OF TRUNK)
+  at:
+  - 565
+  - 2308
+  halign: left
+- text: JOINT
+  at:
+  - 1028
+  - 2106
+  halign: left
+- text: CONNECTOR
+  at:
+  - 1028
+  - 2142
+  halign: left
+- text: (LEFT REAR
+  at:
+  - 1028
+  - 2179
+  halign: left
+- text: WHEEL
+  at:
+  - 1028
+  - 2216
+  halign: left
+- text: WELL)
+  at:
+  - 1028
+  - 2251
+  halign: left
+- text: IGNITION KEY
+  at:
+  - 1870
+  - 1448
+  halign: left
+- text: REMINDER
+  at:
+  - 1870
+  - 1484
+  halign: left
+- text: SWITCH
+  at:
+  - 1870
+  - 1521
+  halign: left
+- text: (STEERING
+  at:
+  - 1870
+  - 1559
+  halign: left
+- text: COLUMN)
+  at:
+  - 1870
+  - 1594
+  halign: left
+- text: INTERIOR
+  at:
+  - 1616
+  - 2034
+  halign: center
+- text: LIGHTS
+  at:
+  - 1616
+  - 2072
+  halign: center
+- text: SEAT BELT
+  at:
+  - 1391
+  - 2200
+  halign: center
+- text: IND
+  at:
+  - 1391
+  - 2239
+  halign: center
+- text: INSTRUMENT
+  at:
+  - 1391
+  - 2299
+  halign: center
+- text: CLUSTER
+  at:
+  - 1391
+  - 2338
+  halign: center
+- text: LEFT
+  at:
+  - 1721
+  - 2177
+  halign: right
+- text: DOOR
+  at:
+  - 1721
+  - 2213
+  halign: right
+- text: SWITCH
+  at:
+  - 1721
+  - 2249
+  halign: right
+- text: RIGHT
+  at:
+  - 2073
+  - 2176
+  halign: right
+- text: DOOR
+  at:
+  - 2073
+  - 2215
+  halign: right
+- text: SWITCH
+  at:
+  - 2073
+  - 2252
+  halign: right
+wires:
+- id: w_meter_supply
+  from:
+  - 961
+  - 1068
+  to: meter_fuse.top
+  verified: false
+- id: w_meter_fuse_out
+  from: meter_fuse.bottom
+  to: splice:sp_meter_dot
+  color: B/Y
+  verified: false
+- id: w_meter_to_main
+  from: splice:sp_meter_dot
+  to: splice:sp_blkyel
+  color: B/Y
+  verified: false
+- id: w_timer_blkyel
+  from: splice:sp_blkyel
+  to: timer_alarm_unit.blkyel
+  color: B/Y
+  verified: false
+- id: w_blkyel_to_cluster
+  from: splice:sp_blkyel
+  to: seat_belt_ind.right
+  color: B/Y
+  waypoints:
+  - - 1464
+    - 1420
+  - - 1464
+    - 2126
+  verified: false
+- id: w_room_supply
+  from:
+  - 1768
+  - 1068
+  to: room_fuse.top
+  verified: false
+- id: w_room_fuse_out
+  from: room_fuse.bottom
+  to: splice:sp_room_dot
+  color: L/R
+  verified: false
+- id: w_room_to_ignition
+  from: splice:sp_room_dot
+  to:
+  - 1768
+  - 1438
+  color: L/R
+  verified: false
+- id: w_ignition_bluyel
+  from:
+  - 1817
+  - 1602
+  to: timer_alarm_unit.bluyel
+  color: L/Y
+  waypoints:
+  - - 1817
+    - 1722
+  - - 1417
+    - 1722
+  - - 1417
+    - 1520
+  verified: false
+- id: w_timer_blk
+  from: timer_alarm_unit.blk
+  to: splice:sp_blk_dot
+  color: B
+  waypoints:
+  - - 961
+    - 1470
+  verified: false
+- id: w_blk_to_joint
+  from: splice:sp_blk_dot
+  to: splice:sp_g402
+  color: B
+  verified: false
+- id: w_jc_branch
+  from: splice:sp_g402
+  to:
+  - 913
+  - 2151
+  verified: false
+- id: w_jc_gnd
+  from: splice:sp_g402
+  to: ground:G402
+  verified: false
+- id: w_timer_bluwht
+  from: timer_alarm_unit.bluwht
+  to: buckle_switch.top
+  color: L/W
+  waypoints:
+  - - 710
+    - 1671
+  verified: false
+- id: w_buckle_gnd_top
+  from: buckle_switch.bottom
+  to: splice:sp_buckle_dot
+  color: B
+  verified: false
+- id: w_buckle_gnd_bot
+  from: splice:sp_buckle_dot
+  to: ground:G407
+  color: B
+  verified: false
+- id: w_timer_blugrn
+  from: timer_alarm_unit.blugrn
+  to: seat_belt_ind.left
+  color: L/G
+  waypoints:
+  - - 1315
+    - 1570
+  - - 1315
+    - 2126
+  verified: false
+- id: w_red_to_bus
+  from: timer_alarm_unit.redwht
+  to: splice:sp_red_l
+  color: R/W
+  waypoints:
+  - - 1265
+    - 1621
+  - - 1265
+    - 1772
+  verified: false
+- id: w_red_bus_mid
+  from: splice:sp_red_l
+  to: splice:sp_red_r
+  verified: false
+- id: w_interior_lights
+  from: splice:sp_red_l
+  to:
+  - 1615
+  - 2003
+  color: R/W
+  waypoints:
+  - - 1615
+    - 1772
+  verified: false
+- id: w_left_door
+  from: splice:sp_red_r
+  to: left_door_switch.top
+  color: R/W
+  verified: false
+- id: w_red_bus_right
+  from: splice:sp_red_r
+  to: right_door_switch.top
+  color: R/W
+  waypoints:
+  - - 2171
+    - 1772
+  verified: false
+- id: w_ldoor_gnd
+  from: left_door_switch.gnd
+  to: ground:gnd_left_door
+  verified: false
+- id: w_rdoor_gnd
+  from: right_door_switch.gnd
+  to: ground:gnd_right_door
+  verified: false
+crossings:
+- wires:
+  - w_timer_blk
+  - w_ignition_bluyel
+  at:
+  - 961
+  - 1520
+- wires:
+  - w_timer_blk
+  - w_timer_blugrn
+  at:
+  - 961
+  - 1570
+- wires:
+  - w_timer_blk
+  - w_red_to_bus
+  at:
+  - 961
+  - 1621
+- wires:
+  - w_ignition_bluyel
+  - w_blkyel_to_cluster
+  at:
+  - 1464
+  - 1722
+- wires:
+  - w_blkyel_to_cluster
+  - w_red_to_bus
+  at:
+  - 1464
+  - 1772
+- wires:
+  - w_timer_blugrn
+  - w_red_to_bus
+  at:
+  - 1315
+  - 1772
+unreadable: []
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle containing METER FUSE 15A and ROOM FUSE 10A); caption FUSE / BLOCK / (LEFT KICK / PANEL) is transcribed as labels
+  where: bbox [903, 1068, 1931, 1202] (top of diagram)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style. Fuses, supply stubs and output leads are transcribed individually.
+- what: Dashed IGNITION KEY REMINDER SWITCH enclosure and the coil-less mechanical switch mechanism inside it (top contact/pivot dot at (1769,1480) fed from the top border, diagonal blade with arrowhead to lower-left fixed contact dot at (1720,1564), unconnected throw, lower-right fixed contact dot at (1817,1567) wired to the bottom border arrowhead); caption is in labels; the two wires end at bare coordinates [1768,1438] and [1817,1602]
+  where: dashed rectangle bbox [1699, 1439, 1841, 1602] (upper right-centre); mechanism x~1715-1825, y~1445-1600
+  why: schema v2 has no dashed outline style and `contact` requires closes_when.coil, so a coil-less mechanical switch cannot be a contact; no solid-box component is created for a dashed enclosure
+- what: Dashed INSTRUMENT CLUSTER enclosure containing the SEAT BELT IND lamp; captions SEAT BELT / IND and INSTRUMENT / CLUSTER are transcribed as labels, the lamp as internal seat_belt_ind
+  where: dashed rectangle bbox [1264, 2040, 1516, 2278] (bottom centre)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed JOINT CONNECTOR enclosure and its internal arrow art; contents (splice dot sp_g402, left-pointing branch stub, G402 ground lead) are transcribed
+  where: dashed rectangle bbox [904, 2093, 1018, 2210] (bottom left-centre)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'BUCKLE SWITCH mechanical switch internals: top contact/pivot dot (710,1783) fed from the top pin, diagonal blade with arrowhead resting on the lower-right fixed contact dot (758,1865) wired to the bottom pin, and unconnected lower-left fixed contact dot (661,1865)'
+  where: inside component buckle_switch box [640,1741,782,1906]
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; only the two externally wired box pins (top, bottom) are modelled
+- what: 'LEFT DOOR SWITCH and RIGHT DOOR SWITCH mechanical switch internals: top contact/pivot dots at (1817,2183) and (2171,2183) fed from the top pins, diagonal blades with arrowheads resting on unconnected lower-left fixed contact dots at (1770,2270) and (2124,2270), and grounded fixed contact dots at (1868,2270) and (2222,2270) wired down to the local chassis grounds'
+  where: inside component boxes left_door_switch [1749,2144,1891,2307] and right_door_switch [2103,2144,2245,2307]
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; the wired terminals are modelled as box pins (top, gnd)
+- what: 'Destination/system and power-source arrowheads: up-pointing supply arrows at the FUSE BLOCK top border under HOT IN RUN AND START (961,1068) and HOT AT ALL TIMES (1768,1068); left-pointing branch arrow inside the JOINT CONNECTOR (tip at 913,2151); solid downward destination arrow at (1615,2003) labelled INTERIOR LIGHTS'
+  where: fuse block top border; inside joint connector; below RED/WHT bus at x=1615
+  why: schema `offpages` requires an integer reference number and a left/right direction; Mitchell prints no figure/offpage number on these arrows. Wires end at the bare arrow tips and the destination text is in labels.
+- what: 'Open V terminal arrowheads at wire entries/exits of symbols and boxes: METER FUSE and ROOM FUSE top/bottom terminals (961 and 1768, y~1068 and 1202); BUCKLE SWITCH top (710,1741) and bottom (759,1906); IGNITION KEY REMINDER SWITCH top (1768,1439) and bottom (1817,1602); INSTRUMENT CLUSTER top border (1315,2040) and (1465,2040); JOINT CONNECTOR top border (961,2093); LEFT DOOR SWITCH top (1817,2144); RIGHT DOOR SWITCH top (2171,2144)'
+  where: at the listed component and enclosure boundaries
+  why: schema v2 has no wire arrowhead decoration; wires are drawn plain between their endpoints
+- what: 'Inline semicircular connector-half (cup) marks at boundaries: below the FUSE BLOCK fuses at (961,~1214) and (1768,~1214); along the TIMER AND ALARM UNIT right edge at y=1420, 1470, 1520, 1570, 1621, 1671 (x~447); above BUCKLE SWITCH top (710,~1734) and below its bottom (759,~1917); above IGNITION KEY REMINDER SWITCH top (1768,~1430) and below its bottom (1817,~1611); above INSTRUMENT CLUSTER top border at x=1315 and x=1465 (y~2030); above JOINT CONNECTOR top border (961,~2081); above LEFT DOOR SWITCH top (1817,~2131); above RIGHT DOOR SWITCH top (2171,~2131)'
+  where: at the listed component and enclosure boundaries
+  why: Mitchell connector halves carry no printed connector ID/reference code; schema v2 connectors require an id and model chevron connector occurrences. These cups are inline boundary decoration, not separate electrical nodes, so wires pass through them / attach at the adjacent pin coordinates.

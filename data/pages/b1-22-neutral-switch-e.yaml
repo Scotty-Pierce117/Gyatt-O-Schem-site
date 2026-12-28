@@ -1,0 +1,59 @@
+schema: 2
+page:
+  id: b1-22-neutral-switch-e
+  title: B1-22 Neutral Switch (E)
+  source_page: 3447
+  image_size:
+  - 416
+  - 100
+  status: partial
+  verified: false
+components:
+- id: neutral_switch_mt_br_w
+  type: box
+  name: NEUTRAL SWITCH (M/T) BR/W
+  box:
+  - 7
+  - 32
+  - 83
+  - 89
+  label_position: none
+- id: neutral_switch_mt_b
+  type: box
+  name: NEUTRAL SWITCH (M/T) B
+  box:
+  - 248
+  - 34
+  - 324
+  - 92
+  label_position: none
+labels:
+- text: M/T
+  at:
+  - 212
+  - 13
+  size: 20
+  halign: center
+- text: BR/W
+  at:
+  - 46
+  - 60
+  size: 20
+  halign: center
+- text: B
+  at:
+  - 286
+  - 62
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: Two connector-plug pictograms (each a rectangle with a top and a bottom inner horizontal bar forming two narrow end bands, plus a small side tab protruding from the left wall)
+  where: 'Left plug: outer rectangle [99, 37, 160, 85]; upper inner bar y46-48 x99-160; lower inner bar y73-76 x99-160; left side tab [90, 50, 99, 70] (left wall x90-92, top y50-53, bottom y68-70, open into the plug left wall x99-102). Right plug: outer rectangle [340, 40, 402, 88]; upper inner bar y48-51 x340-402; lower inner bar y76-78 x340-402; left side tab [331, 52, 340, 75] (left wall x331-334, top y52-56, bottom y71-74, open into the plug left wall x340-343).'
+  why: Schema v2 has no connector-plug / terminal-view pictogram element; the `connectors` list models wire chevrons on a wire run, and there are no wires here, so these drawings are carried as omitted graphics.
+- what: Heavy scan stroke thickness and serrated/tick irregularities on the square box walls and plug outlines (the `box` components carry only the plain outer rectangles; the lumpy stroke edges, e.g. the broken-looking lower plug edge around x151-156 on the left plug, are scan artefacts)
+  where: Left box walls [7, 32, 83, 89], right box walls [248, 34, 324, 92], and both plug outlines listed above; stroke ~3-4 px
+  why: Schema v2 `box` components are simple rectangles without stroke width or wall-detail properties.
+- what: Terminal / pin positions, pin numbers, connector identifier, zone letter and the electrical relationship (wire graph) between the two colour-coded units
+  where: Not present anywhere in the 416x100 image; the only printed content is the heading M/T, the two boxed colour codes BR/W and B, and the two plug pictograms
+  why: The "B1-22 Neutral Switch (E)" identifier and zone letter come from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); no electrical connection or terminal mapping is inferred.

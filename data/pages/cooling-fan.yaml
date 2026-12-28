@@ -1,0 +1,286 @@
+schema: 2
+page:
+  id: cooling-fan
+  title: Cooling Fan System
+  section: Radiator Cooling Fan Motor
+  source_page: 3455
+  image_size:
+  - 1536
+  - 1488
+  status: complete
+  verified: false
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 29
+  - 28
+  - 160
+  - 96
+  pins:
+    neg:
+    - 56
+    - 79
+    pos:
+    - 130
+    - 79
+- id: relay
+  type: box
+  name: COOLING FAN RELAY
+  label_lines:
+  - COOLING
+  - FAN RELAY
+  label_position: right
+  box:
+  - 298
+  - 560
+  - 535
+  - 654
+- id: motor
+  type: motor
+  name: COOLING FAN MOTOR
+  label_lines:
+  - COOLING
+  - FAN MOTOR
+  label_position: right
+  center:
+  - 368
+  - 1094
+  radius: 52
+  pins:
+    top:
+    - 368
+    - 1042
+    bottom:
+    - 368
+    - 1146
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 796
+    - 79
+    right:
+    - 890
+    - 79
+- id: cooling_fan_fuse
+  type: fuse
+  name: COOLING FAN
+  rating: 30A
+  pins:
+    left:
+    - 796
+    - 216
+    right:
+    - 890
+    - 216
+- id: relay_contact
+  type: contact
+  part_of: relay
+  pins:
+    in:
+    - 368
+    - 578
+    out:
+    - 368
+    - 636
+  state: open
+  closes_when:
+    coil: relay_coil
+    state: energized
+- id: relay_coil
+  type: coil
+  part_of: relay
+  pins:
+    in:
+    - 444
+    - 578
+    out:
+    - 444
+    - 636
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 585
+  - 79
+  boxed: true
+- id: X-01
+  axis: h
+  at:
+  - 585
+  - 216
+  boxed: true
+- id: B3-01a
+  label: B3-01
+  axis: v
+  at:
+  - 406
+  - 540
+- id: B3-01b
+  label: B3-01
+  axis: v
+  at:
+  - 406
+  - 678
+- id: X-10
+  axis: v
+  at:
+  - 368
+  - 832
+  boxed: true
+- id: B3-02a
+  label: B3-02
+  axis: v
+  at:
+  - 368
+  - 1029
+- id: B3-02b
+  label: B3-02
+  axis: v
+  at:
+  - 368
+  - 1160
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 56
+    - 1434
+    right:
+    - 84
+    - 1457
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 368
+  - 1457
+offpages:
+- id: op_63
+  number: 63
+  at:
+  - 790
+  - 389
+  direction: left
+  text:
+  - MAIN RELAY
+  - (SECTION B-1a)
+- id: op_13
+  number: 13
+  at:
+  - 830
+  - 926
+  direction: right
+  bracket: true
+  text:
+  - ENGINE
+  - CONTROL
+  - MODULE (ECM)
+  - (SECTION B-1c)
+  - DATA LINK
+  - CONNECTOR
+  - (SECTION U)
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 836
+  - 16
+wires:
+- id: w1
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w2
+  from: main_fuse.right
+  to: cooling_fan_fuse.right
+  waypoints:
+  - - 1168
+    - 79
+  - - 1168
+    - 216
+  verified: false
+- id: w3
+  from: cooling_fan_fuse.left
+  to: relay_contact.in
+  color: B/R
+  zones:
+  - zone: E
+  connectors:
+  - X-01
+  - B3-01a
+  waypoints:
+  - - 368
+    - 216
+  verified: false
+- id: w4
+  from: relay_coil.in
+  to: offpage:op_63
+  color: B/W
+  zones:
+  - zone: E
+  connectors:
+  - B3-01a
+  waypoints:
+  - - 444
+    - 389
+  verified: false
+- id: w5
+  from: relay_contact.out
+  to: motor.top
+  color: Y
+  connectors:
+  - B3-01b
+  - X-10
+  - B3-02a
+  zones:
+  - zone: E
+    after: B3-01b
+  - zone: F
+    after: X-10
+  verified: false
+- id: w6
+  from: relay_coil.out
+  to: offpage:op_13
+  color: B/G
+  connectors:
+  - B3-01b
+  - X-10
+  zones:
+  - zone: E
+    after: B3-01b
+  - zone: F
+    after: X-10
+  waypoints:
+  - - 444
+    - 926
+  verified: false
+- id: w7
+  from: motor.bottom
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - B3-02b
+  verified: false
+- id: w8
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w9
+  from: ground:G.right
+  to:
+  - 1516
+  - 1457
+  verified: false

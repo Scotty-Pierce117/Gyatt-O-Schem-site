@@ -1,0 +1,342 @@
+schema: 2
+page:
+  id: mitchell-fig-22-power-window-circuit
+  title: 'Fig. 22: Power Window Circuit'
+  source_page: 23
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_blk
+  at:
+  - 2020
+  - 1975
+  radius: 10
+components:
+- id: power_window_switch
+  type: box
+  name: POWER WINDOW SWITCH
+  label_position: none
+  box:
+  - 395
+  - 1398
+  - 2070
+  - 1705
+  pins:
+    feed:
+    - 1212
+    - 1398
+    l_open:
+    - 557
+    - 1705
+    l_close:
+    - 860
+    - 1705
+    r_open:
+    - 1263
+    - 1705
+    r_close:
+    - 1566
+    - 1705
+    gnd:
+    - 2020
+    - 1705
+- id: left_window_regulator
+  type: box
+  name: LEFT POWER WINDOW REGULATOR
+  label_position: none
+  box:
+  - 802
+  - 1993
+  - 918
+  - 2156
+- id: left_window_motor
+  type: motor
+  name: LEFT POWER WINDOW REGULATOR MOTOR
+  label_position: none
+  center:
+  - 860
+  - 2075
+  radius: 30
+  pins:
+    top:
+    - 860
+    - 2034
+    bottom:
+    - 860
+    - 2116
+- id: right_window_regulator
+  type: box
+  name: RIGHT POWER WINDOW REGULATOR
+  label_position: none
+  box:
+  - 1509
+  - 1993
+  - 1623
+  - 2156
+- id: right_window_motor
+  type: motor
+  name: RIGHT POWER WINDOW REGULATOR MOTOR
+  label_position: none
+  center:
+  - 1566
+  - 2075
+  radius: 30
+  pins:
+    top:
+    - 1566
+    - 2034
+    bottom:
+    - 1566
+    - 2116
+internals:
+- id: pw_fuse
+  type: fuse
+  name: POWER WINDOW FUSE
+  rating: 30A
+  pins:
+    top:
+    - 1212
+    - 1056
+    bottom:
+    - 1212
+    - 1116
+grounds:
+- id: G201
+  kind: point
+  at:
+  - 2020
+  - 2184
+  radius: 24
+labels:
+- text: HOT IN RUN
+  at:
+  - 1125
+  - 995
+  halign: left
+- text: FUSE
+  at:
+  - 1585
+  - 1029
+  halign: left
+- text: BLOCK
+  at:
+  - 1585
+  - 1063
+  halign: left
+- text: X-04
+  at:
+  - 1249
+  - 1178
+  halign: left
+- text: © 1996 VFTC
+  at:
+  - 2050
+  - 1017
+  halign: left
+- text: POWER
+  at:
+  - 2087
+  - 1410
+  halign: left
+- text: WINDOW
+  at:
+  - 2084
+  - 1446
+  halign: left
+- text: SWITCH
+  at:
+  - 2086
+  - 1484
+  halign: left
+- text: OPEN
+  at:
+  - 445
+  - 1657
+  halign: left
+- text: CLOSE
+  at:
+  - 892
+  - 1658
+  halign: left
+- text: OPEN
+  at:
+  - 1142
+  - 1657
+  halign: left
+- text: CLOSE
+  at:
+  - 1598
+  - 1658
+  halign: left
+- text: LEFT
+  at:
+  - 931
+  - 2004
+  halign: left
+- text: POWER
+  at:
+  - 931
+  - 2042
+  halign: left
+- text: WINDOW
+  at:
+  - 928
+  - 2078
+  halign: left
+- text: REGULATOR
+  at:
+  - 931
+  - 2115
+  halign: left
+- text: OPEN
+  at:
+  - 938
+  - 2192
+  halign: left
+- text: RIGHT
+  at:
+  - 1640
+  - 2004
+  halign: left
+- text: POWER
+  at:
+  - 1640
+  - 2042
+  halign: left
+- text: WINDOW
+  at:
+  - 1637
+  - 2078
+  halign: left
+- text: REGULATOR
+  at:
+  - 1640
+  - 2115
+  halign: left
+- text: OPEN
+  at:
+  - 1643
+  - 2192
+  halign: left
+- text: G202
+  at:
+  - 1909
+  - 2174
+  halign: left
+- text: (1997)
+  at:
+  - 1896
+  - 2215
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 1820
+  - 2251
+  halign: left
+- text: OF I/P)
+  at:
+  - 1885
+  - 2286
+  halign: left
+- text: (1995, 96)
+  at:
+  - 2053
+  - 2215
+  halign: left
+- text: (RIGHT SIDE
+  at:
+  - 2053
+  - 2251
+  halign: left
+- text: OF I/P)
+  at:
+  - 2053
+  - 2286
+  halign: left
+wires:
+- id: w_fuse_in
+  from:
+  - 1212
+  - 1017
+  to: pw_fuse.top
+  verified: false
+- id: w_blkwht
+  from: pw_fuse.bottom
+  to: power_window_switch.feed
+  color: B/W
+  verified: false
+- id: w_l_open
+  from: power_window_switch.l_open
+  to: left_window_motor.bottom
+  color: G/R
+  waypoints:
+  - - 557
+    - 2277
+  - - 860
+    - 2277
+  verified: false
+- id: w_l_close
+  from: power_window_switch.l_close
+  to: left_window_motor.top
+  color: G
+  verified: false
+- id: w_r_open
+  from: power_window_switch.r_open
+  to: right_window_motor.bottom
+  color: G/R
+  waypoints:
+  - - 1263
+    - 2277
+  - - 1566
+    - 2277
+  verified: false
+- id: w_r_close
+  from: power_window_switch.r_close
+  to: right_window_motor.top
+  color: G
+  verified: false
+- id: w_blk_switch
+  from: power_window_switch.gnd
+  to: splice:sp_blk
+  color: B
+  verified: false
+- id: w_blk_gnd
+  from: splice:sp_blk
+  to: ground:G201
+  color: B
+  verified: false
+crossings: []
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); its caption FUSE / BLOCK is transcribed as labels and its contents (POWER WINDOW FUSE internal, feed wires) individually
+  where: fuse block x=1156-1558, y=1017-1151 (top centre of diagram)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'POWER WINDOW SWITCH internal mechanism: four coil-less changeover switch blades with arrowheads drawn from common pivot dots at (558,1655), (860,1655), (1264,1655) and (1566,1655) resting on the right-hand throw contacts (608,1570), (910,1570), (1313,1570) and (1615,1570), plus the eight throw contact dots at y=1570: (509,1570), (608,1570), (811,1570), (910,1570), (1214,1570), (1313,1570), (1518,1570) and (1615,1570); the left-hand throws (509,1570), (811,1570), (1214,1570) and (1518,1570) are the unselected contacts'
+  where: inside power_window_switch box [395,1398,2070,1705], x~445-1700, y~1565-1660
+  why: coil-less mechanical switches cannot be schema v2 `contact` (requires closes_when.coil); switch-position captions OPEN/CLOSE are in labels and the external wires end at the power_window_switch box pins
+- what: 'POWER WINDOW SWITCH internal distribution wiring: upper feed rail y=1470 from x=508 to x=1517 with junction dots at (810,1470) and (1212,1470); corner drops x=508 from (508,1470) to contact (509,1570) and x=1517 from (1517,1470) to contact (1518,1570), the latter crossing the lower rail dot-less at (1517,1520); drop from dot (810,1470) to contact (811,1570) crossing the lower rail dot-less at (810,1520); feed continuation from the feed pin (1212,1398) through dot (1212,1470) to contact (1214,1570) crossing the lower rail dot-less at (1212,1520); lower return rail y=1520 from x=608 to x=2020 with junction dots at (910,1520), (1313,1520) and (1615,1520), corner drop x=608 from (608,1520) to contact (608,1570), drops from those dots to contacts (910,1570), (1313,1570) and (1615,1570), and corner drop x=2020 from (2020,1520) to the ground pin (2020,1705); the four common-pivot drops from the pivot dots to the bottom pins at x=557, 860, 1263 and 1566'
+  where: inside power_window_switch box [395,1398,2070,1705], rails at y=1470 and y=1520, x~508-2020
+  why: internal wiring of the modelled mechanical switch assembly; schema v2 has no switch-mechanism/bus representation and wires are external runs ending at the box pins. The three dot-less crossings at (810,1520), (1212,1520) and (1517,1520) are internal to the switch assembly and are not wire crossings in crossings[]
+- what: 'Assembly-boundary wire-entry/exit open-V arrowheads: FUSE BLOCK top at (1212,1017) pointing up and bottom at (1212,1151) pointing down; POWER WINDOW SWITCH top inside at (1212,1398) pointing up and bottom inside at x=557, 860, 1263, 1566 and 2020 (y=1705) pointing down; LEFT POWER WINDOW REGULATOR box top inside at (860,1995) pointing up and bottom inside at (860,2155) pointing down; RIGHT POWER WINDOW REGULATOR box top inside at (1566,1995) pointing up and bottom inside at (1566,2155) pointing down'
+  where: at the FUSE BLOCK, POWER WINDOW SWITCH and LEFT/RIGHT POWER WINDOW REGULATOR box boundaries as listed
+  why: schema v2 has no wire arrowhead/decoration; wires are drawn plain between their endpoints
+- what: 'Inline semicircular connector-half (cup) symbols: below the FUSE BLOCK at (1213, ~1157-1169); above the POWER WINDOW SWITCH top border at (1212, ~1381-1393); below the POWER WINDOW SWITCH bottom border at x=557, 860, 1263, 1566 and 2020 (y~1707-1723); facing cup pairs (two halves each) on the right-window switch leads at x=1263 and x=1566 (upper half y~1846-1857, lower half y~1863-1875); above the LEFT/RIGHT POWER WINDOW REGULATOR boxes at x=860 and x=1566 (y~1970-1983); below those boxes at x=860 and x=1566 (y~2165-2178)'
+  where: at the FUSE BLOCK, POWER WINDOW SWITCH, right-window switch leads and LEFT/RIGHT POWER WINDOW REGULATOR box boundaries as listed
+  why: Mitchell connector halves carry no printed connector ID (only the Mitchell reference code X-04 is printed below the fuse-block cup, transcribed as a label); schema v2 connectors require an id and model chevron occurrences, not these boundary/inline cups. They are decoration on continuous wires, not separate electrical nodes
+- what: 'Two upward direction-indicator arrows (filled arrowheads with vertical shafts) beside the OPEN captions below the regulator boxes: left at x=912, y=2177-2256 and right at x=1619, y=2177-2256'
+  where: bottom-right of each regulator box, next to the OPEN labels at (938,2192) and (1643,2192)
+  why: schema v2 has no arrow/decoration element; the OPEN captions are transcribed as labels
+- what: Alternative-year ground code G202 (1997) (LEFT SIDE OF I/P) printed to the left of the shared ground glyph; the single drawn chassis-ground glyph at (2020,~2184) carries both G202 (1997) on the left and G201 (1995, 96) on the right
+  where: ground glyph and captions at x~1820-2233, y~2163-2299 (bottom right)
+  why: Mitchell prints two year-specific ground codes against one ground symbol reached by one lead; schema v2 point ground has one id and w_blk_gnd can reference one ground. G201 (applicable to the 1996 model year) is the ground entry; G202 and its year/location text are transcribed as labels and recorded here
+- what: Dashed BLK conductor segment (long-dash line style) from splice sp_blk at (2020,1975) down to the ground glyph at (2020,2184)
+  where: x=2020, y 1987-2163 (lower BLK lead, bottom right)
+  why: schema v2 wires are drawn solid with no dashed style; the conductor is modelled as w_blk_gnd (colour B) from splice sp_blk to ground G201
+- what: Switch-side printed colour RED/BLK on the right-window OPEN lead above its inline cup pair (label at x~1182-1251, y~1758-1809)
+  where: x=1263, y~1705-1846 (above the cups)
+  why: the same continuous conductor w_r_open is printed RED/BLK above the unlabelled cup pair and GRN/RED below it; schema v2 wires carry one colour and the unlabelled cups are not connectors, so w_r_open keeps the motor-side colour GRN/RED (G/R) and the switch-side colour is recorded here
+- what: Switch-side printed colour RED/GRN on the right-window CLOSE lead above its inline cup pair (label at x~1474-1543, y~1758-1809)
+  where: x=1566, y~1705-1846 (above the cups)
+  why: the same continuous conductor w_r_close is printed RED/GRN above the unlabelled cup pair and GRN below it; schema v2 wires carry one colour and the unlabelled cups are not connectors, so w_r_close keeps the motor-side colour GRN (G) and the switch-side colour is recorded here

@@ -1,0 +1,839 @@
+schema: 2
+page:
+  id: mitchell-fig-19-power-antenna-circuit
+  title: 'Fig. 19: Power Antenna Circuit'
+  source_page: 20
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_blkyel
+  at:
+  - 1266
+  - 1010
+- id: sp_blublk
+  at:
+  - 1550
+  - 1010
+- id: sp_coil1_l
+  at:
+  - 558
+  - 1908
+- id: sp_coil1_r
+  at:
+  - 747
+  - 1861
+- id: sp_diode2_l
+  at:
+  - 558
+  - 2191
+- id: sp_diode2_r
+  at:
+  - 747
+  - 2238
+- id: sp_rout
+  at:
+  - 936
+  - 2097
+- id: sp_s2
+  at:
+  - 700
+  - 2427
+- id: sp_rail_840
+  at:
+  - 840
+  - 2616
+- id: sp_rail_889
+  at:
+  - 889
+  - 2616
+- id: sp_m_top
+  at:
+  - 2071
+  - 2191
+- id: sp_m_bot
+  at:
+  - 2071
+  - 2569
+- id: sp_m_motor_l
+  at:
+  - 1700
+  - 2380
+- id: sp_m_motor_r
+  at:
+  - 1832
+  - 2380
+- id: sp_m_bus
+  at:
+  - 1951
+  - 2380
+components:
+- id: power_antenna
+  type: box
+  name: POWER ANTENNA
+  label_position: none
+  box:
+  - 368
+  - 1453
+  - 2212
+  - 2758
+- id: solid_state
+  type: box
+  name: SOLID STATE
+  label_position: none
+  box:
+  - 463
+  - 1577
+  - 984
+  - 1767
+  pins:
+    out1:
+    - 984
+    - 1624
+    out2:
+    - 984
+    - 1671
+    out3:
+    - 984
+    - 1718
+    b1:
+    - 511
+    - 1767
+    b2:
+    - 747
+    - 1767
+    b3:
+    - 794
+    - 1767
+    b4:
+    - 840
+    - 1767
+    b5:
+    - 889
+    - 1767
+    b6:
+    - 936
+    - 1767
+- id: power_antenna_relay
+  type: box
+  name: POWER ANTENNA RELAY
+  label_position: none
+  box:
+  - 415
+  - 1530
+  - 1059
+  - 2664
+  pins:
+    s1_pivot:
+    - 605
+    - 2002
+    s1_contact:
+    - 685
+    - 1955
+    s2_pivot:
+    - 605
+    - 2334
+    s2_contact:
+    - 685
+    - 2380
+    s2_up:
+    - 685
+    - 2475
+    s3_pivot:
+    - 605
+    - 2517
+    s3_contact:
+    - 685
+    - 2569
+    out_2286:
+    - 684
+    - 2286
+- id: power_antenna_motor_box
+  type: box
+  name: POWER ANTENNA MOTOR
+  label_position: none
+  box:
+  - 1644
+  - 2144
+  - 2165
+  - 2616
+  pins:
+    sw_a_bus:
+    - 1990
+    - 2238
+    sw_a_rail:
+    - 2071
+    - 2286
+    sw_b_bus:
+    - 1990
+    - 2523
+    sw_b_rail:
+    - 2071
+    - 2471
+- id: power_antenna_motor
+  type: motor
+  name: POWER ANTENNA MOTOR
+  label_position: none
+  center:
+  - 1766
+  - 2380
+  radius: 29
+  pins:
+    left:
+    - 1728
+    - 2380
+    right:
+    - 1803
+    - 2380
+internals:
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1266
+    - 668
+    bottom:
+    - 1266
+    - 725
+- id: cigar_fuse
+  type: fuse
+  name: CIGAR FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1550
+    - 668
+    bottom:
+    - 1550
+    - 725
+- id: antenna_fuse
+  type: fuse
+  name: ANTENNA FUSE
+  rating: 10A
+  pins:
+    top:
+    - 1787
+    - 668
+    bottom:
+    - 1787
+    - 725
+- id: coil_1
+  type: coil
+  part_of: power_antenna_relay
+  pins:
+    left:
+    - 606
+    - 1908
+    right:
+    - 684
+    - 1908
+- id: diode_1
+  type: diode
+  part_of: power_antenna_relay
+  pins:
+    cathode:
+    - 683
+    - 1861
+    anode:
+    - 701
+    - 1861
+- id: coil_2
+  type: coil
+  part_of: power_antenna_relay
+  pins:
+    left:
+    - 606
+    - 2238
+    right:
+    - 684
+    - 2238
+- id: diode_2
+  type: diode
+  part_of: power_antenna_relay
+  pins:
+    cathode:
+    - 684
+    - 2191
+    anode:
+    - 700
+    - 2191
+- id: resistor_1
+  type: resistor
+  part_of: power_antenna_relay
+  pins:
+    left:
+    - 605
+    - 2097
+    right:
+    - 683
+    - 2097
+- id: diode_3
+  type: diode
+  part_of: power_antenna_relay
+  pins:
+    cathode:
+    - 965
+    - 2097
+    anode:
+    - 985
+    - 2097
+- id: motor_thermal_fuse
+  type: fuse
+  part_of: power_antenna_motor_box
+  pins:
+    left:
+    - 1861
+    - 2380
+    right:
+    - 1919
+    - 2380
+- id: motor_resistor
+  type: resistor
+  part_of: power_antenna_motor_box
+  pins:
+    top:
+    - 2118
+    - 2398
+    bottom:
+    - 2118
+    - 2471
+grounds:
+- id: gnd_power_antenna
+  kind: point
+  at:
+  - 1219
+  - 2758
+  radius: 26
+labels:
+- text: HOT IN
+  at:
+  - 1221
+  - 563
+  halign: left
+- text: RUN OR START
+  at:
+  - 1161
+  - 606
+  halign: left
+- text: HOT IN
+  at:
+  - 1504
+  - 563
+  halign: left
+- text: ACC OR RUN
+  at:
+  - 1460
+  - 606
+  halign: left
+- text: HOT AT
+  at:
+  - 1738
+  - 563
+  halign: left
+- text: ALL TIMES
+  at:
+  - 1715
+  - 606
+  halign: left
+- text: FUSE
+  at:
+  - 2017
+  - 640
+  halign: left
+- text: BLOCK
+  at:
+  - 2017
+  - 676
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 2022
+  - 712
+  halign: left
+- text: OF DASH)
+  at:
+  - 2017
+  - 748
+  halign: left
+- text: AUDIO UNIT
+  at:
+  - 388
+  - 1225
+  halign: left
+- text: 1D
+  at:
+  - 572
+  - 1135
+  halign: left
+- text: POWER
+  at:
+  - 2106
+  - 1392
+  halign: left
+- text: ANTENNA
+  at:
+  - 2076
+  - 1426
+  halign: left
+- text: SOLID STATE
+  at:
+  - 632
+  - 1671
+  halign: left
+- text: POWER ANTENNA RELAY
+  at:
+  - 588
+  - 2694
+  halign: left
+- text: POWER ANTENNA MOTOR
+  at:
+  - 1726
+  - 2644
+  halign: left
+- text: UP
+  at:
+  - 716
+  - 2484
+  halign: left
+- text: DOWN
+  at:
+  - 716
+  - 2546
+  halign: left
+- text: UP
+  at:
+  - 1814
+  - 2428
+  halign: left
+- text: NCA
+  at:
+  - 1110
+  - 1602
+  halign: left
+- text: NCA
+  at:
+  - 1107
+  - 1648
+  halign: left
+- text: NCA
+  at:
+  - 1107
+  - 1697
+  halign: left
+- text: NCA
+  at:
+  - 1110
+  - 2074
+  halign: left
+- text: NCA
+  at:
+  - 1563
+  - 2162
+  halign: left
+- text: NCA
+  at:
+  - 1566
+  - 2343
+  halign: left
+- text: NCA
+  at:
+  - 1566
+  - 2537
+  halign: left
+wires:
+- id: w_meter_in
+  from:
+  - 1266
+  - 631
+  to: meter_fuse.top
+  verified: false
+- id: w_cigar_in
+  from:
+  - 1550
+  - 631
+  to: cigar_fuse.top
+  verified: false
+- id: w_antenna_in
+  from:
+  - 1787
+  - 631
+  to: antenna_fuse.top
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.bottom
+  to: splice:sp_blkyel
+  color: B/Y
+  verified: false
+- id: w_cigar_out
+  from: cigar_fuse.bottom
+  to: splice:sp_blublk
+  color: L/B
+  verified: false
+- id: w_antenna_out
+  from: antenna_fuse.bottom
+  to: diode_3.anode
+  color: R/B
+  waypoints:
+  - - 1787
+    - 2097
+  verified: false
+- id: w_blkyel_lower
+  from: splice:sp_blkyel
+  to: solid_state.out2
+  waypoints:
+  - - 1266
+    - 1671
+  verified: false
+- id: w_blublk_lower
+  from: splice:sp_blublk
+  to: solid_state.out3
+  waypoints:
+  - - 1550
+    - 1718
+  verified: false
+- id: w_audio_grn
+  from:
+  - 557
+  - 1153
+  to: solid_state.out1
+  color: LG/Y
+  waypoints:
+  - - 1219
+    - 1153
+  - - 1219
+    - 1624
+  verified: false
+- id: w_b1_to_coil1l
+  from: solid_state.b1
+  to: splice:sp_coil1_l
+  waypoints:
+  - - 511
+    - 1908
+  verified: false
+- id: w_coil1_left
+  from: splice:sp_coil1_l
+  to: coil_1.left
+  verified: false
+- id: w_coil1_up_diode
+  from: splice:sp_coil1_l
+  to: diode_1.cathode
+  waypoints:
+  - - 558
+    - 1861
+  verified: false
+- id: w_b2_to_coil1r
+  from: solid_state.b2
+  to: splice:sp_coil1_r
+  verified: false
+- id: w_diode1_right
+  from: diode_1.anode
+  to: splice:sp_coil1_r
+  verified: false
+- id: w_coil1_right
+  from: splice:sp_coil1_r
+  to: coil_1.right
+  waypoints:
+  - - 747
+    - 1908
+  verified: false
+- id: w_v558_mid
+  from: splice:sp_coil1_l
+  to: splice:sp_diode2_l
+  verified: false
+- id: w_coil2_left
+  from: splice:sp_diode2_l
+  to: coil_2.left
+  waypoints:
+  - - 558
+    - 2238
+  verified: false
+- id: w_diode2_left
+  from: splice:sp_diode2_l
+  to: diode_2.cathode
+  verified: false
+- id: w_diode2_right
+  from: diode_2.anode
+  to: splice:sp_diode2_r
+  waypoints:
+  - - 747
+    - 2191
+  verified: false
+- id: w_coil2_right
+  from: splice:sp_diode2_r
+  to: coil_2.right
+  verified: false
+- id: w_b3
+  from: splice:sp_diode2_r
+  to: solid_state.b3
+  waypoints:
+  - - 794
+    - 2238
+  verified: false
+- id: w_b6
+  from: solid_state.b6
+  to: splice:sp_rout
+  verified: false
+- id: w_r1_left
+  from: power_antenna_relay.s1_pivot
+  to: resistor_1.left
+  verified: false
+- id: w_r1_right
+  from: resistor_1.right
+  to: splice:sp_rout
+  verified: false
+- id: w_diode3_left
+  from: splice:sp_rout
+  to: diode_3.cathode
+  verified: false
+- id: w_s1_contact_path
+  from: power_antenna_relay.s1_contact
+  to: power_antenna_relay.s2_pivot
+  waypoints:
+  - - 747
+    - 1955
+  - - 747
+    - 2144
+  - - 511
+    - 2144
+  - - 511
+    - 2334
+  verified: false
+- id: w_s2_contact
+  from: power_antenna_relay.s2_contact
+  to: splice:sp_s2
+  waypoints:
+  - - 700
+    - 2380
+  verified: false
+- id: w_s2_up
+  from: splice:sp_s2
+  to: power_antenna_relay.s2_up
+  waypoints:
+  - - 700
+    - 2475
+  verified: false
+- id: w_s2_out
+  from: splice:sp_s2
+  to: splice:sp_m_motor_l
+  waypoints:
+  - - 1314
+    - 2427
+  - - 1314
+    - 2380
+  verified: false
+- id: w_out2286
+  from: power_antenna_relay.out_2286
+  to: splice:sp_m_top
+  waypoints:
+  - - 1314
+    - 2286
+  - - 1314
+    - 2191
+  verified: false
+- id: w_s3_pivot
+  from: power_antenna_relay.s3_pivot
+  to: splice:sp_rail_840
+  waypoints:
+  - - 605
+    - 2616
+  verified: false
+- id: w_rail_mid
+  from: splice:sp_rail_840
+  to: splice:sp_rail_889
+  verified: false
+- id: w_rail_gnd
+  from: splice:sp_rail_889
+  to: ground:gnd_power_antenna
+  waypoints:
+  - - 1219
+    - 2616
+  verified: false
+- id: w_s3_contact
+  from: power_antenna_relay.s3_contact
+  to: splice:sp_m_bot
+  verified: false
+- id: w_b4
+  from: solid_state.b4
+  to: splice:sp_rail_840
+  verified: false
+- id: w_b5
+  from: solid_state.b5
+  to: splice:sp_rail_889
+  verified: false
+- id: w_m_cap_left
+  from: splice:sp_m_motor_l
+  to:
+  - 1761
+  - 2286
+  waypoints:
+  - - 1700
+    - 2286
+  verified: false
+- id: w_m_motor_left
+  from: splice:sp_m_motor_l
+  to: power_antenna_motor.left
+  verified: false
+- id: w_m_motor_right
+  from: power_antenna_motor.right
+  to: splice:sp_m_motor_r
+  verified: false
+- id: w_m_cap_right
+  from:
+  - 1771
+  - 2286
+  to: splice:sp_m_motor_r
+  waypoints:
+  - - 1832
+    - 2286
+  verified: false
+- id: w_m_thermal_left
+  from: splice:sp_m_motor_r
+  to: motor_thermal_fuse.left
+  verified: false
+- id: w_m_thermal_right
+  from: motor_thermal_fuse.right
+  to: splice:sp_m_bus
+  verified: false
+- id: w_m_bus_up
+  from: splice:sp_m_bus
+  to: power_antenna_motor_box.sw_a_bus
+  waypoints:
+  - - 1951
+    - 2238
+  verified: false
+- id: w_m_bus_down
+  from: splice:sp_m_bus
+  to: power_antenna_motor_box.sw_b_bus
+  waypoints:
+  - - 1951
+    - 2523
+  verified: false
+- id: w_m_sw_a_rail
+  from: power_antenna_motor_box.sw_a_rail
+  to: splice:sp_m_top
+  verified: false
+- id: w_m_sw_b_rail
+  from: power_antenna_motor_box.sw_b_rail
+  to: splice:sp_m_bot
+  verified: false
+- id: w_m_cap_top
+  from: splice:sp_m_top
+  to:
+  - 2118
+  - 2321
+  waypoints:
+  - - 2118
+    - 2191
+  verified: false
+- id: w_m_res_top
+  from:
+  - 2118
+  - 2331
+  to: motor_resistor.top
+  verified: false
+- id: w_m_res_bot
+  from: motor_resistor.bottom
+  to: splice:sp_m_bot
+  waypoints:
+  - - 2118
+    - 2569
+  verified: false
+crossings:
+- wires:
+  - w_v558_mid
+  - w_s1_contact_path
+  at:
+  - 558
+  - 2144
+- wires:
+  - w_r1_right
+  - w_s1_contact_path
+  at:
+  - 747
+  - 2097
+- wires:
+  - w_r1_right
+  - w_b3
+  at:
+  - 794
+  - 2097
+- wires:
+  - w_r1_right
+  - w_b4
+  at:
+  - 840
+  - 2097
+- wires:
+  - w_r1_right
+  - w_b5
+  at:
+  - 889
+  - 2097
+- wires:
+  - w_b4
+  - w_out2286
+  at:
+  - 840
+  - 2286
+- wires:
+  - w_b5
+  - w_out2286
+  at:
+  - 889
+  - 2286
+- wires:
+  - w_b4
+  - w_s2_out
+  at:
+  - 840
+  - 2427
+- wires:
+  - w_b5
+  - w_s2_out
+  at:
+  - 889
+  - 2427
+- wires:
+  - w_b4
+  - w_s3_contact
+  at:
+  - 840
+  - 2569
+- wires:
+  - w_b5
+  - w_s3_contact
+  at:
+  - 889
+  - 2569
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); caption FUSE / BLOCK / (LEFT SIDE / OF DASH) is transcribed as labels
+  where: x=1211-1997, y=630-759 (top-centre of the diagram)
+  why: schema v2 components are drawn with a solid line; no dashed enclosure style
+- what: Dashed AUDIO UNIT enclosure (dashed rectangle); caption AUDIO UNIT is transcribed as a label
+  where: x=386-539, y=1097-1206 (upper-left of the diagram)
+  why: schema v2 components are drawn with a solid line; no dashed enclosure style
+- what: 'Assembly-boundary wire arrowheads (open V arrowheads): fuse-block top at x=1266, 1550, 1787 pointing up (y~631-650) and bottom at x=1266, 1550, 1787 pointing down (y~740-758); POWER ANTENNA outer box top at x=1219, 1266, 1550, 1787 pointing up just inside the top border (y~1455-1468); POWER ANTENNA RELAY right border at x~1044-1059 pointing right for the 8 crossings at y=1624, 1671, 1718, 2097, 2286, 2427, 2569, 2616 (the three y=1624/1671/1718 lines end at the SOLID STATE right edge with arrowheads at the relay border)'
+  where: at the FUSE BLOCK, POWER ANTENNA, and POWER ANTENNA RELAY boundaries listed
+  why: schema v2 has no wire arrowhead/decoration; wires are drawn plain between their endpoints and pass continuously through the boundary markers
+- what: 'Inline connector-half (cup) symbols at assembly boundaries: below the dashed FUSE BLOCK at x=1266, 1550, 1787 (y~760-778); at the right edge of the dashed AUDIO UNIT at x~545-557, y~1130-1176 (centred y=1153); above the POWER ANTENNA top border at x=1219, 1266, 1550, 1787 (y~1432-1444); outside the POWER ANTENNA RELAY right border at x~1063-1079 for y=1624, 1671, 1718, 2097, 2286, 2427, 2569, 2616'
+  where: at the boundaries listed
+  why: Mitchell connector halves carry no printed ID (the nearby 1D reference code is transcribed as a label); schema v2 connectors require an id and model chevron connector occurrences. These cups are inline boundary decoration, not separate electrical nodes, so the wires pass through them
+- what: 'Coil-less switch mechanisms inside POWER ANTENNA RELAY: three switch blades with arrowheads (S1 from pivot dot 605,2002 to contact dot 685,1955; S2 from pivot dot 605,2334 to contact dot 685,2380; S3 from pivot dot 605,2517 to contact dot 685,2569), the unconnected dot at 685,2049, and the vertical dashed mechanical-linkage line at x=645, y~1907-2547'
+  where: inside POWER ANTENNA RELAY box, x~595-705, y~1905-2560
+  why: coil-less mechanical switches cannot be schema v2 contact (requires closes_when.coil); wire-attached switch terminals are modelled as power_antenna_relay pins (s1_pivot, s1_contact, s2_pivot, s2_contact, s2_up, s3_pivot, s3_contact) and the position captions UP / DOWN are in labels
+- what: 'Coil-less switch mechanisms inside POWER ANTENNA MOTOR: upper switch blade with arrowhead between dots 1990,2238 and 2071,2286; lower switch blade with arrowhead between dots 1990,2427 and 2071,2471; the unconnected dot at 1990,2331; and the fixed contact dot 1990,2523'
+  where: inside POWER ANTENNA MOTOR box, x~1984-2078, y~2230-2530
+  why: coil-less mechanical switches cannot be schema v2 contact (requires closes_when.coil); wire-attached switch terminals are modelled as power_antenna_motor_box pins (sw_a_bus, sw_a_rail, sw_b_bus, sw_b_rail)
+- what: 'Two capacitor symbols (one straight plate plus one curved plate), a type absent from schema v2: (a) motor parallel capacitor at y=2286 between the straight vertical plate at x=1761 (y~2268-2303) and the curved plate at x~1771-1785; (b) series capacitor in the right-hand motor branch at x=2118 between the straight horizontal plate at y~2321 (x~2100-2135) and the curved plate at y~2331-2335, above the vertical resistor'
+  where: 'inside POWER ANTENNA MOTOR box: (a) x~1760-1786, y~2268-2303; (b) x~2100-2135, y~2320-2335'
+  why: schema v2 internals (fuse/coil/contact/lamp/diode/resistor) have no capacitor type; the wires end at bare coordinates at the plate boundaries
+- what: Left-pointing direction arrow beside the motor UP caption (shaft y~2428, x~1734-1800; arrowhead at x~1734-1745)
+  where: inside POWER ANTENNA MOTOR box, x~1734-1800, y~2418-2438
+  why: decorative direction annotation with no schema arrow primitive; the UP caption is transcribed as a label
+- what: Dashed line style of the upper BLK/YEL and BLU/BLK wire segments between the fuse-block cups (y~778) and the splice dots at y=1010 (x=1266 and x=1550)
+  where: x=1266 and x=1550, y~778-1000
+  why: schema v2 wires have no dashed/dotted line style; the conductors are modelled as ordinary wires w_meter_out and w_cigar_out carrying the printed colours

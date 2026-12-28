@@ -1,0 +1,644 @@
+schema: 2
+page:
+  id: mt-charging-and-starting-system
+  title: MT Charging System, Starting System
+  source_page: 3426
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 24
+  - 50
+  - 154
+  - 116
+  pins:
+    neg:
+    - 53
+    - 114
+    pos:
+    - 154
+    - 101
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1360
+  - 293
+  - 1622
+  - 421
+  pins:
+    feed:
+    - 1428
+    - 297
+    st:
+    - 1364
+    - 364
+- id: starter_interlock_switch
+  type: box
+  name: STARTER INTERLOCK SWITCH
+  label_lines:
+  - STARTER
+  - INTERLOCK
+  - SWITCH
+  label_position: right
+  box:
+  - 628
+  - 598
+  - 679
+  - 685
+  pins:
+    top:
+    - 653
+    - 598
+    bottom:
+    - 653
+    - 685
+- id: starter
+  type: box
+  name: STARTER
+  label_lines:
+  - STARTER
+  label_position: above
+  box:
+  - 122
+  - 1020
+  - 276
+  - 1369
+  pins:
+    a01_top:
+    - 255
+    - 1020
+    a01_out:
+    - 276
+    - 1152
+- id: starter_motor
+  type: motor
+  name: M
+  label_position: none
+  center:
+  - 156
+  - 1249
+  radius: 23
+  pins:
+    top:
+    - 156
+    - 1226
+    bottom:
+    - 156
+    - 1272
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 500
+    - 101
+    right:
+    - 590
+    - 101
+- id: st_sign_fuse
+  type: fuse
+  name: ST SIGN
+  rating: 10A
+  pins:
+    left:
+    - 828
+    - 1152
+    right:
+    - 888
+    - 1152
+- id: coil_upper
+  type: coil
+  part_of: starter
+  pins:
+    top:
+    - 199
+    - 1088
+    bottom:
+    - 199
+    - 1133
+- id: coil_lower
+  type: coil
+  part_of: starter
+  pins:
+    top:
+    - 199
+    - 1152
+    bottom:
+    - 199
+    - 1206
+- id: starter_contact
+  type: contact
+  part_of: starter
+  pins:
+    stud_side:
+    - 212
+    - 1068
+    motor_side:
+    - 180
+    - 1068
+  state: open
+  closes_when:
+    coil: coil_upper
+    state: energized
+connectors:
+- id: X-02a
+  label: X-02
+  axis: h
+  at:
+  - 388
+  - 101
+  boxed: true
+- id: X-02b
+  label: X-02
+  axis: h
+  at:
+  - 702
+  - 101
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 702
+  - 193
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1428
+  - 277
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: h
+  at:
+  - 1348
+  - 364
+  boxed: true
+- id: A-05a
+  label: A-05
+  axis: v
+  at:
+  - 653
+  - 581
+- id: A-05b
+  label: A-05
+  axis: v
+  at:
+  - 653
+  - 700
+- id: X-09
+  axis: v
+  at:
+  - 653
+  - 931
+  boxed: true
+- id: A-01a
+  label: A-01
+  axis: v
+  at:
+  - 254
+  - 1005
+- id: A-01b
+  label: A-01
+  axis: h
+  at:
+  - 291
+  - 1152
+- id: X-01a
+  label: X-01
+  axis: h
+  at:
+  - 742
+  - 1152
+  boxed: true
+- id: X-01b
+  label: X-01
+  axis: h
+  at:
+  - 976
+  - 1152
+  boxed: true
+- id: X-08
+  axis: h
+  at:
+  - 1199
+  - 1152
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 53
+    - 1458
+    right:
+    - 84
+    - 1482
+offpages:
+- id: op_60
+  number: 60
+  at:
+  - 948
+  - 488
+  direction: right
+  text:
+  - INSTRUMENT
+  - CLUSTER
+  - (SECTION C-b)
+- id: op_2
+  number: 2
+  at:
+  - 1526
+  - 1152
+  direction: right
+  text:
+  - ENGINE
+  - CONTROL
+  - MODULE (ECM)
+  - (SECTION B-1c)
+splices:
+- id: sp_main
+  at:
+  - 654
+  - 101
+  radius: 8
+- id: sp_bl
+  at:
+  - 653
+  - 487
+  radius: 8
+- id: sp_start
+  at:
+  - 653
+  - 1151
+  radius: 8
+- id: sp_st_arm
+  at:
+  - 156
+  - 1134
+  radius: 6
+- id: sp_st_out
+  at:
+  - 260
+  - 1151
+  radius: 6
+- id: sp_gnd_motor
+  at:
+  - 156
+  - 1482
+  radius: 15
+- id: sp_gnd_coil
+  at:
+  - 199
+  - 1482
+  radius: 15
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 553
+  - 24
+  size: 16
+  halign: center
+- text: MAIN
+  at:
+  - 524
+  - 62
+  size: 16
+  halign: center
+- text: 80A
+  at:
+  - 540
+  - 112
+  size: 16
+  halign: center
+- text: D
+  at:
+  - 1400
+  - 302
+  size: 16
+  halign: left
+- text: B2
+  at:
+  - 1440
+  - 313
+  size: 16
+  halign: left
+- text: C
+  at:
+  - 1505
+  - 303
+  size: 16
+  halign: left
+- text: B1
+  at:
+  - 1545
+  - 314
+  size: 16
+  halign: left
+- text: ST
+  at:
+  - 1368
+  - 341
+  size: 16
+  halign: left
+- text: 'OFF'
+  at:
+  - 1446
+  - 373
+  size: 16
+  halign: left
+- text: 'OFF'
+  at:
+  - 1578
+  - 336
+  size: 16
+  halign: left
+- text: IG2
+  at:
+  - 1383
+  - 392
+  size: 16
+  halign: left
+- text: IG1
+  at:
+  - 1523
+  - 392
+  size: 16
+  halign: left
+- text: ACC
+  at:
+  - 1573
+  - 392
+  size: 16
+  halign: left
+- text: MAIN FUSE BLOCK
+  at:
+  - 860
+  - 1082
+  size: 16
+  halign: center
+- text: ST SIGN
+  at:
+  - 858
+  - 1112
+  size: 16
+  halign: center
+- text: 10A
+  at:
+  - 860
+  - 1168
+  size: 16
+  halign: center
+- text: INSTRUME
+  at:
+  - 1918
+  - 1290
+  size: 16
+  halign: left
+- text: CLUSTER
+  at:
+  - 1918
+  - 1318
+  size: 16
+  halign: left
+- text: (SECTIO
+  at:
+  - 1918
+  - 1346
+  size: 16
+  halign: left
+wires:
+- id: w_bat_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_bat_pos
+  from: battery.pos
+  to: starter.a01_top
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - A-01a
+  waypoints:
+  - - 255
+    - 101
+  verified: false
+- id: w_main_feed
+  from: main_fuse.left
+  to: starter.a01_top
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02a
+  - A-01a
+  waypoints:
+  - - 327
+    - 101
+  - - 327
+    - 921
+  - - 255
+    - 993
+  verified: false
+- id: w_main_out
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_main_we
+  from: splice:sp_main
+  to:
+  - 2048
+  - 99
+  color: W
+  zones:
+  - zone: E
+  connectors:
+  - X-02b
+  verified: false
+- id: w_main_wf
+  from: splice:sp_main
+  to: ignition_switch.feed
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 654
+    - 193
+  - - 1428
+    - 193
+  verified: false
+- id: w_st_bl
+  from: ignition_switch.st
+  to: splice:sp_bl
+  color: B/L
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  waypoints:
+  - - 653
+    - 364
+  verified: false
+- id: w_bl_60
+  from: splice:sp_bl
+  to: offpage:op_60
+  color: B/L
+  zones:
+  - zone: F
+  verified: false
+- id: w_bl_sw
+  from: splice:sp_bl
+  to: starter_interlock_switch.top
+  connectors:
+  - A-05a
+  verified: false
+- id: w_br_sw
+  from: starter_interlock_switch.bottom
+  to: splice:sp_start
+  color: BR
+  zones:
+  - zone: F
+    until: X-09
+  - zone: E
+    after: X-09
+  connectors:
+  - A-05b
+  - X-09
+  verified: false
+- id: w_start_out
+  from: starter.a01_out
+  to: splice:sp_start
+  color: B/R
+  zones:
+  - zone: E
+  connectors:
+  - A-01b
+  verified: false
+- id: w_start_sign
+  from: splice:sp_start
+  to: st_sign_fuse.left
+  connectors:
+  - X-01a
+  verified: false
+- id: w_st_sign_out
+  from: st_sign_fuse.right
+  to: offpage:op_2
+  color: V
+  zones:
+  - zone: E
+    after: X-01b
+    until: X-08
+    along: h
+  - zone: F
+    after: X-08
+    along: h
+  connectors:
+  - X-01b
+  - X-08
+  verified: false
+- id: w_gnd_bus1
+  from: ground:G.right
+  to: splice:sp_gnd_motor
+  verified: false
+- id: w_gnd_bus2
+  from: splice:sp_gnd_motor
+  to: splice:sp_gnd_coil
+  verified: false
+- id: w_gnd_bus3
+  from: splice:sp_gnd_coil
+  to:
+  - 2049
+  - 1481
+  verified: false
+- id: w_motor_gnd
+  from: starter_motor.bottom
+  to: splice:sp_gnd_motor
+  verified: false
+- id: w_coil_gnd
+  from: coil_lower.bottom
+  to: splice:sp_gnd_coil
+  verified: false
+- id: w_st_in
+  from: starter.a01_top
+  to: starter_contact.stud_side
+  waypoints:
+  - - 255
+    - 1068
+  verified: false
+- id: w_st_contact_out
+  from: starter_contact.motor_side
+  to: splice:sp_st_arm
+  waypoints:
+  - - 156
+    - 1068
+  verified: false
+- id: w_st_arm_motor
+  from: splice:sp_st_arm
+  to: starter_motor.top
+  verified: false
+- id: w_st_arm_coil
+  from: splice:sp_st_arm
+  to: coil_upper.bottom
+  verified: false
+- id: w_st_coil_up
+  from: coil_upper.top
+  to: splice:sp_st_out
+  waypoints:
+  - - 260
+    - 1088
+  verified: false
+- id: w_st_coil_lo
+  from: coil_lower.top
+  to: splice:sp_st_out
+  verified: false
+- id: w_st_out
+  from: splice:sp_st_out
+  to: starter.a01_out
+  verified: false
+crossings: []
+unreadable:
+- where: bottom-right caption, lines 1 and 3, at the right image edge (x~2049, y~1290-1366)
+  note: 'Both lines are cut mid-word by the right-edge clip: line 1 shows only "INSTRUME" (partial next letter at the edge) and line 3 shows only "(SECTIO" (partial next letter at the edge); line 2 "CLUSTER" is complete. Only the visible character fragments are transcribed (as labels); the missing characters cannot be read from this image.'
+omitted:
+- what: 'Right-hand continuation of the W (E) top-rail wire (its far end: destination component / connector / off-page reference and any label beyond the clip)'
+  where: right edge, x >= 2049, y ~ 99 (wire runs from splice sp_main via X-02b and the W (E) label to x=2048)
+  why: source image clipped at right edge
+- what: Right-hand continuation of the bottom ground-bus line (its far end / termination and any further ground branches beyond the clip)
+  where: right edge, x >= 2049, y ~ 1481 (line runs from harness ground G via splices at x=156 and x=199 to x=2049)
+  why: source image clipped at right edge
+- what: Continuation of the bottom-right caption beyond the image edge (remaining characters of lines 1 and 3, e.g. full word 'INSTRUMENT' and section reference) and whatever the caption belongs to (any off-page arrow, numbered circle or other diagram element to its right)
+  where: bottom right, x >= 1918, y ~ 1290-1370 (visible fragment x 1918-2049)
+  why: source image clipped at right edge
+- what: 'IGNITION SWITCH internal contacts and drawn positions: B2/D terminal circle (1428,322) with arm to OFF landing circle (1476,364); ST terminal circle (1381,365); IG2 terminal circle (1428,389) with stub to bottom border; C/B1 terminal circle (1534,323) fed by a line from the top border (x=1533) with arm to OFF landing circle (1580,364); centre contact block (1494,350) with link down/right to junction dot (1514,405); IG1 terminal circle (1515,386) with line to bottom border; ACC pivot circle (1524,355) arm to ACC terminal circle (1565,381) with line to bottom border; dashed mechanical-link lines (~y 333 and diagonal strokes). Captions D, B2, C, B1, ST, OFF, OFF, IG2, IG1, ACC are transcribed under `labels`; only the two externally wired terminals (B2 = pin feed, ST = pin st) are modelled as pins.'
+  where: inside component ignition_switch, box [1360, 293, 1622, 421]
+  why: 'schema v2 has no manual multi-position switch element: `contact` internals require closes_when {coil} and the ignition switch has no coil.'
+- what: 'STARTER INTERLOCK SWITCH internal single-pole switch symbol: top terminal circle (653,626), bottom terminal circle (653,668) and the open contact arm between them (drawn slanting down-left, not touching the top circle).'
+  where: inside component starter_interlock_switch, box [628, 598, 679, 685]
+  why: 'schema v2 has no manual push/mechanical switch element: `contact` requires closes_when {coil}, and this switch has no coil. The box is modelled with border pins top/bottom and the conductors stop at the box.'
+- what: 'Starter solenoid contact detail: moving bridging bar / T-bar above the two fixed contact circles (180,1068) and (212,1068), and the dashed vertical mechanical-link line (x~196, y~1052-1172) from the bar down to the coil plunger.'
+  where: inside component starter, x 175-216, y 1050-1175
+  why: schema `contact` draws a generic contact between its two pins; the bridging bar and dashed mechanical linkage are not representable.
+- what: 'Coil winding symbols as drawn: two horizontal serpentine windings with core bars (upper coil x~185-215, y~1088-1133; lower coil x~185-215, y~1152-1206). Modelled as vertical coil internals coil_upper / coil_lower between their lead pins; the horizontal winding/core-bar artwork is not drawn.'
+  where: inside component starter, x 180-265, y 1085-1210
+  why: schema v2 `coil` has no winding-orientation or core-bar fields; only the pin positions and electrical connections are captured.
+- what: Downstream colour code B/R (E) printed below connector X-09 on wire w_br_sw (the source prints BR (F) above X-09 and B/R (E) below it on the same vertical)
+  where: wire w_br_sw below X-09, y~1035-1080 (between X-09 at y~931 and sp_start at y~1151)
+  why: schema v2 wire.color holds one colour code per wire and connectors do not split a wire; w_br_sw keeps the upstream colour BR and the zone change F->E at X-09 is expressed with bounded zones (same convention as air-bag-system / power-windows)

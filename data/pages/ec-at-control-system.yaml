@@ -1,0 +1,1360 @@
+schema: 2
+page:
+  id: ec-at-control-system
+  title: EC-AT Control System
+  source_page: 3420
+  image_size:
+  - 2050
+  - 1520
+  status: partial
+  verified: false
+splices:
+- id: sp_main
+  at:
+  - 536
+  - 107
+  radius: 7
+- id: sp_by
+  at:
+  - 1962
+  - 447
+  radius: 7
+- id: sp_gy_f
+  at:
+  - 812
+  - 1002
+  radius: 8
+- id: sp_x35
+  at:
+  - 735
+  - 1240
+  radius: 9
+- id: sp_sh_top1
+  at:
+  - 1003
+  - 840
+  radius: 7
+- id: sp_sh_top2
+  at:
+  - 1095
+  - 840
+  radius: 7
+- id: sp_sh_bot1
+  at:
+  - 1003
+  - 1080
+  radius: 7
+- id: sp_sh_bot2
+  at:
+  - 1095
+  - 1080
+  radius: 7
+- id: sp_gy_e
+  at:
+  - 1232
+  - 1080
+  radius: 7
+- id: sp_be
+  at:
+  - 1372
+  - 1118
+  radius: 7
+- id: sp_be_bot
+  at:
+  - 1372
+  - 1303
+  radius: 8
+- id: sp_ecat_a
+  at:
+  - 1788
+  - 1389
+  radius: 7
+- id: sp_ecat_b
+  at:
+  - 1883
+  - 1389
+  radius: 7
+- id: sp_ecat_c
+  at:
+  - 1977
+  - 1389
+  radius: 7
+- id: sp_ecat_bot
+  at:
+  - 1789
+  - 1482
+  radius: 16
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 20
+  - 55
+  - 152
+  - 123
+  pins:
+    neg:
+    - 50
+    - 107
+    pos:
+    - 122
+    - 107
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1022
+  - 153
+  - 1278
+  - 277
+  pins:
+    feed:
+    - 1193
+    - 153
+    out:
+    - 1175
+    - 277
+- id: hold_switch
+  type: box
+  name: HOLD SWITCH
+  label_lines:
+  - HOLD
+  - SWITCH
+  label_position: right
+  box:
+  - 162
+  - 1194
+  - 212
+  - 1278
+  pins:
+    top:
+    - 187
+    - 1194
+    bottom:
+    - 187
+    - 1278
+- id: tcm
+  type: box
+  name: TRANSMISSION CONTROL MODULE
+  label_position: none
+  box:
+  - 86
+  - 662
+  - 2050
+  - 799
+  pins:
+    1b:
+    - 187
+    - 690
+    1p:
+    - 442
+    - 690
+    2b:
+    - 765
+    - 690
+    2o:
+    - 1795
+    - 690
+    2q:
+    - 1962
+    - 690
+    2h:
+    - 2040
+    - 690
+    1h:
+    - 187
+    - 775
+    1g:
+    - 452
+    - 775
+    2p:
+    - 734
+    - 775
+    2j:
+    - 989
+    - 775
+    2l:
+    - 1081
+    - 775
+    2k:
+    - 1618
+    - 775
+    2e:
+    - 1787
+    - 775
+    2g:
+    - 1883
+    - 775
+    2i:
+    - 1977
+    - 775
+- id: tft_sensor
+  type: box
+  name: TRANSMISSION FLUID TEMPERATURE SENSOR
+  label_lines:
+  - TRANSMISSION
+  - FLUID
+  - TEMPERATURE
+  - SENSOR
+  label_position: below
+  box:
+  - 390
+  - 1191
+  - 584
+  - 1368
+- id: input_turbine_speed_sensor
+  type: box
+  name: INPUT/TURBINE SPEED SENSOR
+  label_lines:
+  - INPUT/TURBINE
+  - SPEED SENSOR
+  label_position: below
+  box:
+  - 907
+  - 1336
+  - 1137
+  - 1418
+- id: fourth_gear_solenoid_valve
+  type: box
+  name: FOURTH GEAR SOLENOID VALVE
+  label_lines:
+  - FOURTH
+  - GEAR
+  - SOLENOID
+  - VALVE
+  label_position: below
+  box:
+  - 1521
+  - 1188
+  - 1660
+  - 1362
+- id: ecat_solenoid
+  type: box
+  name: EC-AT SOLENOID
+  label_lines:
+  - EC-AT
+  - SOLENOID
+  label_position: below
+  box:
+  - 1696
+  - 1188
+  - 2050
+  - 1417
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 378
+    - 107
+    right:
+    - 486
+    - 107
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 588
+    - 198
+    right:
+    - 696
+    - 198
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    left:
+    - 1381
+    - 447
+    right:
+    - 1458
+    - 447
+- id: room_fuse
+  type: fuse
+  name: ROOM
+  rating: 10A
+  pins:
+    left:
+    - 1381
+    - 577
+    right:
+    - 1458
+    - 577
+- id: tft_sensor_resistor
+  type: resistor
+  part_of: tft_sensor
+  pins:
+    a:
+    - 452
+    - 1191
+    b:
+    - 528
+    - 1191
+- id: input_turbine_coil
+  type: coil
+  part_of: input_turbine_speed_sensor
+  pins:
+    a:
+    - 989
+    - 1336
+    b:
+    - 1081
+    - 1336
+- id: fourth_gear_coil
+  type: coil
+  part_of: fourth_gear_solenoid_valve
+  pins:
+    left:
+    - 1561
+    - 1188
+    right:
+    - 1619
+    - 1188
+- id: shift_solenoid_a
+  type: coil
+  part_of: ecat_solenoid
+  pins:
+    top:
+    - 1787
+    - 1188
+    bottom:
+    - 1788
+    - 1310
+- id: shift_solenoid_b
+  type: coil
+  part_of: ecat_solenoid
+  pins:
+    top:
+    - 1883
+    - 1188
+    bottom:
+    - 1883
+    - 1310
+- id: shift_solenoid_c
+  type: coil
+  part_of: ecat_solenoid
+  pins:
+    top:
+    - 1977
+    - 1188
+    bottom:
+    - 1977
+    - 1310
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 339
+  - 107
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 770
+  - 107
+  boxed: true
+- id: X-11a
+  axis: v
+  at:
+  - 1193
+  - 132
+  boxed: true
+- id: X-11b
+  axis: v
+  at:
+  - 1175
+  - 296
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1280
+  - 447
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1550
+  - 447
+  boxed: true
+- id: X-23
+  axis: v
+  at:
+  - 187
+  - 1006
+  boxed: true
+- id: X-12a
+  label: X-12
+  axis: v
+  at:
+  - 452
+  - 1006
+  boxed: true
+- id: X-12b
+  label: X-12
+  axis: v
+  at:
+  - 1318
+  - 1224
+  boxed: true
+- id: X-09
+  axis: v
+  at:
+  - 1372
+  - 1224
+  boxed: true
+- id: H-01a
+  label: H-01
+  axis: v
+  at:
+  - 187
+  - 641
+- id: H-01b
+  label: H-01
+  axis: v
+  at:
+  - 765
+  - 641
+- id: H-01c
+  label: H-01
+  axis: v
+  at:
+  - 187
+  - 818
+- id: H-01d
+  label: H-01
+  axis: v
+  at:
+  - 734
+  - 818
+- id: H-06a
+  label: H-06
+  axis: v
+  at:
+  - 187
+  - 1172
+- id: H-06b
+  label: H-06
+  axis: v
+  at:
+  - 187
+  - 1298
+- id: H-05
+  axis: v
+  at:
+  - 452
+  - 1172
+- id: X-35a
+  label: X-35
+  axis: v
+  at:
+  - 652
+  - 1200
+  boxed: true
+- id: X-35b
+  label: X-35
+  axis: v
+  at:
+  - 735
+  - 1284
+  boxed: true
+- id: H-02
+  axis: v
+  at:
+  - 989
+  - 1318
+- id: X-13
+  axis: v
+  at:
+  - 989
+  - 1048
+  boxed: true
+- id: H-04
+  axis: v
+  at:
+  - 1561
+  - 1172
+- id: H-03
+  axis: v
+  at:
+  - 1787
+  - 1172
+- id: A-02
+  axis: v
+  at:
+  - 1962
+  - 204
+- id: X-10
+  axis: v
+  at:
+  - 1962
+  - 384
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 50
+    - 1462
+    right:
+    - 88
+    - 1487
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 188
+  - 1488
+  radius: 24
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 234
+  - 1488
+  radius: 24
+- id: '3'
+  kind: point
+  number: 3
+  at:
+  - 735
+  - 1488
+  radius: 24
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 1372
+  - 1488
+  radius: 24
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 533
+  - 31
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1420
+  - 372
+  halign: center
+- text: TRANSMISSION CONTROL MODULE
+  at:
+  - 1576
+  - 731
+  halign: center
+- text: '30'
+  at:
+  - 187
+  - 382
+  halign: center
+- text: '21'
+  at:
+  - 442
+  - 382
+  halign: center
+- text: '1'
+  at:
+  - 765
+  - 382
+  halign: center
+- text: INSTRUMENT
+  at:
+  - 196
+  - 274
+  halign: center
+- text: CLUSTER
+  at:
+  - 179
+  - 294
+  halign: center
+- text: (SECTION C-b)
+  at:
+  - 196
+  - 315
+  halign: center
+- text: VEHICLE
+  at:
+  - 470
+  - 274
+  halign: center
+- text: SPEED SENSOR
+  at:
+  - 471
+  - 294
+  halign: center
+- text: (SECTION C-b)
+  at:
+  - 471
+  - 315
+  halign: center
+- text: STARTING SYSTEM
+  at:
+  - 757
+  - 294
+  halign: center
+- text: (SECTION A-1)
+  at:
+  - 756
+  - 315
+  halign: center
+- text: D
+  at:
+  - 1069
+  - 162
+  halign: center
+- text: B2
+  at:
+  - 1109
+  - 181
+  halign: center
+- text: C
+  at:
+  - 1172
+  - 167
+  halign: center
+- text: B1
+  at:
+  - 1214
+  - 180
+  halign: center
+- text: ST
+  at:
+  - 1040
+  - 202
+  halign: center
+- text: 'OFF'
+  at:
+  - 1128
+  - 239
+  halign: center
+- text: IG2
+  at:
+  - 1066
+  - 262
+  halign: center
+- text: 'OFF'
+  at:
+  - 1255
+  - 204
+  halign: center
+- text: IG1
+  at:
+  - 1198
+  - 262
+  halign: center
+- text: ACC
+  at:
+  - 1250
+  - 262
+  halign: center
+- text: 1B
+  at:
+  - 187
+  - 690
+  halign: center
+- text: 1P
+  at:
+  - 442
+  - 690
+  halign: center
+- text: 2B
+  at:
+  - 765
+  - 690
+  halign: center
+- text: 2O
+  at:
+  - 1795
+  - 690
+  halign: center
+- text: 2Q
+  at:
+  - 1962
+  - 690
+  halign: center
+- text: 2H
+  at:
+  - 2040
+  - 690
+  halign: center
+- text: 1H
+  at:
+  - 187
+  - 775
+  halign: center
+- text: 1G
+  at:
+  - 452
+  - 775
+  halign: center
+- text: 2P
+  at:
+  - 734
+  - 775
+  halign: center
+- text: 2J
+  at:
+  - 989
+  - 775
+  halign: center
+- text: 2L
+  at:
+  - 1081
+  - 775
+  halign: center
+- text: 2K
+  at:
+  - 1618
+  - 775
+  halign: center
+- text: 2E
+  at:
+  - 1787
+  - 775
+  halign: center
+- text: 2G
+  at:
+  - 1883
+  - 775
+  halign: center
+- text: 2I
+  at:
+  - 1977
+  - 775
+  halign: center
+- text: SHIELD
+  at:
+  - 1207
+  - 964
+  halign: center
+- text: WIRE
+  at:
+  - 1191
+  - 989
+  halign: center
+- text: SHIELD
+  at:
+  - 1209
+  - 1293
+  halign: center
+- text: WIRE
+  at:
+  - 1191
+  - 1317
+  halign: center
+- text: SHIFT
+  at:
+  - 1726
+  - 1329
+  halign: center
+- text: SOLENOID A
+  at:
+  - 1752
+  - 1306
+  halign: center
+- text: SHIFT
+  at:
+  - 1821
+  - 1330
+  halign: center
+- text: SOLENOID B
+  at:
+  - 1845
+  - 1306
+  halign: center
+- text: SHIFT
+  at:
+  - 1915
+  - 1330
+  halign: center
+- text: SOLENOID C
+  at:
+  - 1940
+  - 1306
+  halign: center
+- text: 3-2
+  at:
+  - 2016
+  - 1335
+  halign: center
+- text: CONTROL
+  at:
+  - 2040
+  - 1302
+  halign: center
+wires:
+- id: w_batt_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_batt_pos
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_out
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_w_feed
+  from: splice:sp_main
+  to: ignition_switch.feed
+  color: W
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1193
+    - 107
+  verified: false
+- id: w_btn_in
+  from: splice:sp_main
+  to: btn_fuse.left
+  waypoints:
+  - - 536
+    - 198
+  verified: false
+- id: w_btn_out
+  from: btn_fuse.right
+  to: room_fuse.left
+  color: W/R
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-04a
+  waypoints:
+  - - 980
+    - 198
+  - - 980
+    - 577
+  verified: false
+- id: w_ign_out
+  from: ignition_switch.out
+  to: meter_fuse.left
+  color: L
+  zones:
+  - zone: F
+    after: X-11b
+  connectors:
+  - X-11b
+  - X-04a
+  waypoints:
+  - - 1175
+    - 447
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.right
+  to: splice:sp_by
+  color: B/Y
+  zones:
+  - zone: F
+    after: X-04b
+  connectors:
+  - X-04b
+  verified: false
+- id: w_room_out
+  from: room_fuse.right
+  to: tcm.2o
+  color: L/R
+  zones:
+  - zone: F
+    after: X-04b
+  connectors:
+  - X-04b
+  - H-01b
+  waypoints:
+  - - 1795
+    - 577
+  verified: false
+- id: w_by_top
+  from:
+  - 2049
+  - 47
+  to: splice:sp_by
+  color: B/Y
+  zones:
+  - zone: E
+    until: X-10
+  connectors:
+  - A-02
+  - X-10
+  waypoints:
+  - - 1962
+    - 47
+  verified: false
+- id: w_by_tcm
+  from: splice:sp_by
+  to: tcm.2q
+  color: B/Y
+  zones:
+  - zone: F
+  connectors:
+  - H-01b
+  verified: false
+- id: w_yh_top
+  from:
+  - 2049
+  - 75
+  to: tcm.2h
+  connectors:
+  - A-02
+  - X-10
+  - H-01b
+  waypoints:
+  - - 2040
+    - 75
+  verified: false
+- id: w_1b
+  from:
+  - 186
+  - 447
+  to: tcm.1b
+  color: L/G
+  zones:
+  - zone: F
+  connectors:
+  - H-01a
+  verified: false
+- id: w_1p
+  from:
+  - 442
+  - 445
+  to: tcm.1p
+  color: G/R
+  zones:
+  - zone: F
+  connectors:
+  - H-01a
+  verified: false
+- id: w_2b
+  from:
+  - 765
+  - 445
+  to: tcm.2b
+  color: B/L
+  zones:
+  - zone: F
+  connectors:
+  - H-01b
+  verified: false
+- id: w_1h
+  from: tcm.1h
+  to: hold_switch.top
+  color: L/B
+  zones:
+  - zone: F
+    until: X-23
+  - zone: I
+    after: X-23
+  connectors:
+  - H-01c
+  - X-23
+  - H-06a
+  verified: false
+- id: w_hold_gnd
+  from: hold_switch.bottom
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+  connectors:
+  - H-06b
+  verified: false
+- id: w_1g
+  from: tcm.1g
+  to: tft_sensor_resistor.a
+  color: G
+  zones:
+  - zone: F
+    until: X-12a
+  - zone: E
+    after: X-12a
+  connectors:
+  - H-01c
+  - X-12a
+  - H-05
+  verified: false
+- id: w_2p
+  from: tcm.2p
+  to: splice:sp_x35
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - H-01d
+  - X-35a
+  verified: false
+- id: w_x12_tft
+  from: tft_sensor_resistor.b
+  to: splice:sp_x35
+  color: B/LG
+  zones:
+  - zone: E
+    until: X-12a
+  - zone: F
+    after: X-12a
+  connectors:
+  - H-05
+  - X-12a
+  - X-35a
+  waypoints:
+  - - 528
+    - 915
+  - - 652
+    - 915
+  - - 652
+    - 1240
+  verified: false
+- id: w_x35_f
+  from: splice:sp_gy_f
+  to: splice:sp_x35
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - X-35a
+  waypoints:
+  - - 813
+    - 1240
+  verified: false
+- id: w_x35_a
+  from: splice:sp_x35
+  to: ground:3
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - X-35b
+  verified: false
+- id: w_2j
+  from: tcm.2j
+  to: input_turbine_coil.a
+  color: Y/G
+  zones:
+  - zone: F
+    until: X-13
+  - zone: E
+    after: X-13
+  connectors:
+  - H-01d
+  - X-13
+  - H-02
+  verified: false
+- id: w_2l
+  from: tcm.2l
+  to: input_turbine_coil.b
+  color: Y/L
+  zones:
+  - zone: F
+    until: X-13
+  - zone: E
+    after: X-13
+  connectors:
+  - H-01d
+  - X-13
+  - H-02
+  verified: false
+- id: w_gy_f
+  from: splice:sp_sh_top1
+  to: splice:sp_gy_f
+  color: GY
+  zones:
+  - zone: F
+  waypoints:
+  - - 812
+    - 840
+  verified: false
+- id: w_sh_top_link
+  from: splice:sp_sh_top1
+  to: splice:sp_sh_top2
+  verified: false
+- id: w_sh_v1_upper
+  from: splice:sp_sh_top1
+  to: splice:sp_sh_bot1
+  verified: false
+- id: w_sh_v2_upper
+  from: splice:sp_sh_top2
+  to: splice:sp_sh_bot2
+  verified: false
+- id: w_sh_bot_link
+  from: splice:sp_sh_bot1
+  to: splice:sp_sh_bot2
+  verified: false
+- id: w_gy_e
+  from: splice:sp_sh_bot2
+  to: splice:sp_gy_e
+  color: GY
+  zones:
+  - zone: E
+  verified: false
+- id: w_sh_v1_lower
+  from: splice:sp_sh_bot1
+  to:
+  - 1003
+  - 1335
+  verified: false
+- id: w_sh_v2_lower
+  from: splice:sp_sh_bot2
+  to:
+  - 1095
+  - 1335
+  verified: false
+- id: w_be_feed
+  from: splice:sp_gy_e
+  to: splice:sp_be
+  color: B
+  zones:
+  - zone: E
+  waypoints:
+  - - 1372
+    - 1080
+  verified: false
+- id: w_be_4th
+  from: splice:sp_be
+  to: fourth_gear_coil.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - H-04
+  waypoints:
+  - - 1561
+    - 1118
+  verified: false
+- id: w_x09_loop
+  from: splice:sp_be
+  to: splice:sp_be_bot
+  connectors:
+  - X-09
+  verified: false
+- id: w_x12_loop
+  from: splice:sp_be
+  to: splice:sp_be_bot
+  connectors:
+  - X-12b
+  waypoints:
+  - - 1318
+    - 1118
+  - - 1318
+    - 1303
+  verified: false
+- id: w_be_gnd
+  from: splice:sp_be_bot
+  to: ground:2
+  color: B
+  zones:
+  - zone: F
+  verified: false
+- id: w_2k
+  from: tcm.2k
+  to: fourth_gear_coil.right
+  color: Y/B
+  zones:
+  - zone: F
+    until: X-13
+  - zone: E
+    after: X-13
+  connectors:
+  - H-01d
+  - X-13
+  - H-04
+  verified: false
+- id: w_2e
+  from: tcm.2e
+  to: shift_solenoid_a.top
+  color: L/Y
+  zones:
+  - zone: F
+    until: X-13
+  - zone: E
+    after: X-13
+  connectors:
+  - H-01d
+  - X-13
+  - H-03
+  verified: false
+- id: w_2g
+  from: tcm.2g
+  to: shift_solenoid_b.top
+  color: O
+  zones:
+  - zone: F
+    until: X-13
+  - zone: E
+    after: X-13
+  connectors:
+  - H-01d
+  - X-13
+  - H-03
+  verified: false
+- id: w_2i
+  from: tcm.2i
+  to: shift_solenoid_c.top
+  color: L
+  zones:
+  - zone: F
+    until: X-13
+  - zone: E
+    after: X-13
+  connectors:
+  - H-01d
+  - X-13
+  - H-03
+  verified: false
+- id: w_ecat_a_bus
+  from: shift_solenoid_a.bottom
+  to: splice:sp_ecat_a
+  verified: false
+- id: w_ecat_b_bus
+  from: shift_solenoid_b.bottom
+  to: splice:sp_ecat_b
+  verified: false
+- id: w_ecat_c_bus
+  from: shift_solenoid_c.bottom
+  to: splice:sp_ecat_c
+  verified: false
+- id: w_bus_ab
+  from: splice:sp_ecat_a
+  to: splice:sp_ecat_b
+  verified: false
+- id: w_bus_bc
+  from: splice:sp_ecat_b
+  to: splice:sp_ecat_c
+  verified: false
+- id: w_bus_clip
+  from: splice:sp_ecat_c
+  to:
+  - 2049
+  - 1389
+  verified: false
+- id: w_bus_down
+  from: splice:sp_ecat_a
+  to: splice:sp_ecat_bot
+  verified: false
+- id: w_g_bus1
+  from: ground:G.right
+  to: ground:7
+  verified: false
+- id: w_g_bus2
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w_g_bus3
+  from: ground:8
+  to: ground:3
+  verified: false
+- id: w_g_bus4
+  from: ground:3
+  to: ground:2
+  verified: false
+- id: w_g_bus5
+  from: ground:2
+  to: splice:sp_ecat_bot
+  verified: false
+- id: w_g_bus6
+  from: splice:sp_ecat_bot
+  to:
+  - 2049
+  - 1481
+  verified: false
+crossings:
+- wires:
+  - w_2j
+  - w_gy_f
+  at:
+  - 989
+  - 840
+- wires:
+  - w_2l
+  - w_sh_top_link
+  at:
+  - 1081
+  - 840
+- wires:
+  - w_2l
+  - w_sh_bot_link
+  at:
+  - 1081
+  - 1080
+unreadable:
+- where: right edge x~2035-2050, y~270-330 (wire w_yh_top, upper label)
+  note: 'Wire colour label cut off at the right edge: only "Y/" and "(E" are visible; the stripe colour code after the slash and the closing parenthesis are off-screen. No colour or zone recorded for w_yh_top (colour base Y is visible but incomplete).'
+- where: right edge x~2035-2050, y~520-615 (wire w_yh_top, lower label)
+  note: 'Wire colour label cut off at the right edge: only "Y/" and "(F" are visible; stripe code and closing parenthesis off-screen. No colour or zone recorded.'
+- where: right edge x~2045-2050, y~1385-1410 (below EC-AT SOLENOID box, right of 'SOLENOID')
+  note: A clipped glyph follows the legible "EC-AT" / "SOLENOID" label at the right edge; the word is cut mid-character and cannot be read.
+- where: right edge x~2005-2050, y~1250-1360 (rotated label inside EC-AT SOLENOID box)
+  note: Rotated text "3-2" is complete and "CONTROL" is legible, but the label column abuts the right edge; any continuation beyond "CONTROL" is clipped and unreadable.
+- where: TCM bottom row, right edge x~2047-2050, y~750-800
+  note: A clipped bottom-row pin-bubble arc enters at the right edge; its pin letter is completely off-screen (unreadable, not transcribed).
+- where: right edge x~2046-2050, y~866-885 and y~1084-1101 (next to TCM pins 2I labels)
+  note: 'Two clipped glyph fragments enter at the right edge: an "L"-shaped glyph at x~2046-2050, y~866-885 (on the same baseline as the 2I "L (F)" label) and a vertical-stroke/serif fragment at x~2046-2050, y~1084-1101 (same baseline as the 2I "L (E)" label). They are likely the leading glyphs of further off-screen pin labels, but only the visible fragments are recorded; the letters/words are not guessed.'
+omitted:
+- what: 'Everything on the page beyond the clipped right edge (x >= 2050): right end of the TRANSMISSION CONTROL MODULE box and anything connected to it, the remainder of the top-right enclosure, the right-hand part of the EC-AT SOLENOID box with any further solenoids, and the continuations of the H-01 / X-13 dashed connector bodies, the bottom ground bus and the EC-AT internal bus'
+  where: x >= 2050 across the whole page height (TCM box y 662-799; top-right enclosure y 23-185; EC-AT box y 1188-1417; bottom bus y ~1482-1487; X-13 body y ~1048)
+  why: source image clipped at right edge
+- what: 'Top-right clipped enclosure: only its visible left portion (left wall x~1878, top edge y~23-27, bottom edge y~183-187, running to x=2049) and two inner corner lines (horizontal at y~47 from x=1962 to the edge, turning down at x=1962; horizontal at y~75 from x=2040 to the edge, turning down at x=2040)'
+  where: box visible portion [1878,23,2050,185]
+  why: source image clipped at right edge; the enclosure's label, identity and right part are off-screen, so it is not declared as a component (not reconstructed)
+- what: Right end of the TRANSMISSION CONTROL MODULE box, the clipped top-row pin 2H bubble (circle centre ~(2041,690), right arc beyond x=2049), and the cut-off bottom-row pin bubble arc at x~2047-2050 (centre ~(2070,775), letter off-screen)
+  where: TCM bar [86,662,2050,799]; bottom-row arc at x~2047-2050 y~750-800
+  why: source image clipped at right edge
+- what: 'Right-hand part of the EC-AT SOLENOID box: right wall, internal common bus beyond x=2049 (w_bus_clip) and any further coils/labels beyond SHIFT SOLENOID C (rotated "3-2 / CONTROL..." text at x~2007-2050 indicates at least one more solenoid), clipped tail of the "EC-AT SOLENOID ..." heading, bottom bus beyond x=2049 (w_g_bus6)'
+  where: inside and below ecat_solenoid box [1696,1188,2050,1417]
+  why: source image clipped at right edge
+- what: 'Three vertical-arrow off-page references: numbered circles (r~24) with filled triangular arrowheads — 30: circle centre (186,382) with downward-pointing triangle (base y~406, apex/tip (186,447)); 21: circle centre (442,382) with upward-pointing triangle (apex at circle, base y~445); 1: circle centre (765,382) with upward-pointing triangle (apex at circle, base y~445)'
+  where: x~160-790, y~355-445; wire endpoints are bare coordinates at the arrow tips/bases ([186,447], [442,445], [765,445])
+  why: schema v2 offpage.direction allows only left|right, but these arrows are vertical. Circle numbers and destination captions are under `labels`.
+- what: 'IGNITION SWITCH internal mechanism: wiper arms, contact circles and the OFF position markings'' leader lines, plus the unwired terminal stubs (ST, IG2, B1, IG1, ACC) drawn inside the box'
+  where: inside component ignition_switch, box [1022,153,1278,277]
+  why: schema v2 internals only model contact elements closed by a coil (contact requires closes_when.coil); a mechanical multi-position switch has no coil and no representable contact type. Only the two wired terminals (feed/out) are declared as pins; the printed internal markings are under `labels`.
+- what: HOLD SWITCH internal switch symbol (two contact dots joined by a bent blade)
+  where: inside component hold_switch, box [162,1194,212,1278]
+  why: schema v2 has no coil-less mechanical switch/contact element (contact requires closes_when.coil); only the two wired terminals (top/bottom) are declared.
+- what: Pin-bubble circles (r~23) around the TCM pin letters inside the module bar, and the heavy/rounded bar outline
+  where: circles centred at (187,690),(442,690),(765,690),(1795,690),(1962,690),(2040,690) and (187,775),(452,775),(734,775),(989,775),(1081,775),(1618,775),(1787,775),(1883,775),(1977,775)
+  why: schema v2 component pins are coordinates only; there is no pin-bubble symbol. Bubble letters are recorded as free labels and the pin names are declared on tcm.
+- what: 'Dashed double-line connector bodies linking the chevrons of each connector occurrence: H-01 top y~640-646 (x~175 to clipped right edge) and bottom y~814-826 (x~175 to clipped right edge); X-03 vertical dashes x~765 y~85-195; X-04a vertical dashes x~1280 y~455-575; X-04b vertical dashes x~1550 y~455-575; H-05 dashes y~1172 x~452-528; X-12a dashes y~1006 x~452-528; X-35a dashes y~1200 x~652-813; X-35b short dashes near y~1284; H-02 dashes y~1318 x~989-1081; X-13 dashes y~1044-1056 from x~956 to the clipped right edge; H-04 dashes y~1172 x~1561-1618; H-03 dashes y~1172 x~1787-1977; A-02 and X-10 dashes y~204/y~384 x~1962-2040'
+  where: at each connector occurrence listed in `connectors`
+  why: schema v2 has no connector-body/chevron-link line element, and a connector occurrence has a single `at` coordinate even when it spans several wires.
+- what: 'Shield-wire styling: the shield wires w_gy_f, w_sh_top_link, w_sh_v1_upper, w_sh_v2_upper, w_sh_bot_link, w_gy_e, w_sh_v1_lower, w_sh_v2_lower are drawn as dashed lines in the source; the shield verticals terminate at the speed-sensor box top edge without connecting to the coil (w_sh_v1_lower ends at [1003,1335], w_sh_v2_lower at [1095,1335])'
+  where: shield network x~812-1232, y~840-1335 around wires 2J/2L
+  why: schema v2 wires are plain solid lines (no dashed/solid style field); termination at the sensor enclosure is recorded as bare-coordinate wire ends, not as electrical connections to the sensor coil.
+- what: 'Two SHIELD WIRE annotation leader sets: thin leader lines with arrowheads pointing from the text to the dashed shield verticals (upper set from ~(1150,965) to the dashed lines near (1003,930) and (1095,930); lower set from ~(1150,1290) to the dashed lines near (1003,1240) and (1095,1240))'
+  where: leaders around y~930-1010 and y~1240-1330, x~1000-1150
+  why: schema v2 has no annotation leader/arrow element; the SHIELD / WIRE captions are recorded under `labels`.
+- what: Standalone small filled downward arrow (thin shaft ~ (969,965-990) and filled head ~ (969,990-1005)) just left of the Y/G (2J) wire, not touching any wire
+  where: x~963-977, y~965-1005
+  why: meaning not determinable from the image; schema v2 has no matching marker element (same class of unexplained arrow as on antilock-brake-system-o-b).
+- what: 'Internal schematic drawing inside the sensor/solenoid boxes beyond the modelled elements: TFT sensor zigzag resistor glyph and L-shaped internal lead; speed sensor coil glyph and internal lead; fourth gear solenoid coil glyph and L-shaped internal lead; EC-AT solenoid coil glyphs and the drawn internal bus lines/dots (modelled by wires w_ecat_*_bus, w_bus_* and splices); rotated 90-degree text orientation of the EC-AT solenoid labels'
+  where: inside tft_sensor [390,1191,584,1368], input_turbine_speed_sensor [907,1336,1137,1418], fourth_gear_solenoid_valve [1521,1188,1660,1362], ecat_solenoid [1696,1188,2050,1417]
+  why: schema v2 internals (resistor/coil) carry only their two terminal pins and type; exact glyph shapes/lead routing and rotated text are not expressible.
+- what: 'Colour change across connector X-23 on wire w_1h: printed "L/B (F)" above and "L/G (I)" below (zones F and I are both recorded)'
+  where: wire w_1h, labels near (187,880-920) and (187,1085-1125)
+  why: schema v2 wire.color holds one colour code per wire and connectors do not split a wire; the upstream colour L/B is recorded and the downstream L/G cannot be.
+- what: 'Colour change at splice dots: at sp_gy_f (812,1002) the dashed "GY (F)" side joins the solid "B/LG (F)" side; at sp_gy_e (1232,1080) the dashed "GY (E)" side joins the solid "B (E)" side'
+  where: splices sp_gy_f and sp_gy_e
+  why: modelled as two separate wires meeting at each splice dot (each wire carries its own printed colour); no single-wire colour change is implied.

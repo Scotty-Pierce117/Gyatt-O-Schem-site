@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cooling-fan circuit fuse ratings (factory 1996 page vs Mitchell Fig. 5) — Reference table — 1996 Mazda MX-5 Miata</title>
+    <link rel="stylesheet" href="/assets/sitegen/site.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="brand" href="/">Gyatt-O-Schem</a>
+        <span class="brand-sub">Public wiring-diagram manuals</span>
+      </div>
+    </header>
+    <main class="page reference-page" data-reference-table data-table-id="cooling-fan-fuse-specs" data-reference-kind="specification">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Manuals</a></li>
+          <li><a href="/miata-1996/">1996 Mazda MX-5 Miata</a></li>
+          <li><a href="/miata-1996/reference/">Reference tables</a></li>
+          <li aria-current="page">Cooling-fan circuit fuse ratings (factory 1996 page vs Mitchell Fig. 5)</li>
+        </ol>
+      </nav>
+      <h1>Cooling-fan circuit fuse ratings (factory 1996 page vs Mitchell Fig. 5)</h1>
+      <p class="reference-id"><code>cooling-fan-fuse-specs</code> <span class="badge badge-neutral reference-kind" data-reference-kind="specification">specification · Specification</span></p>
+      <p class="lede">Original structured reference table. All cells are rendered from project YAML data; no OEM scans or images are published.</p>
+      <section class="reference-table-section" aria-labelledby="table-heading">
+        <h2 id="table-heading">Cooling-fan circuit fuse ratings (factory 1996 page vs Mitchell Fig. 5) — table</h2>
+        <div class="reference-table-wrap">
+          <table class="reference-table" data-reference-table-grid data-column-count="4" data-row-count="4">
+            <thead><tr><th scope="col" data-column-key="fuse" data-column-type="text">Fuse</th><th scope="col" data-column-key="factory_rating" data-column-type="text">Factory 1996 page rating</th><th scope="col" data-column-key="mitchell_fig5_rating" data-column-type="text">Mitchell Fig. 5 printed rating</th><th scope="col" data-column-key="notes" data-column-type="text">Notes</th></tr></thead>
+            <tbody>
+            <tr data-row-index="0"><td class="cell cell-text" data-column-key="fuse">MAIN</td><td class="cell cell-text" data-column-key="factory_rating">80A</td><td class="cell cell-text" data-column-key="mitchell_fig5_rating">not drawn on Fig. 5</td><td class="cell cell-text" data-column-key="notes">Factory cooling-fan page shows MAIN 80A in the MAIN FUSE BLOCK; Mitchell draws MAIN 80A on other figures (p02/p21/p27-29).</td></tr>
+            <tr data-row-index="1"><td class="cell cell-text" data-column-key="fuse">COOLING FAN</td><td class="cell cell-text" data-column-key="factory_rating">30A</td><td class="cell cell-text" data-column-key="mitchell_fig5_rating">20A (1995-96) / 30A (1997)</td><td class="cell cell-text" data-column-key="notes">Rating conflict for 1996: factory 1996 page prints 30A with no year qualifier; factory page is primary, so pages/cooling-fan.yaml keeps 30A.</td></tr>
+            <tr data-row-index="2"><td class="cell cell-text" data-column-key="fuse">ENGINE</td><td class="cell cell-text" data-column-key="factory_rating">not on factory cooling-fan page</td><td class="cell cell-text" data-column-key="mitchell_fig5_rating">30A (1995-96) / 15A (1997)</td><td class="cell cell-text" data-column-key="notes">Mitchell-only item on Fig. 5; the clipped factory 1996 heater/A-C page shows ENGINE 15A.</td></tr>
+            <tr data-row-index="3"><td class="cell cell-text" data-column-key="fuse">AD FAN</td><td class="cell cell-text" data-column-key="factory_rating">not on factory cooling-fan page</td><td class="cell cell-text" data-column-key="mitchell_fig5_rating">20A</td><td class="cell cell-text" data-column-key="notes">Mitchell Fig. 5; the clipped factory 1996 heater/A-C page also shows AD FAN 20A.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="reference-section" id="provenance" aria-labelledby="provenance-heading" data-reference-section="provenance">
+        <h2 id="provenance-heading">Provenance</h2>
+        <ul class="reference-list">
+          <li>pages/cooling-fan.yaml (MAIN 80A, COOLING FAN 30A)</li>
+          <li>pages/mitchell-fig-05-cooling-fan-circuit.yaml (ENGINE, COOLING FAN, AD FAN ratings)</li>
+          <li>notes/cooling-fan.md (ratings and discrepancies)</li>
+          <li>notes/mitchell-fig-05-cooling-fan-circuit.md (printed year ratings)</li>
+          <li>[internal]/verify/cooling-fan-verify.md (Discrepancies #1 and #2)</li>
+          <li>[internal]/verify/cooling-fan-block-diagram-verify.md (Discrepancies #5)</li>
+        </ul>
+      </section>
+      <section class="reference-section" id="notes" aria-labelledby="notes-heading" data-reference-section="notes">
+        <h2 id="notes-heading">Notes</h2>
+        <ul class="reference-list">
+          <li>This table records both sources side by side rather than silently merging them; the factory 1996 value is authoritative for the 1996 manual.</li>
+          <li>Values are strings as printed (including year qualifiers).</li>
+        </ul>
+      </section>
+      <section class="reference-section" id="unresolved" aria-labelledby="unresolved-heading" data-reference-section="unresolved">
+        <h2 id="unresolved-heading">Unresolved items</h2>
+        <p class="empty">No unresolved items recorded for this table.</p>
+      </section>
+      <section class="reference-section" id="related-circuits" aria-labelledby="related-circuits-heading" data-reference-section="related">
+        <h2 id="related-circuits-heading">Used on canonical circuits</h2>
+        <ul class="reference-list">
+          <li data-page-id="mitchell-fig-05-cooling-fan-circuit"><a href="/miata-1996/circuits/mitchell-fig-05-cooling-fan-circuit/">Fig. 5: Cooling Fan Circuit</a> <code>mitchell-fig-05-cooling-fan-circuit</code></li>
+        </ul>
+      </section>
+      <section class="correction-section" id="correction" aria-labelledby="correction-heading" data-correction-section>
+        <h2 id="correction-heading">Found a mistake?</h2>
+        <p>Report an error, missing detail or wording problem on this page. The GitHub issue opens pre-filled with this page's title, id and URL.</p>
+        <p><a class="correction-link" data-correction-link data-page-id="cooling-fan-fuse-specs" href="https://github.com/Scotty-Pierce117/Gyatt-O-Schem-site/issues/new?title=Correction%3A+Cooling-fan+circuit+fuse+ratings+%28factory+1996+page+vs+Mitchell+Fig.+5%29+%28cooling-fan-fuse-specs%29&amp;body=%23%23%23+Correction+request%0A%0A-+Page%3A+Cooling-fan+circuit+fuse+ratings+%28factory+1996+page+vs+Mitchell+Fig.+5%29%0A-+Page+id%3A+%60cooling-fan-fuse-specs%60%0A-+Page+URL%3A+%2Fmiata-1996%2Freference%2Fcooling-fan-fuse-specs%2F%0A-+Source%3A+Reference+table%0A%0A%23%23%23+What+should+be+corrected%3F%0A%0A%3C%21--+Describe+what+is+wrong%2C+missing+or+unclear+on+this+page%2Fdiagram.+--%3E" rel="noopener">Report a correction on GitHub</a></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>Generated from manual-project data. No OEM scans or source images are published.</p>
+    </footer>
+
+  </body>
+</html>

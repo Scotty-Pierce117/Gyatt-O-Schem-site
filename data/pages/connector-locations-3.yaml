@@ -1,0 +1,196 @@
+schema: 2
+page:
+  id: connector-locations-3
+  title: Connector Locations 3
+  source_page: 3447
+  image_size:
+  - 2050
+  - 1616
+  status: partial
+  verified: false
+labels:
+- text: '[GREEN]'
+  at:
+  - 562
+  - 157
+  size: 16
+  halign: left
+- text: (F) - (E)
+  at:
+  - 564
+  - 179
+  size: 16
+  halign: left
+- text: X-09
+  at:
+  - 624
+  - 198
+  size: 20
+  halign: center
+- text: (F) - (E)
+  at:
+  - 718
+  - 230
+  size: 16
+  halign: left
+- text: X-12
+  at:
+  - 780
+  - 250
+  size: 20
+  halign: center
+- text: NEUTRAL
+  at:
+  - 976
+  - 314
+  size: 16
+  halign: left
+- text: SWITCH
+  at:
+  - 976
+  - 336
+  size: 16
+  halign: left
+- text: B1-22←MT
+  at:
+  - 976
+  - 366
+  size: 20
+  halign: left
+- text: CLUTCH
+  at:
+  - 1552
+  - 294
+  size: 16
+  halign: left
+- text: SWITCH
+  at:
+  - 1552
+  - 316
+  size: 16
+  halign: left
+- text: B1-21←MT
+  at:
+  - 1552
+  - 343
+  size: 20
+  halign: left
+- text: AT
+  at:
+  - 1320
+  - 582
+  size: 20
+  halign: center
+- text: B1-25
+  at:
+  - 722
+  - 1200
+  size: 20
+  halign: left
+- text: CRANKSHAFT
+  at:
+  - 722
+  - 1222
+  size: 16
+  halign: left
+- text: POSITION
+  at:
+  - 722
+  - 1243
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 722
+  - 1264
+  size: 16
+  halign: left
+- text: '[GRAY]'
+  at:
+  - 722
+  - 1286
+  size: 16
+  halign: left
+- text: (F) - (F2)
+  at:
+  - 1555
+  - 1108
+  size: 16
+  halign: left
+- text: X-16
+  at:
+  - 1615
+  - 1125
+  size: 20
+  halign: center
+- text: (F) - (F2)
+  at:
+  - 1406
+  - 1182
+  size: 16
+  halign: left
+- text: X-17
+  at:
+  - 1465
+  - 1200
+  size: 20
+  halign: center
+- text: X-18
+  at:
+  - 1389
+  - 1316
+  size: 20
+  halign: center
+- text: (F) - (F2)
+  at:
+  - 1326
+  - 1354
+  size: 16
+  halign: left
+- text: '1'
+  at:
+  - 1385
+  - 993
+  size: 16
+  halign: center
+- text: '2'
+  at:
+  - 1923
+  - 250
+  size: 16
+  halign: center
+- text: '3'
+  at:
+  - 498
+  - 1232
+  size: 16
+  halign: center
+wires: []
+omitted:
+- what: 'Any connector (`connectors[]`) or wire (`wires[]`) entries for the printed connector ids: the page draws only location callouts, with no wire runs, chevrons, harness symbols or electrical connections'
+  where: whole page
+  why: schema v2 `connectors` require an `axis` (chevron direction on a wire run) and are meant to be passed by wires; declaring them here would invent wires/chevrons/connections that are not in the source
+- what: Main under-hood / engine-bay pictorial illustration (car front-left body outline, engine, harness routing, connectors and components line art)
+  where: left/centre of page, x≈15-1230, y≈270-1135
+  why: schema v2 has no pictorial-illustration or harness-routing element; the drawing shows no schematic electrical connections
+- what: 'Magnified ''AT'' detail bubble: oval outline around the AT connector art, with the thick harness line passing through it from the main illustration'
+  where: centre-right of the main illustration, oval approx x≈1187-1457, y≈527-739
+  why: schema v2 has no pictorial-illustration / detail-inset element; the 'AT' caption inside it is transcribed as a label
+- what: Partial upper-right detail illustration (clutch/transmission area with harness and connector art), cut off at the right edge
+  where: upper right, x≈1545-2050, y≈270-740 (clipped at x=2049)
+  why: schema v2 has no pictorial-illustration element; source image clipped at right edge
+- what: Partial lower-right detail illustration (floor/body panel with grommet and wiring harness art), cut off at the right edge
+  where: lower right, x≈1485-2050, y≈1005-1590 (clipped at x=2049)
+  why: schema v2 has no pictorial-illustration element; source image clipped at right edge
+- what: 'Straight leader lines (no arrowheads) from every callout to its location in the drawings: X-09, X-12, B1-22, B1-21, B1-25, X-16, X-17, X-18 and numbered circles 1, 2, 3'
+  where: between the callout labels and the three illustrations across the whole page
+  why: schema v2 has no leader-line / callout-pointer element; the labels are recorded at their printed positions only
+- what: Rectangular frames drawn around the boxed connector labels X-09, X-12, X-16, X-17, X-18
+  where: 'frames approx: X-09 [560,181,688,216]; X-12 [716,233,844,267]; X-16 [1550,1109,1680,1143]; X-17 [1401,1183,1530,1218]; X-18 [1326,1299,1452,1334]'
+  why: schema v2 `labels` carry no frame/box attribute; the boxed callouts are transcribed as plain text labels
+- what: Circle outlines around the numbered callout digits 1, 2 and 3
+  where: ovals centred ≈[1385,993] (1), [1923,250] (2), [498,1232] (3), radius ≈15 px
+  why: schema v2 has no circled-number callout element; the digits are transcribed as labels
+- what: 'All material beyond the right edge of the image: continuation of the upper-right and lower-right illustrations (drawn ink runs up to the right edge over y≈273-547, y≈1083-1276 and y≈1547-1551), the far ends of any leaders reaching the clipped region, and any further labels, callouts, numbered circles or connector callouts'
+  where: x >= 2049 (right edge), full page height
+  why: source image clipped at right edge

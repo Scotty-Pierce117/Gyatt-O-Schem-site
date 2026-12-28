@@ -1,0 +1,496 @@
+schema: 2
+page:
+  id: parking-marker-and-tail-lights
+  title: Parking Lights, Front Side Marker Lights, Licence Plate Lights, Rear Side Marker Lights, Taillights
+  source_page: 3441
+  image_size:
+  - 2050
+  - 1376
+  status: partial
+  verified: false
+internals:
+- id: parking_light_lh
+  type: lamp
+  name: PARKING LIGHT LH
+  rating: 8W
+  pins:
+    top:
+    - 229
+    - 838
+    bottom:
+    - 229
+    - 932
+- id: parking_light_rh
+  type: lamp
+  name: PARKING LIGHT RH
+  rating: 8W
+  pins:
+    top:
+    - 549
+    - 838
+    bottom:
+    - 549
+    - 932
+- id: side_marker_lh
+  type: lamp
+  name: FRONT SIDE MARKER LIGHT LH
+  rating: 3.8W
+  pins:
+    top:
+    - 869
+    - 838
+    bottom:
+    - 869
+    - 932
+- id: side_marker_rh
+  type: lamp
+  name: FRONT SIDE MARKER LIGHT RH
+  rating: 3.8W
+  pins:
+    top:
+    - 1190
+    - 838
+    bottom:
+    - 1190
+    - 932
+- id: licence_plate_lh
+  type: lamp
+  name: LICENCE PLATE LIGHT LH
+  rating: 7.5W
+  pins:
+    top:
+    - 1510
+    - 838
+    bottom:
+    - 1510
+    - 932
+- id: licence_plate_rh
+  type: lamp
+  name: LICENCE PLATE LIGHT RH
+  rating: 7.5W
+  pins:
+    top:
+    - 1739
+    - 838
+    bottom:
+    - 1739
+    - 932
+- id: lamp_clipped
+  type: lamp
+  name: ''
+  rating: 3.8W
+  pins:
+    top:
+    - 2013
+    - 838
+    bottom:
+    - 2013
+    - 932
+connectors:
+- id: E-12a
+  label: E-12
+  axis: v
+  at:
+  - 229
+  - 824
+- id: E-12b
+  label: E-12
+  axis: v
+  at:
+  - 229
+  - 946
+- id: E-13a
+  label: E-13
+  axis: v
+  at:
+  - 549
+  - 824
+- id: E-13b
+  label: E-13
+  axis: v
+  at:
+  - 549
+  - 946
+- id: E-14a
+  label: E-14
+  axis: v
+  at:
+  - 869
+  - 820
+- id: E-14b
+  label: E-14
+  axis: v
+  at:
+  - 869
+  - 950
+- id: E-15a
+  label: E-15
+  axis: v
+  at:
+  - 1190
+  - 820
+- id: E-15b
+  label: E-15
+  axis: v
+  at:
+  - 1190
+  - 950
+- id: E-16a
+  label: E-16
+  axis: v
+  at:
+  - 1510
+  - 820
+- id: E-16b
+  label: E-16
+  axis: v
+  at:
+  - 1510
+  - 950
+- id: E-17a
+  label: E-17
+  axis: v
+  at:
+  - 1739
+  - 820
+- id: E-17b
+  label: E-17
+  axis: v
+  at:
+  - 1739
+  - 950
+grounds:
+- id: G
+  kind: harness
+  pins:
+    right:
+    - 88
+    - 1345
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 230
+  - 1345
+  radius: 22
+- id: '4'
+  kind: point
+  number: 4
+  at:
+  - 549
+  - 1345
+  radius: 22
+- id: 1b
+  kind: point
+  number: 1
+  at:
+  - 869
+  - 1345
+  radius: 22
+- id: 4b
+  kind: point
+  number: 4
+  at:
+  - 1191
+  - 1345
+  radius: 22
+offpages:
+- id: op_20
+  number: 20
+  at:
+  - 1378
+  - 42
+  direction: left
+  text:
+  - TNS RELAY
+  - (SECTION E-1)
+splices:
+- id: sp1
+  at:
+  - 549
+  - 291
+  radius: 7
+- id: sp2
+  at:
+  - 870
+  - 291
+  radius: 7
+- id: sp3
+  at:
+  - 1191
+  - 291
+  radius: 7
+- id: sp_rail_r
+  at:
+  - 1739
+  - 639
+  radius: 7
+- id: sp_plate_ret
+  at:
+  - 1739
+  - 1254
+  radius: 7
+labels:
+- text: PARKING
+  at:
+  - 325
+  - 1039
+  halign: left
+- text: LIGHTS
+  at:
+  - 325
+  - 1070
+  halign: left
+- text: FRONT
+  at:
+  - 975
+  - 1011
+  halign: left
+- text: SIDE
+  at:
+  - 975
+  - 1035
+  halign: left
+- text: MARKER
+  at:
+  - 975
+  - 1060
+  halign: left
+- text: LIGHTS
+  at:
+  - 975
+  - 1086
+  halign: left
+- text: LICENCE
+  at:
+  - 1563
+  - 1011
+  halign: left
+- text: PLATE
+  at:
+  - 1563
+  - 1038
+  halign: left
+- text: LIGHTS
+  at:
+  - 1563
+  - 1070
+  halign: left
+- text: FRONT
+  at:
+  - 289
+  - 1221
+  halign: left
+- text: COMBINATION
+  at:
+  - 289
+  - 1249
+  halign: left
+- text: LIGHTS
+  at:
+  - 289
+  - 1277
+  halign: left
+wires:
+- id: w_tns
+  from: offpage:op_20
+  to: splice:sp2
+  color: R/B
+  zones:
+  - zone: F
+  waypoints:
+  - - 870
+    - 42
+  verified: false
+- id: w_rail_12
+  from: splice:sp1
+  to: splice:sp2
+  verified: false
+- id: w_rail_23
+  from: splice:sp2
+  to: splice:sp3
+  verified: false
+- id: w_rail_edge
+  from: splice:sp3
+  to:
+  - 2049
+  - 291
+  verified: false
+- id: w_park_lh
+  from: splice:sp1
+  to: parking_light_lh.top
+  color: R/B
+  zones:
+  - zone: F
+  connectors:
+  - E-12a
+  waypoints:
+  - - 229
+    - 291
+  verified: false
+- id: w_park_rh
+  from: splice:sp1
+  to: parking_light_rh.top
+  color: R/B
+  zones:
+  - zone: F
+  connectors:
+  - E-13a
+  verified: false
+- id: w_marker_lh
+  from: splice:sp2
+  to: side_marker_lh.top
+  color: R/B
+  zones:
+  - zone: F
+  connectors:
+  - E-14a
+  verified: false
+- id: w_marker_rh
+  from: splice:sp3
+  to: side_marker_rh.top
+  color: R/B
+  zones:
+  - zone: F
+  connectors:
+  - E-15a
+  verified: false
+- id: w_park_lh_gnd
+  from: parking_light_lh.bottom
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-12b
+  verified: false
+- id: w_park_rh_gnd
+  from: parking_light_rh.bottom
+  to: ground:4
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-13b
+  verified: false
+- id: w_marker_lh_gnd
+  from: side_marker_lh.bottom
+  to: ground:1b
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-14b
+  verified: false
+- id: w_marker_rh_gnd
+  from: side_marker_rh.bottom
+  to: ground:4b
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-15b
+  verified: false
+- id: w_plate_feed_lh
+  from: splice:sp_rail_r
+  to: licence_plate_lh.top
+  color: R/B
+  zones:
+  - zone: R
+  connectors:
+  - E-16a
+  waypoints:
+  - - 1510
+    - 639
+  verified: false
+- id: w_plate_feed_rh
+  from: splice:sp_rail_r
+  to: licence_plate_rh.top
+  color: R/B
+  zones:
+  - zone: R
+  connectors:
+  - E-17a
+  verified: false
+- id: w_rail_r_edge
+  from: splice:sp_rail_r
+  to:
+  - 2049
+  - 639
+  verified: false
+- id: w_plate_ret_lh
+  from: licence_plate_lh.bottom
+  to: splice:sp_plate_ret
+  color: B
+  zones:
+  - zone: R
+  connectors:
+  - E-16b
+  waypoints:
+  - - 1510
+    - 1254
+  verified: false
+- id: w_plate_ret_rh
+  from: licence_plate_rh.bottom
+  to: splice:sp_plate_ret
+  color: B
+  zones:
+  - zone: R
+  connectors:
+  - E-17b
+  verified: false
+- id: w_plate_edge
+  from: splice:sp_plate_ret
+  to:
+  - 2049
+  - 1254
+  verified: false
+- id: w_clip_top
+  from:
+  - 2049
+  - 820
+  to: lamp_clipped.top
+  waypoints:
+  - - 2013
+    - 820
+  verified: false
+- id: w_clip_bot
+  from: lamp_clipped.bottom
+  to:
+  - 2049
+  - 950
+  waypoints:
+  - - 2013
+    - 950
+  verified: false
+- id: w_gnd_g1
+  from: ground:G.right
+  to: ground:1
+  verified: false
+- id: w_gnd_1_4
+  from: ground:1
+  to: ground:4
+  verified: false
+- id: w_gnd_4_1b
+  from: ground:4
+  to: ground:1b
+  verified: false
+- id: w_gnd_1b_4b
+  from: ground:1b
+  to: ground:4b
+  verified: false
+- id: w_gnd_edge
+  from: ground:4b
+  to:
+  - 2049
+  - 1345
+  verified: false
+unreadable:
+- where: right edge, boxed connector designation x~2012-2049, y~457-491
+  note: Only a framed "X-" is visible ("X" glyph and the start of the dash); the rest of the boxed connector label is cut off by the right image edge. Connector id and any wires it spans are not identifiable; not declared as a connector.
+- where: right edge, clipped lamp symbol x~1965-2049, y~838-932 and its connector labels
+  note: The left/central part of a lamp circle with rating "3.8W" is visible, together with short vertical lead stubs and bracket-like horizontal leads at y~820 / y~950 running into the right edge. Its LH/RH marking, connector designations and part of the circle are cut off; only the leading letter "E" of the upper connector label (x~2038-2049, y~763-795) and of the lower connector label (x~2038-2049, y~960-990) is visible, so no connector entries could be created for them.
+omitted:
+- what: 'Everything to the right of the clipped right edge (x >= 2050): continuation of the main rail at y~291, the rear sub-rail at y~639, the licence-plate return rail at y~1254, the ground bus at y~1345 and the clipped lamp leads at y~820 / y~950; the rest of the boxed "X-..." connector label; the right half of the 3.8W clipped lamp circle, its LH/RH marking and its clipped "E..." connector designations; any further lamps, taillights, rear side marker lights, connectors, splices, captions or off-page destinations on the right side of the diagram.'
+  where: right edge x=2049/2050, full height; visible wires reach the edge at y~291, 639, 820, 950, 1254, 1345; clipped ink also at the boxed label y~457-491 and around the 3.8W lamp y~763-990
+  why: source image clipped at right edge — not reconstructed (clipped-source policy)

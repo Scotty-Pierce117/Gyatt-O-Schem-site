@@ -1,0 +1,346 @@
+schema: 2
+page:
+  id: mitchell-fig-16-horn-circuit
+  title: 'Fig. 16: Horn Circuit'
+  source_page: 17
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_fuse
+  at:
+  - 1062
+  - 1319
+  radius: 10
+components:
+- id: horn_relay
+  type: box
+  name: HORN RELAY
+  label_position: none
+  box:
+  - 954
+  - 1438
+  - 1901
+  - 1600
+- id: horn_switches
+  type: box
+  name: HORN SWITCHES
+  label_position: none
+  box:
+  - 1000
+  - 2147
+  - 1377
+  - 2308
+  pins:
+    feed:
+    - 1062
+    - 2147
+    gnd_l:
+    - 1110
+    - 2308
+    gnd_r:
+    - 1299
+    - 2308
+- id: horn
+  type: box
+  name: HORN
+  label_position: none
+  box:
+  - 1730
+  - 2142
+  - 1808
+  - 2305
+internals:
+- id: stop_fuse
+  type: fuse
+  name: STOP FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1061
+    - 1058
+    bottom:
+    - 1061
+    - 1115
+- id: horn_relay_coil
+  type: coil
+  name: HORN RELAY
+  part_of: horn_relay
+  pins:
+    top:
+    - 1063
+    - 1462
+    bottom:
+    - 1063
+    - 1576
+- id: horn_relay_resistor
+  type: resistor
+  part_of: horn_relay
+  pins:
+    top:
+    - 981
+    - 1462
+    bottom:
+    - 981
+    - 1576
+- id: horn_relay_contact
+  type: contact
+  name: HORN RELAY
+  part_of: horn_relay
+  pins:
+    in:
+    - 1717
+    - 1479
+    out:
+    - 1770
+    - 1564
+  state: open
+  closes_when:
+    coil: horn_relay_coil
+    state: energized
+- id: clock_spring_coil
+  type: coil
+  name: CLOCK SPRING
+  pins:
+    top:
+    - 1063
+    - 1788
+    bottom:
+    - 1063
+    - 1958
+- id: horn_coil
+  type: coil
+  name: HORN
+  part_of: horn
+  pins:
+    top:
+    - 1769
+    - 2182
+    bottom:
+    - 1769
+    - 2266
+grounds:
+- id: gnd_horn_sw_l
+  kind: point
+  at:
+  - 1110
+  - 2319
+  radius: 22
+- id: gnd_horn_sw_r
+  kind: point
+  at:
+  - 1299
+  - 2319
+  radius: 22
+- id: gnd_horn
+  kind: point
+  at:
+  - 1769
+  - 2316
+  radius: 22
+labels:
+- text: HOT AT ALL TIMES
+  at:
+  - 931
+  - 991.5
+  halign: left
+- text: FUSE
+  at:
+  - 1232
+  - 1024
+  halign: left
+- text: BLOCK
+  at:
+  - 1232
+  - 1060
+  halign: left
+- text: (LEFT
+  at:
+  - 1230
+  - 1100.5
+  halign: left
+- text: KICK PANEL)
+  at:
+  - 1232
+  - 1136.5
+  halign: left
+- text: D
+  at:
+  - 1025
+  - 1401
+  halign: left
+- text: A
+  at:
+  - 1679
+  - 1404
+  halign: left
+- text: HORN
+  at:
+  - 1912
+  - 1447.5
+  halign: left
+- text: RELAY
+  at:
+  - 1914
+  - 1483.5
+  halign: left
+- text: (LEFT REAR
+  at:
+  - 1912
+  - 1524.5
+  halign: left
+- text: ENGINE COMPT)
+  at:
+  - 1914
+  - 1560.5
+  halign: left
+- text: CLOCK
+  at:
+  - 1149
+  - 1799.5
+  halign: left
+- text: SPRING
+  at:
+  - 1149
+  - 1837
+  halign: left
+- text: NCA
+  at:
+  - 980
+  - 2101
+  halign: left
+- text: HORN
+  at:
+  - 1397
+  - 2154
+  halign: left
+- text: SWITCHES
+  at:
+  - 1397
+  - 2191.5
+  halign: left
+- text: HORN
+  at:
+  - 1851
+  - 2133.5
+  halign: left
+- text: (CENTER FRONT
+  at:
+  - 1851
+  - 2172.5
+  halign: left
+- text: OF ENGINE
+  at:
+  - 1851
+  - 2207
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1851
+  - 2246.5
+  halign: left
+wires:
+- id: w_stop_in
+  from:
+  - 1061
+  - 1017
+  to: stop_fuse.top
+  verified: false
+- id: w_stop_out
+  from: stop_fuse.bottom
+  to: splice:sp_fuse
+  color: W/G
+  verified: false
+- id: w_feed_d
+  from: splice:sp_fuse
+  to: horn_relay_coil.top
+  color: W/G
+  verified: false
+- id: w_feed_a
+  from: splice:sp_fuse
+  to: horn_relay_contact.in
+  color: W/G
+  waypoints:
+  - - 1717
+    - 1319
+  verified: false
+- id: w_relay_res_top
+  from: horn_relay_coil.top
+  to: horn_relay_resistor.top
+  verified: false
+- id: w_relay_res_bot
+  from: horn_relay_coil.bottom
+  to: horn_relay_resistor.bottom
+  verified: false
+- id: w_coil_cup
+  from: horn_relay_coil.bottom
+  to:
+  - 1062
+  - 1703
+  color: G/O
+  verified: false
+- id: w_cup_clock
+  from:
+  - 1062
+  - 1722
+  to: clock_spring_coil.top
+  color: G/R
+  verified: false
+- id: w_clock_cup
+  from: clock_spring_coil.bottom
+  to:
+  - 1062
+  - 2058
+  color: G/R
+  verified: false
+- id: w_cup_switches
+  from:
+  - 1062
+  - 2075
+  to: horn_switches.feed
+  verified: false
+- id: w_horn_feed
+  from: horn_relay_contact.out
+  to: horn_coil.top
+  color: G/R
+  verified: false
+- id: w_horn_gnd
+  from: horn_coil.bottom
+  to: ground:gnd_horn
+  verified: false
+- id: w_hs_gnd_l
+  from: horn_switches.gnd_l
+  to: ground:gnd_horn_sw_l
+  verified: false
+- id: w_hs_gnd_r
+  from: horn_switches.gnd_r
+  to: ground:gnd_horn_sw_r
+  verified: false
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); caption FUSE / BLOCK / (LEFT / KICK PANEL) transcribed as labels
+  where: dashed box [1004, 1017, 1219, 1152] top-left of diagram
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed CLOCK SPRING enclosure (dashed rectangle) around the spiral conductor; caption CLOCK / SPRING transcribed as labels
+  where: dashed box [998, 1788, 1136, 1958] centre-left of diagram
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the spiral conductor is modelled as coil internal clock_spring_coil with pins at the dashed-box top/bottom crossings
+- what: 'HORN RELAY schematic art: contact blade/arrow from the output pivot dot (1770,1564) toward the unconnected upper-right fixed-contact dot (1818,1480), the unconnected second throw dot (1818,1480), the dashed mechanical-link line (y~1520, x~1073-1797) from coil to blade, internal terminal dots and the pin entry/exit arrowheads (coil top 1063,~1440 up, coil bottom 1063,~1596 down, A 1717,~1440 up, contact out 1770,~1596 down)'
+  where: inside and at the edges of the horn_relay box [954, 1438, 1901, 1600]
+  why: schematic linkage/blade/arrow art; schema v2 contact is a two-pin element (in/out) with closes_when coil; the relay is modelled with coil horn_relay_coil, parallel resistor horn_relay_resistor and open contact horn_relay_contact
+- what: 'HORN SWITCHES internal mechanism and wiring: NCA feed junction dot (1062,2169), vertical NCA branch to the left fixed-contact dot (1062,2190), horizontal branch to the right fixed-contact dot (1253,2190), two coil-less switch blades angled from the bottom pivot dots (1110,2276) and (1299,2276) with arrowheads pointing at the unused upper-right dots (1157,2192) and (1348,2192), and the bottom leads to the ground dots (1110,2308) and (1299,2308)'
+  where: inside horn_switches box [1000, 2147, 1377, 2308]
+  why: coil-less mechanical switches - schema v2 contact requires closes_when.coil; the external attachments are modelled as horn_switches pins feed/gnd_l/gnd_r and the blades/contacts/internal wiring are omitted art
+- what: 'HORN transducer/loudspeaker art: flared cone/wedge to the right of the horn rectangle (from (1808,2142)/(1808,2305) out to x~1837, y~2126-2321), the internal up-arrowhead at the top border (1769,~2145) and the internal leads'
+  where: cone art x~1808-1838, y~2126-2321 beside/inside the horn box [1730, 2142, 1808, 2305]
+  why: schema v2 has no horn/transducer symbol; horn is modelled as box component `horn` carrying coil internal horn_coil (winding ends at (1769,2182) and (1769,2266)), and the cone/arrow/lead art is omitted
+- what: 'Mitchell wire terminal cups and arrowheads: cup below FUSE BLOCK bottom border at (1061, y~1158-1168); fuse-block top feed up-arrowhead (1061, y~1020-1035) and bottom down-arrowhead (1061, y~1140-1148); cups above HORN RELAY top border at D (1061, y~1410-1420) and A (1717, y~1409-1421); cups below HORN RELAY bottom border at coil (1061, y~1610-1620) and contact out (1769, y~1610-1620); cup above HORN top border at (1769, y~2122-2131); and two facing inline cup-pair connectors on the coil/clock-spring lead at (1062, y~1700-1723) and on the clock-spring/horn-switches lead at (1062, y~2054-2076)'
+  where: at the listed wire ends/boundaries and inline on x~1062 at y~1700-1723 and y~2054-2076
+  why: schema v2 has no cup/arrowhead decoration and Mitchell cups carry no printed connector IDs (connectors[] needs an id); wires pass through boundary cups to their pins, and the two facing inline cup pairs split the coil-to-switch chain into separate wires ending at bare coordinates [1062,1703]/[1062,1722] and [1062,2058]/[1062,2075] where the printed colour changes (GRN/ORG to GRN/RED, then GRN/RED to NCA)
+- what: 'Dashed and multi-colour wire line styles: grey dashed harness segment from the fuse-block cup to splice sp_fuse (x=1061, y~1168-1310); two-colour wires drawn as side-by-side white/green, green/orange or green/red line pairs; the NCA lead drawn as a solid black line (x=1062, y~2075-2147); colourless internal leads drawn solid black'
+  where: STOP FUSE output lead (x=1061, y~1168-1310), WHT/GRN wires (x=1062/1717), GRN/ORG and GRN/RED wires, NCA lead (x=1062, y~2075-2147), and internal relay/clock/horn leads
+  why: schema v2 wires have no dashed or striped line style; printed colours are preserved in wires[].color as legend codes and the renderer draws all wires plain/solid
+- what: Printed 'NCA' (no colour available) wire designation on the lead from the second inline cup pair into HORN SWITCHES
+  where: x=980-1043, y=2090-2112 beside the black lead at x=1062, y~2075-2147
+  why: NCA is not a colour code in the manual legend (no colour available); the wire w_cup_switches is stored without color and the NCA text is transcribed as a label
+unreadable: []

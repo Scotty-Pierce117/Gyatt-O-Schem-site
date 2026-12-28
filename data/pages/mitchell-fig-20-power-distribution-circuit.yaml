@@ -1,0 +1,1806 @@
+schema: 2
+page:
+  id: mitchell-fig-20-power-distribution-circuit
+  title: 'Fig. 20: Power Distribution Circuit'
+  source_page: 21
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_starter
+  at:
+  - 567
+  - 621
+- id: sp_main_term
+  at:
+  - 700
+  - 555
+- id: sp_main_bus
+  at:
+  - 700
+  - 598
+- id: sp_fi_bus
+  at:
+  - 1337
+  - 598
+- id: sp_head_bus
+  at:
+  - 1550
+  - 598
+- id: sp_main_out
+  at:
+  - 700
+  - 679
+- id: sp_btn_top
+  at:
+  - 859
+  - 679
+- id: sp_wht
+  at:
+  - 859
+  - 845
+- id: sp_blkred
+  at:
+  - 832
+  - 1262
+- id: sp_heater_in
+  at:
+  - 462
+  - 1315
+- id: sp_heater_out
+  at:
+  - 462
+  - 1502
+- id: sp_pwr
+  at:
+  - 832
+  - 1394
+- id: sp_engine
+  at:
+  - 1071
+  - 1103
+- id: sp_blu_fb
+  at:
+  - 1071
+  - 1394
+- id: sp_antdef
+  at:
+  - 1842
+  - 941
+- id: sp_cig
+  at:
+  - 1601
+  - 1525
+- id: sp_btn_in
+  at:
+  - 964
+  - 1791
+- id: sp_abs_bus
+  at:
+  - 1390
+  - 1791
+- id: sp_adfan_bus
+  at:
+  - 1549
+  - 1791
+- id: sp_btn_out
+  at:
+  - 964
+  - 1950
+- id: sp_room_top
+  at:
+  - 595
+  - 2247
+- id: sp_stop_top
+  at:
+  - 727
+  - 2348
+- id: sp_tail_sel
+  at:
+  - 1149
+  - 1985
+- id: sp_tail_join
+  at:
+  - 1153
+  - 2172
+- id: sp_tns
+  at:
+  - 1152
+  - 2270
+- id: sp_tns_out
+  at:
+  - 1417
+  - 2500
+- id: sp_tail_out
+  at:
+  - 1417
+  - 2678
+- id: sp_cig_gnd
+  at:
+  - 2081
+  - 1818
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 362
+  - 604
+  - 402
+  - 726
+  label_position: none
+  pins:
+    neg:
+    - 381
+    - 731
+    pos:
+    - 381
+    - 598
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  box:
+  - 652
+  - 924
+  - 1622
+  - 1037
+  label_position: none
+  pins:
+    top_left:
+    - 859
+    - 924
+    top_right:
+    - 1098
+    - 924
+    bottom_start:
+    - 700
+    - 1037
+    bottom_run:
+    - 832
+    - 1037
+    bottom_blu:
+    - 1071
+    - 1037
+    bottom_bkwht:
+    - 1496
+    - 1037
+- id: tns_relay
+  type: box
+  name: TNS RELAY
+  box:
+  - 1095
+  - 2359
+  - 1459
+  - 2446
+  label_position: none
+- id: cigarette_lighter
+  type: box
+  name: CIGARETTE LIGHTER
+  box:
+  - 2015
+  - 1618
+  - 2111
+  - 1730
+  label_position: none
+  pins:
+    top:
+    - 2054
+    - 1618
+    bottom:
+    - 2081
+    - 1730
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    top:
+    - 700
+    - 619
+    bottom:
+    - 700
+    - 651
+- id: fuel_inj_fuse
+  type: fuse
+  name: FUEL INJ
+  rating: 30A
+  pins:
+    top:
+    - 1337
+    - 619
+    bottom:
+    - 1337
+    - 650
+- id: head_fuse
+  type: fuse
+  name: HEAD
+  rating: 30A
+  pins:
+    top:
+    - 1550
+    - 619
+    bottom:
+    - 1550
+    - 650
+- id: retractor_fuse
+  type: fuse
+  name: RETRACTOR
+  rating: 30A
+  pins:
+    top:
+    - 1948
+    - 619
+    bottom:
+    - 1948
+    - 650
+- id: antenna_fuse
+  type: fuse
+  name: ANTENNA
+  rating: 10A
+  pins:
+    top:
+    - 1842
+    - 964
+    bottom:
+    - 1842
+    - 995
+- id: defog_fuse
+  type: fuse
+  name: DEFOG
+  rating: 10A
+  pins:
+    top:
+    - 2027
+    - 964
+    bottom:
+    - 2027
+    - 995
+- id: heater_breaker
+  type: fuse
+  name: HEATER CIRCUIT BREAKER
+  rating: 30A
+  pins:
+    top:
+    - 408
+    - 1404
+    bottom:
+    - 408
+    - 1448
+- id: heater_fuse
+  type: fuse
+  name: HEATER
+  rating: 30A
+  pins:
+    top:
+    - 514
+    - 1415
+    bottom:
+    - 514
+    - 1446
+- id: pwr_window_fuse
+  type: fuse
+  name: PWR WINDOW
+  rating: 30A
+  pins:
+    top:
+    - 646
+    - 1415
+    bottom:
+    - 646
+    - 1445
+- id: wiper_fuse
+  type: fuse
+  name: WIPER
+  rating: 20A
+  pins:
+    top:
+    - 832
+    - 1414
+    bottom:
+    - 832
+    - 1446
+- id: engine_fuse
+  type: fuse
+  name: ENGINE
+  rating: 15A
+  pins:
+    top:
+    - 1071
+    - 1415
+    bottom:
+    - 1071
+    - 1446
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    top:
+    - 1337
+    - 1415
+    bottom:
+    - 1337
+    - 1446
+- id: cigar_fuse
+  type: fuse
+  name: CIGAR
+  rating: 15A
+  pins:
+    top:
+    - 1496
+    - 1401
+    bottom:
+    - 1496
+    - 1432
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    top:
+    - 964
+    - 1813
+    bottom:
+    - 964
+    - 1843
+- id: abs_fuse
+  type: fuse
+  name: ABS
+  rating: 40A
+  pins:
+    top:
+    - 1390
+    - 1813
+    bottom:
+    - 1390
+    - 1843
+- id: ad_fan_fuse
+  type: fuse
+  name: AD FAN
+  rating: 20A
+  pins:
+    top:
+    - 1549
+    - 1813
+    bottom:
+    - 1549
+    - 1843
+- id: cooling_fan_fuse
+  type: fuse
+  name: COOLING FAN
+  rating: 30A
+  pins:
+    top:
+    - 1708
+    - 1813
+    bottom:
+    - 1708
+    - 1843
+- id: tail_fuse_96
+  type: fuse
+  name: TAIL
+  rating: 15A
+  pins:
+    top:
+    - 1231
+    - 2068
+    bottom:
+    - 1231
+    - 2099
+- id: tail_fuse_95
+  type: fuse
+  name: TAIL
+  rating: 15A
+  pins:
+    top:
+    - 1496
+    - 2571
+    bottom:
+    - 1496
+    - 2603
+- id: room_fuse
+  type: fuse
+  name: ROOM
+  rating: 10A
+  pins:
+    top:
+    - 595
+    - 2380
+    bottom:
+    - 595
+    - 2410
+- id: stop_fuse
+  type: fuse
+  name: STOP
+  rating: 15A
+  pins:
+    top:
+    - 727
+    - 2380
+    bottom:
+    - 727
+    - 2410
+- id: hazard_fuse
+  type: fuse
+  name: HAZARD
+  rating: 15A
+  pins:
+    top:
+    - 859
+    - 2380
+    bottom:
+    - 859
+    - 2410
+- id: st_sign_fuse
+  type: fuse
+  name: ST SIGN
+  rating: 10A
+  pins:
+    top:
+    - 1868
+    - 2383
+    bottom:
+    - 1868
+    - 2412
+- id: tns_coil
+  type: coil
+  name: TNS RELAY
+  part_of: tns_relay
+  pins:
+    top:
+    - 1152
+    - 2379
+    bottom:
+    - 1152
+    - 2429
+- id: tns_resistor
+  type: resistor
+  part_of: tns_relay
+  pins:
+    top:
+    - 1108
+    - 2380
+    bottom:
+    - 1108
+    - 2424
+- id: tns_contact
+  type: contact
+  name: TNS RELAY
+  part_of: tns_relay
+  state: open
+  closes_when:
+    coil: tns_coil
+    state: energized
+  pins:
+    common:
+    - 1417
+    - 2425
+    'no':
+    - 1391
+    - 2384
+grounds:
+- id: G201
+  kind: point
+  at:
+  - 2081
+  - 1897
+  radius: 26
+labels:
+- text: STARTER
+  at:
+  - 567
+  - 738
+  halign: center
+- text: N.C.A
+  at:
+  - 373
+  - 768
+  halign: right
+  size: 13
+- text: MAIN FUSE
+  at:
+  - 2118
+  - 572
+  halign: left
+- text: BLOCK
+  at:
+  - 2118
+  - 592
+  halign: left
+- text: (RIGHT REAR
+  at:
+  - 2118
+  - 611
+  halign: left
+- text: OF ENGINE
+  at:
+  - 2118
+  - 630
+  halign: left
+- text: COMPT)
+  at:
+  - 2118
+  - 650
+  halign: left
+- text: A
+  at:
+  - 949
+  - 679
+  halign: center
+  size: 12
+- text: TO BTN FUSE
+  at:
+  - 985
+  - 669
+  halign: left
+- text: (DIAGRAM 1 OF 1)
+  at:
+  - 983
+  - 690
+  halign: left
+- text: STARTING/CHARGING
+  at:
+  - 700
+  - 817
+  halign: center
+- text: STARTING/CHARGING
+  at:
+  - 1337
+  - 817
+  halign: center
+- text: ENGINE CONTROLS
+  at:
+  - 1337
+  - 836
+  halign: center
+- text: HEADLIGHTS
+  at:
+  - 1549
+  - 806
+  halign: center
+- text: HEADLIGHTS
+  at:
+  - 1948
+  - 806
+  halign: center
+- text: FUSE
+  at:
+  - 2143
+  - 919
+  halign: left
+- text: BLOCK
+  at:
+  - 2143
+  - 939
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 2143
+  - 958
+  halign: left
+- text: PANEL)
+  at:
+  - 2143
+  - 978
+  halign: left
+- text: POWER ANTENNA
+  at:
+  - 1842
+  - 1161
+  halign: center
+- text: DEFOGGER
+  at:
+  - 2027
+  - 1161
+  halign: center
+- text: IGNITION
+  at:
+  - 1635
+  - 935
+  halign: left
+- text: SWITCH
+  at:
+  - 1635
+  - 956
+  halign: left
+- text: START
+  at:
+  - 794
+  - 972
+  halign: center
+- text: 'OFF'
+  at:
+  - 897
+  - 980
+  halign: center
+- text: RUN
+  at:
+  - 810
+  - 1001
+  halign: center
+- text: ACC
+  at:
+  - 891
+  - 1001
+  halign: center
+- text: START
+  at:
+  - 1024
+  - 969
+  halign: center
+- text: 'OFF'
+  at:
+  - 1146
+  - 980
+  halign: center
+- text: RUN
+  at:
+  - 1058
+  - 1001
+  halign: center
+- text: ACC
+  at:
+  - 1130
+  - 1001
+  halign: center
+- text: START
+  at:
+  - 1455
+  - 969
+  halign: center
+- text: 'OFF'
+  at:
+  - 1569
+  - 979
+  halign: center
+- text: RUN
+  at:
+  - 1488
+  - 1001
+  halign: center
+- text: ACC
+  at:
+  - 1556
+  - 1000
+  halign: center
+- text: STARTING/CHARGING
+  at:
+  - 700
+  - 1161
+  halign: center
+- text: INSTRUMENT CLUSTER
+  at:
+  - 700
+  - 1181
+  halign: center
+- text: CRUISE CONTROL
+  at:
+  - 700
+  - 1200
+  halign: center
+- text: ENGINE CONTROLS
+  at:
+  - 700
+  - 1219
+  halign: center
+- text: STARTING/CHARGING
+  at:
+  - 1204
+  - 1161
+  halign: center
+- text: FUSE
+  at:
+  - 1614
+  - 1355
+  halign: left
+- text: BLOCK
+  at:
+  - 1614
+  - 1375
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 1614
+  - 1395
+  halign: left
+- text: PANEL)
+  at:
+  - 1614
+  - 1415
+  halign: left
+- text: '1995'
+  at:
+  - 412
+  - 1314
+  halign: center
+- text: '1996'
+  at:
+  - 514
+  - 1314
+  halign: center
+- text: AIR CONDITIONING
+  at:
+  - 461
+  - 1613
+  halign: center
+- text: POWER WINDOWS
+  at:
+  - 646
+  - 1692
+  halign: center
+- text: WIPER/WASHER
+  at:
+  - 832
+  - 1560
+  halign: center
+- text: EXTERIOR LIGHTING
+  at:
+  - 832
+  - 1578
+  halign: center
+- text: DEFOGGER
+  at:
+  - 832
+  - 1597
+  halign: center
+- text: HEADLIGHTS
+  at:
+  - 832
+  - 1617
+  halign: center
+- text: AIR CONDITIONING
+  at:
+  - 832
+  - 1636
+  halign: center
+- text: ANTI-LOCK BRAKES
+  at:
+  - 1071
+  - 1560
+  halign: center
+- text: AIR CONDITIONING
+  at:
+  - 1071
+  - 1578
+  halign: center
+- text: SUPPLEMENTAL RESTRAINTS
+  at:
+  - 1071
+  - 1597
+  halign: center
+- text: ENGINE CONTROLS
+  at:
+  - 1071
+  - 1617
+  halign: center
+- text: COOLING FANS
+  at:
+  - 1071
+  - 1636
+  halign: center
+- text: SUPPLEMENTAL RESTRAINTS
+  at:
+  - 1336
+  - 1560
+  halign: center
+- text: EXTERIOR LIGHTING
+  at:
+  - 1336
+  - 1578
+  halign: center
+- text: POWER ANTENNA
+  at:
+  - 1337
+  - 1597
+  halign: center
+- text: CRUISE CONTROL
+  at:
+  - 1336
+  - 1617
+  halign: center
+- text: WARNING SYSTEMS
+  at:
+  - 1336
+  - 1636
+  halign: center
+- text: STARTING/CHARGING
+  at:
+  - 1336
+  - 1656
+  halign: center
+- text: ENGINE CONTROLS
+  at:
+  - 1336
+  - 1675
+  halign: center
+- text: INSTRUMENT CLUSTER
+  at:
+  - 1336
+  - 1694
+  halign: center
+- text: SOUND SYSTEMS
+  at:
+  - 1603
+  - 1639
+  halign: center
+- text: POWER ANTENNA
+  at:
+  - 1603
+  - 1658
+  halign: center
+- text: MIRRORS
+  at:
+  - 1603
+  - 1677
+  halign: center
+- text: STARTING/CHARGING
+  at:
+  - 1602
+  - 1697
+  halign: center
+- text: A
+  at:
+  - 900
+  - 1791
+  halign: center
+  size: 12
+- text: FROM
+  at:
+  - 880
+  - 1783
+  halign: right
+- text: MAIN FUSE
+  at:
+  - 880
+  - 1802
+  halign: right
+- text: (DIAGRAM
+  at:
+  - 880
+  - 1822
+  halign: right
+- text: 1 OF 1)
+  at:
+  - 880
+  - 1841
+  halign: right
+- text: MAIN FUSE
+  at:
+  - 1877
+  - 1772
+  halign: left
+- text: BLOCK
+  at:
+  - 1877
+  - 1792
+  halign: left
+- text: (RIGHT REAR
+  at:
+  - 1877
+  - 1812
+  halign: left
+- text: OF ENGINE
+  at:
+  - 1877
+  - 1830
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1877
+  - 1851
+  halign: left
+- text: ANTI-LOCK BRAKES
+  at:
+  - 1388
+  - 1983
+  halign: center
+- text: AIR CONDITIONING
+  at:
+  - 1548
+  - 2036
+  halign: center
+- text: COOLING FANS
+  at:
+  - 1708
+  - 1983
+  halign: center
+- text: '1995'
+  at:
+  - 1098
+  - 1980
+  halign: center
+- text: '1996'
+  at:
+  - 1230
+  - 1980
+  halign: center
+- text: FUSE
+  at:
+  - 1317
+  - 2052
+  halign: left
+- text: BLOCK
+  at:
+  - 1317
+  - 2071
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 1317
+  - 2092
+  halign: left
+- text: PANEL)
+  at:
+  - 1317
+  - 2111
+  halign: left
+- text: ENGINE CONTROLS
+  at:
+  - 594
+  - 2568
+  halign: center
+- text: TRANSMISSION CONTROLS
+  at:
+  - 594
+  - 2587
+  halign: center
+- text: SOUND SYSTEMS
+  at:
+  - 594
+  - 2605
+  halign: center
+- text: INTERIOR LIGHTING
+  at:
+  - 594
+  - 2626
+  halign: center
+- text: STARTING/CHARGING
+  at:
+  - 594
+  - 2644
+  halign: center
+- text: ANTI-LOCK BRAKES
+  at:
+  - 461
+  - 2726
+  halign: center
+- text: EXTERIOR LIGHTING
+  at:
+  - 727
+  - 2726
+  halign: center
+- text: TRANSMISSION CONTROLS
+  at:
+  - 727
+  - 2746
+  halign: center
+- text: COMPUTER DATALINES
+  at:
+  - 727
+  - 2765
+  halign: center
+- text: CRUISE CONTROL
+  at:
+  - 727
+  - 2785
+  halign: center
+- text: HORNS
+  at:
+  - 727
+  - 2804
+  halign: center
+- text: EXTERIOR LIGHTING
+  at:
+  - 859
+  - 2568
+  halign: center
+- text: FUSE
+  at:
+  - 975
+  - 2330
+  halign: left
+- text: BLOCK
+  at:
+  - 975
+  - 2352
+  halign: left
+- text: (LEFT
+  at:
+  - 975
+  - 2372
+  halign: left
+- text: KICK
+  at:
+  - 975
+  - 2390
+  halign: left
+- text: PANEL)
+  at:
+  - 975
+  - 2411
+  halign: left
+- text: TNS RELAY
+  at:
+  - 1472
+  - 2365
+  halign: left
+- text: (LEFT REAR
+  at:
+  - 1472
+  - 2386
+  halign: left
+- text: OF ENGINE
+  at:
+  - 1472
+  - 2404
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1472
+  - 2425
+  halign: left
+- text: HEADLIGHT
+  at:
+  - 1151
+  - 2672
+  halign: center
+- text: SWITCH
+  at:
+  - 1150
+  - 2693
+  halign: center
+- text: '1996'
+  at:
+  - 1364
+  - 2483
+  halign: center
+- text: '1995'
+  at:
+  - 1496
+  - 2483
+  halign: center
+- text: FUSE
+  at:
+  - 1583
+  - 2555
+  halign: left
+- text: BLOCK
+  at:
+  - 1583
+  - 2576
+  halign: left
+- text: (LEFT
+  at:
+  - 1583
+  - 2595
+  halign: left
+- text: KICK
+  at:
+  - 1583
+  - 2613
+  halign: left
+- text: PANEL)
+  at:
+  - 1583
+  - 2633
+  halign: left
+- text: EXTERIOR LIGHTING
+  at:
+  - 1416
+  - 2779
+  halign: center
+- text: ENGINE CONTROLS
+  at:
+  - 1416
+  - 2799
+  halign: center
+- text: INTERIOR LIGHTING
+  at:
+  - 1417
+  - 2818
+  halign: center
+- text: CIGARETTE
+  at:
+  - 2125
+  - 1628
+  halign: left
+- text: LIGHTER
+  at:
+  - 2125
+  - 1650
+  halign: left
+- text: (RIGHT SIDE
+  at:
+  - 2080
+  - 1952
+  halign: center
+- text: OF I/P)
+  at:
+  - 2080
+  - 1970
+  halign: center
+- text: MAIN FUSE
+  at:
+  - 2016
+  - 2329
+  halign: left
+- text: BLOCK
+  at:
+  - 2016
+  - 2347
+  halign: left
+- text: (RIGHT REAR
+  at:
+  - 2016
+  - 2367
+  halign: left
+- text: CORNER OF ENGINE
+  at:
+  - 2016
+  - 2386
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 2016
+  - 2405
+  halign: left
+- text: STARTING
+  at:
+  - 1867
+  - 2196
+  halign: center
+- text: SYSTEM
+  at:
+  - 1867
+  - 2216
+  halign: center
+- text: ENGINE CONTROLS
+  at:
+  - 1868
+  - 2568
+  halign: center
+- text: INSTRUMENT CLUSTER
+  at:
+  - 1868
+  - 2586
+  halign: center
+wires:
+- id: w_battery_pos
+  from: battery.pos
+  to: splice:sp_starter
+  waypoints:
+  - - 381
+    - 518
+  - - 567
+    - 518
+  color: B
+  verified: false
+- id: w_battery_neg
+  from: battery.neg
+  to:
+  - 381
+  - 834
+  verified: false
+- id: w_starter_main
+  from: splice:sp_starter
+  to: splice:sp_main_term
+  waypoints:
+  - - 593
+    - 602
+  - - 593
+    - 518
+  - - 700
+    - 518
+  color: B
+  verified: false
+- id: w_main_term_lead
+  from: splice:sp_main_term
+  to: splice:sp_main_bus
+  verified: false
+- id: w_main_rail_retractor
+  from: splice:sp_main_term
+  to: retractor_fuse.top
+  waypoints:
+  - - 725
+    - 518
+  - - 1948
+    - 518
+  color: B
+  verified: false
+- id: w_bus_main_fi
+  from: splice:sp_main_bus
+  to: splice:sp_fi_bus
+  verified: false
+- id: w_main_fuse_in
+  from: splice:sp_main_bus
+  to: main_fuse.top
+  verified: false
+- id: w_bus_fi_head
+  from: splice:sp_fi_bus
+  to: splice:sp_head_bus
+  verified: false
+- id: w_fi_fuse_in
+  from: splice:sp_fi_bus
+  to: fuel_inj_fuse.top
+  verified: false
+- id: w_head_fuse_in
+  from: splice:sp_head_bus
+  to: head_fuse.top
+  verified: false
+- id: w_bus_head_antdef
+  from: splice:sp_head_bus
+  to: splice:sp_antdef
+  waypoints:
+  - - 1842
+    - 598
+  color: B
+  verified: false
+- id: w_fuelinj_out
+  from: fuel_inj_fuse.bottom
+  to:
+  - 1337
+  - 797
+  color: W/G
+  verified: false
+- id: w_head_out
+  from: head_fuse.bottom
+  to:
+  - 1550
+  - 797
+  color: R/L
+  verified: false
+- id: w_retractor_out
+  from: retractor_fuse.bottom
+  to:
+  - 1948
+  - 797
+  color: BR
+  verified: false
+- id: w_main_out_lead
+  from: main_fuse.bottom
+  to: splice:sp_main_out
+  verified: false
+- id: w_main_wht_arrow
+  from: splice:sp_main_out
+  to:
+  - 700
+  - 797
+  color: W
+  verified: false
+- id: w_btn_bus_a
+  from: splice:sp_main_out
+  to: splice:sp_btn_top
+  verified: false
+- id: w_btn_bus_b
+  from: splice:sp_btn_top
+  to:
+  - 970
+  - 679
+  verified: false
+- id: w_main_wht_feed
+  from: splice:sp_btn_top
+  to: splice:sp_wht
+  color: W
+  verified: false
+- id: w_wht_ign_left
+  from: splice:sp_wht
+  to: ignition_switch.top_left
+  color: W
+  verified: false
+- id: w_wht_ign_right
+  from: splice:sp_wht
+  to: ignition_switch.top_right
+  waypoints:
+  - - 1098
+    - 845
+  color: W
+  verified: false
+- id: w_ign_blkblu
+  from: ignition_switch.bottom_start
+  to:
+  - 700
+  - 1145
+  color: B/L
+  verified: false
+- id: w_ign_blkred
+  from: ignition_switch.bottom_run
+  to: splice:sp_blkred
+  color: B/R
+  verified: false
+- id: w_blkred_heater
+  from: splice:sp_blkred
+  to: splice:sp_heater_in
+  waypoints:
+  - - 462
+    - 1262
+  color: B/R
+  verified: false
+- id: w_blkred_wiper
+  from: splice:sp_blkred
+  to: splice:sp_pwr
+  color: B/R
+  verified: false
+- id: w_pwrwindow_in
+  from: splice:sp_pwr
+  to: pwr_window_fuse.top
+  waypoints:
+  - - 646
+    - 1394
+  verified: false
+- id: w_wiper_in
+  from: splice:sp_pwr
+  to: wiper_fuse.top
+  verified: false
+- id: w_ign_blu
+  from: ignition_switch.bottom_blu
+  to: splice:sp_engine
+  color: L
+  verified: false
+- id: w_engine_feed
+  from: splice:sp_engine
+  to: splice:sp_blu_fb
+  color: L
+  verified: false
+- id: w_blu_branch
+  from: splice:sp_engine
+  to:
+  - 1206
+  - 1145
+  waypoints:
+  - - 1206
+    - 1103
+  color: L
+  verified: false
+- id: w_meter_in
+  from: splice:sp_blu_fb
+  to: meter_fuse.top
+  waypoints:
+  - - 1337
+    - 1394
+  verified: false
+- id: w_engine_in
+  from: splice:sp_blu_fb
+  to: engine_fuse.top
+  verified: false
+- id: w_ign_bkwht
+  from: ignition_switch.bottom_bkwht
+  to: cigar_fuse.top
+  color: B/W
+  verified: false
+- id: w_heater_breaker_in
+  from: splice:sp_heater_in
+  to: heater_breaker.top
+  waypoints:
+  - - 462
+    - 1335
+  - - 408
+    - 1335
+  verified: false
+- id: w_heater_fuse_in
+  from: splice:sp_heater_in
+  to: heater_fuse.top
+  waypoints:
+  - - 462
+    - 1335
+  - - 514
+    - 1335
+  verified: false
+- id: w_heater_breaker_out
+  from: heater_breaker.bottom
+  to: splice:sp_heater_out
+  waypoints:
+  - - 408
+    - 1482
+  - - 462
+    - 1482
+  verified: false
+- id: w_heater_fuse_out
+  from: heater_fuse.bottom
+  to: splice:sp_heater_out
+  waypoints:
+  - - 514
+    - 1482
+  - - 462
+    - 1482
+  verified: false
+- id: w_heater_blu
+  from: splice:sp_heater_out
+  to:
+  - 462
+  - 1593
+  color: L
+  verified: false
+- id: w_pwrwindow_out
+  from: pwr_window_fuse.bottom
+  to:
+  - 646
+  - 1674
+  color: B/W
+  verified: false
+- id: w_wiper_out
+  from: wiper_fuse.bottom
+  to:
+  - 832
+  - 1541
+  color: L
+  verified: false
+- id: w_engine_out
+  from: engine_fuse.bottom
+  to:
+  - 1071
+  - 1541
+  color: B/W
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.bottom
+  to:
+  - 1337
+  - 1541
+  color: B/Y
+  verified: false
+- id: w_cigar_out
+  from: cigar_fuse.bottom
+  to: splice:sp_cig
+  waypoints:
+  - - 1496
+    - 1525
+  color: L/B
+  verified: false
+- id: w_antdef_in
+  from: splice:sp_antdef
+  to: antenna_fuse.top
+  verified: false
+- id: w_antdef_branch
+  from: splice:sp_antdef
+  to: defog_fuse.top
+  waypoints:
+  - - 2027
+    - 941
+  verified: false
+- id: w_antenna_out
+  from: antenna_fuse.bottom
+  to:
+  - 1842
+  - 1143
+  color: R/B
+  verified: false
+- id: w_defog_out
+  from: defog_fuse.bottom
+  to:
+  - 2027
+  - 1143
+  color: R
+  verified: false
+- id: w_cig_arrow
+  from: splice:sp_cig
+  to:
+  - 1601
+  - 1621
+  color: L/B
+  verified: false
+- id: w_cig_feed
+  from: splice:sp_cig
+  to: cigarette_lighter.top
+  waypoints:
+  - - 2054
+    - 1525
+  color: L/B
+  verified: false
+- id: w_cig_gnd_a
+  from: cigarette_lighter.bottom
+  to: splice:sp_cig_gnd
+  verified: false
+- id: w_cig_gnd_b
+  from: splice:sp_cig_gnd
+  to: ground:G201
+  verified: false
+- id: w_frommain_arrow
+  from:
+  - 923
+  - 1790
+  to: splice:sp_btn_in
+  verified: false
+- id: w_bus_btn_abs
+  from: splice:sp_btn_in
+  to: splice:sp_abs_bus
+  verified: false
+- id: w_btn_fuse_in
+  from: splice:sp_btn_in
+  to: btn_fuse.top
+  verified: false
+- id: w_abs_fuse_in
+  from: splice:sp_abs_bus
+  to: abs_fuse.top
+  verified: false
+- id: w_bus_abs_ad
+  from: splice:sp_abs_bus
+  to: splice:sp_adfan_bus
+  verified: false
+- id: w_adfan_fuse_in
+  from: splice:sp_adfan_bus
+  to: ad_fan_fuse.top
+  verified: false
+- id: w_bus_ad_cool
+  from: splice:sp_adfan_bus
+  to: cooling_fan_fuse.top
+  waypoints:
+  - - 1708
+    - 1791
+  verified: false
+- id: w_btn_out
+  from: btn_fuse.bottom
+  to: splice:sp_btn_out
+  color: W/R
+  verified: false
+- id: w_abs_out
+  from: abs_fuse.bottom
+  to:
+  - 1390
+  - 1966
+  color: B/L
+  verified: false
+- id: w_adfan_out
+  from: ad_fan_fuse.bottom
+  to:
+  - 1549
+  - 2019
+  color: L/Y
+  verified: false
+- id: w_cooling_out
+  from: cooling_fan_fuse.bottom
+  to:
+  - 1708
+  - 1966
+  color: B/R
+  verified: false
+- id: w_btn_left
+  from: splice:sp_btn_out
+  to: splice:sp_room_top
+  waypoints:
+  - - 595
+    - 1950
+  color: W/R
+  verified: false
+- id: w_btn_right
+  from: splice:sp_btn_out
+  to: splice:sp_tail_sel
+  waypoints:
+  - - 1149
+    - 1950
+  color: W/R
+  verified: false
+- id: w_room_left
+  from: splice:sp_room_top
+  to:
+  - 462
+  - 2708
+  waypoints:
+  - - 462
+    - 2247
+  color: W/R
+  verified: false
+- id: w_room_down
+  from: splice:sp_room_top
+  to: room_fuse.top
+  color: W/R
+  verified: false
+- id: w_room_right
+  from: splice:sp_room_top
+  to: splice:sp_stop_top
+  waypoints:
+  - - 727
+    - 2247
+  color: W/R
+  verified: false
+- id: w_room_out
+  from: room_fuse.bottom
+  to:
+  - 595
+  - 2548
+  color: L/R
+  verified: false
+- id: w_stop_in
+  from: splice:sp_stop_top
+  to: stop_fuse.top
+  verified: false
+- id: w_hazard_in
+  from: splice:sp_stop_top
+  to: hazard_fuse.top
+  waypoints:
+  - - 859
+    - 2348
+  verified: false
+- id: w_stop_out
+  from: stop_fuse.bottom
+  to:
+  - 727
+  - 2709
+  color: W/G
+  verified: false
+- id: w_hazard_out
+  from: hazard_fuse.bottom
+  to:
+  - 859
+  - 2549
+  color: B/R
+  verified: false
+- id: w_tail95_leg
+  from: splice:sp_tail_sel
+  to: splice:sp_tail_join
+  waypoints:
+  - - 1099
+    - 1985
+  - - 1099
+    - 2172
+  color: W/R
+  verified: false
+- id: w_tail96_in
+  from: splice:sp_tail_sel
+  to: tail_fuse_96.top
+  waypoints:
+  - - 1231
+    - 1985
+  color: W/R
+  verified: false
+- id: w_tail96_out
+  from: tail_fuse_96.bottom
+  to: splice:sp_tail_join
+  waypoints:
+  - - 1231
+    - 2172
+  color: W/B
+  verified: false
+- id: w_tns_feed
+  from: splice:sp_tail_join
+  to: splice:sp_tns
+  color: W/B
+  verified: false
+- id: w_tns_coil_top
+  from: splice:sp_tns
+  to: tns_coil.top
+  color: W/B
+  verified: false
+- id: w_tns_res_top
+  from: tns_resistor.top
+  to: tns_coil.top
+  waypoints:
+  - - 1108
+    - 2379
+  verified: false
+- id: w_tns_res_bottom
+  from: tns_resistor.bottom
+  to: tns_coil.bottom
+  waypoints:
+  - - 1108
+    - 2430
+  verified: false
+- id: w_tns_no
+  from: splice:sp_tns
+  to: tns_contact.no
+  waypoints:
+  - - 1390
+    - 2270
+  color: W/B
+  verified: false
+- id: w_tns_ltgrn
+  from: tns_coil.bottom
+  to:
+  - 1152
+  - 2566
+  color: LG
+  verified: false
+- id: w_tns_common
+  from: tns_contact.common
+  to: splice:sp_tns_out
+  verified: false
+- id: w_tail96b_leg
+  from: splice:sp_tns_out
+  to: splice:sp_tail_out
+  waypoints:
+  - - 1364
+    - 2500
+  - - 1364
+    - 2678
+  color: R/B
+  verified: false
+- id: w_tail95b_in
+  from: splice:sp_tns_out
+  to: tail_fuse_95.top
+  waypoints:
+  - - 1496
+    - 2500
+  color: W/B
+  verified: false
+- id: w_tail95b_out
+  from: tail_fuse_95.bottom
+  to: splice:sp_tail_out
+  waypoints:
+  - - 1496
+    - 2678
+  color: R/B
+  verified: false
+- id: w_tail_final
+  from: splice:sp_tail_out
+  to:
+  - 1417
+  - 2762
+  color: R/B
+  verified: false
+- id: w_starting_system
+  from:
+  - 1868
+  - 2227
+  to: st_sign_fuse.top
+  color: B/R
+  verified: false
+- id: w_stsign_out
+  from: st_sign_fuse.bottom
+  to:
+  - 1868
+  - 2549
+  color: V
+  verified: false
+omitted:
+- what: Dashed enclosure 'STARTER' with its top terminal half-circle
+  where: box [540, 636, 598, 716]
+  why: dashed enclosure; schema v2 box has only a solid style. The only content is the top terminal, which joins the two BLK conductors and is modelled as splice sp_starter
+- what: Dashed enclosure 'MAIN FUSE BLOCK (RIGHT REAR OF ENGINE COMPT)' and its boundary terminal half-circles
+  where: box [669, 555, 2102, 722]
+  why: dashed enclosure; schema v2 box has only a solid style. Its four fuses (MAIN, FUEL INJ, HEAD, RETRACTOR) are transcribed individually
+- what: Dashed enclosure 'FUSE BLOCK (LEFT KICK PANEL)' (top right) and its boundary terminal half-circles
+  where: box [1757, 916, 2130, 1012]
+  why: dashed enclosure; schema v2 box has only a solid style. Its two fuses (ANTENNA, DEFOG) are transcribed individually
+- what: Dashed enclosure 'FUSE BLOCK (LEFT KICK PANEL)' (big left block) and its boundary terminal half-circles
+  where: box [372, 1350, 1604, 1465]
+  why: dashed enclosure; schema v2 box has only a solid style. Its seven protective devices (HEATER CIRCUIT BREAKER, HEATER, PWR WINDOW, WIPER, ENGINE, METER, CIGAR) are transcribed individually
+- what: Dashed enclosure 'MAIN FUSE BLOCK (RIGHT REAR OF ENGINE COMPARTMENT)' (middle) and its boundary terminal half-circles
+  where: box [775, 1766, 1864, 1861]
+  why: dashed enclosure; schema v2 box has only a solid style. Its four fuses (BTN, ABS, AD FAN, COOLING FAN) are transcribed individually
+- what: Dashed enclosure 'FUSE BLOCK (LEFT KICK PANEL)' (1996 TAIL fuse, middle) and its boundary terminal half-circles
+  where: box [1200, 2040, 1306, 2127]
+  why: dashed enclosure; schema v2 box has only a solid style. Its TAIL 15A fuse is transcribed as tail_fuse_96
+- what: Dashed enclosure 'FUSE BLOCK (LEFT KICK PANEL)' (ROOM/STOP/HAZARD) and its boundary terminal half-circles
+  where: box [564, 2323, 962, 2446]
+  why: dashed enclosure; schema v2 box has only a solid style. Its three fuses (ROOM, STOP, HAZARD) are transcribed individually
+- what: Dashed enclosure 'FUSE BLOCK (LEFT KICK PANEL)' (1995 TAIL fuse, bottom right) and its boundary terminal half-circles
+  where: box [1466, 2543, 1572, 2632]
+  why: dashed enclosure; schema v2 box has only a solid style. Its TAIL 15A fuse is transcribed as tail_fuse_95
+- what: Dashed enclosure 'MAIN FUSE BLOCK (RIGHT REAR CORNER OF ENGINE COMPARTMENT)' and its boundary terminal half-circles
+  where: box [1838, 2323, 2002, 2446]
+  why: dashed enclosure; schema v2 box has only a solid style. Its ST SIGN 10A fuse is transcribed as st_sign_fuse
+- what: Dashed enclosure of the HEADLIGHT SWITCH (empty box with one top terminal)
+  where: box [1121, 2571, 1180, 2657]
+  why: dashed enclosure; schema v2 box has only a solid style and the box is empty (no contacts drawn). The LT GRN wire ends at the top-terminal bare coordinate [1152, 2566]
+- what: 'IGNITION SWITCH internal mechanism: three switch-pole drawings (blocks, blades, OFF/ACC contact dots, shared WHT link line, START/RUN/ACC terminal bars, terminal half-circles) and the dashed enclosure outline of the switch'
+  where: inside ignition_switch box [652, 924, 1622, 1037]
+  why: coil-less multi-position mechanical key switch cannot be modelled by schema v2 `contact` (requires closes_when.coil); the six external wire terminals are modelled as ignition_switch pins, the position captions START/OFF/RUN/ACC (x3) are in labels, and the schema box outline is solid where the source is dashed
+- what: 'CIGARETTE LIGHTER internal mechanism: open switch blade between dots (2054,1632) and (2028,1677), dashed mechanical link, heating-element zigzag between (2080,1677) and bottom terminal (2080,1730) with bent connecting lead, and the terminal half-circles (cups) at the box top edge (x≈2054) and bottom edge (x≈2081)'
+  where: inside/on cigarette_lighter box [2015, 1618, 2111, 1730]; cups at top y≈1610-1618, x≈2044-2064 and bottom y≈1730-1740, x≈2071-2091
+  why: spring-loaded mechanical switch and heating element are not representable without declaring unwired internal pins (every pin must be used by a wire); schema v2 has no connector/terminal-cup element. Only the top and bottom external terminals are modelled as component pins
+- what: 'TNS relay changeover contact resting (unwired) contact dot at (1443, 2381), coil core bars, the internal dashed mechanical-link line from coil to blade, and the terminal half-circles (cups) at the box edges: coil top and bottom (x≈1152), NO contact top (x≈1391), common bottom (x≈1417)'
+  where: inside/on tns_relay box [1095, 2359, 1459, 2446]; four cups on the top/bottom edges at x≈1152 (two), x≈1391 and x≈1417
+  why: the resting contact dot is not connected to any wire and therefore cannot be a declared contact pin (pins must be wired); the TNS coil, the parallel resistor and the wired open contact common(1417,2425)-no(1391,2384) are modelled as internals; schema v2 has no connector/terminal-cup element for the cups on the solid relay box
+- what: Battery chassis-ground glyph (dot with three decreasing horizontal bars) at the bottom of the N.C.A cable
+  where: x 366-397, y 828-850 (wire w_battery_neg ends at [381, 834])
+  why: schema v2 grounds model only harness grounds and numbered point-ground circles; this Mitchell glyph has no ground code
+- what: Dashed line style of the CIGARETTE LIGHTER ground lead below splice sp_cig_gnd
+  where: x=2081, y 1826-1890 (wire w_cig_gnd_b)
+  why: schema v2 wires have no dashed line-style field; the conductor is transcribed as a normal wire to ground:G201
+- what: 'Six curly-brace 1995/1996 year-selector brackets: heater input [393,1310,530,1338] and output [393,1480,530,1505]; TAIL-select input [1086,1977,1246,2003] and output [1086,2160,1246,2185]; TNS-output select [1348,2475,1512,2507] and output [1345,2668,1508,2690]'
+  where: listed bounding boxes at the heater fuses, the TAIL fuse selector and the TNS relay output
+  why: schema v2 has no bracket/selector element; each bracket junction is modelled as a splice (sp_heater_in, sp_heater_out, sp_tail_sel, sp_tail_join, sp_tns_out, sp_tail_out) with both year paths transcribed separately
+- what: Printed alternative wire colour label 'WHT/BLU / OR / WHT/RED' on wire w_tns_feed (first-listed WHT/BLU stored as W/B; alternative WHT/RED is the 1995 path)
+  where: x 1065-1135, y 2195-2245
+  why: schema allows one colour per wire; alternative year/model colour
+- what: Printed alternative wire colour label 'WHT/BLU / OR / WHT/RED' on wire w_tns_coil_top (first-listed WHT/BLU stored as W/B; alternative WHT/RED)
+  where: x 1070-1138, y 2287-2337
+  why: schema allows one colour per wire; alternative year/model colour
+- what: Printed alternative wire colour label 'WHT/BLU / OR / WHT/RED' on wire w_tns_no (first-listed WHT/BLU stored as W/B; alternative WHT/RED)
+  where: x 1304-1358, y 2290-2340
+  why: schema allows one colour per wire; alternative year/model colour
+- what: Destination/system arrowheads (open triangles for TO BTN FUSE at [970,679] and FROM MAIN FUSE at [923,1790]; filled arrowheads at [700,797], [1337,797], [1550,797], [1948,797], [700,1145], [1206,1145], [1842,1143], [2027,1143], [462,1593], [646,1674], [832,1541], [1071,1541], [1337,1541], [1601,1621], [1390,1966], [1549,2019], [1708,1966], [596,2548], [462,2708], [727,2709], [859,2549], [1417,2762], [1868,2227] pointing up, [1868,2549])
+  where: throughout the page at the listed tips
+  why: schema offpage symbols require a numeric reference (none printed) and left/right direction only (some arrows point up/down); wires end at the arrow tips and the destination texts and reference letter A are transcribed as labels

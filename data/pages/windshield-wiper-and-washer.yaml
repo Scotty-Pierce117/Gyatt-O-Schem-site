@@ -1,0 +1,846 @@
+schema: 2
+page:
+  id: windshield-wiper-and-washer
+  title: Windshield Wiper And Washer
+  source_page: 3465
+  image_size:
+  - 1520
+  - 1490
+  status: partial
+  verified: false
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 36
+  - 26
+  - 163
+  - 94
+  pins:
+    neg:
+    - 64
+    - 79
+    pos:
+    - 135
+    - 79
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1081
+  - 122
+  - 1342
+  - 251
+  pins:
+    feed:
+    - 1149
+    - 151
+    ig2:
+    - 1149
+    - 215
+- id: wiper_washer_switch
+  type: box
+  name: WINDSHIELD WIPER AND WASHER SWITCH
+  label_position: above
+  box:
+  - 136
+  - 426
+  - 1491
+  - 801
+  pins:
+    supply:
+    - 166
+    - 799
+    out_ly:
+    - 402
+    - 799
+    out_lr:
+    - 716
+    - 799
+    out_lw:
+    - 901
+    - 799
+    gnd:
+    - 1092
+    - 799
+    out_lo:
+    - 1203
+    - 799
+    p_wiper_pivot:
+    - 429
+    - 498
+    p_arm_in:
+    - 483
+    - 546
+    p_throw2:
+    - 455
+    - 574
+    p_mist_land:
+    - 564
+    - 655
+    p_mist_pivot:
+    - 587
+    - 601
+    p_mist_a:
+    - 609
+    - 654
+    p_off_sw:
+    - 929
+    - 501
+    p_high:
+    - 875
+    - 546
+    p_low:
+    - 901
+    - 574
+    p_int:
+    - 956
+    - 574
+    p_relay_pivot:
+    - 519
+    - 702
+    p_relay_nc:
+    - 496
+    - 752
+    p_relay_no:
+    - 540
+    - 752
+    p_relay_term:
+    - 588
+    - 705
+    p_washer_top:
+    - 1203
+    - 577
+    p_washer_bot:
+    - 1203
+    - 630
+    p_gnd_sym:
+    - 1014
+    - 750
+- id: wiper_motor_housing
+  type: box
+  name: WINDSHIELD WIPER MOTOR
+  label_lines:
+  - WINDSHIELD WIPER MOTOR
+  label_position: below
+  box:
+  - 134
+  - 1093
+  - 1036
+  - 1392
+- id: wiper_motor
+  type: motor
+  name: WIPER MOTOR
+  label_position: none
+  center:
+  - 806
+  - 1262
+  radius: 39
+  pins:
+    left:
+    - 778
+    - 1234
+    right:
+    - 838
+    - 1234
+    bottom:
+    - 806
+    - 1300
+- id: washer_motor
+  type: motor
+  name: WINDSHIELD WASHER MOTOR
+  label_lines:
+  - WINDSHIELD
+  - WASHER
+  - MOTOR
+  label_position: right
+  center:
+  - 1202
+  - 1144
+  radius: 39
+  pins:
+    top:
+    - 1202
+    - 1094
+    bottom:
+    - 1202
+    - 1188
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 549
+    - 80
+    right:
+    - 640
+    - 80
+- id: wiper_fuse
+  type: fuse
+  name: WIPER
+  rating: 20A
+  pins:
+    left:
+    - 564
+    - 290
+    right:
+    - 623
+    - 290
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 383
+  - 80
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 806
+  - 80
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 383
+  - 290
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 805
+  - 290
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1149
+  - 108
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1149
+  - 264
+  boxed: true
+- id: D-03a
+  label: D-03
+  axis: v
+  at:
+  - 165
+  - 812
+- id: D-03b
+  label: D-03
+  axis: v
+  at:
+  - 402
+  - 812
+- id: D-03c
+  label: D-03
+  axis: v
+  at:
+  - 716
+  - 812
+- id: D-03d
+  label: D-03
+  axis: v
+  at:
+  - 901
+  - 812
+- id: D-03e
+  label: D-03
+  axis: v
+  at:
+  - 1092
+  - 812
+- id: D-03f
+  label: D-03
+  axis: v
+  at:
+  - 1203
+  - 812
+- id: D-02a
+  label: D-02
+  axis: v
+  at:
+  - 165
+  - 1076
+- id: D-02b
+  label: D-02
+  axis: v
+  at:
+  - 402
+  - 1076
+- id: D-02c
+  label: D-02
+  axis: v
+  at:
+  - 716
+  - 1076
+- id: D-02d
+  label: D-02
+  axis: v
+  at:
+  - 901
+  - 1076
+- id: D-01a
+  label: D-01
+  axis: v
+  at:
+  - 1202
+  - 1076
+- id: D-01b
+  label: D-01
+  axis: v
+  at:
+  - 1202
+  - 1204
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 56
+    - 1432
+    right:
+    - 86
+    - 1458
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 1202
+  - 1460
+  radius: 22
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 1154
+  - 1460
+  radius: 22
+splices:
+- id: sp_l
+  at:
+  - 165
+  - 873
+- id: sp_motor
+  at:
+  - 588
+  - 1330
+- id: sp_ground
+  at:
+  - 588
+  - 1458
+- id: sp_cap_l
+  at:
+  - 715
+  - 1170
+- id: sp_cap_r
+  at:
+  - 901
+  - 1170
+- id: sp_t1
+  at:
+  - 929
+  - 464
+- id: sp_t2
+  at:
+  - 166
+  - 674
+- id: sp_t3
+  at:
+  - 519
+  - 574
+- id: sp_t4
+  at:
+  - 901
+  - 658
+- id: sp_t5
+  at:
+  - 1203
+  - 705
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 567
+  - 20
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 591
+  - 228
+  halign: center
+- text: N
+  at:
+  - 375
+  - 844
+- text: O
+  at:
+  - 1064
+  - 844
+- text: D
+  at:
+  - 1129
+  - 143
+- text: B2
+  at:
+  - 1174
+  - 150
+- text: C
+  at:
+  - 1232
+  - 141
+- text: B1
+  at:
+  - 1274
+  - 150
+- text: ST
+  at:
+  - 1102
+  - 176
+- text: 'OFF'
+  at:
+  - 1318
+  - 176
+- text: 'OFF'
+  at:
+  - 1186
+  - 212
+- text: IG2
+  at:
+  - 1126
+  - 232
+- text: IG1
+  at:
+  - 1261
+  - 232
+- text: ACC
+  at:
+  - 1314
+  - 232
+- text: WIPER SWITCH
+  at:
+  - 688
+  - 492
+- text: MIST
+  at:
+  - 586
+  - 568
+- text: 'OFF'
+  at:
+  - 1018
+  - 546
+- text: HIGH
+  at:
+  - 838
+  - 568
+- text: LOW
+  at:
+  - 864
+  - 601
+- text: INT
+  at:
+  - 991
+  - 593
+- text: INT
+  at:
+  - 297
+  - 704
+- text: RELAY
+  at:
+  - 316
+  - 731
+- text: WASHER
+  at:
+  - 1296
+  - 594
+- text: SWITCH
+  at:
+  - 1296
+  - 622
+wires:
+- id: w1
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w2
+  from: main_fuse.right
+  to: ignition_switch.feed
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1149
+    - 80
+  verified: false
+- id: w3
+  from: ignition_switch.ig2
+  to: wiper_fuse.right
+  color: B/R
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  - X-04b
+  waypoints:
+  - - 1149
+    - 290
+  verified: false
+- id: w4
+  from: wiper_fuse.left
+  to: splice:sp_l
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-04a
+  waypoints:
+  - - 104
+    - 290
+  - - 103
+    - 873
+  verified: false
+- id: w5
+  from: splice:sp_l
+  to: wiper_washer_switch.supply
+  connectors:
+  - D-03a
+  verified: false
+- id: w6
+  from: splice:sp_l
+  to:
+  - 369
+  - 1268
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - D-02a
+  waypoints:
+  - - 165
+    - 1321
+  - - 369
+    - 1321
+  verified: false
+- id: w7
+  from: wiper_washer_switch.out_ly
+  to:
+  - 402
+  - 1217
+  color: L/Y
+  zones:
+  - zone: F
+  connectors:
+  - D-03b
+  - D-02b
+  verified: false
+- id: w8a
+  from: wiper_washer_switch.out_lr
+  to: splice:sp_cap_l
+  color: L/R
+  zones:
+  - zone: F
+  connectors:
+  - D-03c
+  - D-02c
+  verified: false
+- id: w8b
+  from: splice:sp_cap_l
+  to: wiper_motor.left
+  verified: false
+- id: w9a
+  from: wiper_washer_switch.out_lw
+  to: splice:sp_cap_r
+  color: L/W
+  zones:
+  - zone: F
+  connectors:
+  - D-03d
+  - D-02d
+  verified: false
+- id: w9b
+  from: splice:sp_cap_r
+  to: wiper_motor.right
+  verified: false
+- id: w10
+  from: wiper_washer_switch.gnd
+  to: ground:2
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - D-03e
+  waypoints:
+  - - 1092
+    - 1392
+  - - 1154
+    - 1392
+  verified: false
+- id: w11
+  from: wiper_washer_switch.out_lo
+  to: washer_motor.top
+  color: L/O
+  zones:
+  - zone: F
+  connectors:
+  - D-03f
+  - D-01a
+  verified: false
+- id: w12
+  from: washer_motor.bottom
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - D-01b
+  verified: false
+- id: w13
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w14
+  from: ground:G.right
+  to: splice:sp_ground
+  verified: false
+- id: w15
+  from: splice:sp_ground
+  to: ground:2
+  verified: false
+- id: w16
+  from: splice:sp_ground
+  to: splice:sp_motor
+  verified: false
+- id: w17
+  from: ground:1
+  to:
+  - 1503
+  - 1460
+  verified: false
+- id: w18
+  from: splice:sp_motor
+  to: wiper_motor.bottom
+  waypoints:
+  - - 806
+    - 1330
+  verified: false
+- id: w19
+  from: splice:sp_motor
+  to:
+  - 433
+  - 1272
+  waypoints:
+  - - 433
+    - 1330
+  verified: false
+- id: wi_sup1
+  from: wiper_washer_switch.supply
+  to: splice:sp_t2
+  verified: false
+- id: wi_sup2
+  from: splice:sp_t2
+  to: splice:sp_t1
+  waypoints:
+  - - 166
+    - 464
+  verified: false
+- id: wi_sup3
+  from: splice:sp_t1
+  to: wiper_washer_switch.p_washer_top
+  waypoints:
+  - - 1203
+    - 464
+  verified: false
+- id: wi_off
+  from: splice:sp_t1
+  to: wiper_washer_switch.p_off_sw
+  verified: false
+- id: wi_mist_feed
+  from: splice:sp_t2
+  to: wiper_washer_switch.p_mist_a
+  waypoints:
+  - - 609
+    - 674
+  verified: false
+- id: wi_high
+  from: wiper_washer_switch.p_high
+  to: wiper_washer_switch.out_lr
+  waypoints:
+  - - 716
+    - 546
+  verified: false
+- id: wi_low1
+  from: wiper_washer_switch.p_low
+  to: splice:sp_t4
+  verified: false
+- id: wi_low2
+  from: splice:sp_t4
+  to: wiper_washer_switch.out_lw
+  verified: false
+- id: wi_mist_out
+  from: wiper_washer_switch.p_mist_pivot
+  to: splice:sp_t4
+  waypoints:
+  - - 587
+    - 586
+  - - 671
+    - 586
+  - - 671
+    - 658
+  verified: false
+- id: wi_int
+  from: wiper_washer_switch.p_int
+  to: wiper_washer_switch.p_relay_no
+  waypoints:
+  - - 956
+    - 753
+  verified: false
+- id: wi_relay_bus
+  from: wiper_washer_switch.p_relay_pivot
+  to: splice:sp_t3
+  verified: false
+- id: wi_t3a
+  from: splice:sp_t3
+  to: wiper_washer_switch.p_throw2
+  verified: false
+- id: wi_t3b
+  from: splice:sp_t3
+  to: wiper_washer_switch.p_arm_in
+  waypoints:
+  - - 519
+    - 546
+  verified: false
+- id: wi_frame
+  from: wiper_washer_switch.p_wiper_pivot
+  to: wiper_washer_switch.p_mist_land
+  waypoints:
+  - - 314
+    - 498
+  - - 314
+    - 654
+  verified: false
+- id: wi_relay_nc
+  from: wiper_washer_switch.out_ly
+  to: wiper_washer_switch.p_relay_nc
+  waypoints:
+  - - 402
+    - 752
+  verified: false
+- id: wi_relay_term
+  from: wiper_washer_switch.p_relay_term
+  to: splice:sp_t5
+  verified: false
+- id: wi_wash1
+  from: wiper_washer_switch.p_washer_bot
+  to: splice:sp_t5
+  verified: false
+- id: wi_wash2
+  from: splice:sp_t5
+  to: wiper_washer_switch.out_lo
+  verified: false
+- id: wi_gnd
+  from: wiper_washer_switch.p_gnd_sym
+  to: wiper_washer_switch.gnd
+  waypoints:
+  - - 1014
+    - 735
+  - - 1092
+    - 735
+  verified: false
+crossings:
+- wires:
+  - wi_mist_out
+  - wi_high
+  at:
+  - 716
+  - 658
+- wires:
+  - wi_relay_bus
+  - wi_frame
+  at:
+  - 519
+  - 654
+- wires:
+  - wi_relay_bus
+  - wi_mist_feed
+  at:
+  - 519
+  - 674
+- wires:
+  - wi_relay_term
+  - wi_high
+  at:
+  - 716
+  - 705
+- wires:
+  - wi_relay_term
+  - wi_low2
+  at:
+  - 901
+  - 705
+- wires:
+  - wi_relay_term
+  - wi_int
+  at:
+  - 956
+  - 705
+- wires:
+  - wi_int
+  - wi_high
+  at:
+  - 716
+  - 753
+- wires:
+  - wi_int
+  - wi_low2
+  at:
+  - 901
+  - 753
+omitted:
+- what: 'Ignition switch internal contacts and drawn positions: B2-to-OFF arm, B1/C fan of arms to OFF/ACC/IG1, centre-contact link and the ST stub to the left border (terminal/position captions D, B2, C, B1, ST, OFF, OFF, IG2, IG1, ACC are transcribed in `labels`; OFF is printed twice). Only terminals B2 (pin feed) and IG2 (pin ig2) are modelled.'
+  where: inside component ignition_switch, box [1081, 122, 1342, 251]
+  why: schema v2 has no mechanical / multi-position switch element; a `contact` internal requires closes_when {coil}, and no coil exists for the ignition switch.
+- what: 'Wiper switch rotary contact symbols: frame/pivot (429, 498), moving arm landing on throw dot (483, 546), fixed contact circles (372, 546), (400, 574), (455, 574).'
+  where: inside component wiper_washer_switch, x 310-575, y 490-660
+  why: schema v2 has no mechanical switch contact symbol; the terminals are modelled as pins and the permanent frame and bus conductors as wires wi_frame, wi_t3a, wi_t3b, wi_relay_bus. (The caption "WIPER SWITCH" is in `labels`; the dashed mechanical-link line is described with the right-hand rotary switch entry.)
+- what: 'Main wiper rotary switch (right-hand) contact symbols: pivot (929, 501) below supply dot (929, 464), moving arm to dead OFF contact dot (984, 547), fixed contacts HIGH (875, 546), LOW (901, 574), INT (956, 574); dashed mechanical-link line at y~522 spanning x 356-985 from the left rotary switch to this one.'
+  where: inside component wiper_washer_switch, x 356-1050, y 460-580
+  why: schema v2 has no mechanical switch contact symbol (captions OFF, HIGH, LOW, INT are in `labels`).
+- what: 'MIST switch contact symbols: pivot (587, 601), moving arm landing on frame dot (564, 655), fixed contact circle (609, 654).'
+  where: inside component wiper_washer_switch, x 555-625, y 560-680
+  why: schema v2 has no mechanical switch contact symbol (caption MIST is in `labels`).
+- what: INT RELAY inner box outline [265, 687, 587, 780], relay contact (pivot (519, 702), arm, fixed contact (540, 752), left contact on the line at (496, 752)).
+  where: inside component wiper_washer_switch, x 263-590, y 687-781
+  why: schema v2 `contact` requires closes_when {coil}; no relay coil symbol is drawn on this page, so the contact cannot be declared without inventing one (captions INT / RELAY are in `labels`).
+- what: 'Washer switch contact symbols: top contact (1203, 577), bottom contact (1203, 630), open arm.'
+  where: inside component wiper_washer_switch, x 1190-1230, y 570-640
+  why: schema v2 has no mechanical switch contact symbol (captions WASHER / SWITCH are in `labels`).
+- what: Internal unlabelled chassis-ground symbol (three bars centred (1014, 750), (1014, 760), (1014, 766)) feeding the gnd pin through wire wi_gnd.
+  where: inside component wiper_washer_switch, x 1000-1030, y 745-770
+  why: schema grounds are lettered harness grounds or numbered ground-point circles; this is an unlabelled chassis-ground symbol inside the switch assembly.
+- what: 'Wiper motor park-switch contact symbols: pivot circle (402, 1217), moving arm, cam circle (426, 1240), fixed contact circle (369, 1268) and contact dot (433, 1272).'
+  where: inside component wiper_motor_housing, x 360-445, y 1210-1285
+  why: 'schema v2 has no mechanical switch contact symbol; wires end at the switch terminals as bare coordinates: w6 at the fixed contact (369, 1268), w7 at the pivot circle (402, 1217) and w19 at the contact dot (433, 1272).'
+- what: Two suppression capacitors (plates x 633-663 and x 949-978 at y 1191 / 1198) with their chassis-ground symbols (top bars y 1250 at x 633-662 and x 949-978) and branch wires from splices sp_cap_l (715, 1170) and sp_cap_r (901, 1170).
+  where: inside component wiper_motor_housing, x 630-980, y 1190-1275
+  why: schema v2 has no capacitor or chassis-ground element type.

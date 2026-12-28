@@ -1,0 +1,780 @@
+schema: 2
+page:
+  id: mitchell-fig-29-supplemental-restraint-circuit
+  title: 'Fig. 29: Supplemental Restraint Circuit'
+  source_page: 30
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_meter
+  at:
+  - 1266
+  - 868
+  radius: 10
+- id: sp_brn
+  at:
+  - 2023
+  - 1577
+  radius: 10
+- id: sp_x
+  at:
+  - 1786
+  - 1908
+  radius: 10
+components:
+- id: sas_unit
+  type: box
+  name: SAS UNIT
+  label_position: none
+  box:
+  - 369
+  - 820
+  - 539
+  - 2144
+  pins:
+    e:
+    - 539
+    - 1056
+    i:
+    - 539
+    - 1198
+    k:
+    - 539
+    - 1342
+    m:
+    - 539
+    - 1388
+    o:
+    - 539
+    - 1529
+    q:
+    - 539
+    - 1577
+    s:
+    - 539
+    - 1719
+    v:
+    - 539
+    - 1813
+    x:
+    - 539
+    - 1908
+    y:
+    - 539
+    - 1955
+    z:
+    - 539
+    - 2003
+    ab:
+    - 539
+    - 2097
+- id: clock_spring
+  type: box
+  name: CLOCK-SPRING
+  label_position: none
+  box:
+  - 965
+  - 2242
+  - 1237
+  - 2407
+- id: driver_airbag_module
+  type: box
+  name: DRIVER SIDE AIR BAG MODULE
+  label_position: none
+  box:
+  - 989
+  - 2588
+  - 1215
+  - 2702
+  pins:
+    left:
+    - 1029
+    - 2567
+    right:
+    - 1171
+    - 2567
+- id: passenger_airbag_module
+  type: box
+  name: PASSENGER SIDE AIR BAG MODULE
+  label_position: none
+  box:
+  - 1461
+  - 2588
+  - 1641
+  - 2702
+  pins:
+    left:
+    - 1502
+    - 2567
+    right:
+    - 1597
+    - 2567
+internals:
+- id: engine_fuse
+  type: fuse
+  name: ENGINE FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1077
+    - 568
+    bottom:
+    - 1077
+    - 637
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1266
+    - 568
+    bottom:
+    - 1266
+    - 637
+- id: air_bag_ind
+  type: lamp
+  name: AIR BAG IND.
+  pins:
+    top:
+    - 2023
+    - 1109
+    bottom:
+    - 2023
+    - 1193
+- id: clock_spring_coil_left
+  type: coil
+  part_of: clock_spring
+  pins:
+    top:
+    - 1029
+    - 2242
+    bottom:
+    - 1029
+    - 2406
+- id: clock_spring_coil_right
+  type: coil
+  part_of: clock_spring
+  pins:
+    top:
+    - 1171
+    - 2242
+    bottom:
+    - 1171
+    - 2406
+grounds:
+- id: G201
+  kind: point
+  at:
+  - 846
+  - 1719
+  radius: 22
+- id: G201b
+  kind: point
+  at:
+  - 1786
+  - 2718
+  radius: 22
+labels:
+- text: HOT IN RUN OR START
+  at:
+  - 1014
+  - 512
+  halign: left
+- text: FUSE
+  at:
+  - 1462
+  - 548
+  halign: left
+- text: BLOCK
+  at:
+  - 1462
+  - 582
+  halign: left
+- text: W/O PASS.
+  at:
+  - 894
+  - 951
+  halign: center
+- text: AIRBAG ONLY
+  at:
+  - 894
+  - 987
+  halign: center
+- text: A
+  at:
+  - 563
+  - 848
+  halign: left
+- text: B
+  at:
+  - 563
+  - 893
+  halign: left
+- text: C
+  at:
+  - 563
+  - 938
+  halign: left
+- text: D
+  at:
+  - 563
+  - 986
+  halign: left
+- text: E
+  at:
+  - 563
+  - 1034
+  halign: left
+- text: F
+  at:
+  - 563
+  - 1080
+  halign: left
+- text: G
+  at:
+  - 563
+  - 1128
+  halign: left
+- text: I
+  at:
+  - 563
+  - 1176
+  halign: left
+- text: K
+  at:
+  - 563
+  - 1320
+  halign: left
+- text: M
+  at:
+  - 563
+  - 1369
+  halign: left
+- text: O
+  at:
+  - 563
+  - 1506
+  halign: left
+- text: Q
+  at:
+  - 563
+  - 1555
+  halign: left
+- text: S
+  at:
+  - 563
+  - 1694
+  halign: left
+- text: U
+  at:
+  - 563
+  - 1742
+  halign: left
+- text: V
+  at:
+  - 563
+  - 1790
+  halign: left
+- text: W
+  at:
+  - 563
+  - 1840
+  halign: left
+- text: X
+  at:
+  - 563
+  - 1884
+  halign: left
+- text: Y
+  at:
+  - 563
+  - 1933
+  halign: left
+- text: Z
+  at:
+  - 563
+  - 1981
+  halign: left
+- text: AA
+  at:
+  - 563
+  - 2029
+  halign: left
+- text: AB
+  at:
+  - 563
+  - 2076
+  halign: left
+- text: SHORTING
+  at:
+  - 710
+  - 1248
+  halign: left
+- text: BAR
+  at:
+  - 710
+  - 1282
+  halign: left
+- text: SHORTING
+  at:
+  - 710
+  - 1432
+  halign: left
+- text: BAR
+  at:
+  - 710
+  - 1466
+  halign: left
+- text: SHORTING
+  at:
+  - 710
+  - 1624
+  halign: left
+- text: BAR
+  at:
+  - 710
+  - 1658
+  halign: left
+- text: (RIGHT SIDE
+  at:
+  - 970
+  - 1762
+  halign: right
+- text: OF I/P)
+  at:
+  - 970
+  - 1797
+  halign: right
+- text: (RIGHT SIDE
+  at:
+  - 1832
+  - 2758
+  halign: left
+- text: OF I/P)
+  at:
+  - 1832
+  - 2791
+  halign: left
+- text: SAS UNIT
+  at:
+  - 364
+  - 2172
+  halign: left
+- text: (CENTER OF I/P)
+  at:
+  - 364
+  - 2209
+  halign: left
+- text: CLOCK-
+  at:
+  - 1245
+  - 2254
+  halign: left
+- text: SPRING
+  at:
+  - 1245
+  - 2288
+  halign: left
+- text: DRIVER SIDE
+  at:
+  - 1102
+  - 2736
+  halign: center
+- text: AIR BAG MODULE
+  at:
+  - 1102
+  - 2770
+  halign: center
+- text: PASSENGER SIDE
+  at:
+  - 1552
+  - 2736
+  halign: center
+- text: AIR BAG MODULE
+  at:
+  - 1552
+  - 2770
+  halign: center
+- text: INSTRU-
+  at:
+  - 2097
+  - 1086
+  halign: left
+- text: MENT
+  at:
+  - 2097
+  - 1120
+  halign: left
+- text: CLUSTER
+  at:
+  - 2097
+  - 1154
+  halign: left
+- text: AIR
+  at:
+  - 1937
+  - 1118
+  halign: center
+- text: BAG
+  at:
+  - 1931
+  - 1152
+  halign: center
+- text: IND.
+  at:
+  - 1933
+  - 1187
+  halign: center
+- text: 2K
+  at:
+  - 1975
+  - 1052
+  halign: center
+- text: 1E
+  at:
+  - 1976
+  - 1254
+  halign: center
+- text: DATA LINK
+  at:
+  - 2023
+  - 1950
+  halign: center
+- text: CONNECTOR
+  at:
+  - 2023
+  - 1984
+  halign: center
+- text: (LEFT FRONT
+  at:
+  - 2022
+  - 2022
+  halign: center
+- text: INNER FENDER)
+  at:
+  - 2022
+  - 2056
+  halign: center
+wires:
+- id: w_feed_eng
+  from:
+  - 1077
+  - 537
+  to: engine_fuse.top
+  verified: false
+- id: w_feed_meter
+  from:
+  - 1266
+  - 537
+  to: meter_fuse.top
+  verified: false
+- id: w_eng_to_z
+  from: engine_fuse.bottom
+  to: sas_unit.z
+  color: B/W
+  waypoints:
+  - - 1077
+    - 2003
+  verified: false
+- id: w_meter_to_sp
+  from: meter_fuse.bottom
+  to: splice:sp_meter
+  color: B/Y
+  verified: false
+- id: w_ab_to_sp
+  from: sas_unit.ab
+  to: splice:sp_meter
+  color: B/Y
+  waypoints:
+  - - 1266
+    - 2097
+  verified: false
+- id: w_sp_to_lamp
+  from: splice:sp_meter
+  to: air_bag_ind.top
+  color: B/Y
+  waypoints:
+  - - 2023
+    - 868
+  verified: false
+- id: w_lamp_to_sp
+  from: air_bag_ind.bottom
+  to: splice:sp_brn
+  color: BR
+  verified: false
+- id: w_sp_to_datalink
+  from: splice:sp_brn
+  to:
+  - 2023
+  - 1910
+  color: BR
+  verified: false
+- id: w_q_brn
+  from: sas_unit.q
+  to: splice:sp_brn
+  color: BR
+  verified: false
+- id: w_e_blk
+  from: sas_unit.e
+  to: splice:sp_x
+  color: B
+  waypoints:
+  - - 1786
+    - 1056
+  verified: false
+- id: w_x_blk
+  from: sas_unit.x
+  to: splice:sp_x
+  color: B
+  verified: false
+- id: w_spx_gnd
+  from: splice:sp_x
+  to: ground:G201b
+  color: B
+  verified: false
+- id: w_s_gnd
+  from: sas_unit.s
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_i_red
+  from: sas_unit.i
+  to: passenger_airbag_module.right
+  color: R
+  waypoints:
+  - - 1597
+    - 1198
+  verified: false
+- id: w_k_redblk
+  from: sas_unit.k
+  to: passenger_airbag_module.left
+  color: R/B
+  waypoints:
+  - - 1502
+    - 1342
+  verified: false
+- id: w_m_grn
+  from: sas_unit.m
+  to:
+  - 1171
+  - 2164
+  color: G
+  waypoints:
+  - - 1171
+    - 1388
+  verified: false
+- id: w_o_grnwht
+  from: sas_unit.o
+  to:
+  - 1029
+  - 2164
+  color: G/W
+  waypoints:
+  - - 1029
+    - 1529
+  verified: false
+- id: w_red_coil_in
+  from:
+  - 1029
+  - 2177
+  to: clock_spring_coil_left.top
+  color: R
+  verified: false
+- id: w_gry_coil_in
+  from:
+  - 1171
+  - 2177
+  to: clock_spring_coil_right.top
+  color: GY
+  verified: false
+- id: w_coil_driver_l
+  from: clock_spring_coil_left.bottom
+  to: driver_airbag_module.left
+  color: R
+  verified: false
+- id: w_coil_driver_r
+  from: clock_spring_coil_right.bottom
+  to: driver_airbag_module.right
+  color: GY
+  verified: false
+- id: w_vy_loop
+  from: sas_unit.v
+  to: sas_unit.y
+  color: Y
+  waypoints:
+  - - 747
+    - 1813
+  - - 747
+    - 1955
+  verified: false
+crossings:
+- wires:
+  - w_eng_to_z
+  - w_e_blk
+  at:
+  - 1077
+  - 1056
+- wires:
+  - w_eng_to_z
+  - w_i_red
+  at:
+  - 1077
+  - 1198
+- wires:
+  - w_eng_to_z
+  - w_k_redblk
+  at:
+  - 1077
+  - 1342
+- wires:
+  - w_eng_to_z
+  - w_m_grn
+  at:
+  - 1077
+  - 1388
+- wires:
+  - w_eng_to_z
+  - w_q_brn
+  at:
+  - 1077
+  - 1577
+- wires:
+  - w_eng_to_z
+  - w_x_blk
+  at:
+  - 1077
+  - 1908
+- wires:
+  - w_eng_to_z
+  - w_o_grnwht
+  at:
+  - 1029
+  - 2003
+- wires:
+  - w_ab_to_sp
+  - w_e_blk
+  at:
+  - 1266
+  - 1056
+- wires:
+  - w_ab_to_sp
+  - w_i_red
+  at:
+  - 1266
+  - 1198
+- wires:
+  - w_ab_to_sp
+  - w_k_redblk
+  at:
+  - 1266
+  - 1342
+- wires:
+  - w_ab_to_sp
+  - w_q_brn
+  at:
+  - 1266
+  - 1577
+- wires:
+  - w_ab_to_sp
+  - w_x_blk
+  at:
+  - 1266
+  - 1908
+- wires:
+  - w_o_grnwht
+  - w_q_brn
+  at:
+  - 1029
+  - 1577
+- wires:
+  - w_o_grnwht
+  - w_x_blk
+  at:
+  - 1029
+  - 1908
+- wires:
+  - w_o_grnwht
+  - w_ab_to_sp
+  at:
+  - 1029
+  - 2097
+- wires:
+  - w_m_grn
+  - w_q_brn
+  at:
+  - 1171
+  - 1577
+- wires:
+  - w_m_grn
+  - w_x_blk
+  at:
+  - 1171
+  - 1908
+- wires:
+  - w_m_grn
+  - w_ab_to_sp
+  at:
+  - 1171
+  - 2097
+- wires:
+  - w_k_redblk
+  - w_q_brn
+  at:
+  - 1502
+  - 1577
+- wires:
+  - w_k_redblk
+  - w_x_blk
+  at:
+  - 1502
+  - 1908
+- wires:
+  - w_i_red
+  - w_q_brn
+  at:
+  - 1597
+  - 1577
+- wires:
+  - w_i_red
+  - w_x_blk
+  at:
+  - 1597
+  - 1908
+- wires:
+  - w_e_blk
+  - w_q_brn
+  at:
+  - 1786
+  - 1577
+- wires:
+  - w_vy_loop
+  - w_x_blk
+  at:
+  - 747
+  - 1908
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); its caption FUSE / BLOCK is transcribed as labels
+  where: fuse block x=1022-1450, y=536-664 (top centre)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed INSTRUMENT CLUSTER enclosure (dashed rectangle) containing the AIR BAG IND. lamp; its caption INSTRU- / MENT / CLUSTER is transcribed as labels
+  where: instrument cluster x=1854-2077, y=1074-1228 (upper right)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the lamp is modelled as a standalone internal
+- what: Dashed rendering of the BLK/YEL wire segment between the METER FUSE bottom terminal and the splice dot sp_meter
+  where: x=1266, y=637-868 (below METER FUSE, top centre)
+  why: schema v2 has no dashed-wire style; the wire w_meter_to_sp is drawn solid with colour B/Y
+- what: 'Inline semicircular connector-half (cup) symbols, terminal chevrons and SAS unit pin brackets: fuse-output cups below the FUSE BLOCK at (1077,~673) and (1266,~673); two-half cup pairs above CLOCK-SPRING at (1029,2162-2187) and (1171,2162-2187); terminal cups above DRIVER SIDE AIR BAG MODULE at (1029,~2573) and (1171,~2573) and above PASSENGER SIDE AIR BAG MODULE at (1502,~2573) and (1597,~2573); top/bottom cups and chevrons at the AIR BAG IND. lamp through the INSTRUMENT CLUSTER (2K top ~y1058-1129, 1E bottom ~y1174-1246); DATA LINK CONNECTOR cup at (2023,~1915); 21 SAS-unit right-edge pin brackets at x~544-560, y~840-2115 (including the 9 unwired pins A, B, C, D, F, G, U, W, AA)'
+  where: at the component, splice and connector boundaries listed
+  why: Mitchell connector halves/cups/brackets/chevrons carry no printed factory connector IDs, so schema connectors[] cannot model them; the cups are inline decoration at boundaries, not electrical nodes, and wires pass through or split at them as noted
+- what: 'Wire arrowheads and pointer arrows: downward fuse-output arrowheads at the FUSE BLOCK bottom border at (1077,~661) and (1266,~661); three shorting-bar pointer arrows pointing left at the SAS shorting bars; the downward annotation arrow under W/O PASS. / AIRBAG ONLY (x~894, y~1007-1054) pointing at the SAS E BLK wire; air-bag module entry arrowheads inside the module boxes; instrument-cluster lamp terminal chevron arrows'
+  where: FUSE BLOCK, SAS connector, annotation above E wire, air-bag modules and INSTRUMENT CLUSTER
+  why: schema v2 has no wire arrowhead or pointer-arrow decoration; wires are drawn plain between their endpoints
+- what: 'Three SAS-connector shorting bars: bracket-shaped bars with diagonals and a vertical bar between pins I-K (y~1240-1320), M-O (y~1425-1505) and Q-S (y~1618-1698), x~555-620'
+  where: SAS unit connector right edge, left side of the diagram
+  why: coil-less mechanical shorting-bar mechanism (closes when the connector is unplugged); schema v2 has no shorting-bar element and `contact` requires closes_when.coil; wires are kept separate and the SHORTING / BAR captions are transcribed as labels
+- what: Air-bag squib/igniter symbols inside DRIVER SIDE AIR BAG MODULE and PASSENGER SIDE AIR BAG MODULE (square-wave meander between the two top entry arrowheads)
+  where: inside the driver module box x=1029-1171, y~2590-2680 and inside the passenger module box x=1502-1597, y~2590-2680
+  why: 'unsupported symbol: schema v2 has no air-bag squib/pyrotechnic load type; the module boxes are modelled as components with pins at their top terminals and the internal symbol art is omitted'

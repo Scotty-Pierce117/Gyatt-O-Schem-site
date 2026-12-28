@@ -1,0 +1,1438 @@
+schema: 2
+page:
+  id: engine-control-module
+  title: Engine Control Module
+  source_page: 3447
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+splices:
+- id: sp_rail_393
+  at:
+  - 393
+  - 435
+- id: sp_rail_697
+  at:
+  - 697
+  - 435
+- id: sp_rail_1001
+  at:
+  - 1001
+  - 435
+- id: sp_rail_1303
+  at:
+  - 1303
+  - 435
+- id: sp_rail_1607
+  at:
+  - 1607
+  - 435
+- id: sp_inj
+  at:
+  - 1909
+  - 284
+- id: sp_wr_324
+  at:
+  - 324
+  - 980
+- id: sp_w_471
+  at:
+  - 471
+  - 1036
+- id: sp_blg_604
+  at:
+  - 604
+  - 1105
+- id: sp_65
+  at:
+  - 1325
+  - 924
+- id: sp_bl_1325
+  at:
+  - 1325
+  - 1012
+- id: sp_bus_1111
+  at:
+  - 1111
+  - 1417
+- id: sp_bus_1325
+  at:
+  - 1325
+  - 1417
+- id: sp_bus_1402
+  at:
+  - 1402
+  - 1417
+components:
+- id: egr_solenoid_vacuum
+  type: box
+  name: EGR SOLENOID VALVE (VACUUM)
+  label_lines:
+  - EGR
+  - SOLENOID
+  - VALVE
+  - (VACUUM)
+  label_position: above
+  box:
+  - 378
+  - 174
+  - 520
+  - 231
+- id: egr_solenoid_vent
+  type: box
+  name: EGR SOLENOID VALVE (VENT)
+  label_lines:
+  - EGR
+  - SOLENOID
+  - VALVE
+  - (VENT)
+  label_position: above
+  box:
+  - 682
+  - 174
+  - 823
+  - 231
+- id: purge_solenoid_valve
+  type: box
+  name: PURGE SOLENOID VALVE
+  label_lines:
+  - PURGE
+  - SOLENOID
+  - VALVE
+  label_position: above
+  box:
+  - 986
+  - 174
+  - 1125
+  - 231
+- id: idle_air_control_valve
+  type: box
+  name: IDLE AIR CONTROL VALVE
+  label_lines:
+  - IDLE
+  - AIR
+  - CONTROL
+  - VALVE
+  label_position: above
+  box:
+  - 1287
+  - 174
+  - 1428
+  - 231
+- id: prc_solenoid_valve
+  type: box
+  name: PRC SOLENOID VALVE
+  label_lines:
+  - PRC
+  - SOLENOID
+  - VALVE
+  label_position: above
+  box:
+  - 1590
+  - 174
+  - 1732
+  - 231
+- id: fuel_injector_no1
+  type: box
+  name: NO. 1
+  label_position: above
+  box:
+  - 1894
+  - 64
+  - 2036
+  - 130
+- id: engine_control_module
+  type: box
+  name: ENGINE CONTROL MODULE (ECM)
+  label_position: none
+  box:
+  - 30
+  - 643
+  - 2049
+  - 781
+  pins:
+    p_4p:
+    - 503
+    - 643
+    p_4c:
+    - 807
+    - 643
+    p_4t:
+    - 1109
+    - 643
+    p_4q:
+    - 1412
+    - 643
+    p_4j:
+    - 1716
+    - 643
+    p_4u:
+    - 2019
+    - 643
+    p_4g:
+    - 397
+    - 781
+    p_4f:
+    - 471
+    - 781
+    p_3b:
+    - 938
+    - 781
+    p_3k:
+    - 1093
+    - 781
+    p_10:
+    - 1246
+    - 781
+    p_30:
+    - 1325
+    - 781
+    p_3g:
+    - 1869
+    - 781
+    p_3n:
+    - 2019
+    - 781
+- id: transmission_control_module
+  type: box
+  name: TRANSMISSION CONTROL MODULE
+  label_position: none
+  box:
+  - 16
+  - 1008
+  - 275
+  - 1286
+- id: mass_air_flow_sensor
+  type: box
+  name: MASS AIR FLOW SENSOR (INCLUDE INTAKE AIR TEMPERATURE SENSOR)
+  label_position: none
+  box:
+  - 813
+  - 1093
+  - 1181
+  - 1197
+  pins:
+    blg_in:
+    - 837
+    - 1093
+    wr_in:
+    - 878
+    - 1093
+    rw_in:
+    - 938
+    - 1093
+    rb_in:
+    - 1093
+    - 1093
+    bl_out:
+    - 1111
+    - 1197
+- id: camshaft_position_sensor
+  type: box
+  name: CAMSHAFT POSITION SENSOR
+  label_position: none
+  box:
+  - 304
+  - 1321
+  - 556
+  - 1445
+  pins:
+    wr:
+    - 324
+    - 1321
+    yl:
+    - 397
+    - 1321
+    w:
+    - 471
+    - 1321
+    blg:
+    - 535
+    - 1321
+- id: engine_coolant_temperature_sensor
+  type: box
+  name: ENGINE COOLANT TEMPERATURE SENSOR
+  label_position: none
+  box:
+  - 1446
+  - 1257
+  - 1596
+  - 1371
+- id: egr_boost_sensor
+  type: box
+  name: EGR BOOST S
+  label_position: none
+  box:
+  - 1817
+  - 1119
+  - 2049
+  - 1224
+  pins:
+    p_bl:
+    - 1842
+    - 1119
+    p_by:
+    - 2019
+    - 1119
+internals:
+- id: egr_vacuum_coil
+  type: coil
+  part_of: egr_solenoid_vacuum
+  pins:
+    left:
+    - 393
+    - 231
+    right:
+    - 503
+    - 231
+- id: egr_vent_coil
+  type: coil
+  part_of: egr_solenoid_vent
+  pins:
+    left:
+    - 697
+    - 231
+    right:
+    - 807
+    - 231
+- id: purge_coil
+  type: coil
+  part_of: purge_solenoid_valve
+  pins:
+    left:
+    - 1001
+    - 231
+    right:
+    - 1109
+    - 231
+- id: idle_air_coil
+  type: coil
+  part_of: idle_air_control_valve
+  pins:
+    left:
+    - 1303
+    - 231
+    right:
+    - 1412
+    - 231
+- id: prc_coil
+  type: coil
+  part_of: prc_solenoid_valve
+  pins:
+    left:
+    - 1607
+    - 231
+    right:
+    - 1716
+    - 231
+- id: fuel_injector_no1_coil
+  type: coil
+  part_of: fuel_injector_no1
+  pins:
+    left:
+    - 1909
+    - 130
+    right:
+    - 2019
+    - 130
+- id: coolant_temp_resistor
+  type: resistor
+  part_of: engine_coolant_temperature_sensor
+  pins:
+    left:
+    - 1484
+    - 1257
+    right:
+    - 1567
+    - 1257
+connectors:
+- id: B1-07
+  axis: v
+  at:
+  - 393
+  - 249
+- id: B1-08
+  axis: v
+  at:
+  - 697
+  - 249
+- id: B1-09
+  axis: v
+  at:
+  - 1001
+  - 249
+- id: B1-10
+  axis: v
+  at:
+  - 1303
+  - 249
+- id: B1-11
+  axis: v
+  at:
+  - 1607
+  - 249
+- id: B1-12
+  axis: v
+  at:
+  - 1909
+  - 138
+- id: X-14a
+  label: X-14
+  axis: v
+  at:
+  - 1909
+  - 321
+  boxed: true
+- id: X-14b
+  label: X-14
+  axis: v
+  at:
+  - 1484
+  - 1099
+  boxed: true
+- id: X-17a
+  label: X-17
+  axis: v
+  at:
+  - 503
+  - 473
+  boxed: true
+- id: X-17b
+  label: X-17
+  axis: v
+  at:
+  - 2019
+  - 473
+  boxed: true
+- id: X-17c
+  label: X-17
+  axis: v
+  at:
+  - 397
+  - 923
+  boxed: true
+- id: X-16a
+  label: X-16
+  axis: v
+  at:
+  - 1412
+  - 473
+  boxed: true
+- id: X-16b
+  label: X-16
+  axis: v
+  at:
+  - 1093
+  - 921
+  boxed: true
+- id: X-16c
+  label: X-16
+  axis: v
+  at:
+  - 1325
+  - 976
+  boxed: true
+- id: X-18a
+  label: X-18
+  axis: v
+  at:
+  - 1246
+  - 923
+  boxed: true
+- id: X-18b
+  label: X-18
+  axis: v
+  at:
+  - 2019
+  - 923
+  boxed: true
+- id: X-35a
+  label: X-35
+  axis: v
+  at:
+  - 604
+  - 1071
+  boxed: true
+- id: X-35b
+  label: X-35
+  axis: v
+  at:
+  - 535
+  - 1139
+  boxed: true
+- id: B1-01a
+  label: B1-01
+  axis: v
+  at:
+  - 503
+  - 626
+- id: B1-01b
+  label: B1-01
+  axis: v
+  at:
+  - 397
+  - 799
+- id: B1-01c
+  label: B1-01
+  axis: v
+  at:
+  - 938
+  - 799
+- id: B1-01d
+  label: B1-01
+  axis: v
+  at:
+  - 1246
+  - 799
+- id: B1-17a
+  label: B1-17
+  axis: v
+  at:
+  - 837
+  - 1077
+- id: B1-17b
+  label: B1-17
+  axis: v
+  at:
+  - 1111
+  - 1212
+- id: B1-18
+  axis: v
+  at:
+  - 1484
+  - 1243
+- id: B1-24
+  axis: v
+  at:
+  - 1842
+  - 1104
+- id: B1-16
+  axis: v
+  at:
+  - 324
+  - 1307
+grounds:
+- id: G
+  kind: harness
+  pins:
+    right:
+    - 88
+    - 1470
+- id: '3'
+  kind: point
+  number: 3
+  at:
+  - 604
+  - 1469
+  radius: 24
+offpages:
+- id: op_65
+  number: 65
+  at:
+  - 1397
+  - 924
+  direction: left
+  text:
+  - HEATED OXYGEN
+  - SENSOR (REAR)
+  - (SECTION B-1a)
+- id: op_6
+  number: 6
+  at:
+  - 1040
+  - 1417
+  direction: right
+  text:
+  - HEATED OXYGEN
+  - SENSOR (FRONT)
+  - (SECTION B-1a)
+labels:
+- text: MAIN RELAY
+  at:
+  - 115
+  - 67
+  halign: center
+- text: (SECTION B-1a)
+  at:
+  - 150
+  - 93
+  halign: center
+- text: '5'
+  at:
+  - 153
+  - 139
+  halign: center
+- text: MAIN RELAY
+  at:
+  - 96
+  - 818
+  halign: center
+- text: (SECTION B-1a)
+  at:
+  - 134
+  - 844
+  halign: center
+- text: '5'
+  at:
+  - 97
+  - 889
+  halign: center
+- text: '23'
+  at:
+  - 97
+  - 1130
+  halign: center
+- text: TRANSMISSION
+  at:
+  - 145
+  - 1168
+  halign: center
+- text: CONTROL
+  at:
+  - 145
+  - 1195
+  halign: center
+- text: MODULE
+  at:
+  - 145
+  - 1221
+  halign: center
+- text: (SECTION H-1)
+  at:
+  - 145
+  - 1247
+  halign: center
+- text: AT
+  at:
+  - 148
+  - 1281
+  halign: center
+- text: '65'
+  at:
+  - 1464
+  - 924
+  halign: center
+- text: HEATED OXYGEN
+  at:
+  - 1620
+  - 876
+  halign: center
+- text: SENSOR (REAR)
+  at:
+  - 1600
+  - 912
+  halign: center
+- text: (SECTION B-1a)
+  at:
+  - 1620
+  - 940
+  halign: center
+- text: '6'
+  at:
+  - 975
+  - 1417
+  halign: center
+- text: HEATED OXYGEN
+  at:
+  - 805
+  - 1382
+  halign: center
+- text: SENSOR (FRONT)
+  at:
+  - 794
+  - 1409
+  halign: center
+- text: (SECTION B-1a)
+  at:
+  - 809
+  - 1434
+  halign: center
+- text: ENGINE CONTROL MODULE (ECM)
+  at:
+  - 1596
+  - 715
+  halign: center
+- text: 4P
+  at:
+  - 503
+  - 671
+  halign: center
+- text: 4C
+  at:
+  - 807
+  - 671
+  halign: center
+- text: 4T
+  at:
+  - 1109
+  - 671
+  halign: center
+- text: 4Q
+  at:
+  - 1412
+  - 671
+  halign: center
+- text: 4J
+  at:
+  - 1716
+  - 671
+  halign: center
+- text: 4U
+  at:
+  - 2019
+  - 671
+  halign: center
+- text: 4G
+  at:
+  - 397
+  - 753
+  halign: center
+- text: 4F
+  at:
+  - 471
+  - 753
+  halign: center
+- text: 3B
+  at:
+  - 938
+  - 753
+  halign: center
+- text: 3K
+  at:
+  - 1093
+  - 753
+  halign: center
+- text: '10'
+  at:
+  - 1246
+  - 753
+  halign: center
+- text: '30'
+  at:
+  - 1325
+  - 753
+  halign: center
+- text: 3G
+  at:
+  - 1869
+  - 753
+  halign: center
+- text: 3N
+  at:
+  - 2019
+  - 753
+  halign: center
+- text: MASS AIR FLOW SENSOR
+  at:
+  - 997
+  - 1112
+  halign: center
+- text: (INCLUDE INTAKE AIR
+  at:
+  - 997
+  - 1139
+  halign: center
+- text: TEMPERATURE SENSOR)
+  at:
+  - 997
+  - 1166
+  halign: center
+- text: CAMSHAFT
+  at:
+  - 428
+  - 1352
+  halign: center
+- text: POSITION
+  at:
+  - 428
+  - 1386
+  halign: center
+- text: SENSOR
+  at:
+  - 428
+  - 1414
+  halign: center
+- text: ENGINE
+  at:
+  - 1636
+  - 1270
+  halign: center
+- text: COOLANT
+  at:
+  - 1646
+  - 1298
+  halign: center
+- text: TEMPERATURE
+  at:
+  - 1660
+  - 1325
+  halign: center
+- text: SENSOR
+  at:
+  - 1650
+  - 1352
+  halign: center
+- text: EGR BOOST S
+  at:
+  - 1950
+  - 1172
+  halign: center
+- text: D
+  at:
+  - 631
+  - 1075
+  halign: center
+- text: C
+  at:
+  - 520
+  - 1161
+  halign: center
+- text: A
+  at:
+  - 586
+  - 1164
+  halign: center
+- text: B
+  at:
+  - 648
+  - 1164
+  halign: center
+- text: B
+  at:
+  - 1083
+  - 1372
+  halign: center
+- text: A
+  at:
+  - 1307
+  - 1364
+  halign: center
+- text: D
+  at:
+  - 1384
+  - 1364
+  halign: center
+- text: O
+  at:
+  - 788
+  - 503
+  halign: center
+- text: H
+  at:
+  - 2038
+  - 494
+  halign: center
+- text: F
+  at:
+  - 1498
+  - 1126
+  halign: center
+- text: MT
+  at:
+  - 1191
+  - 1015
+  halign: center
+- text: MT
+  at:
+  - 764
+  - 1226
+  halign: center
+wires:
+- id: w_feed_5
+  from:
+  - 152
+  - 203
+  to: splice:sp_rail_393
+  waypoints:
+  - - 152
+    - 435
+  color: W/R
+  zones:
+  - zone: F
+  verified: false
+- id: w_rail_393_697
+  from: splice:sp_rail_393
+  to: splice:sp_rail_697
+  verified: false
+- id: w_rail_697_1001
+  from: splice:sp_rail_697
+  to: splice:sp_rail_1001
+  verified: false
+- id: w_rail_1001_1303
+  from: splice:sp_rail_1001
+  to: splice:sp_rail_1303
+  verified: false
+- id: w_rail_1303_1607
+  from: splice:sp_rail_1303
+  to: splice:sp_rail_1607
+  verified: false
+- id: w_rail_1607_spinj
+  from: splice:sp_rail_1607
+  to: splice:sp_inj
+  waypoints:
+  - - 1909
+    - 435
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-14a
+  verified: false
+- id: w_inj_left
+  from: fuel_injector_no1_coil.left
+  to: splice:sp_inj
+  color: W/R
+  zones:
+  - zone: INJ
+  connectors:
+  - B1-12
+  verified: false
+- id: w_inj_branch
+  from: splice:sp_inj
+  to:
+  - 2049
+  - 285
+  verified: false
+- id: w_egr_vac_l
+  from: egr_vacuum_coil.left
+  to: splice:sp_rail_393
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - B1-07
+  verified: false
+- id: w_egr_vent_l
+  from: egr_vent_coil.left
+  to: splice:sp_rail_697
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - B1-08
+  verified: false
+- id: w_purge_l
+  from: purge_coil.left
+  to: splice:sp_rail_1001
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - B1-09
+  verified: false
+- id: w_idle_l
+  from: idle_air_coil.left
+  to: splice:sp_rail_1303
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - B1-10
+  verified: false
+- id: w_prc_l
+  from: prc_coil.left
+  to: splice:sp_rail_1607
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - B1-11
+  verified: false
+- id: w_egr_vac_r
+  from: egr_vacuum_coil.right
+  to: engine_control_module.p_4p
+  color: Y/W
+  zones:
+  - zone: F
+    until: X-17a
+  - zone: F2
+    after: X-17a
+  connectors:
+  - B1-07
+  - X-17a
+  - B1-01a
+  verified: false
+- id: w_egr_vent_r
+  from: egr_vent_coil.right
+  to: engine_control_module.p_4c
+  color: Y
+  zones:
+  - zone: F
+    until: X-17a
+  - zone: F2
+    after: X-17a
+  connectors:
+  - B1-08
+  - X-17a
+  - B1-01a
+  verified: false
+- id: w_purge_r
+  from: purge_coil.right
+  to: engine_control_module.p_4t
+  color: Y/R
+  zones:
+  - zone: F
+    until: X-17a
+  - zone: F2
+    after: X-17a
+  connectors:
+  - B1-09
+  - X-17a
+  - B1-01a
+  verified: false
+- id: w_idle_r
+  from: idle_air_coil.right
+  to: engine_control_module.p_4q
+  color: L/O
+  zones:
+  - zone: F
+    until: X-16a
+  - zone: F2
+    after: X-16a
+  connectors:
+  - B1-10
+  - X-16a
+  - B1-01a
+  verified: false
+- id: w_prc_r
+  from: prc_coil.right
+  to: engine_control_module.p_4j
+  color: Y/G
+  zones:
+  - zone: F
+    until: X-16a
+  - zone: F2
+    after: X-16a
+  connectors:
+  - B1-11
+  - X-16a
+  - B1-01a
+  verified: false
+- id: w_inj_right
+  from: fuel_injector_no1_coil.right
+  to: engine_control_module.p_4u
+  color: Y
+  zones:
+  - zone: INJ
+    until: X-14a
+  - zone: F
+    after: X-14a
+    until: X-17b
+  - zone: F2
+    after: X-17b
+  connectors:
+  - B1-12
+  - X-14a
+  - X-17b
+  - B1-01a
+  verified: false
+- id: w_4g_yl
+  from: engine_control_module.p_4g
+  to: camshaft_position_sensor.yl
+  color: Y/L
+  zones:
+  - zone: F2
+    until: X-17c
+  - zone: F
+    after: X-17c
+  connectors:
+  - B1-01b
+  - X-17c
+  - B1-16
+  verified: false
+- id: w_4f_top
+  from: engine_control_module.p_4f
+  to: splice:sp_w_471
+  color: W
+  zones:
+  - zone: F2
+    until: X-17c
+  - zone: F
+    after: X-17c
+  connectors:
+  - B1-01b
+  - X-17c
+  verified: false
+- id: w_4f_bottom
+  from: splice:sp_w_471
+  to: camshaft_position_sensor.w
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - B1-16
+  verified: false
+- id: w_w_23
+  from:
+  - 97
+  - 1066
+  to: splice:sp_w_471
+  waypoints:
+  - - 97
+    - 1036
+  color: W
+  zones:
+  - zone: F
+  verified: false
+- id: w_wr_324
+  from: splice:sp_wr_324
+  to: camshaft_position_sensor.wr
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - B1-16
+  verified: false
+- id: w_wr_main
+  from:
+  - 97
+  - 953
+  to: splice:sp_wr_324
+  waypoints:
+  - - 97
+    - 980
+  verified: false
+- id: w_wr_maf
+  from: splice:sp_wr_324
+  to: mass_air_flow_sensor.wr_in
+  waypoints:
+  - - 878
+    - 980
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - B1-17a
+  verified: false
+- id: w_pin10_blg
+  from: splice:sp_blg_604
+  to: engine_control_module.p_10
+  waypoints:
+  - - 666
+    - 1105
+  - - 666
+    - 1278
+  - - 1246
+    - 1278
+  color: B/LG
+  zones:
+  - zone: F
+    until: X-18a
+  - zone: F2
+    after: X-18a
+  connectors:
+  - X-35b
+  - X-18a
+  - B1-01d
+  verified: false
+- id: w_blg_maf
+  from: mass_air_flow_sensor.blg_in
+  to: splice:sp_blg_604
+  waypoints:
+  - - 837
+    - 1036
+  - - 604
+    - 1036
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - B1-17a
+  - X-35a
+  verified: false
+- id: w_blg_left
+  from: splice:sp_blg_604
+  to: camshaft_position_sensor.blg
+  waypoints:
+  - - 535
+    - 1105
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - X-35b
+  - B1-16
+  verified: false
+- id: w_blg_down
+  from: splice:sp_blg_604
+  to: ground:3
+  color: B/LG
+  zones:
+  - zone: F
+  connectors:
+  - X-35b
+  verified: false
+- id: w_maf_rw
+  from: engine_control_module.p_3b
+  to: mass_air_flow_sensor.rw_in
+  color: R/W
+  zones:
+  - zone: F2
+    until: X-17c
+  - zone: F
+    after: X-17c
+  connectors:
+  - B1-01c
+  - X-17c
+  - B1-17a
+  verified: false
+- id: w_maf_rb
+  from: engine_control_module.p_3k
+  to: mass_air_flow_sensor.rb_in
+  color: R/B
+  zones:
+  - zone: F2
+    until: X-16b
+  - zone: F
+    after: X-16b
+  connectors:
+  - B1-01c
+  - X-16b
+  - B1-17a
+  verified: false
+- id: w_maf_bl
+  from: mass_air_flow_sensor.bl_out
+  to: splice:sp_bus_1111
+  color: B/L
+  zones:
+  - zone: F
+  connectors:
+  - B1-17b
+  verified: false
+- id: w_pin30_top
+  from: engine_control_module.p_30
+  to: splice:sp_65
+  color: B/L
+  zones:
+  - zone: F2
+  connectors:
+  - B1-01d
+  verified: false
+- id: w_65
+  from: splice:sp_65
+  to: offpage:op_65
+  verified: false
+- id: w_pin30_mid
+  from: splice:sp_65
+  to: splice:sp_bl_1325
+  color: B/L
+  zones:
+  - zone: F2
+    until: X-16c
+  - zone: F
+    after: X-16c
+  connectors:
+  - X-16c
+  verified: false
+- id: w_bl_egr
+  from: splice:sp_bl_1325
+  to: egr_boost_sensor.p_bl
+  waypoints:
+  - - 1842
+    - 1012
+  color: B/L
+  zones:
+  - zone: F
+  connectors:
+  - B1-24
+  verified: false
+- id: w_pin30_bot
+  from: splice:sp_bl_1325
+  to: splice:sp_bus_1325
+  color: B/L
+  zones:
+  - zone: F
+  verified: false
+- id: w_pin3g_lw
+  from: engine_control_module.p_3g
+  to: coolant_temp_resistor.right
+  waypoints:
+  - - 1869
+    - 1057
+  - - 1567
+    - 1057
+  color: L/W
+  zones:
+  - zone: F2
+    until: X-16c
+  - zone: F
+    after: X-16c
+    until: X-14b
+  - zone: INJ
+    after: X-14b
+  connectors:
+  - B1-01d
+  - X-16c
+  - X-14b
+  - B1-18
+  verified: false
+- id: w_pin3n_by
+  from: engine_control_module.p_3n
+  to: egr_boost_sensor.p_by
+  color: B/Y
+  zones:
+  - zone: F2
+    until: X-18b
+  - zone: F
+    after: X-18b
+  connectors:
+  - B1-01d
+  - X-18b
+  - B1-24
+  verified: false
+- id: w_bus_6
+  from: offpage:op_6
+  to: splice:sp_bus_1111
+  verified: false
+- id: w_bus_1111_1325
+  from: splice:sp_bus_1111
+  to: splice:sp_bus_1325
+  verified: false
+- id: w_bus_1325_1402
+  from: splice:sp_bus_1325
+  to: splice:sp_bus_1402
+  verified: false
+- id: w_bus_1402_edge
+  from: splice:sp_bus_1402
+  to:
+  - 2049
+  - 1417
+  verified: false
+- id: w_bl_coolant
+  from: splice:sp_bus_1402
+  to: coolant_temp_resistor.left
+  waypoints:
+  - - 1402
+    - 1057
+  - - 1484
+    - 1057
+  color: B/L
+  zones:
+  - zone: F
+    until: X-14b
+  - zone: INJ
+    after: X-14b
+  connectors:
+  - X-14b
+  - B1-18
+  verified: false
+- id: w_gnd_rail_l
+  from: ground:G.right
+  to: ground:3
+  verified: false
+- id: w_gnd_rail_r
+  from: ground:3
+  to:
+  - 2049
+  - 1469
+  verified: false
+crossings:
+- wires:
+  - w_rail_393_697
+  - w_egr_vac_r
+  at:
+  - 503
+  - 435
+- wires:
+  - w_rail_697_1001
+  - w_egr_vent_r
+  at:
+  - 807
+  - 435
+- wires:
+  - w_rail_1001_1303
+  - w_purge_r
+  at:
+  - 1109
+  - 435
+- wires:
+  - w_rail_1303_1607
+  - w_idle_r
+  at:
+  - 1412
+  - 435
+- wires:
+  - w_rail_1607_spinj
+  - w_prc_r
+  at:
+  - 1716
+  - 435
+- wires:
+  - w_wr_maf
+  - w_4g_yl
+  at:
+  - 397
+  - 980
+- wires:
+  - w_wr_maf
+  - w_4f_top
+  at:
+  - 471
+  - 980
+- wires:
+  - w_w_23
+  - w_wr_324
+  at:
+  - 324
+  - 1036
+- wires:
+  - w_w_23
+  - w_4g_yl
+  at:
+  - 397
+  - 1036
+- wires:
+  - w_pin3g_lw
+  - w_bl_egr
+  at:
+  - 1842
+  - 1057
+- wires:
+  - w_pin10_blg
+  - w_maf_bl
+  at:
+  - 1111
+  - 1278
+- wires:
+  - w_inj_branch
+  - w_inj_right
+  at:
+  - 2019
+  - 285
+unreadable: []
+omitted:
+- what: 'Everything to the right of the clipped right edge (x >= 2050): continuation of the ECM top and bottom rails, the B/LG (F) B1-01a and B1-01d dashed connector links (and any further pins of those connectors), the X-14a, X-17b, X-18b and B1-24 dashed links, the W/R injector branch from splice sp_inj (y 284) to whatever it feeds, the right part of the EGR BOOST SENSOR box and its caption, the unlabelled bottom-bus connector group''s remaining pins/label, the bottom sensor bus (y 1417) and the bottom ground rail (y 1469), and any other components, captions or connections on that side.'
+  where: right edge x=2049/2050, full height; ink touches the edge at y 17-21, 283-285, 640-644, 778-783, 929-931, 1111-1123, 1163-1181, 1219-1224, 1389-1398, 1415-1418 and 1467-1470
+  why: source image clipped at right edge — not reconstructed (clipped-source policy)
+- what: EGR BOOST SENSOR box right-hand part and the rest of its caption; only 'EGR BOOST S' (S partly clipped) is visible; declared component name/caption is the visible fragment only and any pins/wiring to the right of the visible two top pins are absent
+  where: box x 1817-2049+, y 1119-1224; caption inside at y~1160-1185
+  why: source image clipped at right edge — full caption and rest of box not visible
+- what: 'Thick black corner line at the top right: horizontal segment y~19 from x=1875 to the clipped edge plus vertical segment x~1877 down to y~75 (unidentified frame/box corner, does not enclose anything visible)'
+  where: x 1875-2049, y 17-75
+  why: source image clipped at right edge; structure cut off and identity unknown — not modelled
+- what: 'Unlabelled connector group on the bottom sensor bus: chevrons on wires x=1111, 1325 and 1402 at y~1390 with printed pin letters B, A, D, linked by dashed double lines y~1389-1398 that continue to the clipped right edge; no printed connector id is visible. The letters are in `labels`; the three wires pass untagged because a connector cannot be declared without a readable id'
+  where: bottom centre/right, x 1095-2049, y 1378-1398
+  why: no readable printed connector id (label absent or clipped); schema has no way to mark an id-less/clipped connector
+- what: 'Off-page references with downward/upward arrows: two downward arrows circle 5 (MAIN RELAY, SECTION B-1a) at [153,139] and [97,889] and the upward arrow circle 23 (TRANSMISSION CONTROL MODULE, SECTION H-1) at [97,1130]. Modelled as bare-coordinate wire ends at the arrow tips ([152,203], [97,953], [97,1066]) with circle numbers and captions in `labels`; the filled triangles and circles themselves are not drawn'
+  where: 'left side: x 74-176, y 117-203; x 74-121, y 866-953; x 74-121, y 1066-1153'
+  why: schema v2 offpage.direction allows only left|right; these arrows point down/down/up
+- what: 'Three current-flow arrows: two down-pointing arrows beside wires w_4g_yl (x~377) and w_4f_bottom (x~450) at y~1190-1233, and one up-pointing arrow beside the x=1325 wire at x~1307, y~902-947'
+  where: beside x=397 and x=471 between y 1190-1233; left of x=1325 at y 902-947
+  why: schema v2 has no free-standing arrow annotation primitive (same convention as air-bag-system / cruise-control-system)
+- what: 'Two ''MT'' annotations with leader arrows: ''MT'' with arrow to the B/LG wire x=1246 at (1246, 965); ''MT'' with arrow to the B/LG (F) corner at (666, 1273). The ''MT'' texts are in `labels`; the leader arrows are not drawn'
+  where: x 1145-1246, y 988-1025 and x 666-780, y 1205-1240
+  why: schema v2 has no leader-line / annotation-arrow primitive
+- what: 'Dashed connector link lines (pairs of dashed lines beside/behind the chevron groups) for all connector occurrences: B1-07..B1-12, X-14a, X-14b, X-17a/b/c, X-16a/b/c, X-18a/b, X-35a/b, B1-01a/b/c/d, B1-17a/b, B1-18, B1-24, B1-16'
+  where: beside each chevron group (e.g. y~249, 138, 321, 473, 626, 799, 923, 976, 1071, 1077, 1099, 1104, 1139, 1212, 1243, 1307)
+  why: schema v2 has no connector-link line element; each connector occurrence is one entry with a single `at` chevron
+- what: ECM box scroll-shaped left end (S-curve joining the top rail at x~44,y 643 to the bottom rail at x~44,y 781, reaching x~30) and its thick-rail line weight
+  where: x 30-95, y 640-783
+  why: schema v2 box is a plain rectangle; the scroll shape is not representable
+- what: 'ENGINE COOLANT TEMPERATURE SENSOR internal wiring/oval outline: oval thermistor outline around the zigzag at x~1458-1510, y~1268-1355 and the return wire from the zigzag bottom along y~1358 to x=1567; modelled only as resistor internal coolant_temp_resistor with pins at the box top edge'
+  where: inside component engine_coolant_temperature_sensor, box [1446,1257,1596,1371]
+  why: schema v2 has no oval/thermistor outline primitive; the resistor internal carries the two pins
+- what: Dashed line style of the TRANSMISSION CONTROL MODULE enclosure (modelled as a plain-box component transmission_control_module) and the dash gap carrying the 'AT' caption on its bottom border
+  where: box [16,1008,275,1286], bottom edge y~1286
+  why: schema v2 boxes are drawn solid with no dashed style or interrupted-border support

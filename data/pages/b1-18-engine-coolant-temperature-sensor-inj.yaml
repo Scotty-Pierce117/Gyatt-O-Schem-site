@@ -1,0 +1,53 @@
+schema: 2
+page:
+  id: b1-18-engine-coolant-temperature-sensor-inj
+  title: B1-18 Engine Coolant Temperature Sensor (INJ)
+  source_page: 3447
+  image_size:
+  - 224
+  - 140
+  status: partial
+  verified: false
+components:
+- id: engine_coolant_temperature_sensor
+  type: box
+  name: ENGINE COOLANT TEMPERATURE SENSOR
+  box:
+  - 8
+  - 18
+  - 205
+  - 133
+  label_position: none
+labels:
+- text: B/L
+  at:
+  - 69
+  - 76
+  size: 20
+  halign: center
+- text: L/W
+  at:
+  - 143
+  - 76
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: Rounded / stadium-shaped outer housing shell and inset inner shell contour (only the plain outer rectangle [8, 18, 205, 133] is carried by the `box` component)
+  where: 'Outer shell walls ~3 px thick: leftmost x 8-10 at y 66-86 curving up to the top wall y 18-21 (x ~50-164) and down to the bottom wall y 129-133 (x ~46-164); rightmost x 202-205 at y 62-88 curving into the same top/bottom walls. Inner contour (inset ~12-15 px): top arch y 32-35 across x ~50-157 curving down at both ends into the cavity block upper corners; bottom arch y 116-119 across x ~50-160 curving up into the cavity block lower corners; curved left arc passing x 22-25 at y 63-70 and y 82-88, curved right arc passing x 186-190 at y 58-68 and y 82-92.'
+  why: Schema v2 has no connector-face / housing-outline element; the `box` component draws only a plain rectangle, so the rounded shell and inner contour arcs are not expressible.
+- what: Three rectangular keyway / latch notches stepping from the inner contour out toward the outer wall (left, right and bottom-centre)
+  where: 'Left notch: vertical edge x 12-14, y 68-84, top edge y 68-70 and bottom edge y 82-84 spanning x 12-24. Right notch: vertical edge x 197-200, y 68-83, top edge y 67-69 and bottom edge y 81-83 spanning x 188-200. Bottom-centre notch: vertical sides x 98-100 and x 112-114 from y 116 down to y 125, bottom edge y 124-127 spanning x 98-114.'
+  why: Schema v2 has no element for notches / tabs on a connector-face outline; they are non-text graphical features and are described here rather than modelled.
+- what: Raised rectangular top tab on the top wall carrying a crossed-square (X) box mark (rectangle with an interior X / opposed-triangle motif, no text)
+  where: 'Top tab outer x 91-122, y 5-21: top edge y 5-7 (x 92-122), left wall x 91-94, right wall x 119-122, bottom merges with the outer top wall y 19-21. Crossed box inside: inner frame x ~98-115, y ~8-18 with diagonals crossing at ~(106, 14). Same crossed-box mark as on sibling strips b1-12 and b1-13.'
+  why: Schema v2 has no connector-tab / latch element, and the crossed box is a non-text drawing mark with no printed legend on this strip; its meaning is not stated, so it is neither transcribed as text nor interpreted as a connection.
+- what: Cavity block chamfered corners, heavy wall strokes and the single full-height vertical cavity divider wall
+  where: 'Cavity block outer bounds ~[30, 44, 184, 107]: left wall x 32-34 (y 47-105), right wall x 178-181 (y 44-106), top wall y 46-49 (x 32-182, with sloped corners around (34-40, 44-47) and (174-180, 44-47)), bottom wall y 101-104 (x 30-182, with sloped corners around (27-34, 97-102) and (178-184, 97-102)). Vertical divider x 105-107, y 46-104, joining the top and bottom walls and splitting the face into two cavities.'
+  why: Schema v2 has no element for internal dividers or bevelled walls of a connector-face / component box.
+- what: Cavity / terminal pin positions and their wire-colour assignments (two side-by-side cavities, one colour code per cavity)
+  where: Left cavity interior x 35-104, y 50-101 (printed B/L, ink bbox x 44-94, y 64-88); right cavity interior x 108-177, y 50-101 (printed L/W, ink bbox x 118-168, y 63-88).
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule, so the two legible cavity colour codes are kept as free-standing `labels` and no electrical connection or terminal mapping is inferred.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: 'Not present anywhere in the 224x140 image; the only printed text is the two cavity codes B/L and L/W (margins blank: cols 0-7 and 206-223, rows 0-4 and 134-139 carry no ink).'
+  why: The "B1-18 Engine Coolant Temperature Sensor (INJ)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices, off-page references or crossings are drawn, so `wires` is empty and no component `pins` are declared; the cavity-to-terminal mapping is not inferred.

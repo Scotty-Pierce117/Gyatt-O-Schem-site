@@ -1,0 +1,56 @@
+schema: 2
+page:
+  id: b1-15-fuel-injector-no-4-inj
+  title: B1-15 Fuel Injector No.4 (INJ)
+  source_page: 3447
+  image_size:
+  - 192
+  - 106
+  status: partial
+  verified: false
+components:
+- id: fuel_injector_no_4
+  type: box
+  name: FUEL INJECTOR NO.4
+  box:
+  - 6
+  - 42
+  - 181
+  - 99
+  label_position: none
+labels:
+- text: G
+  at:
+  - 57
+  - 70
+  size: 20
+  halign: center
+- text: W/R
+  at:
+  - 130
+  - 70
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Connector housing outline detail: heavy rectangular body walls and serrated / knurled tick marks along the inside of the bottom wall (plus a few 1-px ticks on the inside of the right wall); only the plain outer rectangle [6, 42, 181, 99] is carried by the `box` component'
+  where: body walls at x 20-22 (left), x 165-167 (right), y 42-44 (top), y 97-99 (bottom); bottom-wall tick marks along row y 96, x ~32-159; right-wall ticks at x 168, y ~56, 60, 70 (and 1-px bumps at x 164, y ~76, 84)
+  why: Schema v2 `box` components are plain rectangles only; wall thickness, serrations and stroke detail are not expressible.
+- what: Trapezoidal top shroud rising from the top wall of the housing body (flat top edge with two inward-sloping shoulders)
+  where: top flat edge y 5-8, x 56-132; left slant from (~56, 5) down-left to (~39, 41); right slant from (~131, 5) down-right to (~149, 41); base sits on the body top wall y 42; interior blank apart from the latch block
+  why: Schema v2 has no trapezoid / shroud / tab element for component housings.
+- what: Top-centre raised latch block with internal crossed / bowtie-shaped latch mark
+  where: block outer rectangle x 79-108, y 28-42 (top edge y 28-30 x 80-108; side walls x 79-82 and x 106-108; bottom open onto the body top wall y 42); inner mark x 83-103, y 31-41 (solid central bar x 86-102 at y 34-38, pinched to x 90-98 at y 36-37, diagonal wedges fanning out to the corners)
+  why: Schema v2 has no tab / notch / latch element for component housings.
+- what: Chamfered corners of the side ears (lobes) on the left and right of the housing body (the ears' outer extents are included in the box rectangle [6, 42, 181, 99]; only the chamfer shapes are omitted)
+  where: left ear x 6-20, y 43-96, outer vertical wall x 6-8 (y 51-90) with chamfered top-left and bottom-left corners joining the body left wall x 20; right ear x 167-181, y 44-96, outer vertical wall x 178-181 (y 51-90) with chamfered top-right and bottom-right corners joining the body right wall x 167
+  why: Schema v2 `box` components are square-cornered plain rectangles, so the 45-degree ear chamfers cannot be expressed.
+- what: Internal vertical cavity divider wall
+  where: x 92-95, y 42-99 (splits the housing interior into left cavity x 23-91 and right cavity x 96-164, both y 45-96)
+  why: Schema v2 has no element for internal dividers of a connector-face / component box.
+- what: Cavity/terminal pin positions and their wire-colour assignments (2 side-by-side cavities, one colour code per cavity)
+  where: left cavity x 23-91, y 45-96 (G); right cavity x 96-164, y 45-96 (W/R)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule, so the colour codes are kept as free-standing `labels` and no electrical connection is inferred.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 192x106 image; the only printed content is the housing/shroud/latch/ear/divider drawing and the two cavity codes G and W/R
+  why: The "B1-15 Fuel Injector No.4 (INJ)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared; the cavity-to-terminal mapping is not inferred.

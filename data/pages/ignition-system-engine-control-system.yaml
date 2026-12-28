@@ -1,0 +1,1503 @@
+schema: 2
+page:
+  id: ignition-system-engine-control-system
+  title: Ignition System, Engine Control System
+  source_page: 3447
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+splices:
+- id: sp_main_in
+  at:
+  - 363
+  - 88
+  radius: 7
+- id: sp_btn
+  at:
+  - 542
+  - 88
+  radius: 7
+- id: sp_wr
+  at:
+  - 1752
+  - 582
+  radius: 8
+- id: sp_fuse
+  at:
+  - 1098
+  - 272
+  radius: 8
+- id: sp_ig
+  at:
+  - 1098
+  - 460
+  radius: 8
+- id: sp_l
+  at:
+  - 1098
+  - 990
+  radius: 8
+- id: sp_gn_top
+  at:
+  - 125
+  - 859
+  radius: 8
+- id: sp_gn_bot
+  at:
+  - 125
+  - 984
+  radius: 8
+- id: sp_b_rail
+  at:
+  - 388
+  - 1079
+  radius: 8
+- id: sp_sh1
+  at:
+  - 1642
+  - 831
+  radius: 8
+- id: sp_sh2
+  at:
+  - 1965
+  - 831
+  radius: 8
+- id: sp_sh3
+  at:
+  - 1642
+  - 1042
+  radius: 8
+- id: sp_sh4
+  at:
+  - 1965
+  - 1042
+  radius: 8
+- id: sp_o2_heater
+  at:
+  - 1566
+  - 1081
+  radius: 8
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 22
+  - 36
+  - 152
+  - 102
+  pins:
+    neg:
+    - 52
+    - 102
+    pos:
+    - 152
+    - 88
+- id: main_relay
+  type: box
+  name: MAIN RELAY
+  label_lines:
+  - MAIN
+  - RELAY
+  label_position: none
+  box:
+  - 186
+  - 241
+  - 310
+  - 457
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: none
+  box:
+  - 1346
+  - 194
+  - 1603
+  - 322
+  pins:
+    feed:
+    - 1517
+    - 194
+    out:
+    - 1497
+    - 322
+- id: engine_control_module
+  type: box
+  name: ENGINE
+  label_position: none
+  box:
+  - 1381
+  - 641
+  - 2050
+  - 780
+  pins:
+    4n:
+    - 1381
+    - 677
+    4r:
+    - 1381
+    - 746
+    3m:
+    - 1470
+    - 780
+    3c:
+    - 1628
+    - 780
+- id: heated_oxygen_sensor
+  type: box
+  name: HEATED OXYGEN SENSOR (FRONT)
+  label_lines:
+  - HEATED
+  - OXYGEN
+  - SENSOR
+  - (FRONT)
+  label_position: none
+  box:
+  - 1530
+  - 1131
+  - 1682
+  - 1251
+- id: ignition_coil_1
+  type: box
+  name: IGNITION COIL
+  label_position: none
+  box:
+  - 326
+  - 1244
+  - 706
+  - 1298
+  pins:
+    left:
+    - 388
+    - 1244
+    mid:
+    - 526
+    - 1244
+    right:
+    - 666
+    - 1244
+- id: ignition_coil_2
+  type: box
+  name: IGNITION COIL
+  label_position: none
+  box:
+  - 758
+  - 1244
+  - 1136
+  - 1298
+  pins:
+    left:
+    - 818
+    - 1244
+    mid:
+    - 958
+    - 1244
+    right:
+    - 1097
+    - 1244
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 407
+    - 88
+    right:
+    - 495
+    - 88
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 591
+    - 88
+    right:
+    - 681
+    - 88
+- id: fuel_inj_fuse
+  type: fuse
+  name: FUEL INJ
+  rating: 30A
+  pins:
+    left:
+    - 407
+    - 188
+    right:
+    - 496
+    - 188
+- id: room_fuse
+  type: fuse
+  name: ROOM
+  rating: 10A
+  pins:
+    left:
+    - 1889
+    - 86
+    right:
+    - 1948
+    - 86
+- id: engine_fuse
+  type: fuse
+  name: ENGINE
+  rating: 15A
+  pins:
+    left:
+    - 979
+    - 272
+    right:
+    - 1040
+    - 272
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    left:
+    - 1157
+    - 272
+    right:
+    - 1220
+    - 272
+- id: main_relay_contact
+  type: contact
+  part_of: main_relay
+  pins:
+    left:
+    - 213
+    - 281
+    right:
+    - 263
+    - 281
+  state: open
+  closes_when:
+    coil: main_relay_coil
+    state: energized
+- id: main_relay_coil
+  type: coil
+  part_of: main_relay
+  pins:
+    left:
+    - 213
+    - 418
+    right:
+    - 263
+    - 418
+- id: main_relay_diode
+  type: diode
+  part_of: main_relay
+  pins:
+    cathode:
+    - 274
+    - 418
+    anode:
+    - 293
+    - 418
+- id: o2_heater
+  type: resistor
+  part_of: heated_oxygen_sensor
+  pins:
+    top:
+    - 1566
+    - 1131
+    bottom:
+    - 1566
+    - 1251
+- id: o2_sensor_element
+  type: resistor
+  part_of: heated_oxygen_sensor
+  pins:
+    top:
+    - 1629
+    - 1131
+    bottom:
+    - 1629
+    - 1251
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 320
+  - 88
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 783
+  - 88
+  boxed: true
+- id: X-01
+  axis: h
+  at:
+  - 596
+  - 188
+  boxed: true
+- id: X-10
+  axis: h
+  at:
+  - 593
+  - 418
+  boxed: true
+- id: X-08
+  axis: h
+  at:
+  - 1406
+  - 583
+  boxed: true
+- id: X-16a
+  label: X-16
+  axis: h
+  at:
+  - 1894
+  - 582
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1725
+  - 86
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: v
+  at:
+  - 942
+  - 386
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1517
+  - 175
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1497
+  - 342
+  boxed: true
+- id: B1-02a
+  label: B1-02
+  axis: h
+  at:
+  - 166
+  - 281
+- id: B1-02b
+  label: B1-02
+  axis: h
+  at:
+  - 337
+  - 281
+- id: X-09
+  axis: v
+  at:
+  - 125
+  - 925
+  boxed: true
+- id: X-12a
+  label: X-12
+  axis: v
+  at:
+  - 273
+  - 925
+  boxed: true
+- id: X-12b
+  label: X-12
+  axis: v
+  at:
+  - 423
+  - 925
+  boxed: true
+- id: X-16b
+  label: X-16
+  axis: v
+  at:
+  - 666
+  - 803
+  boxed: true
+- id: X-15
+  axis: v
+  at:
+  - 666
+  - 926
+  boxed: true
+- id: B1-01a
+  label: B1-01
+  axis: h
+  at:
+  - 1363
+  - 677
+- id: B1-01b
+  label: B1-01
+  axis: v
+  at:
+  - 1470
+  - 795
+- id: X-18
+  axis: v
+  at:
+  - 1470
+  - 940
+  boxed: true
+- id: X-16c
+  label: X-16
+  axis: v
+  at:
+  - 1628
+  - 937
+  boxed: true
+- id: X-24
+  axis: h
+  at:
+  - 1910
+  - 1081
+  boxed: true
+- id: B1-06a
+  label: B1-06
+  axis: v
+  at:
+  - 1566
+  - 1108
+- id: B1-06b
+  label: B1-06
+  axis: v
+  at:
+  - 1566
+  - 1266
+- id: X-34
+  axis: v
+  at:
+  - 1629
+  - 1400
+  boxed: true
+- id: X-30
+  axis: h
+  at:
+  - 1914
+  - 1311
+  boxed: true
+- id: B1-03
+  label: B1-03
+  axis: v
+  at:
+  - 388
+  - 1220
+- id: B1-04
+  label: B1-04
+  axis: v
+  at:
+  - 818
+  - 1220
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 52
+    - 1450
+    right:
+    - 84
+    - 1470
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 126
+  - 1487
+  radius: 21
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 170
+  - 1487
+  radius: 21
+- id: '6'
+  kind: point
+  number: 6
+  at:
+  - 250
+  - 1487
+  radius: 21
+offpages:
+- id: op_64
+  number: 64
+  at:
+  - 568
+  - 348
+  direction: right
+  text:
+  - GENERATOR
+  - (SECTION A-1, 2)
+- id: op_63
+  number: 63
+  at:
+  - 568
+  - 531
+  direction: right
+  text:
+  - COOLING FAN RELAY
+  - (SECTION B-3)
+- id: op_5
+  number: 5
+  at:
+  - 1828
+  - 362
+  direction: right
+  bracket: true
+  text:
+  - FUEL INJE
+  - SOLENOID
+  - CAMSHAFT
+  - MASS AIR
+  - (SECTION
+  - FUEL PUMP
+  - (SECTION
+  - DATA LINK
+  - (SECTION
+- id: op_65
+  number: 65
+  at:
+  - 1765
+  - 1368
+  direction: right
+  bracket: true
+  text:
+  - ENGINE CONTRO
+  - MODULE (ECM)
+  - (SECTION B-1b
+- id: op_6
+  number: 6
+  at:
+  - 1765
+  - 1425
+  direction: right
+  text:
+  - ENGINE CONTRO
+  - MODULE (ECM)
+  - (SECTION B-1b
+labels:
+- text: BATTERY
+  at:
+  - 85
+  - 18
+  halign: center
+- text: MAIN FUSE BLOCK
+  at:
+  - 430
+  - 28
+  halign: center
+- text: MAIN
+  at:
+  - 422
+  - 60
+  halign: center
+- text: 80A
+  at:
+  - 432
+  - 112
+  halign: center
+- text: BTN
+  at:
+  - 600
+  - 60
+  halign: center
+- text: 40A
+  at:
+  - 600
+  - 112
+  halign: center
+- text: FUEL INJ
+  at:
+  - 445
+  - 158
+  halign: center
+- text: 30A
+  at:
+  - 432
+  - 214
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1905
+  - 20
+  halign: center
+- text: ROOM
+  at:
+  - 1905
+  - 56
+  halign: center
+- text: 10A
+  at:
+  - 1905
+  - 112
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1085
+  - 203
+  halign: center
+- text: ENGINE
+  at:
+  - 990
+  - 241
+  halign: center
+- text: 15A
+  at:
+  - 990
+  - 315
+  halign: center
+- text: METER
+  at:
+  - 1180
+  - 241
+  halign: center
+- text: 15A
+  at:
+  - 1180
+  - 315
+  halign: center
+- text: MAIN
+  at:
+  - 250
+  - 170
+  halign: center
+- text: RELAY
+  at:
+  - 250
+  - 198
+  halign: center
+- text: IGNITION
+  at:
+  - 1635
+  - 248
+  halign: left
+- text: SWITCH
+  at:
+  - 1635
+  - 278
+  halign: left
+- text: D
+  at:
+  - 1390
+  - 214
+  halign: center
+- text: B2
+  at:
+  - 1434
+  - 222
+  halign: center
+- text: C
+  at:
+  - 1497
+  - 214
+  halign: center
+- text: B1
+  at:
+  - 1540
+  - 222
+  halign: center
+- text: ST
+  at:
+  - 1378
+  - 252
+  halign: center
+- text: 'OFF'
+  at:
+  - 1470
+  - 287
+  halign: center
+- text: 'OFF'
+  at:
+  - 1580
+  - 241
+  halign: center
+- text: IG2
+  at:
+  - 1405
+  - 299
+  halign: center
+- text: IG1
+  at:
+  - 1535
+  - 299
+  halign: center
+- text: ACC
+  at:
+  - 1598
+  - 299
+  halign: center
+- text: AT
+  at:
+  - 500
+  - 868
+  halign: left
+- text: MT
+  at:
+  - 358
+  - 990
+  halign: left
+- text: ENGINE
+  at:
+  - 1935
+  - 738
+  halign: left
+- text: 4N
+  at:
+  - 1410
+  - 677
+  halign: center
+- text: 4R
+  at:
+  - 1410
+  - 746
+  halign: center
+- text: 3M
+  at:
+  - 1470
+  - 752
+  halign: center
+- text: 3C
+  at:
+  - 1628
+  - 752
+  halign: center
+- text: HEATED
+  at:
+  - 1698
+  - 1155
+  halign: left
+- text: OXYGEN
+  at:
+  - 1698
+  - 1183
+  halign: left
+- text: SENSOR
+  at:
+  - 1698
+  - 1211
+  halign: left
+- text: (FRONT)
+  at:
+  - 1698
+  - 1239
+  halign: left
+- text: SHIELD
+  at:
+  - 1725
+  - 866
+  halign: left
+- text: WIRE
+  at:
+  - 1725
+  - 894
+  halign: left
+- text: SHIELD
+  at:
+  - 1725
+  - 958
+  halign: left
+- text: WIRE
+  at:
+  - 1725
+  - 986
+  halign: left
+- text: IGNITION COIL
+  at:
+  - 516
+  - 1271
+  halign: center
+- text: IGNITION COIL
+  at:
+  - 947
+  - 1271
+  halign: center
+- text: TO NO.1
+  at:
+  - 378
+  - 1362
+  halign: center
+- text: SPARK PLUG
+  at:
+  - 378
+  - 1390
+  halign: center
+- text: TO NO.4
+  at:
+  - 612
+  - 1362
+  halign: center
+- text: SPARK PLUG
+  at:
+  - 612
+  - 1390
+  halign: center
+- text: TO NO.2
+  at:
+  - 854
+  - 1362
+  halign: center
+- text: SPARK PLUG
+  at:
+  - 854
+  - 1390
+  halign: center
+- text: TO NO.3
+  at:
+  - 1082
+  - 1362
+  halign: center
+- text: SPARK PLUG
+  at:
+  - 1082
+  - 1390
+  halign: center
+- text: V
+  at:
+  - 2002
+  - 946
+  halign: center
+- text: F
+  at:
+  - 1655
+  - 1382
+  halign: center
+wires:
+- id: w_batt_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_batt_pos
+  from: battery.pos
+  to: splice:sp_main_in
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_in
+  from: splice:sp_main_in
+  to: main_fuse.left
+  verified: false
+- id: w_fuel_in
+  from: splice:sp_main_in
+  to: fuel_inj_fuse.left
+  waypoints:
+  - - 363
+    - 188
+  verified: false
+- id: w_main_out
+  from: main_fuse.right
+  to: splice:sp_btn
+  verified: false
+- id: w_btn_in
+  from: splice:sp_btn
+  to: btn_fuse.left
+  verified: false
+- id: w_btn_out
+  from: btn_fuse.right
+  to: room_fuse.left
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-04a
+  verified: false
+- id: w_room_out
+  from: room_fuse.right
+  to:
+  - 2049
+  - 86
+  verified: false
+- id: w_w_feed
+  from: splice:sp_btn
+  to: ignition_switch.feed
+  color: W
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 542
+    - 144
+  - - 1517
+    - 144
+  verified: false
+- id: w_fi_out
+  from: fuel_inj_fuse.right
+  to: main_relay_contact.right
+  color: W/G
+  zones:
+  - zone: E
+    after: X-01
+  connectors:
+  - X-01
+  - B1-02b
+  waypoints:
+  - - 668
+    - 188
+  - - 668
+    - 281
+  verified: false
+- id: w_op64
+  from:
+  - 338
+  - 281
+  to: offpage:op_64
+  color: W/G
+  zones:
+  - zone: E
+  waypoints:
+  - - 361
+    - 310
+  - - 361
+    - 348
+  verified: false
+- id: w_coil_diode
+  from: main_relay_coil.right
+  to: main_relay_diode.cathode
+  verified: false
+- id: w_relay_bw
+  from: main_relay_diode.anode
+  to: engine_fuse.left
+  color: B/W
+  zones:
+  - zone: E
+    until: X-10
+  - zone: F
+    after: X-10
+  connectors:
+  - B1-02b
+  - X-10
+  - X-04b
+  waypoints:
+  - - 942
+    - 418
+  - - 942
+    - 272
+  verified: false
+- id: w_op63
+  from:
+  - 338
+  - 418
+  to: offpage:op_63
+  color: B/W
+  zones:
+  - zone: E
+  waypoints:
+  - - 361
+    - 445
+  - - 361
+    - 531
+  verified: false
+- id: w_relay_coil_top
+  from: main_relay_coil.left
+  to: splice:sp_gn_top
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - B1-02a
+  waypoints:
+  - - 125
+    - 418
+  verified: false
+- id: w_gn_mid
+  from: splice:sp_gn_top
+  to: splice:sp_gn_bot
+  connectors:
+  - X-09
+  verified: false
+- id: w_gn_gnd
+  from: splice:sp_gn_bot
+  to: ground:2
+  color: B
+  zones:
+  - zone: F
+  verified: false
+- id: w_at_loop
+  from: splice:sp_gn_top
+  to: splice:sp_gn_bot
+  connectors:
+  - X-12b
+  waypoints:
+  - - 423
+    - 859
+  - - 423
+    - 1012
+  - - 154
+    - 1012
+  verified: false
+- id: w_mt_loop
+  from: splice:sp_gn_top
+  to: splice:sp_gn_bot
+  connectors:
+  - X-12a
+  waypoints:
+  - - 154
+    - 886
+  - - 273
+    - 886
+  - - 273
+    - 984
+  verified: false
+- id: w_relay_left
+  from: main_relay_contact.left
+  to: splice:sp_wr
+  color: W/R
+  zones:
+  - zone: E
+    until: X-08
+  - zone: F
+    after: X-08
+  connectors:
+  - B1-02a
+  - X-08
+  waypoints:
+  - - 88
+    - 281
+  - - 88
+    - 582
+  verified: false
+- id: w_wr_right
+  from: splice:sp_wr
+  to:
+  - 2049
+  - 582
+  connectors:
+  - X-16a
+  verified: false
+- id: w_op5
+  from: splice:sp_wr
+  to: offpage:op_5
+  waypoints:
+  - - 1752
+    - 362
+  verified: false
+- id: w_eng_out
+  from: engine_fuse.right
+  to: splice:sp_fuse
+  verified: false
+- id: w_meter_in
+  from: splice:sp_fuse
+  to: meter_fuse.left
+  verified: false
+- id: w_fuse_vert
+  from: splice:sp_fuse
+  to: splice:sp_ig
+  connectors:
+  - X-04b
+  verified: false
+- id: w_ign_out
+  from: ignition_switch.out
+  to: splice:sp_ig
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  waypoints:
+  - - 1497
+    - 458
+  verified: false
+- id: w_l_vert
+  from: splice:sp_ig
+  to: splice:sp_l
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-15
+  verified: false
+- id: w_meter_by
+  from: meter_fuse.right
+  to: splice:sp_o2_heater
+  color: B/Y
+  zones:
+  - zone: F
+  connectors:
+  - X-04b
+  waypoints:
+  - - 1270
+    - 272
+  - - 1270
+    - 1081
+  verified: false
+- id: w_br_y
+  from: engine_control_module.4n
+  to: ignition_coil_1.right
+  color: BR/Y
+  zones:
+  - zone: F
+    until: X-15
+  - zone: INJ
+    after: X-15
+  connectors:
+  - B1-01a
+  - X-16b
+  - X-15
+  - B1-03
+  waypoints:
+  - - 666
+    - 677
+  verified: false
+- id: w_br
+  from: engine_control_module.4r
+  to: ignition_coil_2.mid
+  color: BR
+  zones:
+  - zone: F
+    until: X-15
+  - zone: INJ
+    after: X-15
+  connectors:
+  - B1-01a
+  - X-16b
+  - X-15
+  - B1-04
+  waypoints:
+  - - 958
+    - 746
+  verified: false
+- id: w_rw
+  from: engine_control_module.3m
+  to: o2_heater.bottom
+  color: R/W
+  zones:
+  - zone: F2
+    until: X-18
+  - zone: F
+    after: X-18
+  connectors:
+  - B1-01b
+  - X-18
+  - B1-06b
+  waypoints:
+  - - 1470
+    - 1290
+  - - 1566
+    - 1290
+  verified: false
+- id: w_rg
+  from: engine_control_module.3c
+  to: o2_sensor_element.top
+  color: R/G
+  zones:
+  - zone: F2
+    until: X-16c
+  - zone: F
+    after: X-16c
+  connectors:
+  - B1-01b
+  - X-16c
+  - B1-06a
+  verified: false
+- id: w_by_o2
+  from: splice:sp_o2_heater
+  to: o2_heater.top
+  connectors:
+  - B1-06a
+  verified: false
+- id: w_by_right
+  from: splice:sp_o2_heater
+  to:
+  - 2049
+  - 1081
+  color: B/Y
+  zones:
+  - zone: F
+    until: X-24
+  connectors:
+  - X-24
+  verified: false
+- id: w_gy_f2
+  from: splice:sp_sh1
+  to: splice:sp_sh2
+  color: GY
+  zones:
+  - zone: F2
+  verified: false
+- id: w_sh_vert
+  from: splice:sp_sh1
+  to: splice:sp_sh3
+  verified: false
+- id: w_gy_f
+  from: splice:sp_sh3
+  to: splice:sp_sh4
+  color: GY
+  zones:
+  - zone: F
+  verified: false
+- id: w_blg_top
+  from: splice:sp_sh2
+  to: splice:sp_sh4
+  color: B/LG
+  zones:
+  - zone: F2
+    until: X-16c
+  - zone: F
+    after: X-16c
+  connectors:
+  - X-16c
+  verified: false
+- id: w_blg_right
+  from: splice:sp_sh4
+  to:
+  - 2049
+  - 1042
+  verified: false
+- id: w_bl
+  from: o2_sensor_element.bottom
+  to: offpage:op_6
+  color: B/L
+  zones:
+  - zone: F
+  connectors:
+  - B1-06b
+  - X-34
+  waypoints:
+  - - 1629
+    - 1425
+  verified: false
+- id: w_blf2
+  from: offpage:op_65
+  to:
+  - 2049
+  - 1311
+  color: B/L
+  zones:
+  - zone: F2
+    until: X-30
+  connectors:
+  - X-30
+  waypoints:
+  - - 1695
+    - 1368
+  - - 1695
+    - 1311
+  verified: false
+- id: w_l_coil1
+  from: splice:sp_l
+  to: ignition_coil_1.mid
+  color: L
+  zones:
+  - zone: INJ
+  connectors:
+  - B1-03
+  waypoints:
+  - - 526
+    - 992
+  verified: false
+- id: w_l_coil2
+  from: splice:sp_l
+  to: ignition_coil_2.right
+  color: L
+  zones:
+  - zone: INJ
+  connectors:
+  - B1-04
+  verified: false
+- id: w_gnd6_b
+  from: ground:6
+  to: splice:sp_b_rail
+  color: B
+  zones:
+  - zone: INJ
+  waypoints:
+  - - 251
+    - 1079
+  verified: false
+- id: w_b_coil1
+  from: splice:sp_b_rail
+  to: ignition_coil_1.left
+  color: B
+  zones:
+  - zone: INJ
+  connectors:
+  - B1-03
+  verified: false
+- id: w_b_coil2
+  from: splice:sp_b_rail
+  to: ignition_coil_2.left
+  color: B
+  zones:
+  - zone: INJ
+  connectors:
+  - B1-04
+  waypoints:
+  - - 819
+    - 1079
+  verified: false
+- id: w_g_bus1
+  from: ground:G.right
+  to: ground:2
+  verified: false
+- id: w_g_bus2
+  from: ground:2
+  to: ground:1
+  verified: false
+- id: w_g_bus3
+  from: ground:1
+  to: ground:6
+  verified: false
+- id: w_g_bus4
+  from: ground:6
+  to:
+  - 2049
+  - 1469
+  verified: false
+crossings:
+- wires:
+  - w_ign_out
+  - w_meter_by
+  at:
+  - 1270
+  - 458
+- wires:
+  - w_relay_left
+  - w_relay_coil_top
+  at:
+  - 125
+  - 582
+- wires:
+  - w_relay_left
+  - w_l_vert
+  at:
+  - 1098
+  - 582
+- wires:
+  - w_relay_left
+  - w_meter_by
+  at:
+  - 1270
+  - 582
+- wires:
+  - w_br_y
+  - w_l_vert
+  at:
+  - 1098
+  - 677
+- wires:
+  - w_br_y
+  - w_meter_by
+  at:
+  - 1270
+  - 677
+- wires:
+  - w_br
+  - w_l_vert
+  at:
+  - 1098
+  - 746
+- wires:
+  - w_br
+  - w_meter_by
+  at:
+  - 1270
+  - 746
+- wires:
+  - w_l_coil1
+  - w_br_y
+  at:
+  - 666
+  - 992
+- wires:
+  - w_l_coil1
+  - w_br
+  at:
+  - 958
+  - 992
+- wires:
+  - w_b_coil2
+  - w_l_coil1
+  at:
+  - 526
+  - 1079
+- wires:
+  - w_b_coil2
+  - w_br_y
+  at:
+  - 666
+  - 1079
+- wires:
+  - w_meter_by
+  - w_rw
+  at:
+  - 1470
+  - 1081
+- wires:
+  - w_by_right
+  - w_rg
+  at:
+  - 1628
+  - 1081
+unreadable:
+- where: right edge x~2030-2049, y~570-598 (wire w_wr_right after X-16a)
+  note: Wire colour/zone label is clipped at the right edge; only "W/" is visible (the stripe code and zone are off-screen). No colour or zones recorded on w_wr_right.
+- where: right edge x~1981-2049, y~1065-1095 (wire w_by_right after X-24)
+  note: 'Second colour/zone label after X-24 is clipped: only "B/Y (" is visible, the zone letter/parenthesis are off-screen. w_by_right keeps the fully visible "B/Y (F)" label printed before X-24.'
+- where: right edge x~1965-2049, y~1295-1325 (wire w_blf2 after X-30)
+  note: 'Wire colour/zone label after X-30 is clipped: "B/L (F" is visible with the rest off-screen. w_blf2 records only the fully visible "B/L (F2)" zone before X-30.'
+- where: inside ECM bar at x~1935-2049, y~720-755
+  note: The module title printed inside the bar is cut off at the right edge; only "ENGINE" is legible, the remainder of the title is off-screen.
+- where: right edge x~1885-2049, y~222-485 (off-page 5 caption bracket)
+  note: 'Bracketed destination caption of off-page 5 is cut by the right edge. Visible fragments only: "FUEL INJE" (cut mid-word), "SOLENOID", "CAMSHAFT", "MASS AIR", "(SECTION" (cut), "FUEL PUMP", "(SECTION" (cut), "DATA LINK", "(SECTION" (cut).'
+- where: right edge x~1828-2049, y~1345-1445 (off-page 65 / 6 caption)
+  note: 'Shared destination caption to the right of the bracket is cut by the right edge: "ENGINE CONTRO" (cut mid-word), "MODULE (ECM)", "(SECTION B-1b" (cut).'
+- where: beside X-16c chevron on B/LG at ~[2002,946] and beside X-34 chevron on B/L at ~[1655,1382]
+  note: 'Two legible single-letter marks sit just right of connector chevrons: "V" beside X-16c (B/LG wire, ink x~1994-2010, y~937-954) and "F" beside X-34 (B/L wire, ink x~1647-1662, y~1372-1391). Their meaning is undetermined (single-letter connector/terminal marks, not colour or zone codes); they are recorded as labels only and no colour or zone is derived from them.'
+omitted:
+- what: 'Everything on the diagram to the right of the clipped edge (x >= 2050): the right end of the ENGINE CONTROL MODULE bar and any further ECM pins/wires, the continuation of the B1-01 connector dashed boundary, the continuations of the W/R(F) wire (w_wr_right), ROOM fuse output (w_room_out), B/Y(F) wire (w_by_right), B/LG(F) wire right of sp_sh4 (w_blg_right), B/L(F2) wire (w_blf2), and the bottom ground bus (w_g_bus4), plus whatever off-page 5 and the off-page 65/6 destinations connect to beyond the visible caption text'
+  where: x >= 2050 across the whole page height
+  why: source image clipped at right edge
+- what: Right part of the bracketed off-page 5 caption block and any further text lines after the clipped "(SECTION" lines; right part of the off-page 65/6 shared caption block
+  where: x >= 2050, y~222-485 and y~1345-1455
+  why: source image clipped at right edge
+- what: 'Ignition switch internal mechanism: wiper arms, contact circles, the dashed OFF-position link lines and the unwired terminal stubs (ST, IG2, B1, ACC) inside the box; only the two externally wired terminals (feed, out) are declared as pins'
+  where: inside component ignition_switch, box [1346,194,1603,322]
+  why: schema v2 internals only model contact elements closed by a coil; a mechanical multi-position key switch has no coil and no representable contact type.
+- what: 'MAIN RELAY internal glyph details: contact blade, coil winding arcs, dashed mechanical link from the blade to the coil, and the diode triangle/bar glyph (modelled as contact/coil/diode internals with terminal pins only)'
+  where: inside component main_relay, box [186,241,310,457]
+  why: schema v2 internals carry only terminal pins and element type; glyph shapes and the dashed mechanical link are not expressible.
+- what: Ignition coil output arrows (four filled downward arrows below the two IGNITION COIL boxes pointing to the spark-plug captions) and the spark-plug connections themselves
+  where: below ignition_coil_1 [326,1244,706,1298] and ignition_coil_2 [758,1244,1136,1298], y~1300-1345
+  why: schema v2 has no marker/arrow element and these are unnumbered outputs to spark plugs, not off-page references; captions are recorded under labels.
+- what: Pin-bubble circles around the ECM pin letters inside the module bar (4N, 4R, 3M, 3C) and the thick rounded bar outline
+  where: inside engine_control_module, circles at (1410,677), (1410,746), (1470,752), (1628,752)
+  why: schema v2 component pins are coordinates only; no pin-bubble symbol exists. Bubble letters are recorded under labels and pin names on the component.
+- what: Dashed connector-body link lines joining the chevrons of each connector occurrence (two parallel dashed lines for X-03, X-04b, X-09, X-12a/b, X-16b, X-15, X-16c, B1-02a/b, B1-06a/b, B1-03, B1-04, B1-01b, and dashed vertical at B1-01a; dashed box outlines where boxed)
+  where: at each connector occurrence listed in connectors
+  why: schema v2 has no connector-body/chevron-link line element, and a connector occurrence has a single `at` coordinate even when it spans several wires.
+- what: 'Dashed shield-wire styling: w_gy_f2, w_sh_vert, w_gy_f are drawn as dashed lines in the source, as are the short dashed segments of the shield network through the B1-06 connectors'
+  where: shield network x~1642-1965, y~831-1042
+  why: schema v2 wires are plain solid lines (no dashed/solid style field).
+- what: Two SHIELD WIRE annotation leader sets (thin arrowed leaders pointing to the dashed shield vertical at x~1642, around y~900-920 and y~990-1010)
+  where: x~1650-1720, y~880-1020
+  why: schema v2 has no annotation leader/arrow element; the SHIELD / WIRE captions are recorded under labels.
+- what: AT and MT annotation leader lines/arrows pointing from the AT and MT captions to the X-12 loop verticals (x=423 and x=273)
+  where: x~360-500, y~870-990
+  why: schema v2 has no annotation leader/arrow element; captions are under labels.
+- what: 'HEATED OXYGEN SENSOR (FRONT) internal element glyphs: left zigzag resistor symbol and right oval sensor-cell symbol (zigzag with two horizontal bars), modelled as two resistor internals with top/bottom terminal pins'
+  where: inside heated_oxygen_sensor, box [1530,1131,1682,1251]
+  why: schema v2 internals (resistor) carry only their two terminal pins and type; exact sensor-cell glyph shapes are not expressible.
+- what: Single shared bracket shape enclosing both off-page circles 65 and 6 and the destination caption block (bracket vertical at x~1817, y~1335-1456 with short top/bottom returns to the left); bracket:true is set on off-page 65 only
+  where: x~1786-1819, y~1335-1456
+  why: schema v2 bracket is a per-off-page flag; the shared bracket across two numbered arrows cannot be expressed exactly.
+- what: 'Exact redraw of clipped text fragments and clipped wire ends: the wire ends at x=2049/2050 are recorded as bare coordinates (w_wr_right, w_room_out, w_by_right, w_blg_right, w_blf2, w_g_bus4)'
+  where: right edge x~2024-2050
+  why: source image clipped at right edge.

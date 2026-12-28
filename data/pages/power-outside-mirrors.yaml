@@ -1,0 +1,494 @@
+schema: 2
+page:
+  id: power-outside-mirrors
+  title: Power Outside Mirrors
+  source_page: 3443
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+splices:
+- id: sp1
+  at:
+  - 1646
+  - 966
+  radius: 9
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 24
+  - 36
+  - 156
+  - 102
+  pins:
+    neg:
+    - 54
+    - 89
+    pos:
+    - 127
+    - 89
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1532
+  - 165
+  - 1793
+  - 290
+  pins:
+    feed:
+    - 1703
+    - 165
+    out:
+    - 1736
+    - 290
+- id: mirror_switch
+  type: box
+  name: POWER OUTSIDE MIRROR SWITCH
+  label_lines:
+  - POWER OUTSIDE MIRROR SWITCH
+  label_position: above
+  box:
+  - 110
+  - 629
+  - 1036
+  - 1440
+  pins:
+    power:
+    - 170
+    - 631
+    lg:
+    - 1036
+    - 678
+    bry:
+    - 1036
+    - 774
+    br:
+    - 1036
+    - 966
+    brb:
+    - 1036
+    - 1240
+    lgb:
+    - 1036
+    - 1336
+    ground:
+    - 1036
+    - 1405
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 600
+    - 89
+    right:
+    - 690
+    - 89
+- id: cigar_fuse
+  type: fuse
+  name: CIGAR
+  rating: 15A
+  pins:
+    left:
+    - 1008
+    - 365
+    right:
+    - 1068
+    - 365
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 490
+  - 89
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 800
+  - 89
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1703
+  - 146
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1736
+  - 310
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 886
+  - 365
+  boxed: true
+- id: X-20
+  axis: h
+  at:
+  - 552
+  - 365
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1189
+  - 365
+  boxed: true
+- id: L-01a
+  label: L-01
+  axis: v
+  at:
+  - 170
+  - 612
+- id: L-01b
+  label: L-01
+  axis: h
+  at:
+  - 1053
+  - 678
+- id: X-21
+  axis: h
+  at:
+  - 1526
+  - 678
+  boxed: true
+- id: X-23
+  axis: h
+  at:
+  - 1526
+  - 1240
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 53
+    - 1447
+    right:
+    - 89
+    - 1470
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 1521
+  - 1470
+  radius: 23
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 1567
+  - 1470
+  radius: 23
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 644
+  - 22
+- text: FUSE BLOCK
+  at:
+  - 1037
+  - 303
+- text: S
+  at:
+  - 1549
+  - 706
+- text: ST
+  at:
+  - 1552
+  - 217
+- text: IG2
+  at:
+  - 1572
+  - 272
+- text: D
+  at:
+  - 1581
+  - 182
+- text: B2
+  at:
+  - 1623
+  - 190
+- text: C
+  at:
+  - 1682
+  - 180
+- text: B1
+  at:
+  - 1723
+  - 190
+- text: 'OFF'
+  at:
+  - 1768
+  - 212
+- text: 'OFF'
+  at:
+  - 1636
+  - 251
+- text: IG1
+  at:
+  - 1713
+  - 270
+- text: ACC
+  at:
+  - 1761
+  - 270
+- text: DRIVER SIDE
+  at:
+  - 770
+  - 760
+- text: PASSENGER SIDE
+  at:
+  - 745
+  - 837
+- text: UP
+  at:
+  - 505
+  - 895
+- text: UP
+  at:
+  - 373
+  - 947
+- text: DOWN
+  at:
+  - 547
+  - 1006
+- text: DOWN
+  at:
+  - 386
+  - 1052
+- text: LEFT
+  at:
+  - 519
+  - 1135
+- text: LEFT
+  at:
+  - 357
+  - 1192
+- text: RIGHT
+  at:
+  - 557
+  - 1231
+- text: RIGHT
+  at:
+  - 391
+  - 1289
+wires:
+- id: w_bat_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_bat_pos
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_to_ign
+  from: main_fuse.right
+  to: ignition_switch.feed
+  color: W
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1703
+    - 89
+  verified: false
+- id: w_ign_out
+  from: ignition_switch.out
+  to: cigar_fuse.right
+  color: B/W
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  - X-04b
+  waypoints:
+  - - 1736
+    - 365
+  verified: false
+- id: w_cigar_to_sw
+  from: cigar_fuse.left
+  to: mirror_switch.power
+  color: L/B
+  zones:
+  - zone: F
+    after: X-04a
+    until: X-20
+  - zone: I
+    after: X-20
+  connectors:
+  - X-04a
+  - X-20
+  - L-01a
+  waypoints:
+  - - 170
+    - 365
+  verified: false
+- id: w_lg
+  from: mirror_switch.lg
+  to:
+  - 2049
+  - 678
+  color: LG
+  zones:
+  - zone: I
+    after: L-01b
+    until: X-21
+  - zone: F
+    after: X-21
+  connectors:
+  - L-01b
+  - X-21
+  verified: false
+- id: w_bry
+  from: mirror_switch.bry
+  to:
+  - 2049
+  - 774
+  color: BR/Y
+  zones:
+  - zone: I
+    after: L-01b
+    until: X-21
+  - zone: F
+    after: X-21
+  connectors:
+  - L-01b
+  - X-21
+  verified: false
+- id: w_br
+  from: mirror_switch.br
+  to: splice:sp1
+  color: BR
+  zones:
+  - zone: I
+    after: L-01b
+    until: X-21
+  connectors:
+  - L-01b
+  - X-21
+  verified: false
+- id: w_br_upper
+  from: splice:sp1
+  to:
+  - 2049
+  - 870
+  color: BR
+  zones:
+  - zone: F
+  waypoints:
+  - - 1646
+    - 870
+  verified: false
+- id: w_br_lower
+  from: splice:sp1
+  to:
+  - 2049
+  - 1144
+  color: BR
+  zones:
+  - zone: F
+  waypoints:
+  - - 1646
+    - 1144
+  verified: false
+- id: w_brb
+  from: mirror_switch.brb
+  to:
+  - 2049
+  - 1240
+  color: BR/B
+  zones:
+  - zone: I
+    after: L-01b
+    until: X-23
+  - zone: F
+    after: X-23
+  connectors:
+  - L-01b
+  - X-23
+  verified: false
+- id: w_lgb
+  from: mirror_switch.lgb
+  to:
+  - 2049
+  - 1336
+  color: LG/B
+  zones:
+  - zone: I
+    after: L-01b
+    until: X-23
+  - zone: F
+    after: X-23
+  connectors:
+  - L-01b
+  - X-23
+  verified: false
+- id: w_gnd
+  from: mirror_switch.ground
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+    after: L-01b
+  connectors:
+  - L-01b
+  waypoints:
+  - - 1523
+    - 1405
+  verified: false
+- id: w_g_bus1
+  from: ground:G.right
+  to: ground:7
+  verified: false
+- id: w_g_bus2
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w_g_bus3
+  from: ground:8
+  to:
+  - 2049
+  - 1470
+  verified: false
+omitted:
+- what: 'Continuation of the seven wires cut by the right edge: LG (y≈678), BR/Y (y≈774), BR upper branch (y≈870), BR lower branch (y≈1144), BR/B (y≈1240), LG/B (y≈1336) and the bottom ground bus (y≈1470), together with whatever they connect to (components, connectors, captions or off-page references) to the right'
+  where: right edge x=2049; the visible wires run into the cut at y≈678, 774, 870, 1144, 1240, 1336 and 1470
+  why: source image clipped at right edge; content beyond x=2049 is absent and was not reconstructed, guessed or researched
+- what: 'POWER OUTSIDE MIRROR SWITCH internal mechanism: power feed rail at x≈170 and output nets/buses inside the box, selector contacts for DRIVER SIDE / PASSENGER SIDE, direction-switch wipers and fixed contacts for UP / DOWN / LEFT / RIGHT, internal junction dots, contact bars and dashed position outlines'
+  where: inside component mirror_switch, box [110, 629, 1036, 1440]
+  why: schema v2 internals only model contact elements closed by a coil (contact requires closes_when.coil); a mechanical multi-position switch has no coil and no representable contact type, so only the external boundary pins are modelled and the mechanism is left for a schema/symbol extension
+- what: 'IGNITION SWITCH internal mechanism: key-position contacts and wipers for terminals ST, IG2, D/B2, C/B1, IG1, ACC and the OFF positions, plus the internal feed stem from the top edge (1703,165) to the C/B1 node and the exit stem from the IG1/ACC junction down to the bottom edge (1736,290)'
+  where: inside component ignition_switch, box [1532, 165, 1793, 290]
+  why: schema v2 internals only model contact elements closed by a coil (contact requires closes_when.coil); a mechanical multi-position switch has no coil and no representable contact type, so the external wires end at the box edges and the mechanism is left for a schema/symbol extension
+- what: Dashed connector-link lines of multi-wire connector occurrences X-21 (3 wires), X-23 (2 wires) and L-01b (6 wires); the extra chevrons at each wire are represented by one connector entry per occurrence
+  where: vertical dashed link lines at x≈1520-1533 (X-21 y 678-966; X-23 y 1240-1336) and x≈1043-1053 (L-01b y 678-1405)
+  why: schema v2 connector has one `at` per occurrence and no link-line field; each occurrence is recorded once with `at` on its first wire and listed on every wire it spans

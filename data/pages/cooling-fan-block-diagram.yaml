@@ -1,0 +1,516 @@
+schema: 2
+page:
+  id: cooling-fan-block-diagram
+  title: Cooling Fan System (Block Diagram)
+  source_page: 3455
+  image_size:
+  - 1120
+  - 1298
+  status: partial
+  verified: false
+components:
+- id: ecm
+  type: box
+  name: ECM
+  box:
+  - 562
+  - 7
+  - 1035
+  - 241
+  pins:
+    left:
+    - 676
+    - 241
+    mid:
+    - 741
+    - 241
+    right:
+    - 796
+    - 241
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_position: above
+  box:
+  - 334
+  - 413
+  - 526
+  - 645
+  pins:
+    ig2:
+    - 412
+    - 535
+    ig1:
+    - 455
+    - 580
+    common:
+    - 365
+    - 614
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 49
+  - 843
+  - 199
+  - 937
+  pins:
+    neg:
+    - 82
+    - 827
+    pos:
+    - 163
+    - 827
+- id: condenser_fan_relay
+  type: box
+  name: CONDENSER FAN RELAY
+  label_lines:
+  - CONDENSER
+  - FAN RELAY
+  label_position: left
+  box:
+  - 232
+  - 886
+  - 375
+  - 1037
+- id: ac_relay
+  type: box
+  name: A/C RELAY
+  label_lines:
+  - A/C
+  - RELAY
+  label_position: above
+  box:
+  - 504
+  - 886
+  - 686
+  - 1038
+- id: cooling_fan_relay
+  type: box
+  name: COOLING FAN RELAY
+  label_lines:
+  - COOLING
+  - FAN RELAY
+  label_position: right
+  box:
+  - 826
+  - 886
+  - 971
+  - 1037
+- id: condenser_fan_motor
+  type: motor
+  name: CONDENSER FAN MOTOR
+  label_lines:
+  - CONDENSER
+  - FAN MOTOR
+  label_position: right
+  center:
+  - 275
+  - 1192
+  radius: 26
+  pins:
+    top:
+    - 275
+    - 1157
+    bottom:
+    - 275
+    - 1227
+- id: cooling_fan_motor
+  type: motor
+  name: COOLING FAN MOTOR
+  label_lines:
+  - COOLING
+  - FAN MOTOR
+  label_position: right
+  center:
+  - 867
+  - 1192
+  radius: 26
+  pins:
+    top:
+    - 867
+    - 1157
+    bottom:
+    - 867
+    - 1227
+internals:
+- id: condenser_fan_relay_contact
+  type: contact
+  part_of: condenser_fan_relay
+  pins:
+    in:
+    - 273
+    - 941
+    out:
+    - 273
+    - 990
+  state: open
+  closes_when:
+    coil: condenser_fan_relay_coil
+    state: energized
+- id: condenser_fan_relay_coil
+  type: coil
+  part_of: condenser_fan_relay
+  pins:
+    in:
+    - 336
+    - 920
+    out:
+    - 336
+    - 1005
+- id: ac_relay_contact
+  type: contact
+  part_of: ac_relay
+  pins:
+    in:
+    - 594
+    - 941
+    out:
+    - 594
+    - 989
+  state: closed
+  closes_when:
+    coil: ac_relay_coil
+    state: energized
+- id: ac_relay_coil
+  type: coil
+  part_of: ac_relay
+  pins:
+    in:
+    - 550
+    - 921
+    out:
+    - 550
+    - 1005
+- id: cooling_fan_relay_contact
+  type: contact
+  part_of: cooling_fan_relay
+  pins:
+    in:
+    - 866
+    - 941
+    out:
+    - 866
+    - 990
+  state: open
+  closes_when:
+    coil: cooling_fan_relay_coil
+    state: energized
+- id: cooling_fan_relay_coil
+  type: coil
+  part_of: cooling_fan_relay
+  pins:
+    in:
+    - 930
+    - 921
+    out:
+    - 930
+    - 1004
+- id: magnetic_clutch
+  type: coil
+  name: MAGNETIC CLUTCH
+  pins:
+    top:
+    - 596
+    - 1160
+    bottom:
+    - 595
+    - 1219
+splices:
+- id: sp_ig1
+  at:
+  - 564
+  - 580
+  radius: 4
+- id: sp_off
+  at:
+  - 316
+  - 745
+  radius: 4
+- id: sp_contact_cond
+  at:
+  - 273
+  - 745
+  radius: 3
+- id: sp_contact_ac
+  at:
+  - 594
+  - 745
+  radius: 4
+grounds:
+- id: gnd_battery
+  kind: point
+  at:
+  - 21
+  - 845
+- id: gnd_condenser_motor
+  kind: point
+  at:
+  - 275
+  - 1276
+- id: gnd_magnetic_clutch
+  kind: point
+  at:
+  - 596
+  - 1276
+- id: gnd_cooling_motor
+  kind: point
+  at:
+  - 867
+  - 1276
+labels:
+- text: STA
+  at:
+  - 355
+  - 467
+  halign: left
+- text: IG2
+  at:
+  - 408
+  - 520
+  halign: left
+- text: IG1
+  at:
+  - 451
+  - 565
+  halign: left
+- text: 'OFF'
+  at:
+  - 476
+  - 618
+  halign: left
+wires:
+- id: w1
+  from: battery.pos
+  to: splice:sp_contact_cond
+  waypoints:
+  - - 163
+    - 745
+  verified: false
+- id: w2
+  from: splice:sp_contact_cond
+  to: splice:sp_off
+  verified: false
+- id: w3
+  from: splice:sp_contact_cond
+  to: condenser_fan_relay_contact.in
+  verified: false
+- id: w4
+  from: splice:sp_off
+  to: splice:sp_contact_ac
+  verified: false
+- id: w5
+  from: splice:sp_contact_ac
+  to: ac_relay_contact.in
+  verified: false
+- id: w6
+  from: splice:sp_contact_ac
+  to: cooling_fan_relay_contact.in
+  waypoints:
+  - - 866
+    - 745
+  verified: false
+- id: w7
+  from: ignition_switch.common
+  to: splice:sp_off
+  waypoints:
+  - - 316
+    - 614
+  verified: false
+- id: w8
+  from: battery.neg
+  to: ground:gnd_battery
+  waypoints:
+  - - 82
+    - 798
+  - - 21
+    - 798
+  verified: false
+- id: w9
+  from: ignition_switch.ig2
+  to: ac_relay_coil.in
+  waypoints:
+  - - 550
+    - 535
+  verified: false
+- id: w10
+  from: ignition_switch.ig1
+  to: splice:sp_ig1
+  verified: false
+- id: w11
+  from: splice:sp_ig1
+  to: cooling_fan_relay_coil.in
+  waypoints:
+  - - 930
+    - 580
+  verified: false
+- id: w12
+  from: splice:sp_ig1
+  to: condenser_fan_relay_coil.in
+  waypoints:
+  - - 564
+    - 803
+  - - 336
+    - 803
+  verified: false
+- id: w13
+  from: condenser_fan_relay_contact.out
+  to: condenser_fan_motor.top
+  verified: false
+- id: w14
+  from: condenser_fan_motor.bottom
+  to: ground:gnd_condenser_motor
+  verified: false
+- id: w15
+  from: condenser_fan_relay_coil.out
+  to: ecm.left
+  waypoints:
+  - - 336
+    - 1123
+  - - 467
+    - 1123
+  - - 467
+    - 702
+  - - 676
+    - 702
+  verified: false
+- id: w16
+  from: ac_relay_coil.out
+  to: ecm.mid
+  waypoints:
+  - - 550
+    - 1088
+  - - 741
+    - 1088
+  verified: false
+- id: w17
+  from: cooling_fan_relay_coil.out
+  to: ecm.right
+  waypoints:
+  - - 930
+    - 1088
+  - - 796
+    - 1088
+  verified: false
+- id: w18
+  from: ac_relay_contact.out
+  to: magnetic_clutch.top
+  verified: false
+- id: w19
+  from: magnetic_clutch.bottom
+  to: ground:gnd_magnetic_clutch
+  verified: false
+- id: w20
+  from: cooling_fan_relay_contact.out
+  to: cooling_fan_motor.top
+  verified: false
+- id: w21
+  from: cooling_fan_motor.bottom
+  to: ground:gnd_cooling_motor
+  verified: false
+crossings:
+- wires:
+  - w9
+  - w10
+  at:
+  - 550
+  - 580
+- wires:
+  - w15
+  - w11
+  at:
+  - 676
+  - 580
+- wires:
+  - w16
+  - w11
+  at:
+  - 741
+  - 580
+- wires:
+  - w17
+  - w11
+  at:
+  - 796
+  - 580
+- wires:
+  - w9
+  - w15
+  at:
+  - 550
+  - 702
+- wires:
+  - w12
+  - w15
+  at:
+  - 564
+  - 702
+- wires:
+  - w15
+  - w4
+  at:
+  - 467
+  - 745
+- wires:
+  - w9
+  - w4
+  at:
+  - 550
+  - 745
+- wires:
+  - w12
+  - w4
+  at:
+  - 564
+  - 745
+- wires:
+  - w16
+  - w6
+  at:
+  - 741
+  - 745
+- wires:
+  - w17
+  - w6
+  at:
+  - 796
+  - 745
+- wires:
+  - w15
+  - w12
+  at:
+  - 467
+  - 803
+- wires:
+  - w9
+  - w12
+  at:
+  - 550
+  - 803
+- wires:
+  - w18
+  - w16
+  at:
+  - 595
+  - 1088
+- wires:
+  - w20
+  - w17
+  at:
+  - 867
+  - 1088
+unreadable:
+- where: A/C RELAY contact, filled-dot terminals at (594, 941) and (594, 989)
+  note: 'The contact terminals are drawn as filled dots (the condenser fan and cooling fan relay contacts use open circles) and the contact has two bar/tick marks. Whether the filled dots depict a closed contact or are only a symbol-style difference is ambiguous; recorded as state: closed. Ask the user.'
+- where: battery feed line at (273, 745) (junction to condenser fan relay contact)
+  note: The junction bump is smaller and flatter than the other junction dots at (316, 745), (594, 745) and (564, 580); read as a solid junction dot (splice sp_contact_cond), confirm.
+omitted:
+- what: STA terminal circle (open circle labelled STA, no wire attached)
+  where: IGNITION SWITCH box, circle at (370, 490)
+  why: Block-diagram switch-terminal graphic with no wire; schema pins must be wired, and a contact internal requires a coil-driven closes_when.
+- what: 'Switch-position graphic: right-hand open circle labelled OFF with arrowhead pointing to it from the lower-left common circle'
+  where: IGNITION SWITCH box, arrow x 430-452 at y 614, OFF circle at (458, 614)
+  why: Block-diagram selector graphic, not an electrical element; the OFF circle has no wire attached and the schema has no manual-switch contact type.
+- what: 'A/C relay contact symbol artwork: contact blade bar at x~611 (tick x 594-611 at y~964) and a second bar at x~656 (tick x 636-656 at y~964)'
+  where: A/C RELAY box, (611, 936-994) and (636-656, 936-993)
+  why: Block-diagram contact-symbol graphic; the contact internal records only the two contact pins at the filled dots (594, 941) and (594, 989); the bars are symbol artwork, not separate electrical elements.

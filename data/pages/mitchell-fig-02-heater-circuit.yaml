@@ -1,0 +1,409 @@
+schema: 2
+page:
+  id: mitchell-fig-02-heater-circuit
+  title: 'Fig. 2: Heater Circuit'
+  source_page: 3
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_lo
+  at:
+  - 652
+  - 2029
+- id: sp_r1
+  at:
+  - 841
+  - 1432
+- id: sp_r2
+  at:
+  - 982
+  - 1432
+- id: sp_motor
+  at:
+  - 1267
+  - 1246
+- id: sp_gnd
+  at:
+  - 841
+  - 2569
+components:
+- id: blower_unit
+  type: box
+  name: BLOWER UNIT
+  label_position: none
+  box:
+  - 500
+  - 986
+  - 1691
+  - 1652
+- id: blower_motor
+  type: motor
+  name: BLOWER MOTOR
+  label_position: none
+  center:
+  - 1267
+  - 1152
+  radius: 29
+  pins:
+    top:
+    - 1267
+    - 1113
+    bottom:
+    - 1267
+    - 1191
+- id: r11_resistor
+  type: box
+  name: R11 RESISTOR
+  label_position: none
+  box:
+  - 600
+  - 1313
+  - 1342
+  - 1510
+- id: heater_control_unit
+  type: box
+  name: HEATER CONTROL UNIT
+  label_position: none
+  box:
+  - 508
+  - 1971
+  - 1557
+  - 2363
+  pins:
+    lo:
+    - 796
+    - 2110
+    me:
+    - 841
+    - 2100
+    h2:
+    - 888
+    - 2110
+    hi:
+    - 921
+    - 2144
+    gnd:
+    - 841
+    - 2190
+internals:
+- id: resistor_r1
+  type: resistor
+  part_of: r11_resistor
+  pins:
+    left:
+    - 708
+    - 1432
+    right:
+    - 786
+    - 1432
+- id: resistor_r2
+  type: resistor
+  part_of: r11_resistor
+  pins:
+    left:
+    - 874
+    - 1432
+    right:
+    - 953
+    - 1432
+- id: resistor_thermal_fuse
+  type: fuse
+  part_of: r11_resistor
+  pins:
+    left:
+    - 1057
+    - 1432
+    right:
+    - 1112
+    - 1432
+- id: resistor_r3
+  type: resistor
+  part_of: r11_resistor
+  pins:
+    left:
+    - 1155
+    - 1432
+    right:
+    - 1236
+    - 1432
+grounds:
+- id: G201
+  kind: point
+  at:
+  - 841
+  - 2714
+  radius: 26
+- id: G202
+  kind: point
+  at:
+  - 1503
+  - 2714
+  radius: 26
+labels:
+- text: © 1994 VFTC
+  at:
+  - 1978
+  - 502
+  halign: left
+- text: HOT IN RUN
+  at:
+  - 511
+  - 568
+  halign: left
+- text: FUSE
+  at:
+  - 843
+  - 600
+  halign: left
+- text: BLOCK
+  at:
+  - 843
+  - 634
+  halign: left
+- text: HEATER
+  at:
+  - 641
+  - 625
+  halign: left
+- text: CIRCUIT
+  at:
+  - 641
+  - 661
+  halign: left
+- text: BREAKER
+  at:
+  - 641
+  - 694
+  halign: left
+- text: 30A
+  at:
+  - 644
+  - 731
+  halign: left
+- text: BLOWER
+  at:
+  - 1712
+  - 1014
+  halign: left
+- text: UNIT
+  at:
+  - 1712
+  - 1047
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 1712
+  - 1083
+  halign: left
+- text: SIDE OF I/P)
+  at:
+  - 1712
+  - 1115
+  halign: left
+- text: BLOWER
+  at:
+  - 1311
+  - 1119
+  halign: left
+- text: MOTOR
+  at:
+  - 1311
+  - 1155
+  halign: left
+- text: R11
+  at:
+  - 757
+  - 1260
+  halign: left
+- text: RESISTOR
+  at:
+  - 767
+  - 1289
+  halign: left
+- text: HEATER
+  at:
+  - 1582
+  - 1994
+  halign: left
+- text: CONTROL
+  at:
+  - 1582
+  - 2026
+  halign: left
+- text: UNIT
+  at:
+  - 1582
+  - 2059
+  halign: left
+- text: LO
+  at:
+  - 742
+  - 2083
+  halign: center
+- text: ME
+  at:
+  - 799
+  - 2083
+  halign: center
+- text: H2
+  at:
+  - 896
+  - 2083
+  halign: center
+- text: HI
+  at:
+  - 950
+  - 2126
+  halign: center
+- text: 'OFF'
+  at:
+  - 730
+  - 2172
+  halign: center
+- text: (BEHIND RIGHT SIDE
+  at:
+  - 900
+  - 2737
+  halign: left
+- text: OF INSTRUMENT PANEL)
+  at:
+  - 897
+  - 2768
+  halign: left
+- text: (BEHIND LEFT SIDE
+  at:
+  - 1544
+  - 2739
+  halign: left
+- text: OF INSTRUMENT PANEL)
+  at:
+  - 1546
+  - 2772
+  halign: left
+wires:
+- id: w_breaker_in
+  from:
+  - 605
+  - 594
+  to:
+  - 605
+  - 650
+  verified: false
+- id: w_feed_blu
+  from:
+  - 605
+  - 730
+  to: blower_motor.top
+  color: L
+  waypoints:
+  - - 605
+    - 1055
+  - - 1267
+    - 1055
+  verified: false
+- id: w_yel_harness
+  from: resistor_r1.left
+  to: splice:sp_lo
+  color: L/Y
+  waypoints:
+  - - 652
+    - 1432
+  verified: false
+- id: w_lo_contact
+  from: splice:sp_lo
+  to: heater_control_unit.lo
+  waypoints:
+  - - 652
+    - 2110
+  verified: false
+- id: w_r1_right
+  from: resistor_r1.right
+  to: splice:sp_r1
+  verified: false
+- id: w_r1r2
+  from: splice:sp_r1
+  to: resistor_r2.left
+  verified: false
+- id: w_grn_tap
+  from: splice:sp_r1
+  to: heater_control_unit.me
+  color: L/G
+  verified: false
+- id: w_r2_right
+  from: resistor_r2.right
+  to: splice:sp_r2
+  verified: false
+- id: w_r2_fuse
+  from: splice:sp_r2
+  to: resistor_thermal_fuse.left
+  verified: false
+- id: w_red_tap
+  from: splice:sp_r2
+  to: heater_control_unit.h2
+  color: L/R
+  waypoints:
+  - - 982
+    - 2110
+  verified: false
+- id: w_fuse_r3
+  from: resistor_thermal_fuse.right
+  to: resistor_r3.left
+  verified: false
+- id: w_r3_out
+  from: resistor_r3.right
+  to: splice:sp_motor
+  waypoints:
+  - - 1267
+    - 1432
+  verified: false
+- id: w_motor_bottom
+  from: blower_motor.bottom
+  to: splice:sp_motor
+  verified: false
+- id: w_wht_tap
+  from: splice:sp_motor
+  to: heater_control_unit.hi
+  color: L/W
+  waypoints:
+  - - 1408
+    - 1246
+  - - 1408
+    - 2144
+  verified: false
+- id: w_blk_heater
+  from: heater_control_unit.gnd
+  to: splice:sp_gnd
+  color: B
+  verified: false
+- id: w_blk_g201
+  from: splice:sp_gnd
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_blk_g202
+  from: splice:sp_gnd
+  to: ground:G202
+  color: B
+  waypoints:
+  - - 1503
+    - 2569
+  verified: false
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); its caption FUSE / BLOCK is transcribed as labels
+  where: fuse block x=531-823, y=594-769 (upper-left of diagram)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'Circuit-breaker symbol: two solid terminal dots at (605,650) and (605,730) joined by a single curved bimetal arc bulging right (x~605-626)'
+  where: inside the dashed FUSE BLOCK, x~597-626, y~644-736
+  why: schema v2 internals (fuse/coil/contact/lamp/diode/resistor) have no circuit-breaker/bimetal type and `contact` requires closes_when.coil; caption HEATER CIRCUIT BREAKER 30A is in labels and the wires end at bare terminal-dot coordinates [605,650] and [605,730]
+- what: 'Assembly-boundary wire-entry/exit arrowheads (open V arrowheads): fuse-block top (at 605,594, pointing up) and bottom (at 605,770, pointing down); BLOWER UNIT top inside (at 605,1000, pointing up) and bottom inside at x=653, 841, 982, 1408 (tips at y~1639, pointing down); HEATER CONTROL UNIT top inside at x=651, 841, 981, 1408 (tips at y~1977, pointing up) and bottom inside at x=841 (tip at y~2359, pointing down)'
+  where: at the FUSE BLOCK, BLOWER UNIT and HEATER CONTROL UNIT boundaries listed
+  why: schema v2 has no wire arrowhead/decoration; wires are drawn plain between their endpoints
+- what: 'Inline semicircular connector-half (cup) symbols at assembly boundaries: below the FUSE BLOCK dashed box at (605,~783); above the BLOWER UNIT top border at (605,~963); below the BLOWER UNIT bottom border at x=651, 841, 982, 1408 (y~1663-1672); above the HEATER CONTROL UNIT top border at x=651, 841, 981, 1408 (y~1956-1964); below the HEATER CONTROL UNIT bottom border at (841,~2377)'
+  where: at the boundaries listed
+  why: Mitchell connector halves carry no printed ID/reference code; schema v2 connectors require an id and model chevron connector occurrences. These cups are inline decoration at assembly boundaries, not separate electrical nodes, so the wires pass through them
+- what: 'Blower-speed switch mechanism inside HEATER CONTROL UNIT: five position contact dots LO (796,2110), ME (840,2100), H2 (888,2110), HI (921,2144) and OFF (761,2144), the copper switch blade drawn from the pivot dot (841,2190) resting on the OFF contact, and the pivot dot'
+  where: inside HEATER CONTROL UNIT, x~755-930, y~2090-2200
+  why: coil-less mechanical rotary switch is not representable by schema v2 `contact` (requires closes_when.coil); electrically connected points are modelled as heater_control_unit pins lo/me/h2/hi/gnd with wires routed to them, and the position captions are in labels

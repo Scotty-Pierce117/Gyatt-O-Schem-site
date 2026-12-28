@@ -1,0 +1,48 @@
+schema: reference-table-1
+id: main-relay-b1-02-cavities
+kind: connector_face
+title: B1-02 Main Relay (E) — connector-face cavity layout and printed colour codes
+provenance:
+- pages/b1-02-main-relay-e.yaml (labels for the 2x2 cavity grid; omitted cavity notes)
+- notes/b1-02-main-relay-e.md (cavity layout description and open questions)
+- '[internal]/verify/b1-strips-verify.md (Section 3 and 4.4, B1-02 comparison)'
+- manual.yaml page b1-02-main-relay-e and reference b1_02_main_relay_e (source image [source image], metadata only; not embedded)
+columns:
+- key: cavity
+  label: Cavity position
+  type: text
+- key: colour_codes
+  label: Printed colour code(s)
+  type: colour_list
+- key: notes
+  label: Notes
+  type: text
+rows:
+- cavity: upper-left
+  colour_codes:
+  - W/G
+  - W/G
+  notes: Two colour-code lines are printed in the upper-left cavity; no pin numbers are printed.
+- cavity: upper-right
+  colour_codes:
+  - B/W
+  - B/W
+  notes: Two colour-code lines are printed in the upper-right cavity; no pin numbers are printed.
+- cavity: lower-left
+  colour_codes:
+  - W/R
+  notes: Single colour code in the lower-left cavity.
+- cavity: lower-right
+  colour_codes:
+  - B
+  notes: Single colour code in the lower-right cavity.
+notes:
+- The source strip is a 2x2 cavity face view with one vertical and one horizontal divider; it prints no pin numbers, wiring connections or relay/coil/contact symbols.
+- Mitchell p09 Main Relay shows the unique colour set B, B/W, W/G, W/R (4 connections); the strip has 6 colour glyphs because W/G and B/W each appear twice, corroborated by the factory circuit page [source image].
+unresolved:
+- topic: Duplicate codes per upper cavity
+  reason: The strip prints two colour codes in each upper cavity (W/G x2, B/W x2); it does not state whether each line is a separate terminal/wire or a cavity listing two wires, so no pin-to-cavity electrical mapping is asserted.
+- topic: Pin numbers and connector orientation
+  reason: No pin numbers, cavity ids or view-direction note are printed on the strip; only quadrant positions are recorded.
+- topic: Connector-title/image anomaly for nearby B1 strips
+  reason: The read-only B1 verification notes record a coherent title/image alignment anomaly for B1-03..B1-06; B1-02 itself matches its titled Main Relay colour set.

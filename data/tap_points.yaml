@@ -1,0 +1,215 @@
+schema: tap-point-index-1
+pages:
+  mitchell-fig-05-cooling-fan-circuit:
+  - id: cooling_fan_fuse_circuit
+    name: Cooling fan fuse and B/R output (MAIN FUSE BLOCK)
+    description: COOLING FAN fuse in the MAIN FUSE BLOCK and its BLK/RED output feeding the cooling fan relay contact. The factory 1996 page prints COOLING FAN 30A; Mitchell Fig. 5 prints 20A (1995-96) / 30A (1997).
+    status: mapped
+    canonical:
+    - kind: element
+      id: cooling_fan_fuse
+    - kind: pin
+      id: cooling_fan_fuse.top
+    - kind: pin
+      id: cooling_fan_fuse.bottom
+    - kind: wire
+      id: w_cooling_fuse_out
+    physical:
+      page: cooling-fan
+      elements:
+      - cooling_fan_fuse
+      wires:
+      - w2
+      - w3
+      connectors:
+      - X-01
+      colour: B/R
+      note: Factory cooling-fan.yaml has the COOLING FAN fuse in the MAIN FUSE BLOCK (30A) with output wire w3 (B/R, zone E) passing X-01 towards the relay contact; w2 links the fuse to MAIN 80A and is uncoloured on the factory page.
+    table: cooling-fan-fuse-specs
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (cooling_fan_fuse; w_cooling_fuse_out color B/R)
+    - pages/cooling-fan.yaml (internals cooling_fan_fuse 30A; w2, w3 color B/R; connector X-01)
+    - notes/mitchell-fig-05-cooling-fan-circuit.md (fuse captions and colour mapping)
+    - '[internal]/verify/cooling-fan-verify.md (Agreements: Cooling fan fuse; Discrepancies #1)'
+    - '[internal]/verify/cooling-fan-block-diagram-verify.md (Discrepancies #5 fuse ratings)'
+  - id: cooling_fan_relay_coil_feed
+    name: Cooling fan relay coil feed (B/W)
+    description: BLK/WHT feed from the MAIN RELAY terminal to the COOLING FAN RELAY coil top pin. On the factory page this is relay coil wire w4 (B/W, zone E) leaving through connector occurrence B3-01a and off-page 63 MAIN RELAY (SECTION B-1a).
+    status: mapped
+    canonical:
+    - kind: element
+      id: cool_relay_coil
+    - kind: pin
+      id: cool_relay_coil.top
+    - kind: wire
+      id: w_main_to_cool
+    physical:
+      page: cooling-fan
+      connectors:
+      - B3-01a
+      wires:
+      - w4
+      pins:
+      - relay_coil.in
+      colour: B/W
+      note: w4 runs from relay_coil.in to offpage:op_63 (MAIN RELAY, SECTION B-1a) through B3-01a. The B1-02 Main Relay cavity strip also prints B/W x2 on its upper-right cavity (see main-relay-b1-02-cavities).
+    table: cooling-fan-circuit-wiring
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (w_main_to_cool color B/W; cool_relay_coil.top)
+    - 'pages/cooling-fan.yaml (w4: relay_coil.in -> offpage:op_63, color B/W, zone E, connectors [B3-01a])'
+    - 'notes/cooling-fan.md (Agreements: Relay coil feed)'
+    - '[internal]/verify/cooling-fan-verify.md (Relay coil feed row; b1-02 B/W cavities confirmed)'
+  - id: cooling_fan_relay_coil_return_pcm
+    name: Cooling fan relay coil return (B/G) to ECM/PCM pin 1A
+    description: BLK/GRN return from the COOLING FAN RELAY coil bottom pin to the PCM/ECM and DLC (Mitchell pin 1A for 1996-97, 1L for 1995). On the factory page this is wire w6 (B/G) through B3-01b and X-10 to off-page 13; the B1-01 ECM strip prints pin 1A = B/G.
+    status: mapped
+    canonical:
+    - kind: element
+      id: cool_relay_coil
+    - kind: pin
+      id: cool_relay_coil.bottom
+    - kind: wire
+      id: w_cool_coil_neg
+    physical:
+      page: cooling-fan
+      connectors:
+      - B3-01b
+      - X-10
+      wires:
+      - w6
+      pins:
+      - relay_coil.out
+      colour: B/G
+      note: w6 runs from relay_coil.out to offpage:op_13 (ENGINE CONTROL MODULE ECM B-1c; DATA LINK CONNECTOR U) via B3-01b and X-10. Mitchell Fig. 5 names PCM pin 1A (1L for 1995); factory B1-01 strip pin 1A is B/G (linked table).
+    table: ecm-b1-01-pinout
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (w_cool_coil_neg color B/G; cool_relay_coil.bottom; labels 1A/1L)
+    - 'pages/cooling-fan.yaml (w6: relay_coil.out -> offpage:op_13, color B/G, zones E/F, connectors [B3-01b, X-10])'
+    - pages/b1-01-engine-control-module-ecm-f2.yaml (labels pin 1A = B/G)
+    - 'notes/cooling-fan.md (Agreements: Relay coil return)'
+    - '[internal]/verify/b1-strips-verify.md (ECM pin 1A = B/G matches Mitchell BLK/GRN)'
+  - id: cooling_fan_relay_contact_feed
+    name: Cooling fan relay contact feed (B/R)
+    description: BLK/RED from the COOLING FAN fuse bottom to the fixed contact pin of the COOLING FAN RELAY. On the factory page this is wire w3 (B/R, zone E) through connector occurrences X-01 and B3-01a into relay_contact.in.
+    status: mapped
+    canonical:
+    - kind: element
+      id: cool_relay_contact
+    - kind: pin
+      id: cool_relay_contact.in
+    - kind: pin
+      id: cooling_fan_fuse.bottom
+    - kind: wire
+      id: w_cooling_fuse_out
+    physical:
+      page: cooling-fan
+      connectors:
+      - X-01
+      - B3-01a
+      wires:
+      - w3
+      pins:
+      - relay_contact.in
+      colour: B/R
+      note: w3 runs from cooling_fan_fuse.left to relay_contact.in via X-01 and B3-01a.
+    table: cooling-fan-circuit-wiring
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (w_cooling_fuse_out color B/R; cool_relay_contact.in)
+    - 'pages/cooling-fan.yaml (w3: cooling_fan_fuse.left -> relay_contact.in, color B/R, zone E, connectors [X-01, B3-01a])'
+    - 'notes/cooling-fan.md (Agreements: Fuse to relay contact)'
+    - '[internal]/verify/cooling-fan-verify.md (Fuse -> relay contact row)'
+  - id: cooling_fan_motor_feed
+    name: Cooling fan motor feed (Y) at motor connector B3-02
+    description: YEL switched feed from the COOLING FAN RELAY contact to the COOLING FAN MOTOR top terminal. On the factory page this is wire w5 (Y) passing B3-01b, X-10 and B3-02a (zones E then F) into motor.top.
+    status: mapped
+    canonical:
+    - kind: pin
+      id: cool_relay_contact.out
+    - kind: pin
+      id: cooling_fan_motor.top
+    - kind: wire
+      id: w_cool_motor_pos
+    physical:
+      page: cooling-fan
+      connectors:
+      - B3-02a
+      wires:
+      - w5
+      pins:
+      - motor.top
+      colour: Y
+      note: w5 runs from relay_contact.out to motor.top through B3-01b, X-10 and B3-02a; this tap point names the motor-end connector occurrence B3-02a.
+    table: cooling-fan-circuit-wiring
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (w_cool_motor_pos color Y; cooling_fan_motor.top)
+    - 'pages/cooling-fan.yaml (w5: relay_contact.out -> motor.top, color Y, zones E/F, connectors [B3-01b, X-10, B3-02a])'
+    - 'notes/cooling-fan.md (Agreements: Relay contact -> motor)'
+    - '[internal]/verify/cooling-fan-verify.md (Relay contact -> motor row)'
+  - id: cooling_fan_motor_ground_return
+    name: Cooling fan motor ground return (B) at motor connector B3-02
+    description: BLK return from the COOLING FAN MOTOR bottom terminal via B3-02b to the factory numbered ground point 1. Mitchell Fig. 5 draws the motor return via splice sp_coolfan_neg towards JUNCTION CONNECTOR 1 / G104; the exact ground-location equivalence is tracked separately as unresolved.
+    status: mapped
+    canonical:
+    - kind: element
+      id: cooling_fan_motor
+    - kind: pin
+      id: cooling_fan_motor.bottom
+    - kind: wire
+      id: w_cool_motor_neg
+    - kind: splice
+      id: sp_coolfan_neg
+    physical:
+      page: cooling-fan
+      connectors:
+      - B3-02b
+      wires:
+      - w7
+      pins:
+      - motor.bottom
+      grounds:
+      - '1'
+      colour: B
+      note: w7 runs from motor.bottom to ground:1 through B3-02b (color B, zone F). The factory page labels this ground point 1; Mitchell's G104 name is not asserted equivalent here (see cooling_fan_ground_g104_equivalence).
+    table: cooling-fan-circuit-wiring
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (w_cool_motor_neg color B; splice sp_coolfan_neg; cooling_fan_motor.bottom)
+    - 'pages/cooling-fan.yaml (w7: motor.bottom -> ground:1, color B, zone F, connector [B3-02b])'
+    - 'notes/cooling-fan.md (Agreements: Motor return / ground; Discrepancies #5 ground naming)'
+    - '[internal]/verify/cooling-fan-verify.md (Motor return / ground row; Ground naming discrepancy #5)'
+  - id: cooling_fan_ground_g104_equivalence
+    name: 'Cooling fan ground return: Mitchell G104 vs factory ground point 1 (unresolved)'
+    description: Mitchell Fig. 5 routes the cooling fan motor return through JUNCTION CONNECTOR 1 to G104 (rear of left front fender). The factory cooling-fan page routes the same return to numbered ground point 1. Neither source states that factory point 1 is G104, so no physical ground target is asserted for this equivalence.
+    status: unresolved
+    canonical:
+    - kind: ground
+      id: G104
+    - kind: splice
+      id: sp_jc1
+    - kind: wire
+      id: w_coolfan_neg_jc
+    - kind: wire
+      id: w_jc1_gnd
+    unresolved_reason: The mapping factory ground point 1 = Mitchell G104 is not stated by either source; [internal]/verify/cooling-fan-verify.md explicitly records the mapping as unverified, so no physical LEMON target is invented here.
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (ground G104; splice sp_jc1; wires w_coolfan_neg_jc, w_jc1_gnd)
+    - pages/cooling-fan.yaml (ground:1 used by w7; no G104 reference)
+    - '[internal]/verify/cooling-fan-verify.md (Ground naming discrepancy #5; Not verifiable from Mitchell)'
+    - notes/cooling-fan.md (Fig. 5 ground shown as G104 via J/C-01, not factory point 1; mapping unstated)
+  - id: condenser_fan_relay_coil_feed
+    name: Condenser fan relay coil feed (B/W) (unresolved)
+    description: BLK/WHT feed from the ENGINE fuse branch to the CONDENSER FAN RELAY coil top pin on Mitchell Fig. 5. The condenser-fan half is not transcribed on the factory cooling-fan page, and the clipped factory A/C page does not include the condenser fan relay/motor.
+    status: unresolved
+    canonical:
+    - kind: element
+      id: cond_relay_coil
+    - kind: pin
+      id: cond_relay_coil.top
+    - kind: wire
+      id: w_engine_to_cond
+    unresolved_reason: 'No verified LEMON connector/pin/wire target exists in project data: the factory cooling-fan page contains only the radiator cooling fan circuit, and pages/heater-air-conditioner-and-condenser-fan.yaml is clipped and has no condenser fan relay/motor elements to resolve against.'
+    evidence:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (cond_relay_coil; w_engine_to_cond color B/W)
+    - pages/cooling-fan.yaml (radiator cooling fan circuit only)
+    - notes/mitchell-fig-05-cooling-fan-circuit.md (condenser fan half is Mitchell-only on Fig. 5)
+    - '[internal]/verify/cooling-fan-verify.md (Discrepancies #7 Mitchell-only extras)'
+    - notes/cooling-fan.md (condenser-fan half belongs to clipped factory heater/A-C page)

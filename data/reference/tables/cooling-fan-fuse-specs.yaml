@@ -1,0 +1,44 @@
+schema: reference-table-1
+id: cooling-fan-fuse-specs
+kind: specification
+title: Cooling-fan circuit fuse ratings (factory 1996 page vs Mitchell Fig. 5)
+provenance:
+- pages/cooling-fan.yaml (MAIN 80A, COOLING FAN 30A)
+- pages/mitchell-fig-05-cooling-fan-circuit.yaml (ENGINE, COOLING FAN, AD FAN ratings)
+- notes/cooling-fan.md (ratings and discrepancies)
+- notes/mitchell-fig-05-cooling-fan-circuit.md (printed year ratings)
+- '[internal]/verify/cooling-fan-verify.md (Discrepancies #1 and #2)'
+- '[internal]/verify/cooling-fan-block-diagram-verify.md (Discrepancies #5)'
+columns:
+- key: fuse
+  label: Fuse
+  type: text
+- key: factory_rating
+  label: Factory 1996 page rating
+  type: text
+- key: mitchell_fig5_rating
+  label: Mitchell Fig. 5 printed rating
+  type: text
+- key: notes
+  label: Notes
+  type: text
+rows:
+- fuse: MAIN
+  factory_rating: 80A
+  mitchell_fig5_rating: not drawn on Fig. 5
+  notes: Factory cooling-fan page shows MAIN 80A in the MAIN FUSE BLOCK; Mitchell draws MAIN 80A on other figures (p02/p21/p27-29).
+- fuse: COOLING FAN
+  factory_rating: 30A
+  mitchell_fig5_rating: 20A (1995-96) / 30A (1997)
+  notes: 'Rating conflict for 1996: factory 1996 page prints 30A with no year qualifier; factory page is primary, so pages/cooling-fan.yaml keeps 30A.'
+- fuse: ENGINE
+  factory_rating: not on factory cooling-fan page
+  mitchell_fig5_rating: 30A (1995-96) / 15A (1997)
+  notes: Mitchell-only item on Fig. 5; the clipped factory 1996 heater/A-C page shows ENGINE 15A.
+- fuse: AD FAN
+  factory_rating: not on factory cooling-fan page
+  mitchell_fig5_rating: 20A
+  notes: Mitchell Fig. 5; the clipped factory 1996 heater/A-C page also shows AD FAN 20A.
+notes:
+- This table records both sources side by side rather than silently merging them; the factory 1996 value is authoritative for the 1996 manual.
+- Values are strings as printed (including year qualifiers).

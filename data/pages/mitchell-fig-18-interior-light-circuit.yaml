@@ -1,0 +1,1143 @@
+schema: 2
+page:
+  id: mitchell-fig-18-interior-light-circuit
+  title: 'Fig. 18: Interior Light Circuit'
+  source_page: 19
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_room
+  at:
+  - 936
+  - 915
+- id: sp_tail
+  at:
+  - 1268
+  - 1010
+- id: sp_rb_main
+  at:
+  - 1456
+  - 1340
+- id: sp_rb_i02
+  at:
+  - 1692
+  - 1198
+- id: sp_red_c01
+  at:
+  - 984
+  - 1388
+- id: sp_red_i03
+  at:
+  - 1739
+  - 1388
+- id: sp_rb_hazard
+  at:
+  - 1692
+  - 1435
+- id: sp_red_hazard
+  at:
+  - 1739
+  - 1719
+- id: sp_rb_fog
+  at:
+  - 1692
+  - 1766
+- id: sp_blk_mid
+  at:
+  - 1597
+  - 1955
+- id: sp_red_fog
+  at:
+  - 1739
+  - 2049
+- id: sp_rb_cruise
+  at:
+  - 1692
+  - 2097
+- id: sp_i11
+  at:
+  - 1124
+  - 2097
+- id: sp_red_cruise
+  at:
+  - 1739
+  - 2380
+- id: sp_blk_g
+  at:
+  - 1597
+  - 2522
+components:
+- id: panel_light_switch
+  type: box
+  name: PANEL LIGHT CONTROL SWITCH
+  label_position: none
+  box:
+  - 385
+  - 1302
+  - 540
+  - 1615
+  pins:
+    rblk:
+    - 540
+    - 1340
+    red:
+    - 540
+    - 1388
+    blk:
+    - 540
+    - 1435
+- id: interior_light
+  type: box
+  name: INTERIOR LIGHT
+  label_position: none
+  box:
+  - 367
+  - 1765
+  - 733
+  - 2098
+  pins:
+    blu:
+    - 733
+    - 1814
+    blk:
+    - 733
+    - 1955
+    rw:
+    - 733
+    - 2002
+- id: trunk_switch
+  type: box
+  name: TRUNK COMPARTMENT LIGHT SWITCH
+  label_position: none
+  box:
+  - 1012
+  - 1545
+  - 1145
+  - 1698
+  pins:
+    top:
+    - 1077
+    - 1545
+    bottom:
+    - 1124
+    - 1698
+internals:
+- id: room_fuse
+  type: fuse
+  name: ROOM FUSE
+  rating: 10A
+  pins:
+    top:
+    - 935
+    - 621
+    bottom:
+    - 935
+    - 676
+- id: tail_fuse
+  type: fuse
+  name: TAIL FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1266
+    - 621
+    bottom:
+    - 1266
+    - 676
+- id: lamp_trunk
+  type: lamp
+  name: TRUNK COMPARTMENT LIGHT (1996 ONLY)
+  pins:
+    top:
+    - 415
+    - 962
+    bottom:
+    - 415
+    - 1151
+- id: lamp_interior
+  type: lamp
+  name: INTERIOR LIGHT
+  part_of: interior_light
+  pins:
+    top:
+    - 463
+    - 1857
+    bottom:
+    - 463
+    - 1941
+- id: lamp_c01
+  type: lamp
+  name: INSTRUMENT CLUSTER ILLUMINATION (4 USED)
+  pins:
+    top:
+    - 415
+    - 2475
+    bottom:
+    - 415
+    - 2663
+- id: lamp_i02
+  type: lamp
+  name: HEATER CONTROL UNIT ILLUMINATION
+  pins:
+    top:
+    - 1929
+    - 993
+    bottom:
+    - 1929
+    - 1104
+- id: lamp_i03
+  type: lamp
+  name: ASHTRAY ILLUMINATION
+  pins:
+    top:
+    - 1929
+    - 1229
+    bottom:
+    - 1929
+    - 1340
+- id: lamp_hazard
+  type: lamp
+  name: HAZARD WARNING & RETRACTABLE HEADLIGHT SWITCH ILLUMINATION
+  pins:
+    top:
+    - 1929
+    - 1482
+    bottom:
+    - 1929
+    - 1671
+- id: lamp_fog
+  type: lamp
+  name: FRONT FOG LIGHT & REAR WINDOW DEFROSTER SWITCH ILLUMINATION
+  pins:
+    top:
+    - 1929
+    - 1814
+    bottom:
+    - 1929
+    - 2001
+- id: lamp_cruise
+  type: lamp
+  name: CRUISE CONTROL MAIN SWITCH ILLUMINATION
+  pins:
+    top:
+    - 1929
+    - 2144
+    bottom:
+    - 1929
+    - 2332
+- id: lamp_selector
+  type: lamp
+  name: SELECTOR ILLUMINATION (A/T)
+  pins:
+    top:
+    - 1929
+    - 2475
+    bottom:
+    - 1929
+    - 2663
+grounds:
+- id: G407
+  kind: point
+  at:
+  - 1267
+  - 2238
+  radius: 26
+- id: G402
+  kind: point
+  at:
+  - 1124
+  - 2660
+  radius: 26
+- id: G202
+  kind: point
+  at:
+  - 1360
+  - 2660
+  radius: 26
+- id: G201
+  kind: point
+  at:
+  - 1597
+  - 2660
+  radius: 26
+labels:
+- text: HOT AT ALL TIMES
+  at:
+  - 858
+  - 510
+  halign: left
+- text: FUSE
+  at:
+  - 1471
+  - 554
+  halign: left
+- text: BLOCK
+  at:
+  - 1471
+  - 587
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 1471
+  - 624
+  halign: left
+- text: PANEL)
+  at:
+  - 1471
+  - 658
+  halign: left
+- text: EXTERIOR LIGHTS
+  at:
+  - 1837
+  - 740
+  halign: left
+- text: SYSTEM
+  at:
+  - 1837
+  - 775
+  halign: left
+- text: (TNS RELAY)
+  at:
+  - 1837
+  - 811
+  halign: left
+- text: HOT WITH HEAD OR
+  at:
+  - 1460
+  - 818
+  halign: left
+- text: PARK LIGHTS ON
+  at:
+  - 1460
+  - 852
+  halign: left
+- text: (1996 ONLY)
+  at:
+  - 558
+  - 754
+  halign: left
+- text: I-10
+  at:
+  - 441
+  - 948
+  halign: left
+- text: TRUNK
+  at:
+  - 492
+  - 1008
+  halign: left
+- text: COMPARTMENT
+  at:
+  - 492
+  - 1043
+  halign: left
+- text: LIGHT
+  at:
+  - 492
+  - 1078
+  halign: left
+- text: (1996 ONLY)
+  at:
+  - 492
+  - 1115
+  halign: left
+- text: PANEL LIGHT
+  at:
+  - 389
+  - 1642
+  halign: left
+- text: CONTROL SWITCH
+  at:
+  - 389
+  - 1676
+  halign: left
+- text: I-01
+  at:
+  - 583
+  - 1594
+  halign: left
+- text: I-11
+  at:
+  - 1103
+  - 1515
+  halign: left
+- text: TRUNK
+  at:
+  - 1170
+  - 1560
+  halign: left
+- text: COMPART-
+  at:
+  - 1170
+  - 1594
+  halign: left
+- text: MENT LIGHT
+  at:
+  - 1170
+  - 1629
+  halign: left
+- text: SWITCH
+  at:
+  - 1170
+  - 1664
+  halign: left
+- text: (1996 ONLY)
+  at:
+  - 1170
+  - 1701
+  halign: left
+- text: (1996 ONLY)
+  at:
+  - 1196
+  - 1889
+  halign: left
+- text: 'ON'
+  at:
+  - 589
+  - 1940
+  halign: left
+- text: DOOR
+  at:
+  - 600
+  - 1990
+  halign: left
+- text: 'OFF'
+  at:
+  - 589
+  - 2046
+  halign: left
+- text: I-09
+  at:
+  - 772
+  - 2034
+  halign: left
+- text: INTERIOR LIGHT
+  at:
+  - 552
+  - 2128
+  halign: center
+- text: WARNING SYSTEM
+  at:
+  - 791
+  - 2266
+  halign: right
+- text: (DOOR SWITCHES)
+  at:
+  - 791
+  - 2302
+  halign: right
+- text: 2H
+  at:
+  - 357
+  - 2460
+  halign: left
+- text: C-01
+  at:
+  - 441
+  - 2460
+  halign: left
+- text: INSTRUMENT
+  at:
+  - 492
+  - 2520
+  halign: left
+- text: CLUSTER
+  at:
+  - 492
+  - 2554
+  halign: left
+- text: ILLUMINATION
+  at:
+  - 492
+  - 2588
+  halign: left
+- text: (4 USED)
+  at:
+  - 492
+  - 2626
+  halign: left
+- text: 2I
+  at:
+  - 371
+  - 2673
+  halign: left
+- text: (LEFT REAR
+  at:
+  - 1125
+  - 2753
+  halign: center
+- text: WHEEL WELL)
+  at:
+  - 1125
+  - 2788
+  halign: center
+- text: (LEFT SIDE
+  at:
+  - 1361
+  - 2753
+  halign: center
+- text: OF I/P)
+  at:
+  - 1360
+  - 2788
+  halign: center
+- text: (RIGHT SIDE
+  at:
+  - 1597
+  - 2754
+  halign: center
+- text: OF I/P)
+  at:
+  - 1598
+  - 2788
+  halign: center
+- text: (CENTER REAR
+  at:
+  - 1272
+  - 2326
+  halign: center
+- text: OF TRUNK)
+  at:
+  - 1267
+  - 2363
+  halign: center
+- text: I-02
+  at:
+  - 1954
+  - 972
+  halign: left
+- text: HEATER
+  at:
+  - 2003
+  - 1022
+  halign: left
+- text: CONTROL UNIT
+  at:
+  - 2003
+  - 1057
+  halign: left
+- text: ILLUMINATION
+  at:
+  - 2003
+  - 1092
+  halign: left
+- text: I-03
+  at:
+  - 1954
+  - 1208
+  halign: left
+- text: ASHTRAY
+  at:
+  - 2003
+  - 1266
+  halign: left
+- text: ILLUMINATION
+  at:
+  - 2003
+  - 1301
+  halign: left
+- text: HAZARD
+  at:
+  - 2006
+  - 1506
+  halign: left
+- text: WARNING &
+  at:
+  - 2006
+  - 1542
+  halign: left
+- text: RETRACTABLE
+  at:
+  - 2006
+  - 1576
+  halign: left
+- text: HEADLIGHT
+  at:
+  - 2006
+  - 1610
+  halign: left
+- text: SWITCH
+  at:
+  - 2006
+  - 1644
+  halign: left
+- text: ILLUMINATION
+  at:
+  - 2006
+  - 1679
+  halign: left
+- text: FRONT FOG
+  at:
+  - 2006
+  - 1837
+  halign: left
+- text: LIGHT & REAR
+  at:
+  - 2006
+  - 1872
+  halign: left
+- text: WINDOW
+  at:
+  - 2006
+  - 1906
+  halign: left
+- text: DEFROSTER
+  at:
+  - 2006
+  - 1940
+  halign: left
+- text: SWITCH
+  at:
+  - 2006
+  - 1976
+  halign: left
+- text: ILLUMINATION
+  at:
+  - 2006
+  - 2010
+  halign: left
+- text: CRUISE
+  at:
+  - 2003
+  - 2180
+  halign: left
+- text: CONTROL
+  at:
+  - 2003
+  - 2214
+  halign: left
+- text: MAIN SWITCH
+  at:
+  - 2003
+  - 2248
+  halign: left
+- text: ILLUMINATION
+  at:
+  - 2003
+  - 2282
+  halign: left
+- text: SELECTOR
+  at:
+  - 2006
+  - 2502
+  halign: left
+- text: ILLUMINATION
+  at:
+  - 2006
+  - 2537
+  halign: left
+- text: (A/T)
+  at:
+  - 2006
+  - 2576
+  halign: left
+wires:
+- id: w_room_supply
+  from:
+  - 936
+  - 537
+  to: room_fuse.top
+  verified: false
+- id: w_room_out
+  from: room_fuse.bottom
+  to: splice:sp_room
+  color: L/R
+  verified: false
+- id: w_trunk_top
+  from: lamp_trunk.top
+  to: splice:sp_room
+  color: L/R
+  waypoints:
+  - - 415
+    - 916
+  verified: false
+- id: w_interior_blu
+  from: splice:sp_room
+  to: interior_light.blu
+  color: L/R
+  waypoints:
+  - - 935
+    - 1814
+  verified: false
+- id: w_tail_bottom
+  from: tail_fuse.bottom
+  to: splice:sp_tail
+  color: R/B
+  verified: false
+- id: w_tail_to_rb
+  from: splice:sp_tail
+  to: splice:sp_rb_main
+  color: R/B
+  waypoints:
+  - - 1268
+    - 1296
+  - - 1404
+    - 1296
+  verified: false
+- id: w_tail_out
+  from: tail_fuse.top
+  to:
+  - 1815
+  - 774
+  color: W/B
+  waypoints:
+  - - 1266
+    - 583
+  - - 1408
+    - 583
+  - - 1408
+    - 774
+  verified: false
+- id: w_panel_rb
+  from: panel_light_switch.rblk
+  to: splice:sp_rb_main
+  color: R/B
+  verified: false
+- id: w_panel_red
+  from: panel_light_switch.red
+  to: splice:sp_red_c01
+  color: R
+  verified: false
+- id: w_panel_blk
+  from: panel_light_switch.blk
+  to: splice:sp_blk_mid
+  color: B
+  waypoints:
+  - - 1598
+    - 1435
+  verified: false
+- id: w_rb_main_to_i02
+  from: splice:sp_rb_main
+  to: splice:sp_rb_i02
+  color: R/B
+  waypoints:
+  - - 1456
+    - 1196
+  verified: false
+- id: w_rb_main_to_c01
+  from: splice:sp_rb_main
+  to: lamp_c01.top
+  color: R/B
+  waypoints:
+  - - 1456
+    - 2429
+  - - 415
+    - 2429
+  verified: false
+- id: w_rb_i02_top
+  from: splice:sp_rb_i02
+  to: lamp_i02.top
+  color: R/B
+  waypoints:
+  - - 1692
+    - 961
+  - - 1929
+    - 961
+  verified: false
+- id: w_rb_i03_top
+  from: splice:sp_rb_i02
+  to: lamp_i03.top
+  color: R/B
+  waypoints:
+  - - 1929
+    - 1198
+  verified: false
+- id: w_rb_bus_12
+  from: splice:sp_rb_i02
+  to: splice:sp_rb_hazard
+  color: R/B
+  verified: false
+- id: w_rb_hazard_top
+  from: splice:sp_rb_hazard
+  to: lamp_hazard.top
+  color: R/B
+  waypoints:
+  - - 1929
+    - 1435
+  verified: false
+- id: w_rb_bus_23
+  from: splice:sp_rb_hazard
+  to: splice:sp_rb_fog
+  color: R/B
+  verified: false
+- id: w_rb_fog_top
+  from: splice:sp_rb_fog
+  to: lamp_fog.top
+  color: R/B
+  waypoints:
+  - - 1929
+    - 1766
+  verified: false
+- id: w_rb_bus_34
+  from: splice:sp_rb_fog
+  to: splice:sp_rb_cruise
+  color: R/B
+  verified: false
+- id: w_rb_cruise_top
+  from: splice:sp_rb_cruise
+  to: lamp_cruise.top
+  color: R/B
+  waypoints:
+  - - 1929
+    - 2097
+  verified: false
+- id: w_rb_selector_top
+  from: splice:sp_rb_cruise
+  to: lamp_selector.top
+  color: R/B
+  waypoints:
+  - - 1692
+    - 2428
+  - - 1929
+    - 2428
+  verified: false
+- id: w_red_horiz
+  from: splice:sp_red_c01
+  to: splice:sp_red_i03
+  color: R
+  verified: false
+- id: w_red_i02
+  from: splice:sp_red_i03
+  to: lamp_i02.bottom
+  color: R
+  waypoints:
+  - - 1739
+    - 1150
+  - - 1929
+    - 1150
+  verified: false
+- id: w_red_i03
+  from: splice:sp_red_i03
+  to: lamp_i03.bottom
+  color: R
+  waypoints:
+  - - 1929
+    - 1388
+  verified: false
+- id: w_red_bus_d1
+  from: splice:sp_red_i03
+  to: splice:sp_red_hazard
+  color: R
+  verified: false
+- id: w_red_hazard
+  from: splice:sp_red_hazard
+  to: lamp_hazard.bottom
+  color: R
+  waypoints:
+  - - 1929
+    - 1719
+  verified: false
+- id: w_red_bus_d2
+  from: splice:sp_red_hazard
+  to: splice:sp_red_fog
+  color: R
+  verified: false
+- id: w_red_fog
+  from: splice:sp_red_fog
+  to: lamp_fog.bottom
+  color: R
+  waypoints:
+  - - 1929
+    - 2049
+  verified: false
+- id: w_red_bus_d3
+  from: splice:sp_red_fog
+  to: splice:sp_red_cruise
+  color: R
+  verified: false
+- id: w_red_cruise
+  from: splice:sp_red_cruise
+  to: lamp_cruise.bottom
+  color: R
+  waypoints:
+  - - 1929
+    - 2380
+  verified: false
+- id: w_red_selector
+  from: splice:sp_red_cruise
+  to: lamp_selector.bottom
+  color: R
+  waypoints:
+  - - 1739
+    - 2712
+  - - 1929
+    - 2712
+  verified: false
+- id: w_trunk_rw
+  from: lamp_trunk.bottom
+  to: trunk_switch.top
+  color: R/W
+  waypoints:
+  - - 415
+    - 1200
+  - - 1077
+    - 1200
+  verified: false
+- id: w_int_lamp_top
+  from: lamp_interior.top
+  to: interior_light.blu
+  waypoints:
+  - - 463
+    - 1814
+  verified: false
+- id: w_int_lamp_bottom
+  from: lamp_interior.bottom
+  to:
+  - 492
+  - 2002
+  waypoints:
+  - - 463
+    - 2002
+  verified: false
+- id: w_interior_blk
+  from: interior_light.blk
+  to: splice:sp_blk_mid
+  color: B
+  verified: false
+- id: w_interior_rw
+  from: interior_light.rw
+  to:
+  - 812
+  - 2285
+  color: R/W
+  waypoints:
+  - - 935
+    - 2002
+  - - 935
+    - 2285
+  verified: false
+- id: w_i11_bottom
+  from: trunk_switch.bottom
+  to: splice:sp_i11
+  color: B
+  verified: false
+- id: w_blk_i11_mid
+  from: splice:sp_i11
+  to: splice:sp_blk_mid
+  color: B
+  waypoints:
+  - - 1170
+    - 2050
+  - - 1553
+    - 2050
+  - - 1553
+    - 1996
+  verified: false
+- id: w_blk_g402
+  from: splice:sp_i11
+  to: ground:G402
+  color: B
+  verified: false
+- id: w_blk_g407
+  from: splice:sp_i11
+  to: ground:G407
+  color: B
+  waypoints:
+  - - 1268
+    - 2097
+  verified: false
+- id: w_blk_bus_mid
+  from: splice:sp_blk_mid
+  to: splice:sp_blk_g
+  color: B
+  verified: false
+- id: w_blk_g202
+  from: splice:sp_blk_g
+  to: ground:G202
+  color: B
+  waypoints:
+  - - 1360
+    - 2522
+  verified: false
+- id: w_blk_g201
+  from: splice:sp_blk_g
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_c01_red
+  from: lamp_c01.bottom
+  to: splice:sp_red_c01
+  color: R
+  waypoints:
+  - - 415
+    - 2712
+  - - 984
+    - 2712
+  verified: false
+crossings:
+- wires:
+  - w_interior_blu
+  - w_trunk_rw
+  at:
+  - 935
+  - 1200
+- wires:
+  - w_interior_blu
+  - w_panel_rb
+  at:
+  - 935
+  - 1340
+- wires:
+  - w_interior_blu
+  - w_panel_red
+  at:
+  - 935
+  - 1388
+- wires:
+  - w_interior_blu
+  - w_panel_blk
+  at:
+  - 935
+  - 1435
+- wires:
+  - w_panel_rb
+  - w_trunk_rw
+  at:
+  - 1077
+  - 1340
+- wires:
+  - w_rb_main_to_c01
+  - w_red_horiz
+  at:
+  - 1456
+  - 1388
+- wires:
+  - w_panel_blk
+  - w_trunk_rw
+  at:
+  - 1077
+  - 1435
+- wires:
+  - w_panel_blk
+  - w_c01_red
+  at:
+  - 984
+  - 1435
+- wires:
+  - w_panel_blk
+  - w_rb_main_to_c01
+  at:
+  - 1456
+  - 1435
+- wires:
+  - w_trunk_rw
+  - w_red_horiz
+  at:
+  - 1077
+  - 1388
+- wires:
+  - w_red_horiz
+  - w_rb_bus_12
+  at:
+  - 1692
+  - 1388
+- wires:
+  - w_interior_blk
+  - w_c01_red
+  at:
+  - 984
+  - 1955
+- wires:
+  - w_interior_blk
+  - w_i11_bottom
+  at:
+  - 1124
+  - 1955
+- wires:
+  - w_interior_blk
+  - w_rb_main_to_c01
+  at:
+  - 1456
+  - 1955
+- wires:
+  - w_rb_main_to_c01
+  - w_blk_i11_mid
+  at:
+  - 1456
+  - 2050
+- wires:
+  - w_rb_main_to_c01
+  - w_c01_red
+  at:
+  - 984
+  - 2429
+- wires:
+  - w_rb_main_to_c01
+  - w_blk_g402
+  at:
+  - 1124
+  - 2429
+- wires:
+  - w_rb_i03_top
+  - w_red_i02
+  at:
+  - 1739
+  - 1198
+- wires:
+  - w_rb_hazard_top
+  - w_red_bus_d1
+  at:
+  - 1739
+  - 1435
+- wires:
+  - w_rb_fog_top
+  - w_red_bus_d2
+  at:
+  - 1739
+  - 1766
+- wires:
+  - w_rb_cruise_top
+  - w_red_bus_d3
+  at:
+  - 1739
+  - 2097
+- wires:
+  - w_rb_selector_top
+  - w_red_selector
+  at:
+  - 1739
+  - 2428
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); caption FUSE / BLOCK / (LEFT KICK / PANEL) transcribed as labels
+  where: top-centre, x=882-1450, y=536-712
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed bracket around TRUNK COMPARTMENT LIGHT I-10 lamp symbol
+  where: left, x=361-470, y=981-1134
+  why: schema v2 has no dashed outline style; lamp itself is lamp_trunk
+- what: Dashed bracket around INSTRUMENT CLUSTER ILLUMINATION C-01 lamp symbol
+  where: bottom-left, x=361-470, y=2493-2646
+  why: schema v2 has no dashed outline style; lamp itself is lamp_c01
+- what: Dashed bracket around HAZARD WARNING & RETRACTABLE HEADLIGHT SWITCH ILLUMINATION lamp symbol
+  where: right column, x=1876-1982, y=1499-1654
+  why: schema v2 has no dashed outline style; lamp itself is lamp_hazard
+- what: Dashed bracket around FRONT FOG LIGHT & REAR WINDOW DEFROSTER SWITCH ILLUMINATION lamp symbol
+  where: right column, x=1876-1982, y=1830-1986
+  why: schema v2 has no dashed outline style; lamp itself is lamp_fog
+- what: Dashed bracket around CRUISE CONTROL MAIN SWITCH ILLUMINATION lamp symbol
+  where: right column, x=1876-1982, y=2162-2315
+  why: schema v2 has no dashed outline style; lamp itself is lamp_cruise
+- what: Dashed bracket around SELECTOR ILLUMINATION (A/T) lamp symbol
+  where: right column, x=1876-1982, y=2493-2647
+  why: schema v2 has no dashed outline style; lamp itself is lamp_selector
+- what: 'Coil-less switch mechanism inside TRUNK COMPARTMENT LIGHT SWITCH I-11: top terminal arrow, upper fixed contact dot (1078,1583), diagonal switch blade with arrow from (1078,1583) to lower-left contact dot (1030,1658), bottom terminal arrow/dot (1122,1650)'
+  where: inside box x=1012-1145, y=1545-1698
+  why: schema v2 `contact` requires closes_when.coil; coil-less mechanical switch cannot be a contact; external wires end at box pins top/bottom
+- what: 'Coil-less switch mechanism and remaining internal leads inside INTERIOR LIGHT I-09: ON contact dot (572,1955) with lead to BLK port; DOOR fixed contact dot (492,2002), moving-blade arrow (x~563-584, y=2002), second contact dot (584,2002) with lead to RED/WHT port; OFF dot (572,2051)'
+  where: inside box x=367-733, y=1765-2098
+  why: schema v2 `contact` requires closes_when.coil; ON/DOOR/OFF coil-less door switch cannot be a contact. The lamp is modelled as lamp_interior (internal lead w_int_lamp_bottom ends at bare contact dot [492,2002]); position captions are in labels
+- what: 'Destination/system arrowheads: solid right-pointing EXTERIOR LIGHTS SYSTEM arrow (triangle base x=1787, tip [1815,774]) and solid left-pointing WARNING SYSTEM (DOOR SWITCHES) arrow (tip [812,2285], base x=842)'
+  where: WHT/BLU output at y=774 right of x=1787; RED/WHT output at y=2285 left of x=842
+  why: schema offpage symbol requires a numeric page/figure reference not printed in Mitchell; wires end at the bare arrow-tip coordinates and destination text is in labels
+- what: 'Assembly/lamp/switch boundary arrowheads and inline semicircular connector-half (cup) marks: FUSE BLOCK top/bottom arrows (arrows at (936,537), (935,710), (1266,710), (1408,710)) and cups below block ((935,720), (1266,720), (1408,720)); lamp cup marks top/bottom of I-10 (415,955)/(415,1158), I-02 (1929,986)/(1929,1108), I-03 (1929,1222)/(1929,1344), HAZARD (1929,1476)/(1929,1676), FOG (1929,1808)/(1929,2006), CRUISE (1929,2138)/(1929,2337), SELECTOR (1929,2469)/(1929,2668), C-01 (415,2469)/(415,2669) and lamp internal up/down arrowheads; switch cups/arrows at I-11 top/bottom ((1077,1525)/(1124,1710)) and I-09 right-edge ports (3 cups plus internal port arrows)'
+  where: at the FUSE BLOCK, lamp, switch and INTERIOR LIGHT box boundaries listed
+  why: schema v2 has no wire arrowhead or connector-half decoration; cups carry no printed IDs and are not electrical nodes, so wires pass through / end at pins
+- what: 'Annotation callout leader arrows: vertical down arrow at x=675 from ''(1996 ONLY)'' text to tip ~(675,905) at the trunk-light lead; vertical down arrow at x=1314 from ''(1996 ONLY)'' text to tip ~(1314,2036) above the BLK branch; bent leader from ''HOT WITH HEAD OR PARK LIGHTS ON'' text left edge to x=1413, up to an up-arrow tip ~(1413,770) under the WHT/BLU wire corner'
+  where: trunk-light area (x=675, y=770-905); centre (x=1314, y=1905-2036); WHT/BLU output corner (x=1413, y=770-836 with horizontal foot to x=1453)
+  why: annotation leaders/arrows are decoration with no schema element; the associated label text is transcribed in labels
+- what: Dashed wire line style on the TAIL FUSE bottom RED/BLK lead (x~1268, y~736-990 from below the cup to splice dot sp_tail)
+  where: below TAIL FUSE, x~1268, y~736-990
+  why: schema v2 wires are drawn as plain lines; no dashed line style
+unreadable: []

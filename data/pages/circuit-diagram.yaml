@@ -1,0 +1,856 @@
+schema: 2
+page:
+  id: circuit-diagram
+  title: Circuit Diagram
+  source_page: 3445
+  image_size:
+  - 1392
+  - 1170
+  status: partial
+  verified: false
+splices:
+- id: sp_b
+  at:
+  - 225
+  - 425
+  radius: 7
+- id: sp_a
+  at:
+  - 399
+  - 645
+  radius: 6
+- id: sp_tacho
+  at:
+  - 527
+  - 854
+  radius: 8
+components:
+- id: camshaft_position_sensor
+  type: box
+  name: CAMSHAFT POSITION SENSOR
+  label_position: none
+  box:
+  - 10
+  - 203
+  - 450
+  - 684
+  pins:
+    a:
+    - 431
+    - 646
+    b:
+    - 431
+    - 425
+    c:
+    - 431
+    - 498
+    d:
+    - 431
+    - 274
+- id: sgc_pickup
+  type: box
+  name: SGC SIGNAL PICK-UP
+  label_position: none
+  box:
+  - 158
+  - 237
+  - 292
+  - 388
+  pins:
+    supply:
+    - 225
+    - 388
+    out:
+    - 292
+    - 311
+- id: sgt_pickup
+  type: box
+  name: SGT SIGNAL PICK-UP
+  label_position: none
+  box:
+  - 158
+  - 458
+  - 293
+  - 608
+  pins:
+    supply:
+    - 225
+    - 458
+    out:
+    - 293
+    - 533
+- id: ecm
+  type: box
+  name: ECM
+  label_position: none
+  box:
+  - 570
+  - 200
+  - 732
+  - 793
+  pins:
+    4g:
+    - 588
+    - 274
+    4f:
+    - 588
+    - 498
+    4l:
+    - 588
+    - 713
+    4n:
+    - 716
+    - 309
+    4r:
+    - 716
+    - 717
+- id: ignition_coil_1
+  type: box
+  name: IGNITION COIL (WITH IGNITION CONTROL MODULE)
+  label_position: none
+  box:
+  - 852
+  - 199
+  - 1323
+  - 487
+  pins:
+    a:
+    - 870
+    - 237
+    d:
+    - 870
+    - 309
+    c:
+    - 870
+    - 379
+- id: icm_1
+  type: box
+  name: IGNITION CONTROL MODULE
+  label_position: none
+  box:
+  - 926
+  - 272
+  - 1030
+  - 344
+  pins:
+    in:
+    - 926
+    - 309
+    out:
+    - 1030
+    - 309
+    gnd:
+    - 978
+    - 344
+- id: ignition_coil_2
+  type: box
+  name: IGNITION COIL (WITH IGNITION CONTROL MODULE)
+  label_position: none
+  box:
+  - 852
+  - 607
+  - 1323
+  - 892
+  pins:
+    a:
+    - 870
+    - 645
+    d:
+    - 870
+    - 717
+    c:
+    - 870
+    - 785
+- id: icm_2
+  type: box
+  name: IGNITION CONTROL MODULE
+  label_position: none
+  box:
+  - 926
+  - 679
+  - 1030
+  - 750
+  pins:
+    in:
+    - 926
+    - 717
+    out:
+    - 1030
+    - 716
+    gnd:
+    - 978
+    - 750
+internals:
+- id: ignition_coil_1_primary
+  type: coil
+  part_of: ignition_coil_1
+  pins:
+    top:
+    - 1076
+    - 237
+    bottom:
+    - 1076
+    - 309
+- id: ignition_coil_1_secondary
+  type: coil
+  part_of: ignition_coil_1
+  pins:
+    top:
+    - 1118
+    - 236
+    bottom:
+    - 1118
+    - 307
+- id: ignition_coil_2_primary
+  type: coil
+  part_of: ignition_coil_2
+  pins:
+    top:
+    - 1074
+    - 645
+    bottom:
+    - 1074
+    - 716
+- id: ignition_coil_2_secondary
+  type: coil
+  part_of: ignition_coil_2
+  pins:
+    top:
+    - 1118
+    - 645
+    bottom:
+    - 1118
+    - 714
+labels:
+- text: 'B+: BATTERY POSITIVE VOLTAGE'
+  at:
+  - 1022
+  - 15
+  size: 15
+  halign: left
+- text: CAMSHAFT POSITION SENSOR
+  at:
+  - 61
+  - 180
+  size: 16
+  halign: left
+- text: SGC
+  at:
+  - 179
+  - 283
+  size: 14
+  halign: left
+- text: SIGNAL
+  at:
+  - 179
+  - 307
+  size: 14
+  halign: left
+- text: PICK-UP
+  at:
+  - 179
+  - 332
+  size: 14
+  halign: left
+- text: SGT
+  at:
+  - 179
+  - 508
+  size: 14
+  halign: left
+- text: SIGNAL
+  at:
+  - 179
+  - 532
+  size: 14
+  halign: left
+- text: PICK-UP
+  at:
+  - 179
+  - 556
+  size: 14
+  halign: left
+- text: D
+  at:
+  - 431
+  - 274
+  size: 14
+  halign: center
+- text: B
+  at:
+  - 431
+  - 425
+  size: 14
+  halign: center
+- text: C
+  at:
+  - 431
+  - 498
+  size: 14
+  halign: center
+- text: A
+  at:
+  - 431
+  - 646
+  size: 14
+  halign: center
+- text: SGC
+  at:
+  - 469
+  - 228
+  size: 15
+  halign: left
+- text: SIGNAL
+  at:
+  - 469
+  - 252
+  size: 15
+  halign: left
+- text: B+
+  at:
+  - 468
+  - 407
+  size: 15
+  halign: left
+- text: SGT
+  at:
+  - 469
+  - 449
+  size: 15
+  halign: left
+- text: SIGNAL
+  at:
+  - 469
+  - 470
+  size: 15
+  halign: left
+- text: GND
+  at:
+  - 472
+  - 666
+  size: 15
+  halign: left
+- text: ECM
+  at:
+  - 651
+  - 414
+  size: 15
+  halign: center
+- text: 4G
+  at:
+  - 588
+  - 274
+  size: 13
+  halign: center
+- text: 4F
+  at:
+  - 588
+  - 498
+  size: 13
+  halign: center
+- text: 4L
+  at:
+  - 588
+  - 713
+  size: 13
+  halign: center
+- text: 4N
+  at:
+  - 716
+  - 309
+  size: 13
+  halign: center
+- text: 4R
+  at:
+  - 716
+  - 717
+  size: 13
+  halign: center
+- text: IGT1
+  at:
+  - 750
+  - 264
+  size: 15
+  halign: left
+- text: SIGNAL
+  at:
+  - 750
+  - 288
+  size: 15
+  halign: left
+- text: IGT2
+  at:
+  - 748
+  - 662
+  size: 15
+  halign: left
+- text: SIGNAL
+  at:
+  - 748
+  - 686
+  size: 15
+  halign: left
+- text: IGNITION COIL
+  at:
+  - 892
+  - 153
+  size: 16
+  halign: left
+- text: (WITH IGNITION CONTROL MODULE)
+  at:
+  - 892
+  - 178
+  size: 16
+  halign: left
+- text: TO
+  at:
+  - 1292
+  - 115
+  size: 15
+  halign: left
+- text: SPARK
+  at:
+  - 1292
+  - 140
+  size: 15
+  halign: left
+- text: PLUG
+  at:
+  - 1292
+  - 164
+  size: 15
+  halign: left
+- text: B+
+  at:
+  - 842
+  - 236
+  size: 15
+  halign: right
+- text: GND
+  at:
+  - 840
+  - 378
+  size: 15
+  halign: right
+- text: A
+  at:
+  - 870
+  - 237
+  size: 14
+  halign: center
+- text: D
+  at:
+  - 870
+  - 309
+  size: 14
+  halign: center
+- text: C
+  at:
+  - 870
+  - 379
+  size: 14
+  halign: center
+- text: IGNITION
+  at:
+  - 979
+  - 287
+  size: 13
+  halign: center
+- text: CONTROL
+  at:
+  - 979
+  - 307
+  size: 13
+  halign: center
+- text: MODULE
+  at:
+  - 979
+  - 326
+  size: 13
+  halign: center
+- text: '1'
+  at:
+  - 1287
+  - 220
+  size: 15
+  halign: center
+- text: '4'
+  at:
+  - 1287
+  - 290
+  size: 15
+  halign: center
+- text: IGNITION COIL
+  at:
+  - 907
+  - 559
+  size: 16
+  halign: left
+- text: (WITH IGNITION CONTROL MODULE)
+  at:
+  - 907
+  - 584
+  size: 16
+  halign: left
+- text: TO
+  at:
+  - 1302
+  - 540
+  size: 15
+  halign: left
+- text: SPARK
+  at:
+  - 1302
+  - 564
+  size: 15
+  halign: left
+- text: PLUG
+  at:
+  - 1302
+  - 588
+  size: 15
+  halign: left
+- text: B+
+  at:
+  - 837
+  - 633
+  size: 15
+  halign: right
+- text: GND
+  at:
+  - 839
+  - 787
+  size: 15
+  halign: right
+- text: A
+  at:
+  - 870
+  - 645
+  size: 14
+  halign: center
+- text: D
+  at:
+  - 870
+  - 717
+  size: 14
+  halign: center
+- text: C
+  at:
+  - 870
+  - 785
+  size: 14
+  halign: center
+- text: IGNITION
+  at:
+  - 979
+  - 694
+  size: 13
+  halign: center
+- text: CONTROL
+  at:
+  - 979
+  - 713
+  size: 13
+  halign: center
+- text: MODULE
+  at:
+  - 979
+  - 732
+  size: 13
+  halign: center
+- text: '2'
+  at:
+  - 1286
+  - 631
+  size: 15
+  halign: center
+- text: '3'
+  at:
+  - 1286
+  - 698
+  size: 15
+  halign: center
+- text: TACHO
+  at:
+  - 440
+  - 724
+  size: 15
+  halign: left
+- text: SIGNAL
+  at:
+  - 441
+  - 749
+  size: 15
+  halign: left
+- text: TO
+  at:
+  - 268
+  - 833
+  size: 15
+  halign: left
+- text: TACHOMETER
+  at:
+  - 268
+  - 858
+  size: 15
+  halign: left
+- text: CAMSHAFT
+  at:
+  - 148
+  - 920
+  size: 16
+  halign: left
+- text: POSITION
+  at:
+  - 148
+  - 944
+  size: 16
+  halign: left
+- text: SENSOR
+  at:
+  - 148
+  - 968
+  size: 16
+  halign: left
+- text: A
+  at:
+  - 79
+  - 1152
+  size: 16
+  halign: center
+- text: B
+  at:
+  - 171
+  - 1152
+  size: 16
+  halign: center
+- text: C
+  at:
+  - 272
+  - 1152
+  size: 16
+  halign: center
+- text: D
+  at:
+  - 346
+  - 1152
+  size: 16
+  halign: center
+- text: IGNITION
+  at:
+  - 963
+  - 949
+  size: 16
+  halign: left
+- text: COIL
+  at:
+  - 963
+  - 973
+  size: 16
+  halign: left
+- text: A
+  at:
+  - 872
+  - 1145
+  size: 16
+  halign: center
+- text: B
+  at:
+  - 950
+  - 1145
+  size: 16
+  halign: center
+- text: C
+  at:
+  - 1061
+  - 1145
+  size: 16
+  halign: center
+- text: D
+  at:
+  - 1136
+  - 1145
+  size: 16
+  halign: center
+wires:
+- id: w_sgc_supply
+  from: sgc_pickup.supply
+  to: splice:sp_b
+  verified: false
+- id: w_sgt_supply
+  from: sgt_pickup.supply
+  to: splice:sp_b
+  verified: false
+- id: w_sensor_b
+  from: splice:sp_b
+  to: camshaft_position_sensor.b
+  verified: false
+- id: w_sgc_base
+  from: sgc_pickup.out
+  to:
+  - 316
+  - 311
+  verified: false
+- id: w_top_collector
+  from:
+  - 346
+  - 274
+  to: camshaft_position_sensor.d
+  verified: false
+- id: w_top_emitter
+  from:
+  - 346
+  - 344
+  to: splice:sp_a
+  waypoints:
+  - - 346
+    - 645
+  verified: false
+- id: w_sgt_base
+  from: sgt_pickup.out
+  to:
+  - 368
+  - 533
+  verified: false
+- id: w_sgt_collector
+  from:
+  - 399
+  - 498
+  to: camshaft_position_sensor.c
+  verified: false
+- id: w_sgt_emitter
+  from:
+  - 399
+  - 565
+  to: splice:sp_a
+  verified: false
+- id: w_sensor_a
+  from: splice:sp_a
+  to: camshaft_position_sensor.a
+  verified: false
+- id: w_sgc_signal
+  from: camshaft_position_sensor.d
+  to: ecm.4g
+  verified: false
+- id: w_sgt_signal
+  from: camshaft_position_sensor.c
+  to: ecm.4f
+  verified: false
+- id: w_igt1
+  from: ecm.4n
+  to: ignition_coil_1.d
+  verified: false
+- id: w_igt2
+  from: ecm.4r
+  to: ignition_coil_2.d
+  verified: false
+- id: w_tacho_ecm
+  from: ecm.4l
+  to: splice:sp_tacho
+  waypoints:
+  - - 527
+    - 713
+  verified: false
+- id: w_tacho_out
+  from: splice:sp_tacho
+  to:
+  - 425
+  - 854
+  verified: false
+- id: w_c1_a
+  from: ignition_coil_1.a
+  to: ignition_coil_1_primary.top
+  verified: false
+- id: w_c1_pri_icm
+  from: ignition_coil_1_primary.bottom
+  to: icm_1.out
+  verified: false
+- id: w_c1_d
+  from: ignition_coil_1.d
+  to: icm_1.in
+  verified: false
+- id: w_c1_gnd
+  from: icm_1.gnd
+  to: ignition_coil_1.c
+  waypoints:
+  - - 978
+    - 379
+  verified: false
+- id: w_c1_spark1
+  from: ignition_coil_1_secondary.top
+  to:
+  - 1321
+  - 236
+  verified: false
+- id: w_c1_spark4
+  from: ignition_coil_1_secondary.bottom
+  to:
+  - 1321
+  - 307
+  verified: false
+- id: w_c2_a
+  from: ignition_coil_2.a
+  to: ignition_coil_2_primary.top
+  verified: false
+- id: w_c2_pri_icm
+  from: ignition_coil_2_primary.bottom
+  to: icm_2.out
+  verified: false
+- id: w_c2_d
+  from: ignition_coil_2.d
+  to: icm_2.in
+  verified: false
+- id: w_c2_gnd
+  from: icm_2.gnd
+  to: ignition_coil_2.c
+  waypoints:
+  - - 978
+    - 785
+  verified: false
+- id: w_c2_spark2
+  from: ignition_coil_2_secondary.top
+  to:
+  - 1321
+  - 645
+  verified: false
+- id: w_c2_spark3
+  from: ignition_coil_2_secondary.bottom
+  to:
+  - 1321
+  - 714
+  verified: false
+crossings:
+- wires:
+  - w_top_emitter
+  - w_sensor_b
+  at:
+  - 346
+  - 425
+- wires:
+  - w_top_emitter
+  - w_sgt_base
+  at:
+  - 346
+  - 533
+omitted:
+- what: Two NPN transistor symbols inside the camshaft position sensor (base bars, collector and emitter diagonals, emitter arrows)
+  where: inside component camshaft_position_sensor, x 315-400, y 274-566 (upper transistor near y 274-345, lower near y 498-566)
+  why: schema v2 internals have no transistor type; the plain connecting leads are recorded as wires ending at the symbol boundaries (bare coordinates)
+- what: Two mechanical pick-up / reluctor symbols (circles with rectangular tabs)
+  where: inside component camshaft_position_sensor, left side around (93, 313) and (93, 535)
+  why: non-electrical illustrative symbols not representable in schema v2
+- what: Transformer core symbols (two parallel vertical bars) between primary and secondary windings in both ignition coils
+  where: inside ignition_coil_1 core bars at x 1092-1102, y 234-308 and inside ignition_coil_2 core bars at x 1091-1102, y 643-714
+  why: core symbol not representable in schema v2; primary and secondary windings are recorded as coil internals
+- what: Connector face-view drawing for CAMSHAFT POSITION SENSOR (housing outline, terminal slots, leader lines); its caption and pin letters A-D are recorded under labels
+  where: bottom left, x 103-338, y 995-1135
+  why: connector face-view illustration not supported by schema v2
+- what: Connector face-view drawing for IGNITION COIL (housing outline, terminal slots, leader lines); its caption and pin letters A-D are recorded under labels
+  where: bottom right, x 883-1145, y 993-1130
+  why: connector face-view illustration not supported by schema v2
+- what: Arrowhead markers on the four spark-plug output leads (1, 4, 2, 3) and on the left-pointing tachometer lead
+  where: right edge x~1320 at y 236/307/645/714 and at (425, 854)
+  why: arrowhead markers are not modelled in schema v2; the wires end at the arrow tips as bare coordinates
+- what: Pin terminal bubbles (small circles around the printed terminal designators)
+  where: around the ECM pins 4G/4F/4L/4N/4R, sensor pins A-D and ignition-coil pins A/D/C
+  why: decorative terminal circles are not modelled in schema v2; the pins carry them

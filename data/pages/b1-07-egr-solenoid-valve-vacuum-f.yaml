@@ -1,0 +1,50 @@
+schema: 2
+page:
+  id: b1-07-egr-solenoid-valve-vacuum-f
+  title: B1-07 EGR Solenoid Valve (Vacuum) (F)
+  source_page: 3447
+  image_size:
+  - 208
+  - 140
+  status: partial
+  verified: false
+components:
+- id: egr_solenoid_valve_vacuum
+  type: box
+  name: EGR SOLENOID VALVE (VACUUM)
+  box:
+  - 17
+  - 17
+  - 184
+  - 120
+  label_position: none
+labels:
+- text: Y/W
+  at:
+  - 64
+  - 70
+  size: 20
+  halign: center
+- text: W/R
+  at:
+  - 137
+  - 69
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Connector housing drawing: rounded outer housing outline with rounded corners and thick border stroke (only the plain rectangle [17, 17, 184, 120] is carried by the `box` component)'
+  where: outer housing walls at x≈17–20 (left), x≈182–184 (right), y≈17–20 (top), y≈118–120 (bottom); corner arcs of roughly 13–15 px radius (top straight run x≈40–167 at y≈17; left wall straight run y≈30–109 at x≈18; right wall straight run y≈30–108 at x≈183; bottom straight run x≈34–162 at y≈119)
+  why: Schema v2 `box` components are square-cornered rectangles only; the rounded corners and heavy stroke of the housing are not expressible.
+- what: 'Five external locating tabs on the housing: two top tabs, left and right side tabs, and one bottom-centre tab'
+  where: top-left tab x≈63–79, y≈6–17; top-right tab x≈122–138, y≈5–17; left tab x≈6–17, y≈82–98; right tab x≈184–196, y≈81–96; bottom tab x≈93–109, y≈120–132
+  why: Schema v2 has no tab / notch element for component housings.
+- what: Inner rounded contour (seal / gasket line) running behind the cavity box
+  where: rounded rectangle ≈ [32, 30, 170, 106]; visible as top band y≈30–34 (x≈36–163) with corner arcs down to the cavity top wall at y≈40 (left arc x≈32–38, right arc x≈162–170), and bottom band y≈104–106 (x≈36–163) with corner arcs up to the cavity bottom wall at y≈98 (left arc x≈31–39, right arc x≈162–170)
+  why: Non-electrical housing art; schema v2 has no element for an inner seal contour.
+- what: 1x2 cavity box and its internal vertical divider
+  where: 'cavity box [26, 40, 175, 98] (walls x≈26–29 left, x≈172–175 right, y≈40–43 top, y≈95–98 bottom); vertical divider x≈100–102, y≈40–97; cells: left x≈30–99 y≈44–94 (Y/W), right x≈103–171 y≈43–93 (W/R)'
+  why: Schema v2 has no connector-face / cavity-grid element; connectors[] models an inline chevron on a wire run only. The two legible cavity colour codes are transcribed as free-standing labels at their measured centres; the grid art itself is not represented, and no connector or pin is invented.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 208x140 image; the only printed content is the housing drawing and the two cavity codes Y/W, W/R
+  why: The "B1-07 EGR Solenoid Valve (Vacuum) (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); the cavity-to-terminal mapping is not inferred.

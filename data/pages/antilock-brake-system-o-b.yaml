@@ -1,0 +1,406 @@
+schema: 2
+page:
+  id: antilock-brake-system-o-b
+  title: Antilock Brake System (O-B)
+  source_page: 3418
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+components:
+- id: sensor_lf
+  type: box
+  name: ABS WHEEL SPEED SENSOR LF
+  label_lines:
+  - ABS WHEEL SPEED SENSOR
+  - LF
+  label_position: above
+  box:
+  - 342
+  - 82
+  - 672
+  - 155
+  pins:
+    left:
+    - 371
+    - 155
+    right:
+    - 643
+    - 155
+- id: sensor_rf
+  type: box
+  name: ABS WHEEL SPEED SENSOR RF
+  label_lines:
+  - ABS WHEEL SPEED SENSOR
+  - RF
+  label_position: above
+  box:
+  - 1054
+  - 82
+  - 1383
+  - 155
+  pins:
+    left:
+    - 1082
+    - 155
+    right:
+    - 1353
+    - 155
+- id: sensor_lr
+  type: box
+  name: ABS WHEEL SPEED SENSOR LR
+  label_lines:
+  - ABS WHEEL SPEED SE
+  - LR
+  label_position: above
+  box:
+  - 1764
+  - 82
+  - 2050
+  - 155
+  pins:
+    left:
+    - 1793
+    - 155
+- id: abs_module
+  type: box
+  name: ABS CONTROL MODULE
+  label_position: none
+  box:
+  - 58
+  - 683
+  - 2050
+  - 797
+  pins:
+    au:
+    - 371
+    - 683
+    j:
+    - 643
+    - 683
+    o:
+    - 1083
+    - 683
+    n:
+    - 1353
+    - 683
+    an:
+    - 1793
+    - 683
+    av:
+    - 1009
+    - 797
+    at:
+    - 1468
+    - 797
+    p:
+    - 1677
+    - 797
+connectors:
+- id: O-04
+  axis: v
+  at:
+  - 371
+  - 171
+- id: O-05
+  axis: v
+  at:
+  - 1082
+  - 171
+- id: O-06
+  axis: v
+  at:
+  - 1793
+  - 171
+- id: X-19a
+  label: X-19
+  axis: v
+  at:
+  - 371
+  - 413
+  boxed: true
+- id: X-30
+  axis: v
+  at:
+  - 1793
+  - 413
+  boxed: true
+- id: O-01a
+  label: O-01
+  axis: v
+  at:
+  - 371
+  - 666
+- id: O-01b
+  label: O-01
+  axis: v
+  at:
+  - 1009
+  - 810
+- id: X-19b
+  label: X-19
+  axis: v
+  at:
+  - 1009
+  - 973
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    right:
+    - 88
+    - 1472
+labels:
+- text: ABS CONTROL MODULE
+  at:
+  - 546
+  - 754
+  halign: center
+- text: AU
+  at:
+  - 371
+  - 713
+  halign: center
+- text: J
+  at:
+  - 643
+  - 713
+  halign: center
+- text: O
+  at:
+  - 1083
+  - 713
+  halign: center
+- text: N
+  at:
+  - 1353
+  - 712
+  halign: center
+- text: AN
+  at:
+  - 1793
+  - 713
+  halign: center
+- text: AV
+  at:
+  - 1009
+  - 767
+  halign: center
+- text: AT
+  at:
+  - 1468
+  - 767
+  halign: center
+- text: P
+  at:
+  - 1677
+  - 767
+  halign: center
+- text: N
+  at:
+  - 1065
+  - 438
+  halign: center
+- text: '56'
+  at:
+  - 1009
+  - 1196
+  halign: center
+- text: '58'
+  at:
+  - 1468
+  - 1196
+  halign: center
+- text: '59'
+  at:
+  - 1677
+  - 1196
+  halign: center
+- text: BRAKE SWITCH
+  at:
+  - 1004
+  - 1241
+  halign: center
+- text: (SECTION F-2)
+  at:
+  - 1010
+  - 1268
+  halign: center
+- text: DATA LINK
+  at:
+  - 1554
+  - 1245
+  halign: center
+- text: CONNECTOR
+  at:
+  - 1555
+  - 1268
+  halign: center
+- text: (SECTION U)
+  at:
+  - 1570
+  - 1293
+  halign: center
+wires:
+- id: w_lf_w
+  from: sensor_lf.left
+  to: abs_module.au
+  color: W
+  zones:
+  - zone: F
+    after: O-04
+    until: X-19a
+  - zone: F2
+    after: X-19a
+  connectors:
+  - O-04
+  - X-19a
+  - O-01a
+  verified: false
+- id: w_lf_r
+  from: sensor_lf.right
+  to: abs_module.j
+  color: R
+  zones:
+  - zone: F
+    after: O-04
+    until: X-19a
+  - zone: F2
+    after: X-19a
+  connectors:
+  - O-04
+  - X-19a
+  - O-01a
+  verified: false
+- id: w_rf_y
+  from: sensor_rf.left
+  to: abs_module.o
+  color: Y
+  zones:
+  - zone: F
+    after: O-05
+    until: X-19a
+  - zone: F2
+    after: X-19a
+  connectors:
+  - O-05
+  - X-19a
+  - O-01a
+  verified: false
+- id: w_rf_o
+  from: sensor_rf.right
+  to: abs_module.n
+  color: O
+  zones:
+  - zone: F
+    after: O-05
+    until: X-19a
+  - zone: F2
+    after: X-19a
+  connectors:
+  - O-05
+  - X-19a
+  - O-01a
+  verified: false
+- id: w_lr_lg
+  from: sensor_lr.left
+  to: abs_module.an
+  color: LG
+  zones:
+  - zone: R
+    after: O-06
+    until: X-30
+  - zone: F2
+    after: X-30
+  connectors:
+  - O-06
+  - X-30
+  - O-01a
+  verified: false
+- id: w_av_g
+  from: abs_module.av
+  to:
+  - 1009
+  - 1132
+  color: G
+  zones:
+  - zone: F2
+    after: O-01b
+    until: X-19b
+  - zone: F
+    after: X-19b
+  connectors:
+  - O-01b
+  - X-19b
+  verified: false
+- id: w_at_wb
+  from: abs_module.at
+  to:
+  - 1468
+  - 1173
+  color: W/B
+  zones:
+  - zone: F2
+    after: O-01b
+    until: X-19b
+  - zone: F
+    after: X-19b
+  connectors:
+  - O-01b
+  - X-19b
+  verified: false
+- id: w_p_wl
+  from: abs_module.p
+  to:
+  - 1677
+  - 1173
+  color: W/L
+  zones:
+  - zone: F2
+    after: O-01b
+    until: X-19b
+  - zone: F
+    after: X-19b
+  connectors:
+  - O-01b
+  - X-19b
+  verified: false
+- id: w_gnd
+  from: ground:G.right
+  to:
+  - 2049
+  - 1472
+  verified: false
+omitted:
+- what: 'Right-hand continuation of the ABS CONTROL MODULE bar: right end/outline of the module box, any further top/bottom pin bubbles and their pin letters, internal wiring and everything connected to the right of the image edge'
+  where: module bar spans the full width; top line y=683-687 and bottom line y=793-797 run to x=2049 (image edge). One cut-off top-row pin bubble arc is visible at x~2038-2049, y~692-731 (bubble centre and letter are off-screen). Dashed connector bodies of O-01 (y~665-674), O-01 (y~803-812), X-19 (y~968-976) and X-30 (y~409-418) all run into the right edge, showing more wires/connections beyond.
+  why: source image clipped at right edge
+- what: 'Right-hand part of the LR ABS WHEEL SPEED SENSOR: right wall of the sensor box, right-hand internal lead, right-hand pin and its wire, second chevron of connector O-06, and the clipped tail of the printed heading (visible text "ABS WHEEL SPEED SE", cut mid-word; "LR" below is complete)'
+  where: sensor box top/bottom walls y=82-86 and y=151-155, internal lead y=117-119 and O-06 dashed body all run to x=2049; box drawn as [1764, 82, 2050, 155] with only the left pin [1793, 155]
+  why: source image clipped at right edge
+- what: 'Off-screen sensor branch to the right of the LR sensor: only fragments enter the image at the right edge - two separate cut-off wire labels: upper "Y" (y~277-297) with "(" below it (y~300-323), and lower "Y" (y~537-553) with "(F" below it (y~563-587), all at x~2020-2049 (probably "(F" is "(F)" with the closing part clipped); small chevron-tip pixels at x=2047-2049 near y=161-173, y=416-427 and y=664-675; and connector body dashes reaching the edge. The wire, sensor, connector labels (e.g. its O-xx/X-xx ids) and connections are not visible'
+  where: right edge x~2020-2049, y~160-700
+  why: source image clipped at right edge
+- what: 'Cut-off text caption at bottom right: visible fragments only "IN" (line 1), "CL" (line 2), "(S" (line 3); the rest of every line and any associated circle/arrow/symbol are off-screen, so the caption is not reconstructed'
+  where: x~2020-2049, y~1245-1303
+  why: source image clipped at right edge
+- what: 'Three vertical-arrow off-page references 56, 58 and 59: numbered circles (r~23) and filled triangular arrowheads - 56: circle centre (1009,1196) with upward-pointing triangle, apex at (1009,1132), base y~1173; 58: circle centre (1468,1196) with downward-pointing triangle, base y~1132, apex at (1468,1173); 59: circle centre (1677,1196) with downward-pointing triangle, base y~1132, apex at (1677,1173). Also the shared bracket over 58/59 (left vertical x=1437 y=1195-1228, right vertical x=1711 y=1195-1228, horizontal bar y=1226-1228 from x=1436 to x=1712)'
+  where: lower middle of page, y~1130-1230, x~985-1712
+  why: schema v2 offpage.direction allows only left|right, but these arrows are vertical (56 up; 58 and 59 down). Each wire ends at a bare coordinate at the arrow tip (56 at [1009,1132]; 58 at [1468,1173]; 59 at [1677,1173]); circle numbers and captions are under labels.
+- what: 'Wheel-speed-sensor transducer symbol inside each sensor box: a circle with a sine-wave symbol (LF centre ~(508,119) r~22; RF centre ~(1220,119) r~22; LR centre ~(1928,119) r~22) plus the internal lead line inside the box from the left pin up to the circle and on to the right pin'
+  where: inside sensor_lf box [342,82,672,155], sensor_rf box [1054,82,1383,155] and sensor_lr box [1764,82,2050,155]
+  why: schema v2 has no sensor / pickup / AC-source element (components are battery, motor, box; internals are fuse, coil, contact, lamp, diode, resistor). Only the outer boxes and their bottom pins are declared as `box` components.
+- what: Circular pin-bubble outlines inside the ABS CONTROL MODULE bar around the printed pin letters (top row AU/J/O/N/AN bubbles below the top line, bottom row AV/AT/P bubbles above the bottom line; radius ~24 px), and the cut-off sixth top-row bubble at the right edge
+  where: bubbles centred at approx (371,713), (643,713), (1083,713), (1353,713), (1793,713) and (1009,767), (1468,767), (1677,767); partial bubble x~2038-2049, y~692-731
+  why: schema v2 component pins are coordinates only; there is no pin-bubble symbol. The bubble letters are recorded as free labels and the pin names (au, j, o, n, an, av, at, p) are declared on abs_module.
+- what: Decorative S-curve left end of the ABS CONTROL MODULE bar (top line starts at x=86,y=685, curls right to x~118 at y~715, then left to x~58 at y~765 and back to the bottom line starting x=73,y=795)
+  where: x~58-118, y~683-797
+  why: schema v2 `box` is a plain rectangle; the bar is approximated by [58,683,2050,797]
+- what: Dashed multi-wire connector body lines (double dashed lines linking the chevrons of one connector occurrence) and the short double-dashed links between the two chevrons of the two-wire sensor connectors
+  where: X-19a y~409-418 from x~357 to x~1368 (through x=371, 643, 1083, 1353); X-30 y~409-418 from x~1775 to right edge; O-01a y~665-674 from x~358 to right edge; O-01b y~803-812 from x~980 to right edge; X-19b y~968-976 from x~997 to right edge; O-04 y~166-174 x~371-643; O-05 y~166-174 x~1082-1353; O-06 y~166-174 x~1793 to right edge
+  why: schema v2 has no connector-body/chevron-link line element, and a connector occurrence has a single `at` coordinate even when it spans several wires.
+- what: Three small standalone upward-pointing arrows (thin shaft, small filled head) printed beside the first wire of each visible sensor, just under the connector label and not touching the wire
+  where: LF at x~353, y~197-245; RF at x~1064, y~198-246; LR at x~1774, y~198-245
+  why: meaning/identity not determinable from the image and no matching schema element (see notes open question).

@@ -1,0 +1,834 @@
+schema: 2
+page:
+  id: mitchell-fig-23-base-radio
+  title: 'Fig. 23: Base Radio'
+  source_page: 24
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_left_fuse
+  at:
+  - 889
+  - 868
+  radius: 10
+- id: sp_right_fuse
+  at:
+  - 1455
+  - 868
+  radius: 10
+- id: sp_2a
+  at:
+  - 1455
+  - 1764
+  radius: 10
+- id: sp_2b
+  at:
+  - 1645
+  - 2096
+  radius: 10
+- id: sp_2f
+  at:
+  - 1551
+  - 2192
+  radius: 10
+- id: sp_2h
+  at:
+  - 1359
+  - 2096
+  radius: 10
+components:
+- id: audio_unit
+  type: box
+  name: AUDIO UNIT
+  label_position: none
+  box:
+  - 365
+  - 975
+  - 487
+  - 2410
+  pins:
+    p_1a:
+    - 510
+    - 1010
+    p_1c:
+    - 510
+    - 1104
+    p_1d:
+    - 510
+    - 1151
+    p_1e:
+    - 510
+    - 1198
+    p_1f:
+    - 510
+    - 1245
+    p_1k:
+    - 510
+    - 1481
+    p_1l:
+    - 510
+    - 1528
+    p_1m:
+    - 510
+    - 1575
+    p_1n:
+    - 510
+    - 1624
+    p_2a:
+    - 510
+    - 1764
+    p_2b:
+    - 510
+    - 1813
+    p_2f:
+    - 510
+    - 2003
+    p_2h:
+    - 510
+    - 2096
+    p_cable:
+    - 510
+    - 2334
+- id: cd_player
+  type: box
+  name: COMPACT DISC PLAYER (W/ CD PLAYER)
+  label_position: none
+  box:
+  - 861
+  - 2266
+  - 983
+  - 2416
+  pins:
+    cable:
+    - 843
+    - 2334
+- id: speaker_left_door
+  type: box
+  name: LEFT DOOR SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 1121
+  - 2159
+  - 1276
+- id: speaker_right_door
+  type: box
+  name: RIGHT DOOR SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 1406
+  - 2159
+  - 1559
+- id: speaker_pass_left
+  type: box
+  name: PASSENGER'S LEFT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 1738
+  - 2159
+  - 1890
+- id: speaker_pass_right
+  type: box
+  name: PASSENGER'S RIGHT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 2067
+  - 2159
+  - 2221
+- id: speaker_driver_right
+  type: box
+  name: DRIVER'S RIGHT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 2352
+  - 2159
+  - 2503
+- id: speaker_driver_left
+  type: box
+  name: DRIVER'S LEFT HEADREST SPEAKER
+  label_position: none
+  box:
+  - 2085
+  - 2635
+  - 2159
+  - 2788
+internals:
+- id: fuse_cigar
+  type: fuse
+  name: CIGAR FUSE 15 (1994-95) / FUSE 2 (1996-97)
+  rating: 15A
+  pins:
+    top:
+    - 889
+    - 568
+    bottom:
+    - 889
+    - 635
+- id: fuse_room
+  type: fuse
+  name: ROOM FUSE 14 (1994-95) / FUSE 1 (1996-97)
+  rating: 10A
+  pins:
+    top:
+    - 1455
+    - 568
+    bottom:
+    - 1455
+    - 635
+- id: speaker_left_door_coil
+  type: coil
+  name: LEFT DOOR SPEAKER
+  part_of: speaker_left_door
+  pins:
+    top:
+    - 2072
+    - 1150
+    bottom:
+    - 2072
+    - 1245
+- id: speaker_right_door_coil
+  type: coil
+  name: RIGHT DOOR SPEAKER
+  part_of: speaker_right_door
+  pins:
+    top:
+    - 2072
+    - 1434
+    bottom:
+    - 2072
+    - 1528
+- id: speaker_pass_left_coil
+  type: coil
+  name: PASSENGER'S LEFT HEADREST SPEAKER
+  part_of: speaker_pass_left
+  pins:
+    top:
+    - 2072
+    - 1764
+    bottom:
+    - 2072
+    - 1860
+- id: speaker_pass_right_coil
+  type: coil
+  name: PASSENGER'S RIGHT HEADREST SPEAKER
+  part_of: speaker_pass_right
+  pins:
+    top:
+    - 2072
+    - 2096
+    bottom:
+    - 2072
+    - 2192
+- id: speaker_driver_right_coil
+  type: coil
+  name: DRIVER'S RIGHT HEADREST SPEAKER
+  part_of: speaker_driver_right
+  pins:
+    top:
+    - 2072
+    - 2381
+    bottom:
+    - 2072
+    - 2474
+- id: speaker_driver_left_coil
+  type: coil
+  name: DRIVER'S LEFT HEADREST SPEAKER
+  part_of: speaker_driver_left
+  pins:
+    top:
+    - 2072
+    - 2664
+    bottom:
+    - 2072
+    - 2760
+labels:
+- text: HOT IN ACCY OR ON
+  at:
+  - 772
+  - 511
+  halign: left
+- text: HOT AT ALL TIMES
+  at:
+  - 1355
+  - 511
+  halign: left
+- text: © 1995 VFTC
+  at:
+  - 1987
+  - 520.5
+  halign: left
+- text: FUSE BLOCK
+  at:
+  - 1875
+  - 556
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 1875
+  - 589
+  halign: left
+- text: OF DASH)
+  at:
+  - 1875
+  - 624
+  halign: left
+- text: AUDIO
+  at:
+  - 367
+  - 908
+  halign: left
+- text: UNIT
+  at:
+  - 368
+  - 943
+  halign: left
+- text: 1A
+  at:
+  - 528
+  - 987
+  halign: left
+  size: 13
+- text: 1B
+  at:
+  - 528
+  - 1034
+  halign: left
+  size: 13
+- text: 1C
+  at:
+  - 528
+  - 1082
+  halign: left
+  size: 13
+- text: 1D
+  at:
+  - 528
+  - 1129
+  halign: left
+  size: 13
+- text: 1E
+  at:
+  - 528
+  - 1176
+  halign: left
+  size: 13
+- text: 1F
+  at:
+  - 528
+  - 1222
+  halign: left
+  size: 13
+- text: 1G
+  at:
+  - 528
+  - 1272
+  halign: left
+  size: 13
+- text: 1H
+  at:
+  - 528
+  - 1318
+  halign: left
+  size: 13
+- text: 1I
+  at:
+  - 528
+  - 1365
+  halign: left
+  size: 13
+- text: 1J
+  at:
+  - 528
+  - 1412
+  halign: left
+  size: 13
+- text: 1K
+  at:
+  - 528
+  - 1460
+  halign: left
+  size: 13
+- text: 1L
+  at:
+  - 528
+  - 1508
+  halign: left
+  size: 13
+- text: 1M
+  at:
+  - 528
+  - 1554
+  halign: left
+  size: 13
+- text: 1N
+  at:
+  - 528
+  - 1601
+  halign: left
+  size: 13
+- text: J-01
+  at:
+  - 524
+  - 1650
+  halign: left
+  size: 13
+- text: (1994-96)
+  at:
+  - 638
+  - 1650
+  halign: left
+  size: 13
+- text: J1-01
+  at:
+  - 524
+  - 1684
+  halign: left
+  size: 13
+- text: (1997)
+  at:
+  - 638
+  - 1687
+  halign: left
+  size: 13
+- text: 2A
+  at:
+  - 528
+  - 1745
+  halign: left
+  size: 13
+- text: 2B
+  at:
+  - 528
+  - 1792
+  halign: left
+  size: 13
+- text: 2C
+  at:
+  - 528
+  - 1840
+  halign: left
+  size: 13
+- text: 2D
+  at:
+  - 528
+  - 1887
+  halign: left
+  size: 13
+- text: 2E
+  at:
+  - 528
+  - 1934
+  halign: left
+  size: 13
+- text: 2F
+  at:
+  - 528
+  - 1981
+  halign: left
+  size: 13
+- text: 2G
+  at:
+  - 528
+  - 2028
+  halign: left
+  size: 13
+- text: 2H
+  at:
+  - 528
+  - 2076
+  halign: left
+  size: 13
+- text: J-02
+  at:
+  - 524
+  - 2121
+  halign: left
+  size: 13
+- text: (1994-96)
+  at:
+  - 638
+  - 2124
+  halign: left
+  size: 13
+- text: J1-02
+  at:
+  - 524
+  - 2157
+  halign: left
+  size: 13
+- text: (1997)
+  at:
+  - 638
+  - 2159
+  halign: left
+  size: 13
+- text: (1996-97)
+  at:
+  - 727
+  - 1294
+  halign: left
+- text: POWER ANTENNA SYSTEM
+  at:
+  - 932
+  - 1151
+  halign: left
+- text: INTERIOR LIGHTS SYSTEM
+  at:
+  - 932
+  - 1198
+  halign: left
+- text: INTERIOR LIGHTS SYSTEM
+  at:
+  - 932
+  - 1245
+  halign: left
+- text: NCA (CABLE)
+  at:
+  - 571
+  - 2312
+  halign: left
+- text: COMPACT
+  at:
+  - 844
+  - 2448
+  halign: left
+- text: DISC PLAYER
+  at:
+  - 821
+  - 2481
+  halign: left
+- text: (W/ CD PLAYER)
+  at:
+  - 801
+  - 2518
+  halign: left
+- text: LEFT DOOR
+  at:
+  - 1998
+  - 1050
+  halign: left
+- text: SPEAKER
+  at:
+  - 2028
+  - 1086
+  halign: left
+- text: RIGHT DOOR
+  at:
+  - 1979
+  - 1336
+  halign: left
+- text: SPEAKER
+  at:
+  - 2026
+  - 1371
+  halign: left
+- text: PASSENGER'S LEFT
+  at:
+  - 1882
+  - 1666.5
+  halign: left
+- text: HEADREST SPEAKER
+  at:
+  - 1864
+  - 1701
+  halign: left
+- text: PASSENGER'S RIGHT
+  at:
+  - 1864
+  - 1998
+  halign: left
+- text: HEADREST SPEAKER
+  at:
+  - 1864
+  - 2032
+  halign: left
+- text: DRIVER'S RIGHT
+  at:
+  - 1932
+  - 2281
+  halign: left
+- text: HEADREST SPEAKER
+  at:
+  - 1864
+  - 2314
+  halign: left
+- text: DRIVER'S LEFT
+  at:
+  - 1951
+  - 2564
+  halign: left
+- text: HEADREST SPEAKER
+  at:
+  - 1864
+  - 2598
+  halign: left
+wires:
+- id: w_left_fuse_in
+  from:
+  - 889
+  - 537
+  to: fuse_cigar.top
+  verified: false
+- id: w_left_fuse_out
+  from: fuse_cigar.bottom
+  to: splice:sp_left_fuse
+  color: L/B
+  verified: false
+- id: w_right_fuse_in
+  from:
+  - 1455
+  - 537
+  to: fuse_room.top
+  verified: false
+- id: w_right_fuse_out
+  from: fuse_room.bottom
+  to: splice:sp_right_fuse
+  color: L/R
+  verified: false
+- id: w_left_to_1a
+  from: splice:sp_left_fuse
+  to: audio_unit.p_1a
+  color: L/B
+  waypoints:
+  - - 889
+    - 1010
+  verified: false
+- id: w_right_to_1c
+  from: splice:sp_right_fuse
+  to: audio_unit.p_1c
+  color: L/R
+  waypoints:
+  - - 1455
+    - 1104
+  verified: false
+- id: w_1d_power_antenna
+  from: audio_unit.p_1d
+  to:
+  - 915
+  - 1151
+  color: LG/Y
+  verified: false
+- id: w_1e_interior
+  from: audio_unit.p_1e
+  to:
+  - 915
+  - 1198
+  color: R/B
+  verified: false
+- id: w_1f_interior
+  from: audio_unit.p_1f
+  to:
+  - 915
+  - 1245
+  color: R
+  verified: false
+- id: w_1k_left_door
+  from: audio_unit.p_1k
+  to: speaker_left_door_coil.top
+  color: R/G
+  waypoints:
+  - - 1455
+    - 1481
+  - - 1455
+    - 1150
+  verified: false
+- id: w_1l_left_door
+  from: audio_unit.p_1l
+  to: speaker_left_door_coil.bottom
+  color: R/W
+  waypoints:
+  - - 1502
+    - 1528
+  - - 1502
+    - 1245
+  verified: false
+- id: w_1m_audio
+  from: audio_unit.p_1m
+  to:
+  - 890
+  - 1575
+  color: L/Y
+  verified: false
+- id: w_1m_right_door
+  from:
+  - 903
+  - 1575
+  to: speaker_right_door_coil.top
+  color: R/G
+  waypoints:
+  - - 1549
+    - 1575
+  - - 1549
+    - 1434
+  verified: false
+- id: w_1n_audio
+  from: audio_unit.p_1n
+  to:
+  - 890
+  - 1624
+  color: L
+  verified: false
+- id: w_1n_right_door
+  from:
+  - 903
+  - 1624
+  to: speaker_right_door_coil.bottom
+  color: R/W
+  waypoints:
+  - - 1597
+    - 1624
+  - - 1597
+    - 1528
+  verified: false
+- id: w_2a_in
+  from: audio_unit.p_2a
+  to: splice:sp_2a
+  color: L/O
+  verified: false
+- id: w_2a_pass_left
+  from: splice:sp_2a
+  to: speaker_pass_left_coil.top
+  color: L/O
+  verified: false
+- id: w_2a_driver_left
+  from: splice:sp_2a
+  to: speaker_driver_left_coil.top
+  color: L/O
+  waypoints:
+  - - 1455
+    - 2664
+  verified: false
+- id: w_2b_in
+  from: audio_unit.p_2b
+  to: splice:sp_2b
+  color: L/W
+  waypoints:
+  - - 1645
+    - 1813
+  verified: false
+- id: w_2b_pass_right
+  from: splice:sp_2b
+  to: speaker_pass_right_coil.top
+  color: L/W
+  verified: false
+- id: w_2b_driver_right
+  from: splice:sp_2b
+  to: speaker_driver_right_coil.top
+  color: L/W
+  waypoints:
+  - - 1645
+    - 2381
+  verified: false
+- id: w_2f_in
+  from: audio_unit.p_2f
+  to: splice:sp_2f
+  color: R/L
+  waypoints:
+  - - 1551
+    - 2003
+  verified: false
+- id: w_2f_pass_right
+  from: splice:sp_2f
+  to: speaker_pass_right_coil.bottom
+  color: R/L
+  verified: false
+- id: w_2f_driver_right
+  from: splice:sp_2f
+  to: speaker_driver_right_coil.bottom
+  color: R/L
+  waypoints:
+  - - 1551
+    - 2474
+  verified: false
+- id: w_2h_in
+  from: audio_unit.p_2h
+  to: splice:sp_2h
+  color: R/Y
+  verified: false
+- id: w_2h_pass_left
+  from: splice:sp_2h
+  to: speaker_pass_left_coil.bottom
+  color: R/Y
+  waypoints:
+  - - 1359
+    - 1860
+  verified: false
+- id: w_2h_driver_left
+  from: splice:sp_2h
+  to: speaker_driver_left_coil.bottom
+  color: R/Y
+  waypoints:
+  - - 1359
+    - 2760
+  verified: false
+- id: w_nca_cable
+  from: audio_unit.p_cable
+  to: cd_player.cable
+  verified: false
+crossings:
+- wires:
+  - w_2a_driver_left
+  - w_2b_in
+  at:
+  - 1455
+  - 1813
+- wires:
+  - w_2a_driver_left
+  - w_2h_pass_left
+  at:
+  - 1455
+  - 1860
+- wires:
+  - w_2a_driver_left
+  - w_2f_in
+  at:
+  - 1455
+  - 2003
+- wires:
+  - w_2b_in
+  - w_2h_pass_left
+  at:
+  - 1645
+  - 1860
+- wires:
+  - w_2b_driver_right
+  - w_2f_pass_right
+  at:
+  - 1645
+  - 2192
+- wires:
+  - w_2h_pass_left
+  - w_2f_in
+  at:
+  - 1359
+  - 2003
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); its caption FUSE BLOCK / (LEFT SIDE / OF DASH) is transcribed as labels
+  where: dashed box [740, 537, 1852, 709] at top-left of diagram
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'Right-pointing destination/system arrowheads (solid black triangles) at the ends of the three AUDIO UNIT leads: POWER ANTENNA SYSTEM (tip [915,1151]), INTERIOR LIGHTS SYSTEM x2 (tips [915,1198] and [915,1245])'
+  where: x~888-915, y~1138-1165 / 1185-1212 / 1232-1259, right of the AUDIO UNIT
+  why: schema offpage symbol requires an integer reference not printed in Mitchell and schema v2 has no arrowhead decoration; wires end at the arrow-tip coordinates and destination texts are in labels
+- what: 'Unlabelled terminal cup / connector-half symbols (no printed IDs): 23 pin cups along the AUDIO UNIT right edge (bracket at x~488-510 for pins 1A,1B,1C,1D,1E,1F,1G,1H,1I,1J,1K,1L,1M,1N,2A,2B,2C,2D,2E,2F,2G,2H and the NCA cable); 2 cups below the FUSE BLOCK bottom border at x=889 and x=1455 (y~713-727); 2 facing inline cup-pair connectors on the 1M lead (y=1575) and 1N lead (y=1624) at x~879-914; the cup + inward-pointing arrowhead marks at each of the 12 speaker wire entries (x~2073-2122); and 1 cup bracket at the COMPACT DISC PLAYER left edge (x~843-849, y~2316-2350) where the NCA lead ends'
+  where: AUDIO UNIT box right edge x=487 (y=993-1640, 1749-2114, 2316-2350); FUSE BLOCK bottom border (x=889,1455); inline on y=1575 and y=1624 between x~879-914; SPEAKER left edges at x~2072-2122; COMPACT DISC PLAYER left edge x=843-849, y=2316-2350
+  why: schema v2 has no cup/arrowhead decoration and Mitchell cups carry no printed connector IDs (connectors[] requires an id); wires pass to their pins through boundary cups, and the two facing inline cup pairs split the 1M/1N leads into separate wires ending at bare coordinates [890,1575]/[903,1575] and [890,1624]/[903,1624] where the printed colour changes (BLU/YEL to RED/GRN, BLU to RED/WHT)
+- what: 'FUSE BLOCK wire-entry/exit arrowheads at the dashed border: up-arrowheads at x=889 and x=1455 (tips at y~537, top border) and down-arrowheads at x=889 and x=1455 (tips at y~709, bottom border)'
+  where: dashed FUSE BLOCK top and bottom borders at x=889 and x=1455
+  why: schema v2 has no wire arrowhead decoration; the feeds start at the top arrow-tip coordinates and the fuse outputs run continuously through the bottom border to the splices
+- what: 'L-shaped annotation pointer arrow from the (1996-97) note up to the 1F RED lead near pin 1G: vertical segment x~672, y~1249-1290 with solid up-arrowhead tip at (672,~1249), horizontal segment y~1290, x~672-720'
+  where: right of the AUDIO UNIT pin 1G label, x~665-720, y~1249-1290
+  why: annotation pointer arrow art, not a wire; the (1996-97) text is transcribed as a label
+- what: 'Speaker pictogram art for the six speakers: flared cone/wedge on the right of each speaker rectangle (x~2159-2186, extending ~15 px above and below the rectangle), internal horizontal terminal leads and inward-pointing arrowheads, and the voice-coil zigzag (x~2122-2135) drawn between the two terminal levels'
+  where: six SPEAKER symbols at x 2085-2186, y 1115-2805 (LEFT DOOR, RIGHT DOOR, PASSENGER'S LEFT/RIGHT, DRIVER'S RIGHT/LEFT HEADREST)
+  why: schema v2 has no speaker type; each speaker rectangle is modelled as a box component and its voice-coil winding as a coil internal with pins at the two wire terminals [2072,upper]/[2072,lower]; the cone/lead/arrowhead pictogram art is omitted
+- what: 'Non-standard wire line styles: (a) the two FUSE BLOCK output harness leads are drawn as thick dashed blue vertical segments at x=889 (y~729-868) and x=1455 (y~729-868) between the bottom cups and the splice dots; (b) 23 two-colour wires (every coloured wire whose printed colour contains ''/'') are drawn as two parallel coloured strokes (base + stripe, e.g. RED/GRN = red+green, BLU/ORG = blue+orange, BLU/BLK = blue+black/grey, LT GRN/YEL = green+yellow), while single-colour w_1f_interior (RED) and w_1n_audio (BLU) and the uncoloured leads are single strokes'
+  where: dashed leads x=889 and x=1455, y~729-868; all two-colour wire runs (horizontal rows y=1010-2760 and vertical trunks x=1359, 1455, 1502, 1549, 1551, 1597, 1645)
+  why: schema v2 wires have no dashed or striped/two-stroke line style (all wires render as single solid strokes); printed colours are preserved in wires[].color as legend codes L/B and L/R for the dashed leads and base/stripe codes for the two-colour wires
+unreadable: []

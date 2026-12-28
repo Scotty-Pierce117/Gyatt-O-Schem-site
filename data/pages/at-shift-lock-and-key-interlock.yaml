@@ -1,0 +1,704 @@
+schema: 2
+page:
+  id: at-shift-lock-and-key-interlock
+  title: AT Shift-Lock System, Key Interlock System
+  source_page: 3421
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 22
+  - 42
+  - 154
+  - 108
+  pins:
+    neg:
+    - 51
+    - 98
+    pos:
+    - 126
+    - 95
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1124
+  - 237
+  - 1380
+  - 364
+  pins:
+    b1:
+    - 1293
+    - 237
+    ig1:
+    - 1275
+    - 364
+    acc:
+    - 1325
+    - 364
+- id: shift_lock_actuator
+  type: box
+  name: SHIFT-LOCK ACTUATOR
+  label_position: below
+  box:
+  - 126
+  - 1007
+  - 1260
+  - 1377
+- id: shift_lock_actuator_inner
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 202
+  - 1068
+  - 983
+  - 1205
+  pins:
+    top_g:
+    - 292
+    - 1068
+    top_by:
+    - 491
+    - 1068
+    top_wg:
+    - 692
+    - 1068
+    top_lg:
+    - 891
+    - 1068
+    bottom:
+    - 294
+    - 1205
+- id: p_range_switch
+  type: box
+  name: P RANGE SWITCH
+  label_position: above
+  box:
+  - 645
+  - 1283
+  - 740
+  - 1331
+  pins:
+    left:
+    - 645
+    - 1306
+    right:
+    - 740
+    - 1306
+- id: unlabelled_box_clipped
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 1824
+  - 1133
+  - 2049
+  - 1411
+  pins:
+    i:
+    - 1913
+    - 1160
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 541
+    - 92
+    right:
+    - 633
+    - 92
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 727
+    - 92
+    right:
+    - 817
+    - 92
+- id: stop_fuse
+  type: fuse
+  name: STOP
+  rating: 15A
+  pins:
+    left:
+    - 1758
+    - 91
+    right:
+    - 1820
+    - 91
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    left:
+    - 779
+    - 429
+    right:
+    - 839
+    - 429
+- id: cigar_fuse
+  type: fuse
+  name: CIGAR
+  rating: 15A
+  pins:
+    left:
+    - 1760
+    - 427
+    right:
+    - 1820
+    - 427
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 458
+  - 94
+  boxed: true
+- id: X-03a
+  label: X-03
+  axis: h
+  at:
+  - 915
+  - 92
+  boxed: true
+- id: X-03b
+  label: X-03
+  axis: h
+  at:
+  - 915
+  - 184
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 620
+  - 429
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1001
+  - 429
+  boxed: true
+- id: X-04c
+  label: X-04
+  axis: h
+  at:
+  - 1598
+  - 427
+  boxed: true
+- id: X-04d
+  label: X-04
+  axis: h
+  at:
+  - 1597
+  - 91
+  boxed: true
+- id: X-04e
+  label: X-04
+  axis: h
+  at:
+  - 1981
+  - 427
+  boxed: true
+- id: X-04f
+  label: X-04
+  axis: h
+  at:
+  - 1980
+  - 90
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1293
+  - 218
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1275
+  - 383
+  boxed: true
+- id: X-11c
+  label: X-11
+  axis: v
+  at:
+  - 1325
+  - 384
+  boxed: true
+- id: X-20
+  axis: v
+  at:
+  - 491
+  - 856
+  boxed: true
+- id: X-21a
+  label: X-21
+  axis: v
+  at:
+  - 292
+  - 856
+  boxed: true
+- id: X-21b
+  label: X-21
+  axis: v
+  at:
+  - 692
+  - 856
+  boxed: true
+- id: X-21c
+  label: X-21
+  axis: v
+  at:
+  - 891
+  - 856
+  boxed: true
+- id: H-09a
+  label: H-09
+  axis: v
+  at:
+  - 292
+  - 981
+- id: H-09b
+  label: H-09
+  axis: v
+  at:
+  - 492
+  - 981
+- id: H-09c
+  label: H-09
+  axis: v
+  at:
+  - 692
+  - 981
+- id: H-09d
+  label: H-09
+  axis: v
+  at:
+  - 891
+  - 981
+- id: H-09e
+  label: H-09
+  axis: v
+  at:
+  - 1093
+  - 981
+- id: H-11
+  label: H-11
+  axis: v
+  at:
+  - 1913
+  - 1119
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 51
+    - 1448
+    right:
+    - 81
+    - 1472
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 1373
+  - 1468
+  radius: 21
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 1418
+  - 1468
+  radius: 21
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 1568
+  - 1468
+  radius: 21
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 1613
+  - 1468
+  radius: 21
+splices:
+- id: sp_main
+  at:
+  - 679
+  - 92
+  radius: 6
+- id: sp_l
+  at:
+  - 491
+  - 611
+  radius: 7
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 675
+  - 21
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1805
+  - 21
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 790
+  - 352
+  halign: center
+- text: BRAKE SWITCH
+  at:
+  - 283
+  - 471
+  halign: center
+- text: (SECTION F-2)
+  at:
+  - 296
+  - 496
+  halign: center
+- text: '56'
+  at:
+  - 293
+  - 540
+  halign: center
+- text: D
+  at:
+  - 1169
+  - 258
+  halign: center
+- text: B2
+  at:
+  - 1211
+  - 267
+  halign: center
+- text: ST
+  at:
+  - 1141
+  - 291
+  halign: center
+- text: IG2
+  at:
+  - 1165
+  - 347
+  halign: center
+- text: 'OFF'
+  at:
+  - 1226
+  - 328
+  halign: center
+- text: C
+  at:
+  - 1270
+  - 258
+  halign: center
+- text: B1
+  at:
+  - 1313
+  - 267
+  halign: center
+- text: 'OFF'
+  at:
+  - 1358
+  - 290
+  halign: center
+- text: IG1
+  at:
+  - 1300
+  - 344
+  halign: center
+- text: ACC
+  at:
+  - 1345
+  - 346
+  halign: center
+- text: I
+  at:
+  - 1913
+  - 1160
+  halign: center
+wires:
+- id: w_bat_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_bat_pos
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_sp
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_sp_btn
+  from: splice:sp_main
+  to: btn_fuse.left
+  verified: false
+- id: w_btn_stop
+  from: btn_fuse.right
+  to: stop_fuse.left
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-03a
+  - X-04d
+  verified: false
+- id: w_stop_edge
+  from: stop_fuse.right
+  to:
+  - 2049
+  - 89
+  connectors:
+  - X-04f
+  verified: false
+- id: w_sp_ign
+  from: splice:sp_main
+  to: ignition_switch.b1
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-03b
+  - X-11a
+  waypoints:
+  - - 679
+    - 184
+  - - 1293
+    - 184
+  verified: false
+- id: w_meter_sp
+  from: meter_fuse.left
+  to: splice:sp_l
+  connectors:
+  - X-04a
+  waypoints:
+  - - 491
+    - 429
+  verified: false
+- id: w_sp_l_edge
+  from: splice:sp_l
+  to:
+  - 2049
+  - 609
+  verified: false
+- id: w_by
+  from: splice:sp_l
+  to: shift_lock_actuator_inner.top_by
+  color: B/Y
+  zones:
+  - zone: F
+    until: X-20
+  - zone: I
+    after: X-20
+  connectors:
+  - X-20
+  - H-09b
+  verified: false
+- id: w_meter_ign
+  from: meter_fuse.right
+  to: ignition_switch.ig1
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-04b
+  - X-11b
+  waypoints:
+  - - 1275
+    - 429
+  verified: false
+- id: w_bw_cigar
+  from: ignition_switch.acc
+  to: cigar_fuse.left
+  color: B/W
+  zones:
+  - zone: F
+  connectors:
+  - X-11c
+  - X-04c
+  waypoints:
+  - - 1325
+    - 429
+  verified: false
+- id: w_cigar_edge
+  from: cigar_fuse.right
+  to:
+  - 2049
+  - 426
+  connectors:
+  - X-04e
+  verified: false
+- id: w_g
+  from:
+  - 293
+  - 606
+  to: shift_lock_actuator_inner.top_g
+  color: G
+  zones:
+  - zone: F
+    until: X-21a
+  - zone: I
+    after: X-21a
+  connectors:
+  - X-21a
+  - H-09a
+  verified: false
+- id: w_wg
+  from: shift_lock_actuator_inner.top_wg
+  to:
+  - 2049
+  - 699
+  color: W/G
+  zones:
+  - zone: I
+    until: X-21b
+  - zone: F
+    after: X-21b
+  connectors:
+  - H-09c
+  - X-21b
+  waypoints:
+  - - 692
+    - 700
+  verified: false
+- id: w_lg
+  from: shift_lock_actuator_inner.top_lg
+  to:
+  - 2049
+  - 791
+  color: LG
+  zones:
+  - zone: I
+    until: X-21c
+  connectors:
+  - H-09d
+  - X-21c
+  waypoints:
+  - - 891
+    - 792
+  verified: false
+- id: w_psw_in
+  from: shift_lock_actuator_inner.bottom
+  to: p_range_switch.left
+  waypoints:
+  - - 294
+    - 1306
+  verified: false
+- id: w_psw_out
+  from: p_range_switch.right
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+  connectors:
+  - H-09e
+  waypoints:
+  - - 1093
+    - 1306
+  - - 1093
+    - 882
+  - - 1373
+    - 882
+  verified: false
+- id: w_bf
+  from: ground:1
+  to: unlabelled_box_clipped.i
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - H-11
+  waypoints:
+  - - 1568
+    - 882
+  - - 1913
+    - 882
+  verified: false
+- id: w_gnd_g7
+  from: ground:G.right
+  to: ground:7
+  verified: false
+- id: w_gnd_7_8
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w_gnd_8_1
+  from: ground:8
+  to: ground:1
+  verified: false
+- id: w_gnd_1_2
+  from: ground:1
+  to: ground:2
+  verified: false
+- id: w_gnd_2_edge
+  from: ground:2
+  to:
+  - 2049
+  - 1468
+  verified: false
+unreadable:
+- where: inside the unlabelled clipped box at bottom right, circle at [1913, 1160]
+  note: the circled letter "I" is legible, but its meaning (component terminal, zone marker or ground-point-style symbol) cannot be determined from the visible area; transcribed as pin `i` on the box plus a label "I".
+- where: just right of the B (I) wire corner, x≈1377, y≈893-915
+  note: 'a tiny mark (~14 px tall: a dot with a short flagged stem, resembling a small "i" or "1", visible at 12x) sits immediately right of the wire corner at (1373, 882). It is legible only as a mark, not as text, and its meaning is unknown (possibly a stray scan mark); not transcribed as page data.'
+omitted:
+- what: 'Continuations and destinations of the six horizontal wires/bus that run off the right edge: W/R wire after STOP fuse (y~89, from [2049, 89]); B/W wire after CIGAR fuse (y~426, from [2049, 426]); unlabelled-colour tap from splice sp_l (L, y~609, from [2049, 609]); W/G wire (y~699, from [2049, 699]); LG/V wire (y~791, from [2049, 791]); ground bus (y~1468, from [2049, 1468]).'
+  where: right edge, x 2049-2050, at y~89, 426, 609, 699, 791 and 1468
+  why: source image clipped at right edge (wires end at bare coordinates)
+- what: 'Right-hand part of the unlabelled box at bottom right (only left border x=1824, top edge y=1133, bottom edge y=1411 from x=1824 to the edge are visible): its caption/name, right border, internal circuit symbols, any further pins and wires.'
+  where: bottom right, x > 2049, y 1133-1411
+  why: source image clipped at right edge
+- what: Right-hand continuation of connector H-11 (dashed body runs from the chevron at [1913, 1119] to the right edge) and any further H-11 chevrons/wires it joins.
+  where: right edge, y~1110-1128, x 1913-2050
+  why: source image clipped at right edge
+- what: Any further components, internals, connectors, wires, colours/zones, captions or off-page references that would appear to the right of x=2049.
+  where: right edge of the page (x >= 2050)
+  why: source image clipped at right edge
+- what: 'Off-page reference 56: numbered circle (centre ~[293, 540]) with a filled downward-pointing arrowhead (tip ~[293, 606]) above the G wire.'
+  where: upper-left-middle, x~270-316, y~517-606
+  why: schema v2 offpage.direction only allows left|right but this arrow points down; wire w_g starts at bare coordinate [293, 606] and the circle number/captions are kept under `labels`.
+- what: IGNITION SWITCH internal multi-position switch mechanism (terminals D/B2, ST, IG2, C/B1, IG1, ACC, the B2 and B1 contact arms, OFF/IG1/ACC contacts and dashed position links, internal junction dot, unwired terminal stubs B2, ST, IG2).
+  where: inside ignition_switch box [1124, 237, 1380, 364]
+  why: schema v2 `contact` internals require closes_when.coil and cannot express a coil-less multi-position mechanical switch. Only the externally wired terminals (b1, ig1, acc) are declared as component pins; the internal terminal/position text is kept under `labels`.
+- what: P RANGE SWITCH internal contact symbol (left pivot circle ~[666, 1305], open blade toward bottom-right, right fixed-contact circle ~[720, 1305]).
+  where: inside p_range_switch box [645, 1283, 740, 1331]
+  why: schema v2 `contact` internals require closes_when.coil and this is a coil-less mechanical switch; only the box and its externally wired pins (left, right) are declared.
+- what: Wire colour code "V" printed to the left of the wire between the corner [891, 792] and the X-21c chevron [891, 856] on w_lg.
+  where: x~862-880, y~810-840 (above X-21c)
+  why: colour changes across connector X-21 (source prints V above the connector and LG (I) below it); schema wire.color holds one code and connectors do not split a wire, so w_lg keeps the actuator-side LG (I) and the V code is recorded here.

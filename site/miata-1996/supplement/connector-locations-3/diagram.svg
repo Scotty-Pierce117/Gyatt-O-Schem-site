@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2050 1616" width="2050" height="1616" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect class="background" x="0" y="0" width="2050" height="1616" fill="#ffffff"/>
+  <g class="visual-layer">
+    <text class="el" data-kind="label" data-id="label-0" x="562" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">[GREEN]</text>
+    <text class="el" data-kind="label" data-id="label-1" x="564" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">(F) - (E)</text>
+    <text class="el" data-kind="label" data-id="label-2" x="624" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">X-09</text>
+    <text class="el" data-kind="label" data-id="label-3" x="718" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">(F) - (E)</text>
+    <text class="el" data-kind="label" data-id="label-4" x="780" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">X-12</text>
+    <text class="el" data-kind="label" data-id="label-5" x="976" y="314" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">NEUTRAL</text>
+    <text class="el" data-kind="label" data-id="label-6" x="976" y="336" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">SWITCH</text>
+    <text class="el" data-kind="label" data-id="label-7" x="976" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">B1-22←MT</text>
+    <text class="el" data-kind="label" data-id="label-8" x="1552" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">CLUTCH</text>
+    <text class="el" data-kind="label" data-id="label-9" x="1552" y="316" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">SWITCH</text>
+    <text class="el" data-kind="label" data-id="label-10" x="1552" y="343" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">B1-21←MT</text>
+    <text class="el" data-kind="label" data-id="label-11" x="1320" y="582" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">AT</text>
+    <text class="el" data-kind="label" data-id="label-12" x="722" y="1200" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">B1-25</text>
+    <text class="el" data-kind="label" data-id="label-13" x="722" y="1222" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">CRANKSHAFT</text>
+    <text class="el" data-kind="label" data-id="label-14" x="722" y="1243" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">POSITION</text>
+    <text class="el" data-kind="label" data-id="label-15" x="722" y="1264" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">SENSOR</text>
+    <text class="el" data-kind="label" data-id="label-16" x="722" y="1286" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">[GRAY]</text>
+    <text class="el" data-kind="label" data-id="label-17" x="1555" y="1108" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">(F) - (F2)</text>
+    <text class="el" data-kind="label" data-id="label-18" x="1615" y="1125" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">X-16</text>
+    <text class="el" data-kind="label" data-id="label-19" x="1406" y="1182" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">(F) - (F2)</text>
+    <text class="el" data-kind="label" data-id="label-20" x="1465" y="1200" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">X-17</text>
+    <text class="el" data-kind="label" data-id="label-21" x="1389" y="1316" font-family="DejaVu Sans, Arial, sans-serif" font-size="27.78" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">X-18</text>
+    <text class="el" data-kind="label" data-id="label-22" x="1326" y="1354" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="start" dominant-baseline="central">(F) - (F2)</text>
+    <text class="el" data-kind="label" data-id="label-23" x="1385" y="993" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">1</text>
+    <text class="el" data-kind="label" data-id="label-24" x="1923" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">2</text>
+    <text class="el" data-kind="label" data-id="label-25" x="498" y="1232" font-family="DejaVu Sans, Arial, sans-serif" font-size="22.22" font-weight="normal" fill="#141414" text-anchor="middle" dominant-baseline="central">3</text>
+  </g>
+  <g class="hit-layer">
+    <g class="hit" data-kind="label" data-id="label-0"><rect x="558" y="140.22" width="111.56" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-1"><rect x="560" y="162.22" width="91.78" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-2"><rect x="586.67" y="178.03" width="74.67" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-3"><rect x="714" y="213.22" width="91.78" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-4"><rect x="743.22" y="230.03" width="73.56" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-5"><rect x="972" y="297.22" width="108.44" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-6"><rect x="972" y="319.22" width="87.56" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-7"><rect x="972" y="346.03" width="147.17" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-8"><rect x="1548" y="277.22" width="94.44" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-9"><rect x="1548" y="299.22" width="87.56" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-10"><rect x="1548" y="323.03" width="146.06" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-11"><rect x="1298.08" y="562.03" width="43.83" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-12"><rect x="718" y="1180.03" width="92.44" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-13"><rect x="718" y="1205.22" width="154.22" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-14"><rect x="718" y="1226.22" width="109.33" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-15"><rect x="718" y="1247.22" width="95.33" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-16"><rect x="718" y="1269.22" width="98.67" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-17"><rect x="1551" y="1091.22" width="105.78" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-18"><rect x="1578.22" y="1105.03" width="73.56" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-19"><rect x="1402" y="1165.22" width="105.78" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-20"><rect x="1428.22" y="1180.03" width="73.56" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-21"><rect x="1352.22" y="1296.03" width="73.56" height="39.94" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-22"><rect x="1322" y="1337.22" width="105.78" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-23"><rect x="1373.89" y="976.22" width="22.22" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-24"><rect x="1911.44" y="233.22" width="23.11" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+    <g class="hit" data-kind="label" data-id="label-25"><rect x="486.44" y="1215.22" width="23.11" height="33.56" fill="#000000" fill-opacity="0" stroke="none" pointer-events="all"/></g>
+  </g>
+</svg>

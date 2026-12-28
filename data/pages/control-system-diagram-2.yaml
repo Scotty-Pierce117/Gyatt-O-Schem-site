@@ -1,0 +1,686 @@
+schema: 2
+page:
+  id: control-system-diagram-2
+  title: Control System Diagram 2
+  source_page: 3446
+  image_size:
+  - 1232
+  - 1822
+  status: partial
+  verified: false
+components:
+- id: ecm
+  type: box
+  name: ECM
+  label_position: none
+  box:
+  - 231
+  - 69
+  - 405
+  - 1303
+  pins:
+    4o:
+    - 243
+    - 533
+    4p:
+    - 243
+    - 476
+    4q:
+    - 243
+    - 420
+    4t:
+    - 243
+    - 362
+    4j:
+    - 243
+    - 307
+    4u:
+    - 243
+    - 227.5
+    4v:
+    - 243
+    - 185
+    4w:
+    - 243
+    - 144
+    4x:
+    - 243
+    - 103.5
+- id: vehicle_speed_sensor
+  type: box
+  name: VEHICLE SPEED SENSOR
+  label_lines:
+  - VEHICLE
+  - SPEED SENSOR
+  label_position: below
+  box:
+  - 131
+  - 1217
+  - 144
+  - 1250
+- id: clutch_neutral_switches
+  type: box
+  name: CLUTCH SWITCH / NEUTRAL SWITCH
+  label_lines:
+  - CLUTCH SWITCH
+  - NEUTRAL SWITCH
+  label_position: none
+  box:
+  - 34
+  - 820
+  - 170
+  - 998
+- id: data_link_connector
+  type: box
+  name: DATA LINK CONNECTOR
+  label_lines:
+  - DATA LINK
+  - CONNECTOR
+  label_position: none
+  box:
+  - 122
+  - 689
+  - 170
+  - 784
+- id: data_link_connector_2
+  type: box
+  name: DATA LINK CONNECTOR-2
+  label_lines:
+  - DATA LINK
+  - CONNECTOR-2
+  label_position: above
+  box:
+  - 115
+  - 651
+  - 162
+  - 679
+- id: fuse_10a
+  type: box
+  name: 10A
+  label_lines:
+  - 10A
+  label_position: none
+  box:
+  - 111
+  - 1062
+  - 142
+  - 1079
+- id: egr_solenoid_valve_vent
+  type: box
+  name: EGR SOLENOID VALVE (VENT)
+  label_lines:
+  - EGR
+  - SOLENOID
+  - VALVE
+  - (VENT)
+  label_position: above
+  box:
+  - 130
+  - 526
+  - 180
+  - 564
+  pins:
+    b:
+    - 176
+    - 535
+- id: egr_solenoid_valve_vacuum
+  type: box
+  name: EGR SOLENOID VALVE (VACUUM)
+  label_lines:
+  - EGR
+  - SOLENOID
+  - VALVE
+  - (VACUUM)
+  label_position: above
+  box:
+  - 130
+  - 469
+  - 180
+  - 506
+  pins:
+    b:
+    - 176
+    - 477.5
+- id: idle_air_control_valve
+  type: box
+  name: IDLE AIR CONTROL VALVE
+  label_lines:
+  - IDLE AIR
+  - CONTROL
+  - VALVE
+  label_position: above
+  box:
+  - 130
+  - 412
+  - 180
+  - 451
+  pins:
+    b:
+    - 176
+    - 421
+- id: purge_solenoid_valve
+  type: box
+  name: PURGE SOLENOID VALVE
+  label_lines:
+  - PURGE
+  - SOLENOID
+  - VALVE
+  label_position: above
+  box:
+  - 130
+  - 353
+  - 180
+  - 392
+  pins:
+    b:
+    - 176
+    - 360.5
+- id: prc_solenoid_valve
+  type: box
+  name: PRC SOLENOID VALVE
+  label_lines:
+  - PRC
+  - SOLENOID
+  - VALVE
+  label_position: above
+  box:
+  - 130
+  - 296
+  - 180
+  - 334
+  pins:
+    b:
+    - 176
+    - 305
+- id: fuel_injectors
+  type: box
+  name: FUEL INJECTORS
+  label_lines:
+  - FUEL INJECTORS
+  label_position: none
+  box:
+  - 96
+  - 13
+  - 212
+  - 272
+  pins:
+    n1_b:
+    - 175
+    - 227
+    n2_b:
+    - 175
+    - 185.5
+    n3_b:
+    - 175
+    - 143.5
+    n4_b:
+    - 175
+    - 103
+- id: egr_valve_position_sensor
+  type: box
+  name: EGR VALVE POSITION SENSOR
+  label_lines:
+  - EGR
+  - VALVE
+  - POSITION
+  - SENSOR
+  label_position: below
+  box:
+  - 510
+  - 1246
+  - 559
+  - 1305
+- id: egr_boost_sensor
+  type: box
+  name: EGR BOOST SENSOR
+  label_lines:
+  - EGR
+  - BOOST
+  - SENSOR
+  label_position: below
+  box:
+  - 509
+  - 1120
+  - 558
+  - 1197
+- id: throttle_position_sensor
+  type: box
+  name: THROTTLE POSITION SENSOR
+  label_lines:
+  - THROTTLE
+  - POSITION
+  - SENSOR
+  label_position: below
+  box:
+  - 508
+  - 1011
+  - 557
+  - 1088
+- id: engine_coolant_temperature_sensor
+  type: box
+  name: ENGINE COOLANT TEMPERATURE SENSOR
+  label_lines:
+  - ENGINE
+  - COOLANT
+  - TEMPERATURE
+  - SENSOR
+  label_position: below
+  box:
+  - 508
+  - 930
+  - 556
+  - 965
+- id: mass_air_flow_sensor
+  type: box
+  name: MASS AIR FLOW SENSOR
+  label_lines:
+  - MASS AIR FLOW SENSOR
+  label_position: below
+  box:
+  - 660
+  - 802
+  - 710
+  - 898
+- id: crankshaft_position_sensor
+  type: box
+  name: CRANKSHAFT POSITION SENSOR
+  label_lines:
+  - CRANKSHAFT
+  - POSITION
+  - SENSOR
+  label_position: below
+  box:
+  - 535
+  - 695
+  - 590
+  - 754
+- id: heated_oxygen_sensor_rear
+  type: box
+  name: HEATED OXYGEN SENSOR (REAR)
+  label_lines:
+  - HEATED
+  - OXYGEN
+  - SENSOR
+  - (REAR)
+  label_position: below
+  box:
+  - 476
+  - 345
+  - 560
+  - 397
+- id: heated_oxygen_sensor_front
+  type: box
+  name: HEATED OXYGEN SENSOR (FRONT)
+  label_lines:
+  - HEATED
+  - OXYGEN
+  - SENSOR
+  - (FRONT)
+  label_position: below
+  box:
+  - 584
+  - 256
+  - 672
+  - 309
+- id: camshaft_position_sensor
+  type: box
+  name: CAMSHAFT POSITION SENSOR
+  label_lines:
+  - CAMSHAFT POSITION
+  - SENSOR
+  label_position: below
+  box:
+  - 420
+  - 87
+  - 492
+  - 167
+- id: data_link_connector_right
+  type: box
+  name: DATA LINK CONNECTOR
+  label_lines:
+  - DATA LINK
+  - CONNECTOR
+  label_position: below
+  box:
+  - 519
+  - 68
+  - 532
+  - 101
+- id: ignition_coil
+  type: box
+  name: IGNITION COIL
+  label_lines:
+  - IGNITION
+  - COIL
+  label_position: right
+  box:
+  - 650
+  - 79
+  - 722
+  - 246
+- id: ignition_switch_chart
+  type: box
+  name: B ACC IG1 IG2 STA
+  label_position: none
+  box:
+  - 898
+  - 1619
+  - 965
+  - 1743
+- id: battery
+  type: box
+  name: BATTERY
+  label_lines:
+  - BATTERY
+  label_position: below
+  box:
+  - 1105
+  - 1741
+  - 1160
+  - 1761
+- id: starter
+  type: box
+  name: STARTER
+  label_lines:
+  - STARTER
+  label_position: below
+  box:
+  - 1017
+  - 1573
+  - 1127
+  - 1619
+- id: generator
+  type: box
+  name: GENERATOR
+  label_lines:
+  - GENERATOR
+  label_position: below
+  box:
+  - 1077
+  - 1338
+  - 1155
+  - 1434
+- id: fuel_pump_relay
+  type: box
+  name: FUEL PUMP RELAY
+  label_lines:
+  - FUEL PUMP RELAY
+  label_position: below
+  box:
+  - 884
+  - 1208
+  - 944
+  - 1280
+- id: main_relay
+  type: box
+  name: MAIN RELAY
+  label_lines:
+  - MAIN RELAY
+  label_position: below
+  box:
+  - 1001
+  - 1225
+  - 1047
+  - 1291
+- id: data_link_connector_fp
+  type: box
+  name: DATA LINK CONNECTOR
+  label_lines:
+  - DATA LINK
+  - CONNECTOR
+  label_position: below
+  box:
+  - 892
+  - 1034
+  - 909
+  - 1066
+- id: rear_window_defroster_relay
+  type: box
+  name: REAR WINDOW DEFROSTER RELAY
+  label_lines:
+  - REAR
+  - WINDOW
+  - DEFROSTER
+  - RELAY
+  label_position: left
+  box:
+  - 880
+  - 675
+  - 916
+  - 705
+- id: a_c_relay
+  type: box
+  name: A/C RELAY
+  label_lines:
+  - A/C
+  - RELAY
+  label_position: below
+  box:
+  - 905
+  - 371
+  - 937
+  - 409
+- id: condenser_fan_relay
+  type: box
+  name: CONDENSER FAN RELAY
+  label_lines:
+  - CONDENSER
+  - FAN RELAY
+  label_position: right
+  box:
+  - 905
+  - 321
+  - 937
+  - 354
+- id: cooling_fan_relay
+  type: box
+  name: COOLING FAN RELAY
+  label_lines:
+  - COOLING FAN
+  - RELAY
+  label_position: right
+  box:
+  - 890
+  - 161
+  - 925
+  - 196
+- id: fan_switch
+  type: box
+  name: FAN SWITCH
+  label_lines:
+  - FAN
+  - SWITCH
+  label_position: right
+  box:
+  - 1095
+  - 506
+  - 1140
+  - 576
+labels:
+- text: ECM
+  at:
+  - 303
+  - 698
+  size: 30
+  halign: center
+- text: TO BATTERY
+  at:
+  - 12
+  - 1096
+  size: 14
+  halign: left
+- text: WITH A/C
+  at:
+  - 1155
+  - 413
+  size: 14
+  halign: left
+- text: P/S PRESSURE SWITCH
+  at:
+  - 505
+  - 665
+  size: 12
+  halign: left
+- text: A/C SWITCH
+  at:
+  - 1060
+  - 472
+  size: 12
+  halign: left
+- text: BRAKE SWITCH
+  at:
+  - 65
+  - 1063
+  size: 11
+  halign: left
+- text: 10A
+  at:
+  - 126
+  - 1071
+  size: 10
+  halign: center
+- text: MT
+  at:
+  - 43
+  - 914
+  size: 10
+  halign: left
+- text: AT
+  at:
+  - 43
+  - 996
+  size: 10
+  halign: left
+- text: MT GND AT OPEN
+  at:
+  - 118
+  - 847
+  size: 10
+  halign: left
+- text: F/P
+  at:
+  - 900
+  - 1050
+  size: 12
+  halign: center
+- text: +B
+  at:
+  - 820
+  - 16
+  size: 12
+  halign: left
+- text: IG1
+  at:
+  - 843
+  - 16
+  size: 12
+  halign: left
+- text: IG2
+  at:
+  - 856
+  - 16
+  size: 12
+  halign: left
+- text: B ACC IG1 IG2 STA
+  at:
+  - 900
+  - 1666
+  size: 10
+  halign: center
+wires:
+- id: w_egr_vent_sig
+  from: egr_solenoid_valve_vent.b
+  to: ecm.4o
+  verified: false
+- id: w_egr_vacuum_sig
+  from: egr_solenoid_valve_vacuum.b
+  to: ecm.4p
+  verified: false
+- id: w_iac_sig
+  from: idle_air_control_valve.b
+  to: ecm.4q
+  verified: false
+- id: w_purge_sig
+  from: purge_solenoid_valve.b
+  to: ecm.4t
+  verified: false
+- id: w_prc_sig
+  from: prc_solenoid_valve.b
+  to: ecm.4j
+  verified: false
+- id: w_inj1_sig
+  from: fuel_injectors.n1_b
+  to: ecm.4u
+  verified: false
+- id: w_inj2_sig
+  from: fuel_injectors.n2_b
+  to: ecm.4v
+  verified: false
+- id: w_inj3_sig
+  from: fuel_injectors.n3_b
+  to: ecm.4w
+  verified: false
+- id: w_inj4_sig
+  from: fuel_injectors.n4_b
+  to: ecm.4x
+  verified: false
+unreadable:
+- where: ECM bottom pin row (native x=382-406, y=70-1300)
+  note: Pin numbers inside the pin circles along the ECM bottom edge are heavily degraded in the 1-bit scan; labels could not be read reliably (appear as 3-char codes such as 3J/3K/...). None transcribed.
+- where: ECM top-left pin row (native x=229-252, y≈560-1290)
+  note: 'Pin numbers for the left part of the ECM top row (vehicle speed sensor, clutch/neutral switch, brake switch, data link connectors) are partly illegible; only the top-right pins 4O,4P,4Q,4T,4J,4U,4V,4W,4X were read (4J is low-confidence: could be 4I).'
+- where: Wire colour labels
+  note: No wire colour codes are printed/legible along the wires on this page. The three feed labels at the native top edge (+B, IG1, IG2) are added as labels, not as wire colours.
+- where: Relay internal pin letters (native x~880-1160, y~60-560)
+  note: FUEL PUMP RELAY internal letters A, B, E, C are legible at zoom; pin letters inside MAIN RELAY, REAR WINDOW DEFROSTER RELAY, A/C RELAY, CONDENSER FAN RELAY and COOLING FAN RELAY boxes are unreadable.
+- where: Unlabelled relay/switch symbol (native x~885-970, y~960-1005)
+  note: Small relay box with internal contacts and a separate switch to ground; no legible name or pin letters - identity not guessed.
+- where: Unlabelled multi-pin block (native x~1065-1180, y~1070-1169)
+  note: Lower-middle 8-pin connector/relay block (top letters read like H/C/A/C or B/C/A/C, bottom A/B/A/B); genuinely ambiguous, function not guessed.
+- where: Small fuse box below rear window defroster relay (native x~1015-1045, y~678-704)
+  note: Rating text inside the fuse box is illegible.
+- where: Right-hand DATA LINK CONNECTOR box text (native x~519-532, y~66-102)
+  note: Two-character code inside the small box (resembles N- or M-) is unclear. The F/P box at native x~892-909, y~1034-1066 is clear and is recorded as a label.
+- where: PRC solenoid signal wire w_prc_sig (native x~176-243, y~305)
+  note: The PRC B-to-4J wire is drawn dashed in the source (about 38/48 px coverage versus 48/48 for the other eight B wires). Schema v2 has no dashed wire style, so it is modelled as a solid wire.
+- where: MT/AT key box (native x~880-977, y~1509-1606)
+  note: The MT/AT labels are legible but the oval symbols and small lettering inside (resemble KEY) are illegible.
+- where: Sensor/valve pin letters (native x~425-730, y~76-1320)
+  note: Pin letters are mostly legible at zoom (EGR valve position B,C,A; EGR boost A,B,C,D; throttle D,C,A,B; ECT A,B; MAF D,C,E,B,A; crankshaft B,A,C; camshaft A,C,D,B; O2 rear A,B,D,G and front A,B,D,F; valve/injector pins A,B) but their internal symbols and wiring were not traced because ECM bottom-row pin labels are illegible.
+omitted:
+- what: Wire routing and connections of the whole lower power/distribution section (battery, starter, generator, ignition switch chart, relays, A/C, fan, defroster circuits)
+  where: native x~770-1232, y~20-1800
+  why: Dense 1-bit scan too degraded to trace individual wires, junctions and pin letters reliably without guessing.
+- what: Common feed buses joining the A pins of the five solenoid valves and four fuel injectors (valve bus rotated y~200, x 1266-1551; injector bus rotated y~192-193, x 1573-1791; ending in the fuel-injector open-bracket outline whose right edge runs down to the bottom bus)
+  where: native x~192-202, y~30-555 (buses) plus tie-in at native y~13
+  why: Small junction blobs are visible at several A joins (valve x~1324, 1380, 1439, 1496; injector x~1616) but also at B-wire crossings of the same buses (e.g. No.2 injector B at rotated 1637,193), so dot evidence is unreliable on this 1-bit scan. Under the junction rule these joins are not asserted as connections; left untranscribed and raised as a question.
+- what: Signal/sensor wiring of the middle band (EGR valve position sensor, EGR boost sensor, throttle position sensor, engine coolant temperature sensor, mass air flow sensor, crankshaft position sensor) and its ECM bottom-row pins
+  where: native x~420-760, y~520-1320
+  why: ECM bottom-row pin labels are illegible; tracing could not be confirmed.
+- what: 'Wiring of the top-left circuits: vehicle speed sensor, clutch/neutral switches, brake switch, 10A fuse, data link connector, data link connector-2, right-hand data link connector, camshaft position sensor, ignition coil, heated oxygen sensors'
+  where: native x~20-760, y~60-1260
+  why: Pin labels at the ECM and at the symbols are too degraded to trace endpoint-to-endpoint without guessing.
+- what: Internal contact/coil symbols inside relay boxes, solenoid valve symbols, sensor symbols, ignition coil windings and switch contacts
+  where: across the page
+  why: Transcribed as plain box components only; internal electrical symbols were not modelled.
+- what: 'TCM oval continuation tags (10 occurrences: two above ECM left, two left of ECM, three below ECM left, two bottom-left, one right-middle)'
+  where: native approx [97-140, 1256-1286], [293-319, 1358-1379], [398-446, 1298-1321], [825-855, 1716-1816], [513-528, 231-256]
+  why: Oval tags printed TCM have no reference number; the schema's offpage element requires an integer number, so they could not be represented as offpages.
+- what: Harness ground symbols (battery negative, brake-switch fuse, P/S pressure switch, starter, fan switch, A/C relay, condenser fan motor, cooling fan motor)
+  where: scattered across lower half (native x≈150-1170, y≈185-1780)
+  why: Ground symbols are visible but their wires are not transcribed, so no ground nodes/wires were declared.
+- what: Splice dots on the power buses
+  where: native x~778-860, y~20-1800
+  why: Not transcribed because the associated wires are omitted.
+- what: Ignition switch continuity chart internal contact dots and MT/AT key box
+  where: native x~880-977, y~1509-1743
+  why: 'Chart rows/columns are represented only by a component name plus a printed-headers label; contacts not modelled (caption caveat: the printed headers B ACC IG1 IG2 STA belong to the table itself).'
+- what: Blower/fan motor and resistor ladder inside the WITH A/C dashed outline
+  where: native x~900-1030, y~476-566
+  why: No printed name legible; omitted.
+- what: 'Fuel-injector enclosure outline: open bracket with no bottom edge (right edge continues down to the bottom bus)'
+  where: native x~96-212, y~13-272
+  why: Box approximation [96,13,212,272] keeps the left/top/right edges only; open bracket bottom not modelled.
+- what: Battery typed as box
+  where: native [1105, 1741, 1160, 1761]
+  why: The battery symbol is typed box (not type battery) because wiring is omitted and type battery requires wired pins; flag for the completion pass.

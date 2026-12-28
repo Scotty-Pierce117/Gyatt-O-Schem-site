@@ -1,0 +1,2176 @@
+schema: 2
+page:
+  id: mitchell-fig-14-headlight-circuit-w-drl
+  title: 'Fig. 14: Headlight Circuit, W/ DRL'
+  source_page: 15
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_rblu_l
+  at:
+  - 593
+  - 890
+- id: sp_rblu_r
+  at:
+  - 753
+  - 890
+- id: sp_wiper_blu
+  at:
+  - 1788
+  - 784
+- id: sp_whtblk
+  at:
+  - 620
+  - 1288
+- id: sp_whtblk_r
+  at:
+  - 1338
+  - 1235
+- id: sp_pbrake
+  at:
+  - 1416
+  - 1632
+- id: sp_hlr_top
+  at:
+  - 753
+  - 1073
+- id: sp_hlr_bot
+  at:
+  - 753
+  - 1132
+- id: sp_brn
+  at:
+  - 1655
+  - 1925
+- id: sp_redyel_sw
+  at:
+  - 1682
+  - 1659
+- id: sp_redyel_ract
+  at:
+  - 1682
+  - 1898
+- id: sp_redgrn
+  at:
+  - 1708
+  - 1845
+- id: sp_grnblu
+  at:
+  - 1735
+  - 2164
+- id: sp_redwht_l
+  at:
+  - 593
+  - 2083
+- id: sp_redwht_r
+  at:
+  - 886
+  - 2083
+- id: sp_redwht
+  at:
+  - 1575
+  - 2083
+- id: sp_redblk_l
+  at:
+  - 647
+  - 2110
+- id: sp_redblk_r
+  at:
+  - 833
+  - 2110
+- id: sp_gy_fog
+  at:
+  - 1098
+  - 2110
+- id: sp_g100
+  at:
+  - 1098
+  - 2534
+- id: sp_g201
+  at:
+  - 1841
+  - 2746
+- id: sp_cluster_blk
+  at:
+  - 2027
+  - 2746
+- id: sp_jc2
+  at:
+  - 1815
+  - 1512
+- id: sp_ract_a
+  at:
+  - 2049
+  - 1818
+- id: sp_ract_c
+  at:
+  - 2049
+  - 1872
+- id: sp_ract_d
+  at:
+  - 2107
+  - 1872
+- id: sp_ract_b
+  at:
+  - 2199
+  - 1950
+- id: sp_lact_a
+  at:
+  - 2048
+  - 2164
+- id: sp_lact_c
+  at:
+  - 2048
+  - 2216
+- id: sp_lact_d
+  at:
+  - 2107
+  - 2216
+- id: sp_lact_b
+  at:
+  - 2199
+  - 2295
+components:
+- id: headlight_relay
+  type: box
+  name: HEADLIGHT RELAY
+  label_position: none
+  box:
+  - 552
+  - 1059
+  - 810
+  - 1144
+  pins:
+    top_left:
+    - 593
+    - 1059
+    top_right:
+    - 753
+    - 1059
+    bottom_left:
+    - 620
+    - 1144
+    bottom_right:
+    - 753
+    - 1144
+- id: retractable_headlight_unit
+  type: box
+  name: RETRACTABLE HEADLIGHT UNIT
+  label_position: none
+  box:
+  - 2144
+  - 869
+  - 2229
+  - 1044
+  pins:
+    rblu:
+    - 2144
+    - 890
+    whtblk:
+    - 2144
+    - 917
+    redwht:
+    - 2144
+    - 943
+    whtred:
+    - 2144
+    - 970
+    redyel:
+    - 2144
+    - 996
+    blk:
+    - 2144
+    - 1023
+- id: drl_control_module
+  type: box
+  name: DRL CONTROL MODULE
+  label_position: none
+  box:
+  - 2144
+  - 1187
+  - 2229
+  - 1441
+  pins:
+    blu:
+    - 2144
+    - 1209
+    wht_red:
+    - 2144
+    - 1235
+    red:
+    - 2144
+    - 1260
+    blu_yel:
+    - 2144
+    - 1288
+    grn_yel:
+    - 2144
+    - 1315
+    grn_org:
+    - 2144
+    - 1342
+    grn_blk:
+    - 2144
+    - 1368
+    grn_wht:
+    - 2144
+    - 1394
+    blk:
+    - 2144
+    - 1420
+- id: retractor_switch
+  type: box
+  name: RETRACTOR SWITCH
+  label_position: none
+  box:
+  - 2038
+  - 1580
+  - 2213
+  - 1711
+  pins:
+    wht_red:
+    - 2038
+    - 1606
+    red_yel:
+    - 2038
+    - 1659
+    red_grn:
+    - 2038
+    - 1685
+- id: parking_brake_switch
+  type: box
+  name: PARKING BRAKE SWITCH
+  label_position: none
+  box:
+  - 1380
+  - 1802
+  - 1455
+  - 1888
+  pins:
+    top:
+    - 1416
+    - 1802
+- id: front_fog_switch
+  type: box
+  name: FRONT FOG LIGHT SWITCH
+  label_position: none
+  box:
+  - 922
+  - 1861
+  - 1009
+  - 1937
+  pins:
+    left:
+    - 922
+    - 1898
+    right:
+    - 1009
+    - 1925
+- id: right_actuator
+  type: box
+  name: RIGHT RETRACTABLE HEADLIGHT ACTUATOR
+  label_position: none
+  box:
+  - 1905
+  - 1791
+  - 2213
+  - 2057
+  pins:
+    grn_blu:
+    - 1905
+    - 1818
+    red_grn:
+    - 1905
+    - 1845
+    red_yel:
+    - 1905
+    - 1898
+    brn:
+    - 1905
+    - 1925
+    blk:
+    - 1905
+    - 2031
+- id: right_actuator_relay
+  type: box
+  name: RIGHT RETRACTABLE HEADLIGHT ACTUATOR RELAY
+  label_position: none
+  box:
+  - 2031
+  - 1803
+  - 2121
+  - 2009
+- id: right_actuator_motor
+  type: motor
+  name: RIGHT RETRACTABLE HEADLIGHT ACTUATOR MOTOR
+  label_position: none
+  center:
+  - 2158
+  - 1950
+  radius: 19
+  pins:
+    left:
+    - 2134
+    - 1950
+    right:
+    - 2183
+    - 1950
+- id: left_actuator
+  type: box
+  name: LEFT RETRACTABLE HEADLIGHT ACTUATOR
+  label_position: none
+  box:
+  - 1905
+  - 2136
+  - 2213
+  - 2402
+  pins:
+    grn_blu:
+    - 1905
+    - 2164
+    red_grn:
+    - 1905
+    - 2190
+    red_yel:
+    - 1905
+    - 2243
+    brn:
+    - 1905
+    - 2269
+    blk:
+    - 1905
+    - 2375
+- id: left_actuator_relay
+  type: box
+  name: LEFT RETRACTABLE HEADLIGHT ACTUATOR RELAY
+  label_position: none
+  box:
+  - 2031
+  - 2149
+  - 2121
+  - 2352
+- id: left_actuator_motor
+  type: motor
+  name: LEFT RETRACTABLE HEADLIGHT ACTUATOR MOTOR
+  label_position: none
+  center:
+  - 2158
+  - 2295
+  radius: 19
+  pins:
+    left:
+    - 2134
+    - 2295
+    right:
+    - 2183
+    - 2295
+- id: lh_headlight
+  type: box
+  name: LEFT HEADLIGHT
+  label_position: none
+  box:
+  - 568
+  - 2294
+  - 673
+  - 2342
+- id: rh_headlight
+  type: box
+  name: RIGHT HEADLIGHT
+  label_position: none
+  box:
+  - 808
+  - 2294
+  - 911
+  - 2342
+internals:
+- id: head_fuse
+  type: fuse
+  name: HEAD FUSE
+  rating: 30A
+  pins:
+    top:
+    - 753
+    - 566
+    bottom:
+    - 753
+    - 597
+- id: retractor_fuse
+  type: fuse
+  name: RETRACTOR FUSE
+  rating: 30A
+  pins:
+    top:
+    - 965
+    - 566
+    bottom:
+    - 965
+    - 597
+- id: wiper_fuse
+  type: fuse
+  name: WIPER FUSE
+  rating: 20A
+  pins:
+    top:
+    - 1788
+    - 566
+    bottom:
+    - 1788
+    - 597
+- id: hlr_coil
+  type: coil
+  name: HEADLIGHT RELAY COIL
+  part_of: headlight_relay
+  pins:
+    top:
+    - 753
+    - 1080
+    bottom:
+    - 753
+    - 1126
+- id: hlr_resistor
+  type: resistor
+  name: HEADLIGHT RELAY RESISTOR
+  part_of: headlight_relay
+  pins:
+    top:
+    - 796
+    - 1073
+    bottom:
+    - 796
+    - 1132
+- id: hlr_contact
+  type: contact
+  name: HEADLIGHT RELAY CONTACT
+  part_of: headlight_relay
+  state: open
+  closes_when:
+    coil: hlr_coil
+    state: energized
+  pins:
+    in:
+    - 594
+    - 1080
+    out:
+    - 620
+    - 1125
+- id: lh_lamp
+  type: lamp
+  name: LEFT HEADLIGHT
+  part_of: lh_headlight
+  pins:
+    rw:
+    - 593
+    - 2285
+    rb:
+    - 647
+    - 2285
+    bottom:
+    - 620
+    - 2349
+- id: rh_lamp
+  type: lamp
+  name: RIGHT HEADLIGHT
+  part_of: rh_headlight
+  pins:
+    rb:
+    - 833
+    - 2285
+    rw:
+    - 886
+    - 2285
+    bottom:
+    - 859
+    - 2349
+- id: left_fog_light
+  type: lamp
+  name: LEFT FOG LIGHT
+  pins:
+    top:
+    - 1098
+    - 2296
+    bottom:
+    - 1098
+    - 2358
+- id: right_fog_light
+  type: lamp
+  name: RIGHT FOG LIGHT
+  pins:
+    top:
+    - 1310
+    - 2296
+    bottom:
+    - 1310
+    - 2358
+- id: retract_ind
+  type: lamp
+  name: RETRACT IND
+  pins:
+    top:
+    - 2080
+    - 2548
+    bottom:
+    - 2080
+    - 2575
+- id: beam_ind
+  type: lamp
+  name: BEAM IND
+  pins:
+    top:
+    - 2080
+    - 2681
+    bottom:
+    - 2080
+    - 2707
+- id: r_act_resistor
+  type: resistor
+  name: RIGHT ACTUATOR RESISTOR
+  part_of: right_actuator
+  pins:
+    left:
+    - 2054
+    - 1818
+    right:
+    - 2104
+    - 1818
+- id: r_act_coil
+  type: coil
+  name: RIGHT ACTUATOR RELAY COIL
+  part_of: right_actuator
+  pins:
+    left:
+    - 2053
+    - 1872
+    right:
+    - 2103
+    - 1872
+- id: r_act_contact_up
+  type: contact
+  name: RIGHT ACTUATOR UPPER SWITCH
+  part_of: right_actuator
+  state: closed
+  closes_when:
+    coil: r_act_coil
+    state: energized
+  pins:
+    common:
+    - 2016
+    - 1872
+    nc:
+    - 1972
+    - 1898
+    'no':
+    - 1972
+    - 1845
+- id: r_act_contact_low
+  type: contact
+  name: RIGHT ACTUATOR LOWER SWITCH
+  part_of: right_actuator
+  state: closed
+  closes_when:
+    coil: r_act_coil
+    state: energized
+  pins:
+    common:
+    - 2055
+    - 1978
+    nc:
+    - 2099
+    - 1950
+    'no':
+    - 2055
+    - 1925
+- id: r_act_diode_down
+  type: diode
+  name: RIGHT ACTUATOR DOWN DIODE
+  part_of: right_actuator
+  pins:
+    anode:
+    - 1931
+    - 1845
+    cathode:
+    - 1952
+    - 1845
+- id: r_act_diode_up
+  type: diode
+  name: RIGHT ACTUATOR UP DIODE
+  part_of: right_actuator
+  pins:
+    anode:
+    - 1931
+    - 1898
+    cathode:
+    - 1952
+    - 1898
+- id: l_act_resistor
+  type: resistor
+  name: LEFT ACTUATOR RESISTOR
+  part_of: left_actuator
+  pins:
+    left:
+    - 2054
+    - 2164
+    right:
+    - 2104
+    - 2164
+- id: l_act_coil
+  type: coil
+  name: LEFT ACTUATOR RELAY COIL
+  part_of: left_actuator
+  pins:
+    left:
+    - 2053
+    - 2216
+    right:
+    - 2103
+    - 2216
+- id: l_act_contact_up
+  type: contact
+  name: LEFT ACTUATOR UPPER SWITCH
+  part_of: left_actuator
+  state: closed
+  closes_when:
+    coil: l_act_coil
+    state: energized
+  pins:
+    common:
+    - 2016
+    - 2216
+    nc:
+    - 1972
+    - 2243
+    'no':
+    - 1972
+    - 2190
+- id: l_act_contact_low
+  type: contact
+  name: LEFT ACTUATOR LOWER SWITCH
+  part_of: left_actuator
+  state: closed
+  closes_when:
+    coil: l_act_coil
+    state: energized
+  pins:
+    common:
+    - 2055
+    - 2321
+    nc:
+    - 2099
+    - 2295
+    'no':
+    - 2055
+    - 2269
+- id: l_act_diode_down
+  type: diode
+  name: LEFT ACTUATOR DOWN DIODE
+  part_of: left_actuator
+  pins:
+    anode:
+    - 1931
+    - 2190
+    cathode:
+    - 1952
+    - 2190
+- id: l_act_diode_up
+  type: diode
+  name: LEFT ACTUATOR UP DIODE
+  part_of: left_actuator
+  pins:
+    anode:
+    - 1931
+    - 2243
+    cathode:
+    - 1952
+    - 2243
+grounds:
+- id: G100
+  kind: point
+  at:
+  - 1098
+  - 2670
+  radius: 26
+- id: G201
+  kind: point
+  at:
+  - 1709
+  - 2746
+  radius: 26
+- id: G202
+  kind: point
+  at:
+  - 1815
+  - 1546
+  radius: 26
+labels:
+- text: HOT AT ALL TIMES
+  at:
+  - 684
+  - 505
+  halign: left
+- text: HOT AT ALL TIMES
+  at:
+  - 896
+  - 505
+  halign: left
+- text: MAIN FUSE
+  at:
+  - 1114
+  - 530
+  halign: left
+- text: BLOCK
+  at:
+  - 1114
+  - 550
+  halign: left
+- text: (RIGHT REAR
+  at:
+  - 1113
+  - 570
+  halign: left
+- text: CORNER OF ENGINE
+  at:
+  - 1114
+  - 588
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1114
+  - 609
+  halign: left
+- text: HOT ON IN
+  at:
+  - 1748
+  - 505
+  halign: left
+- text: FUSE
+  at:
+  - 1884
+  - 530
+  halign: left
+- text: BLOCK
+  at:
+  - 1884
+  - 550
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 1883
+  - 570
+  halign: left
+- text: OF I/P)
+  at:
+  - 1884
+  - 588
+  halign: left
+- text: HEADLIGHT
+  at:
+  - 824
+  - 1064
+  halign: left
+- text: RELAY
+  at:
+  - 824
+  - 1083
+  halign: left
+- text: (LEFT REAR
+  at:
+  - 822
+  - 1104
+  halign: left
+- text: OF ENGINE
+  at:
+  - 824
+  - 1122
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 824
+  - 1144
+  halign: left
+- text: RETRACTABLE
+  at:
+  - 2116
+  - 1064
+  halign: left
+- text: HEADLIGHT UNIT
+  at:
+  - 2097
+  - 1083
+  halign: left
+- text: (BEHIND LEFT
+  at:
+  - 2120
+  - 1103
+  halign: left
+- text: SIDE OF I/P)
+  at:
+  - 2138
+  - 1123
+  halign: left
+- text: EXTERIOR LIGHTS SYSTEM
+  at:
+  - 941
+  - 1331
+  halign: left
+- text: (TNS RELAY)
+  at:
+  - 939
+  - 1354
+  halign: left
+- text: LIGHT
+  at:
+  - 980
+  - 1478
+  halign: left
+- text: SWITCH
+  at:
+  - 980
+  - 1497
+  halign: left
+- text: (COMBINATION
+  at:
+  - 978
+  - 1519
+  halign: left
+- text: SWITCH)
+  at:
+  - 980
+  - 1537
+  halign: left
+- text: PASSING
+  at:
+  - 397
+  - 1563
+  halign: left
+- text: SWITCH
+  at:
+  - 401
+  - 1584
+  halign: left
+- text: DIMMER
+  at:
+  - 546
+  - 1512
+  halign: left
+- text: SWITCH
+  at:
+  - 548
+  - 1532
+  halign: left
+- text: 'OFF'
+  at:
+  - 659
+  - 1510
+  halign: left
+- text: 'OFF'
+  at:
+  - 798
+  - 1510
+  halign: left
+- text: PARK
+  at:
+  - 871
+  - 1492
+  halign: left
+- text: HEAD
+  at:
+  - 901
+  - 1508
+  halign: left
+- text: HI
+  at:
+  - 567
+  - 1571
+  halign: left
+- text: LO
+  at:
+  - 656
+  - 1573
+  halign: left
+- text: LIGHT
+  at:
+  - 762
+  - 1594
+  halign: left
+- text: SWITCH
+  at:
+  - 758
+  - 1614
+  halign: left
+- text: INSTRUMENT CLUSTER SYSTEM
+  at:
+  - 1033
+  - 1632
+  halign: left
+- text: INSTRUMENT CLUSTER SYSTEM
+  at:
+  - 1749
+  - 1286
+  halign: left
+- text: EXTERIOR
+  at:
+  - 1900
+  - 1339
+  halign: left
+- text: LIGHTS
+  at:
+  - 1923
+  - 1358
+  halign: left
+- text: SYSTEM
+  at:
+  - 1915
+  - 1378
+  halign: left
+- text: JOINT
+  at:
+  - 1848
+  - 1489
+  halign: left
+- text: CONNECTOR 2
+  at:
+  - 1850
+  - 1508
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 1848
+  - 1529
+  halign: left
+- text: OF I/P)
+  at:
+  - 1850
+  - 1548
+  halign: left
+- text: DRL CONTROL
+  at:
+  - 2117
+  - 1461
+  halign: left
+- text: MODULE
+  at:
+  - 2163
+  - 1481
+  halign: left
+- text: (BEHIND LEFT
+  at:
+  - 2120
+  - 1501
+  halign: left
+- text: SIDE OF I/P)
+  at:
+  - 2138
+  - 1520
+  halign: left
+- text: PARKING
+  at:
+  - 1470
+  - 1811
+  halign: left
+- text: BRAKE
+  at:
+  - 1470
+  - 1830
+  halign: left
+- text: SWITCH
+  at:
+  - 1470
+  - 1850
+  halign: left
+- text: RETRACTOR SWITCH
+  at:
+  - 2047
+  - 1728
+  halign: left
+- text: (CENTER CONSOLE)
+  at:
+  - 2053
+  - 1748
+  halign: left
+- text: UP
+  at:
+  - 2108
+  - 1648
+  halign: left
+- text: DOWN
+  at:
+  - 2070
+  - 1678
+  halign: left
+- text: FRONT FOG
+  at:
+  - 921
+  - 1957
+  halign: left
+- text: LIGHT SWITCH
+  at:
+  - 910
+  - 1977
+  halign: left
+- text: LEFT
+  at:
+  - 680
+  - 2304
+  halign: left
+- text: HEADLIGHT
+  at:
+  - 680
+  - 2322
+  halign: left
+- text: RIGHT
+  at:
+  - 921
+  - 2304
+  halign: left
+- text: HEADLIGHT
+  at:
+  - 921
+  - 2324
+  halign: left
+- text: LEFT
+  at:
+  - 1135
+  - 2307
+  halign: left
+- text: FOG LIGHT
+  at:
+  - 1135
+  - 2327
+  halign: left
+- text: RIGHT
+  at:
+  - 1346
+  - 2308
+  halign: left
+- text: FOG LIGHT
+  at:
+  - 1346
+  - 2327
+  halign: left
+- text: DOWN
+  at:
+  - 1940
+  - 1833
+  halign: left
+- text: UP
+  at:
+  - 1962
+  - 1913
+  halign: left
+- text: RIGHT RETRACTABLE HEADLIGHT ACTUATOR
+  at:
+  - 1856
+  - 2072
+  halign: left
+- text: (BEHIND RIGHT HEADLIGHT)
+  at:
+  - 1991
+  - 2094
+  halign: left
+- text: DOWN
+  at:
+  - 1940
+  - 2178
+  halign: left
+- text: UP
+  at:
+  - 1962
+  - 2258
+  halign: left
+- text: LEFT RETRACTABLE HEADLIGHT ACTUATOR
+  at:
+  - 1867
+  - 2418
+  halign: left
+- text: (BEHIND LEFT HEADLIGHT)
+  at:
+  - 1991
+  - 2438
+  halign: left
+- text: (FRONT LEFT
+  at:
+  - 1046
+  - 2720
+  halign: left
+- text: FENDER)
+  at:
+  - 1063
+  - 2739
+  halign: left
+- text: (RIGHT SIDE
+  at:
+  - 1585
+  - 2745
+  halign: left
+- text: OF I/P)
+  at:
+  - 1632
+  - 2767
+  halign: left
+- text: 1F
+  at:
+  - 1979
+  - 2504
+  halign: right
+  size: 13
+- text: 2E
+  at:
+  - 1979
+  - 2638
+  halign: right
+  size: 13
+- text: 2D
+  at:
+  - 1979
+  - 2742
+  halign: right
+  size: 13
+- text: RETRACT
+  at:
+  - 2116
+  - 2551
+  halign: left
+- text: IND
+  at:
+  - 2116
+  - 2569
+  halign: left
+- text: BEAM
+  at:
+  - 2116
+  - 2683
+  halign: left
+- text: IND
+  at:
+  - 2116
+  - 2702
+  halign: left
+- text: INSTRUMENT CLUSTER
+  at:
+  - 2012
+  - 2791
+  halign: left
+wires:
+- id: w_head_fuse_feed
+  from:
+  - 753
+  - 519
+  to: head_fuse.top
+  verified: false
+- id: w_retractor_fuse_feed
+  from:
+  - 965
+  - 519
+  to: retractor_fuse.top
+  verified: false
+- id: w_wiper_fuse_feed
+  from:
+  - 1788
+  - 519
+  to: wiper_fuse.top
+  verified: false
+- id: w_head_fuse_out
+  from: head_fuse.bottom
+  to: splice:sp_rblu_r
+  color: R/L
+  verified: false
+- id: w_rblu_switch
+  from:
+  - 514
+  - 1458
+  to: splice:sp_rblu_l
+  color: R/L
+  waypoints:
+  - - 514
+    - 890
+  verified: false
+- id: w_rblu_l_r
+  from: splice:sp_rblu_l
+  to: splice:sp_rblu_r
+  color: R/L
+  verified: false
+- id: w_rblu_relay_l
+  from: splice:sp_rblu_l
+  to: headlight_relay.top_left
+  color: R/L
+  verified: false
+- id: w_rblu_relay_r
+  from: splice:sp_rblu_r
+  to: headlight_relay.top_right
+  color: R/L
+  verified: false
+- id: w_rblu_unit
+  from: splice:sp_rblu_r
+  to: retractable_headlight_unit.rblu
+  color: R/L
+  verified: false
+- id: w_retractor_fuse_out
+  from: retractor_fuse.bottom
+  to: splice:sp_brn
+  color: BR
+  waypoints:
+  - - 965
+    - 863
+  - - 1655
+    - 863
+  verified: false
+- id: w_brn_ract
+  from: splice:sp_brn
+  to: right_actuator.brn
+  color: BR
+  verified: false
+- id: w_brn_lact
+  from: splice:sp_brn
+  to: left_actuator.brn
+  color: BR
+  waypoints:
+  - - 1655
+    - 2269
+  verified: false
+- id: w_wiper_fuse_out
+  from: wiper_fuse.bottom
+  to: splice:sp_wiper_blu
+  color: L
+  verified: false
+- id: w_blu_drl
+  from: splice:sp_wiper_blu
+  to: drl_control_module.blu
+  color: L
+  waypoints:
+  - - 1788
+    - 1209
+  verified: false
+- id: w_hlr_contact_in
+  from: headlight_relay.top_left
+  to: hlr_contact.in
+  verified: false
+- id: w_hlr_contact_out
+  from: hlr_contact.out
+  to: headlight_relay.bottom_left
+  verified: false
+- id: w_hlr_topright_in
+  from: headlight_relay.top_right
+  to: splice:sp_hlr_top
+  verified: false
+- id: w_hlr_coil_top
+  from: splice:sp_hlr_top
+  to: hlr_coil.top
+  verified: false
+- id: w_hlr_res_top
+  from: splice:sp_hlr_top
+  to: hlr_resistor.top
+  verified: false
+- id: w_hlr_coil_bot
+  from: splice:sp_hlr_bot
+  to: hlr_coil.bottom
+  verified: false
+- id: w_hlr_res_bot
+  from: hlr_resistor.bottom
+  to: splice:sp_hlr_bot
+  verified: false
+- id: w_hlr_botright_out
+  from: splice:sp_hlr_bot
+  to: headlight_relay.bottom_right
+  verified: false
+- id: w_hlr_whtblk
+  from: headlight_relay.bottom_left
+  to: splice:sp_whtblk
+  color: W/B
+  verified: false
+- id: w_whtblk_switch
+  from: splice:sp_whtblk
+  to:
+  - 620
+  - 1458
+  color: W/B
+  verified: false
+- id: w_whtblk_rail
+  from: splice:sp_whtblk
+  to: splice:sp_whtblk_r
+  color: W/B
+  waypoints:
+  - - 1338
+    - 1288
+  verified: false
+- id: w_whtblk_unit
+  from: splice:sp_whtblk_r
+  to: retractable_headlight_unit.whtblk
+  color: W/B
+  waypoints:
+  - - 1338
+    - 917
+  verified: false
+- id: w_whtred_drl
+  from: splice:sp_whtblk_r
+  to: drl_control_module.wht_red
+  color: W/R
+  verified: false
+- id: w_hlr_bluyel
+  from: headlight_relay.bottom_right
+  to:
+  - 753
+  - 1458
+  color: L/Y
+  verified: false
+- id: w_ltgrn_ext
+  from:
+  - 859
+  - 1458
+  to:
+  - 927
+  - 1340
+  color: LG
+  waypoints:
+  - - 859
+    - 1340
+  verified: false
+- id: w_rw_sw_l
+  from:
+  - 593
+  - 1648
+  to: splice:sp_redwht_l
+  color: R/W
+  verified: false
+- id: w_redblk_sw
+  from:
+  - 647
+  - 1648
+  to: splice:sp_redblk_l
+  color: R/B
+  verified: false
+- id: w_blk_switch_g100
+  from:
+  - 859
+  - 1648
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 859
+    - 1794
+  - - 514
+    - 1794
+  - - 514
+    - 2534
+  verified: false
+- id: w_redblk_lh
+  from: splice:sp_redblk_l
+  to: lh_lamp.rb
+  color: R/B
+  verified: false
+- id: w_redblk_rail
+  from: splice:sp_redblk_l
+  to: splice:sp_redblk_r
+  color: R/B
+  verified: false
+- id: w_redblk_rh
+  from: splice:sp_redblk_r
+  to: rh_lamp.rb
+  color: R/B
+  verified: false
+- id: w_redblk_fog
+  from: splice:sp_redblk_r
+  to: front_fog_switch.left
+  color: R/B
+  waypoints:
+  - - 833
+    - 1898
+  verified: false
+- id: w_rw_lh
+  from: splice:sp_redwht_l
+  to: lh_lamp.rw
+  color: R/W
+  verified: false
+- id: w_rw_rail1
+  from: splice:sp_redwht_l
+  to: splice:sp_redwht_r
+  color: R/W
+  verified: false
+- id: w_rw_rh
+  from: splice:sp_redwht_r
+  to: rh_lamp.rw
+  color: R/W
+  verified: false
+- id: w_rw_rail2
+  from: splice:sp_redwht_r
+  to: splice:sp_redwht
+  color: R/W
+  verified: false
+- id: w_rw_unit
+  from: splice:sp_redwht
+  to: retractable_headlight_unit.redwht
+  color: R/W
+  waypoints:
+  - - 1575
+    - 943
+  verified: false
+- id: w_rw_cluster
+  from: splice:sp_redwht
+  to: beam_ind.top
+  color: R/W
+  waypoints:
+  - - 1575
+    - 2640
+  - - 2080
+    - 2640
+  verified: false
+- id: w_gy_fog_feed
+  from: front_fog_switch.right
+  to: splice:sp_gy_fog
+  color: G/Y
+  waypoints:
+  - - 1098
+    - 1925
+  verified: false
+- id: w_gy_fog_l
+  from: splice:sp_gy_fog
+  to: left_fog_light.top
+  color: G/Y
+  verified: false
+- id: w_gy_fog_r
+  from: splice:sp_gy_fog
+  to: right_fog_light.top
+  color: G/Y
+  waypoints:
+  - - 1310
+    - 2110
+  verified: false
+- id: w_lh_blk
+  from: lh_lamp.bottom
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 620
+    - 2508
+  - - 1050
+    - 2508
+  verified: false
+- id: w_rh_blk
+  from: rh_lamp.bottom
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 859
+    - 2481
+  - - 1073
+    - 2481
+  verified: false
+- id: w_lfog_blk
+  from: left_fog_light.bottom
+  to: splice:sp_g100
+  color: B
+  verified: false
+- id: w_rfog_blk
+  from: right_fog_light.bottom
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 1310
+    - 2454
+  - - 1122
+    - 2454
+  verified: false
+- id: w_unit_blk
+  from: retractable_headlight_unit.blk
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 1602
+    - 1023
+  - - 1602
+    - 2481
+  - - 1147
+    - 2481
+  verified: false
+- id: w_ract_blk
+  from: right_actuator.blk
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 1629
+    - 2031
+  - - 1629
+    - 2508
+  - - 1146
+    - 2508
+  verified: false
+- id: w_lact_blk
+  from: left_actuator.blk
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 1655
+    - 2375
+  - - 1655
+    - 2534
+  verified: false
+- id: w_g100_gnd
+  from: splice:sp_g100
+  to: ground:G100
+  color: B
+  verified: false
+- id: w_g201_lead
+  from: ground:G201
+  to: splice:sp_g201
+  color: B
+  verified: false
+- id: w_blk_2d
+  from: splice:sp_g201
+  to: splice:sp_cluster_blk
+  color: B
+  verified: false
+- id: w_cluster_blk_retract
+  from: splice:sp_cluster_blk
+  to: retract_ind.bottom
+  waypoints:
+  - - 2027
+    - 2613
+  - - 2080
+    - 2613
+  verified: false
+- id: w_cluster_blk_beam
+  from: splice:sp_cluster_blk
+  to: beam_ind.bottom
+  waypoints:
+  - - 2080
+    - 2746
+  verified: false
+- id: w_whtred_retractor
+  from: retractable_headlight_unit.whtred
+  to: retractor_switch.wht_red
+  color: W/R
+  waypoints:
+  - - 1708
+    - 970
+  - - 1708
+    - 1606
+  verified: false
+- id: w_redyel_unit
+  from: retractable_headlight_unit.redyel
+  to: splice:sp_redyel_sw
+  color: R/Y
+  waypoints:
+  - - 1682
+    - 996
+  verified: false
+- id: w_redyel_switch
+  from: splice:sp_redyel_sw
+  to: retractor_switch.red_yel
+  color: R/Y
+  verified: false
+- id: w_redyel_ract_rail
+  from: splice:sp_redyel_sw
+  to: splice:sp_redyel_ract
+  color: R/Y
+  verified: false
+- id: w_redyel_ract_pin
+  from: splice:sp_redyel_ract
+  to: right_actuator.red_yel
+  color: R/Y
+  verified: false
+- id: w_redyel_lact
+  from: splice:sp_redyel_ract
+  to: left_actuator.red_yel
+  color: R/Y
+  waypoints:
+  - - 1682
+    - 2243
+  verified: false
+- id: w_redgrn_switch
+  from: retractor_switch.red_grn
+  to: splice:sp_redgrn
+  color: R/G
+  waypoints:
+  - - 1708
+    - 1685
+  verified: false
+- id: w_redgrn_ract
+  from: splice:sp_redgrn
+  to: right_actuator.red_grn
+  color: R/G
+  verified: false
+- id: w_redgrn_lact
+  from: splice:sp_redgrn
+  to: left_actuator.red_grn
+  color: R/G
+  waypoints:
+  - - 1708
+    - 2190
+  verified: false
+- id: w_grnblu_ract
+  from: right_actuator.grn_blu
+  to: splice:sp_grnblu
+  color: G/L
+  waypoints:
+  - - 1735
+    - 1818
+  verified: false
+- id: w_grnblu_lact
+  from: splice:sp_grnblu
+  to: left_actuator.grn_blu
+  color: G/L
+  verified: false
+- id: w_grnblu_cluster
+  from: splice:sp_grnblu
+  to: retract_ind.top
+  color: G/L
+  waypoints:
+  - - 1735
+    - 2508
+  - - 2080
+    - 2508
+  verified: false
+- id: w_red_drl
+  from: drl_control_module.red
+  to: splice:sp_pbrake
+  color: R
+  waypoints:
+  - - 1416
+    - 1260
+  verified: false
+- id: w_red_arrow
+  from: splice:sp_pbrake
+  to:
+  - 1294
+  - 1632
+  color: R
+  verified: false
+- id: w_red_pbrake
+  from: splice:sp_pbrake
+  to: parking_brake_switch.top
+  color: R
+  verified: false
+- id: w_drl_blk
+  from: drl_control_module.blk
+  to: splice:sp_jc2
+  color: B
+  waypoints:
+  - - 1815
+    - 1420
+  verified: false
+- id: w_jc2_gnd
+  from: splice:sp_jc2
+  to: ground:G202
+  verified: false
+- id: w_drl_bluyel_arrow
+  from: drl_control_module.blu_yel
+  to:
+  - 2012
+  - 1288
+  color: L/Y
+  verified: false
+- id: w_drl_grnyel_arrow
+  from: drl_control_module.grn_yel
+  to:
+  - 2012
+  - 1315
+  color: G/Y
+  verified: false
+- id: w_drl_grnorg_arrow
+  from: drl_control_module.grn_org
+  to:
+  - 2012
+  - 1342
+  color: G/O
+  verified: false
+- id: w_drl_grnblk_arrow
+  from: drl_control_module.grn_blk
+  to:
+  - 2012
+  - 1368
+  color: G/B
+  verified: false
+- id: w_drl_grnwht_arrow
+  from: drl_control_module.grn_wht
+  to:
+  - 2012
+  - 1394
+  color: G/W
+  verified: false
+- id: w_ract_grnblu_in
+  from: right_actuator.grn_blu
+  to: splice:sp_ract_a
+  verified: false
+- id: w_ract_res_l
+  from: splice:sp_ract_a
+  to: r_act_resistor.left
+  verified: false
+- id: w_ract_res_r
+  from: r_act_resistor.right
+  to: splice:sp_ract_d
+  waypoints:
+  - - 2107
+    - 1818
+  verified: false
+- id: w_ract_a_down
+  from: splice:sp_ract_a
+  to: splice:sp_ract_c
+  verified: false
+- id: w_ract_sw_left
+  from: splice:sp_ract_c
+  to: r_act_contact_up.common
+  verified: false
+- id: w_ract_coil_l
+  from: splice:sp_ract_c
+  to: r_act_coil.left
+  verified: false
+- id: w_ract_coil_r
+  from: r_act_coil.right
+  to: splice:sp_ract_d
+  verified: false
+- id: w_ract_d_b
+  from: splice:sp_ract_d
+  to: splice:sp_ract_b
+  waypoints:
+  - - 2199
+    - 1872
+  verified: false
+- id: w_ract_motor_r
+  from: splice:sp_ract_b
+  to: right_actuator_motor.right
+  verified: false
+- id: w_ract_loop
+  from: splice:sp_ract_b
+  to: r_act_contact_low.common
+  waypoints:
+  - - 2173
+    - 1982
+  - - 2173
+    - 1996
+  - - 2055
+    - 1996
+  verified: false
+- id: w_ract_blk_in
+  from: splice:sp_ract_b
+  to: right_actuator.blk
+  waypoints:
+  - - 2199
+    - 2031
+  verified: false
+- id: w_ract_redgrn_in
+  from: right_actuator.red_grn
+  to: r_act_diode_down.anode
+  verified: false
+- id: w_ract_diode_down_c
+  from: r_act_diode_down.cathode
+  to: r_act_contact_up.no
+  verified: false
+- id: w_ract_redyel_in
+  from: right_actuator.red_yel
+  to: r_act_diode_up.anode
+  verified: false
+- id: w_ract_diode_up_c
+  from: r_act_diode_up.cathode
+  to: r_act_contact_up.nc
+  verified: false
+- id: w_ract_brn_in
+  from: right_actuator.brn
+  to: r_act_contact_low.no
+  verified: false
+- id: w_ract_motor_l
+  from: r_act_contact_low.nc
+  to: right_actuator_motor.left
+  verified: false
+- id: w_lact_grnblu_in
+  from: left_actuator.grn_blu
+  to: splice:sp_lact_a
+  verified: false
+- id: w_lact_res_l
+  from: splice:sp_lact_a
+  to: l_act_resistor.left
+  verified: false
+- id: w_lact_res_r
+  from: l_act_resistor.right
+  to: splice:sp_lact_d
+  waypoints:
+  - - 2107
+    - 2164
+  verified: false
+- id: w_lact_a_down
+  from: splice:sp_lact_a
+  to: splice:sp_lact_c
+  verified: false
+- id: w_lact_sw_left
+  from: splice:sp_lact_c
+  to: l_act_contact_up.common
+  verified: false
+- id: w_lact_coil_l
+  from: splice:sp_lact_c
+  to: l_act_coil.left
+  verified: false
+- id: w_lact_coil_r
+  from: l_act_coil.right
+  to: splice:sp_lact_d
+  verified: false
+- id: w_lact_d_b
+  from: splice:sp_lact_d
+  to: splice:sp_lact_b
+  waypoints:
+  - - 2199
+    - 2216
+  verified: false
+- id: w_lact_motor_r
+  from: splice:sp_lact_b
+  to: left_actuator_motor.right
+  verified: false
+- id: w_lact_loop
+  from: splice:sp_lact_b
+  to: l_act_contact_low.common
+  waypoints:
+  - - 2173
+    - 2327
+  - - 2173
+    - 2341
+  - - 2055
+    - 2341
+  verified: false
+- id: w_lact_blk_in
+  from: splice:sp_lact_b
+  to: left_actuator.blk
+  waypoints:
+  - - 2199
+    - 2375
+  verified: false
+- id: w_lact_redgrn_in
+  from: left_actuator.red_grn
+  to: l_act_diode_down.anode
+  verified: false
+- id: w_lact_diode_down_c
+  from: l_act_diode_down.cathode
+  to: l_act_contact_up.no
+  verified: false
+- id: w_lact_redyel_in
+  from: left_actuator.red_yel
+  to: l_act_diode_up.anode
+  verified: false
+- id: w_lact_diode_up_c
+  from: l_act_diode_up.cathode
+  to: l_act_contact_up.nc
+  verified: false
+- id: w_lact_brn_in
+  from: left_actuator.brn
+  to: l_act_contact_low.no
+  verified: false
+- id: w_lact_motor_l
+  from: l_act_contact_low.nc
+  to: left_actuator_motor.left
+  verified: false
+crossings:
+- wires:
+  - w_rblu_unit
+  - w_retractor_fuse_out
+  at:
+  - 1655
+  - 890
+- wires:
+  - w_rblu_unit
+  - w_blu_drl
+  at:
+  - 1788
+  - 890
+- wires:
+  - w_retractor_fuse_out
+  - w_whtblk_unit
+  at:
+  - 1655
+  - 917
+- wires:
+  - w_blu_drl
+  - w_whtblk_unit
+  at:
+  - 1788
+  - 917
+- wires:
+  - w_retractor_fuse_out
+  - w_rw_unit
+  at:
+  - 1655
+  - 943
+- wires:
+  - w_blu_drl
+  - w_rw_unit
+  at:
+  - 1788
+  - 943
+- wires:
+  - w_blu_drl
+  - w_whtred_retractor
+  at:
+  - 1788
+  - 970
+- wires:
+  - w_whtred_retractor
+  - w_redyel_unit
+  at:
+  - 1708
+  - 996
+- wires:
+  - w_blu_drl
+  - w_redyel_unit
+  at:
+  - 1788
+  - 996
+- wires:
+  - w_retractor_fuse_out
+  - w_unit_blk
+  at:
+  - 1655
+  - 1023
+- wires:
+  - w_unit_blk
+  - w_redyel_unit
+  at:
+  - 1682
+  - 1023
+- wires:
+  - w_unit_blk
+  - w_whtred_retractor
+  at:
+  - 1708
+  - 1023
+- wires:
+  - w_blu_drl
+  - w_unit_blk
+  at:
+  - 1788
+  - 1023
+- wires:
+  - w_whtred_drl
+  - w_rw_unit
+  at:
+  - 1575
+  - 1235
+- wires:
+  - w_whtred_drl
+  - w_unit_blk
+  at:
+  - 1602
+  - 1235
+- wires:
+  - w_whtred_drl
+  - w_retractor_fuse_out
+  at:
+  - 1655
+  - 1235
+- wires:
+  - w_whtred_drl
+  - w_redyel_unit
+  at:
+  - 1682
+  - 1235
+- wires:
+  - w_whtred_drl
+  - w_whtred_retractor
+  at:
+  - 1708
+  - 1235
+- wires:
+  - w_rw_unit
+  - w_red_drl
+  at:
+  - 1575
+  - 1260
+- wires:
+  - w_unit_blk
+  - w_red_drl
+  at:
+  - 1602
+  - 1260
+- wires:
+  - w_retractor_fuse_out
+  - w_red_drl
+  at:
+  - 1655
+  - 1260
+- wires:
+  - w_redyel_unit
+  - w_red_drl
+  at:
+  - 1682
+  - 1260
+- wires:
+  - w_whtred_retractor
+  - w_red_drl
+  at:
+  - 1708
+  - 1260
+- wires:
+  - w_whtblk_rail
+  - w_hlr_bluyel
+  at:
+  - 753
+  - 1288
+- wires:
+  - w_rw_sw_l
+  - w_blk_switch_g100
+  at:
+  - 593
+  - 1794
+- wires:
+  - w_redblk_sw
+  - w_blk_switch_g100
+  at:
+  - 647
+  - 1794
+- wires:
+  - w_redblk_sw
+  - w_rw_rail1
+  at:
+  - 647
+  - 2083
+- wires:
+  - w_redblk_fog
+  - w_rw_rail1
+  at:
+  - 833
+  - 2083
+- wires:
+  - w_rw_rail2
+  - w_gy_fog_feed
+  at:
+  - 1098
+  - 2083
+- wires:
+  - w_redgrn_ract
+  - w_grnblu_ract
+  at:
+  - 1735
+  - 1845
+- wires:
+  - w_redyel_ract_pin
+  - w_redgrn_lact
+  at:
+  - 1708
+  - 1898
+- wires:
+  - w_redyel_ract_pin
+  - w_grnblu_ract
+  at:
+  - 1735
+  - 1898
+- wires:
+  - w_brn_ract
+  - w_redyel_lact
+  at:
+  - 1682
+  - 1925
+- wires:
+  - w_brn_ract
+  - w_redgrn_lact
+  at:
+  - 1708
+  - 1925
+- wires:
+  - w_brn_ract
+  - w_grnblu_ract
+  at:
+  - 1735
+  - 1925
+- wires:
+  - w_brn_lact
+  - w_ract_blk
+  at:
+  - 1655
+  - 2031
+- wires:
+  - w_ract_blk
+  - w_redyel_lact
+  at:
+  - 1682
+  - 2031
+- wires:
+  - w_ract_blk
+  - w_redgrn_lact
+  at:
+  - 1708
+  - 2031
+- wires:
+  - w_ract_blk
+  - w_grnblu_ract
+  at:
+  - 1735
+  - 2031
+- wires:
+  - w_redgrn_lact
+  - w_grnblu_cluster
+  at:
+  - 1735
+  - 2190
+- wires:
+  - w_redyel_lact
+  - w_grnblu_cluster
+  at:
+  - 1735
+  - 2243
+- wires:
+  - w_brn_lact
+  - w_grnblu_cluster
+  at:
+  - 1735
+  - 2269
+- wires:
+  - w_lact_blk
+  - w_grnblu_cluster
+  at:
+  - 1735
+  - 2375
+- wires:
+  - w_rw_cluster
+  - w_unit_blk
+  at:
+  - 1575
+  - 2481
+- wires:
+  - w_rw_cluster
+  - w_ract_blk
+  at:
+  - 1575
+  - 2508
+- wires:
+  - w_rw_cluster
+  - w_lact_blk
+  at:
+  - 1575
+  - 2534
+- wires:
+  - w_rw_cluster
+  - w_cluster_blk_retract
+  at:
+  - 2027
+  - 2640
+omitted:
+- what: Dashed MAIN FUSE BLOCK enclosure (dashed rectangle); caption MAIN FUSE BLOCK (RIGHT REAR CORNER OF ENGINE COMPARTMENT) transcribed as labels and both fuse internals individually
+  where: x=722-1102, y=519-643 (top centre-left)
+  why: schema v2 boxes are drawn with a solid outline; no dashed enclosure style
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle) captioned FUSE BLOCK (LEFT SIDE OF I/P); WIPER FUSE internal transcribed
+  where: x=1757-1872, y=519-643 (top right)
+  why: schema v2 boxes are drawn with a solid outline; no dashed enclosure style
+- what: 'Dashed LIGHT SWITCH (COMBINATION SWITCH) enclosure and its coil-less mechanical switch mechanisms: PASSING SWITCH (pivot/contacts around x=462-488, y=1533-1582), DIMMER SWITCH (pivot at (726,1508), contacts HI (726,1552) / LO (752,1552)), twin-pole LIGHT SWITCH with OFF/PARK/HEAD contacts (OFF (708,1520), OFF (834,1508), PARK/HEAD (859,1501)), blades, internal leads and dashed mechanical linkage (y~1552)'
+  where: dashed box x=381-965, y=1458-1649 (left centre); internals x~455-935, y~1495-1645
+  why: no dashed enclosure style in schema v2; `contact` requires closes_when.coil so coil-less switches cannot be modelled; external wires end at bare boundary coordinates [514/620/753/859, 1458] and [593/647/859, 1648]
+- what: Dashed JOINT CONNECTOR 2 enclosure and its interior (cup at top, vertical lead through junction dot to ground glyph); junction modelled by splice sp_jc2, ground by G202
+  where: x=1787-1841, y=1483-1543 (right centre)
+  why: no dashed enclosure style in schema v2
+- what: Dashed INSTRUMENT CLUSTER enclosure; RETRACT IND and BEAM IND lamps, pin codes 1F/2E/2D and captions transcribed
+  where: x=1984-2213, y=2481-2773 (bottom right)
+  why: no dashed enclosure style in schema v2
+- what: 'Coil-less switch drawings inside solid-outline switches: FRONT FOG LIGHT SWITCH (pivot dot (943,1899), blade to upper dot (988,1872), lower fixed dot (988,1924)); RETRACTOR SWITCH (common dot (2142,1605), blade to (2185,1631), UP contact dot (2142,1659), wire to RED/GRN); PARKING BRAKE SWITCH (top contact dot (1417,1823), blade to lower-left blobs (1390,1867)/(1397,1856), fixed contact dot (1443,1867), and uncoded internal ground glyph at (1443,1888) with bars below)'
+  where: inside front_fog_switch [922,1861,1009,1937]; retractor_switch [2038,1580,2213,1711]; parking_brake_switch [1380,1802,1455,1888]
+  why: '`contact` requires closes_when.coil; coil-less mechanical switches are modelled as box components with pins only at externally wired terminals; switch position captions and the uncoded internal ground glyph are not representable'
+- what: 'Destination/system arrowheads and grouping art: right-pointing EXTERIOR LIGHTS SYSTEM (TNS RELAY) arrow at [927,1340]; left-pointing INSTRUMENT CLUSTER SYSTEM arrow at [1294,1632]; five left-pointing arrowheads at x=2012 on the DRL module BLU/YEL, GRN/YEL, GRN/ORG, GRN/BLK and GRN/WHT leads; curly brace/bracket grouping the four EXTERIOR LIGHTS SYSTEM arrows (x~1997-2006, y~1306-1405)'
+  where: at the arrow tips listed; DRL module left side
+  why: schema offpage symbols require a printed integer reference; Mitchell prints only destination/system text (transcribed as labels) and wires end at bare arrow-tip coordinates
+- what: 'Inline semicircular connector-half (cup) symbols at component and dashed-enclosure boundaries: fuse-block bottoms (x=753, 965, 1788 at y~644-652); headlight relay 4 pins; retractable headlight unit 6 pins; DRL module 9 pins; light switch 4 top / 3 bottom pins; retractor switch 3 pins; right/left actuator 5 pins each; front fog switch 2 pins; parking brake switch top pin; instrument cluster 3 pins (x=1984, y=2508/2640/2746); joint connector top pin'
+  where: at the boundaries listed
+  why: Mitchell cup symbols carry no printed IDs; schema connectors require an id and model chevron occurrences; these are inline decoration on continuous wires, not separate electrical nodes
+- what: 'Assembly-boundary wire-entry/exit arrowheads (open V arrowheads): fuse-block top (up) and bottom (down) borders at x=753, 965, 1788; headlight relay 4 pins; retractable headlight unit 6 pins; DRL module 9 pins; light switch 4 top and 3 bottom pins; retractor switch 3 pins; right/left actuator 5 pins each; front fog switch 2 pins; parking brake switch top; instrument cluster 3 pins'
+  where: at the boundaries listed
+  why: schema v2 has no wire arrowhead decoration; wires are drawn plain between endpoints
+- what: Relay/linkage blade art and dashed mechanical-link lines inside left and right actuators (vertical dashed lines x~2066 from coil to lower switch, switch blade blobs, inner relay terminals); electrical relay modelled by coils, contacts, resistors, diodes and motor
+  where: inside right_actuator [1905,1791,2213,2057] and left_actuator [1905,2136,2213,2402]
+  why: schematic linkage/blade decoration; contacts' electrical state is captured by `state`/`nc`/`no` pins
+- what: Dashed line style of certain wire spans (WIPER FUSE BLU lead y=652-784; G100 ground lead below (1098,2534); G201 lead from (1709,2746) to (1841,2746))
+  where: at the spans listed
+  why: schema v2 wires are drawn with one plain style; the conductors are transcribed as continuous wires
+unreadable: []

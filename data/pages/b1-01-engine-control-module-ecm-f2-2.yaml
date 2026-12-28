@@ -1,0 +1,643 @@
+schema: 2
+page:
+  id: b1-01-engine-control-module-ecm-f2-2
+  title: B1-01 Engine Control Module (ECM) (F2) (2)
+  source_page: 3447
+  image_size:
+  - 2050
+  - 192
+  status: partial
+  verified: false
+labels:
+- text: 1U
+  at:
+  - 45
+  - 29
+  size: 18
+  halign: center
+- text: 1S
+  at:
+  - 135
+  - 28
+  size: 18
+  halign: center
+- text: 1Q
+  at:
+  - 208
+  - 28
+  size: 18
+  halign: center
+- text: 1O
+  at:
+  - 281
+  - 28
+  size: 18
+  halign: center
+- text: 1M
+  at:
+  - 354
+  - 28
+  size: 18
+  halign: center
+- text: 1K
+  at:
+  - 427
+  - 28
+  size: 18
+  halign: center
+- text: 1I
+  at:
+  - 500
+  - 28
+  size: 18
+  halign: center
+- text: 1G
+  at:
+  - 574
+  - 28
+  size: 18
+  halign: center
+- text: 1E
+  at:
+  - 647
+  - 28
+  size: 18
+  halign: center
+- text: 1C
+  at:
+  - 739
+  - 27
+  size: 18
+  halign: center
+- text: 1A
+  at:
+  - 812
+  - 27
+  size: 18
+  halign: center
+- text: LG
+  at:
+  - 42
+  - 75
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 134
+  - 74
+  size: 18
+  halign: center
+- text: G/B
+  at:
+  - 206
+  - 74
+  size: 18
+  halign: center
+- text: B/LG
+  at:
+  - 279
+  - 74
+  size: 18
+  halign: center
+- text: G/R
+  at:
+  - 352
+  - 74
+  size: 18
+  halign: center
+- text: LG/B
+  at:
+  - 426
+  - 74
+  size: 18
+  halign: center
+- text: LG/Y
+  at:
+  - 500
+  - 74
+  size: 18
+  halign: center
+- text: L/B
+  at:
+  - 573
+  - 74
+  size: 18
+  halign: center
+- text: Y/B
+  at:
+  - 645
+  - 74
+  size: 18
+  halign: center
+- text: V
+  at:
+  - 737
+  - 74
+  size: 18
+  halign: center
+- text: B/G
+  at:
+  - 811
+  - 73
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 42
+  - 130
+  size: 18
+  halign: center
+- text: G/L
+  at:
+  - 133
+  - 126
+  size: 18
+  halign: center
+- text: G
+  at:
+  - 206
+  - 129
+  size: 18
+  halign: center
+- text: L/O
+  at:
+  - 279
+  - 129
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 353
+  - 129
+  size: 18
+  halign: center
+- text: BR/W
+  at:
+  - 426
+  - 129
+  size: 18
+  halign: center
+- text: R/W
+  at:
+  - 499
+  - 129
+  size: 18
+  halign: center
+- text: R/B
+  at:
+  - 573
+  - 129
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 645
+  - 129
+  size: 18
+  halign: center
+- text: W/B
+  at:
+  - 737
+  - 129
+  size: 18
+  halign: center
+- text: L/W
+  at:
+  - 810
+  - 128
+  size: 18
+  halign: center
+- text: 1V
+  at:
+  - 44
+  - 176
+  size: 18
+  halign: center
+- text: 1T
+  at:
+  - 135
+  - 175
+  size: 18
+  halign: center
+- text: 1R
+  at:
+  - 208
+  - 175
+  size: 18
+  halign: center
+- text: 1P
+  at:
+  - 281
+  - 174
+  size: 18
+  halign: center
+- text: 1N
+  at:
+  - 354
+  - 175
+  size: 18
+  halign: center
+- text: 1L
+  at:
+  - 427
+  - 175
+  size: 18
+  halign: center
+- text: 1J
+  at:
+  - 501
+  - 175
+  size: 18
+  halign: center
+- text: 1H
+  at:
+  - 575
+  - 175
+  size: 18
+  halign: center
+- text: 1F
+  at:
+  - 646
+  - 174
+  size: 18
+  halign: center
+- text: 1D
+  at:
+  - 739
+  - 174
+  size: 18
+  halign: center
+- text: 1B
+  at:
+  - 812
+  - 174
+  size: 18
+  halign: center
+- text: 3O
+  at:
+  - 940
+  - 27
+  size: 18
+  halign: center
+- text: 3M
+  at:
+  - 1012
+  - 26
+  size: 18
+  halign: center
+- text: 3K
+  at:
+  - 1084
+  - 26
+  size: 18
+  halign: center
+- text: 3I
+  at:
+  - 1157
+  - 26
+  size: 18
+  halign: center
+- text: 3G
+  at:
+  - 1232
+  - 26
+  size: 18
+  halign: center
+- text: 3E
+  at:
+  - 1304
+  - 27
+  size: 18
+  halign: center
+- text: 3C
+  at:
+  - 1377
+  - 27
+  size: 18
+  halign: center
+- text: 3A
+  at:
+  - 1451
+  - 26
+  size: 18
+  halign: center
+- text: B/L
+  at:
+  - 939
+  - 72
+  size: 18
+  halign: center
+- text: R/W
+  at:
+  - 1012
+  - 72
+  size: 18
+  halign: center
+- text: R/B
+  at:
+  - 1085
+  - 72
+  size: 18
+  halign: center
+- text: LG/W
+  at:
+  - 1158
+  - 72
+  size: 18
+  halign: center
+- text: L/W
+  at:
+  - 1232
+  - 72
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 1305
+  - 73
+  size: 18
+  halign: center
+- text: R/G
+  at:
+  - 1377
+  - 73
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 1451
+  - 73
+  size: 18
+  halign: center
+- text: L/Y
+  at:
+  - 939
+  - 128
+  size: 18
+  halign: center
+- text: B/Y
+  at:
+  - 1012
+  - 127
+  size: 18
+  halign: center
+- text: R
+  at:
+  - 1085
+  - 127
+  size: 18
+  halign: center
+- text: LG/R
+  at:
+  - 1158
+  - 126
+  size: 18
+  halign: center
+- text: BR/B
+  at:
+  - 1231
+  - 127
+  size: 18
+  halign: center
+- text: R/B
+  at:
+  - 1305
+  - 129
+  size: 18
+  halign: center
+- text: R/L
+  at:
+  - 1377
+  - 129
+  size: 18
+  halign: center
+- text: R/W
+  at:
+  - 1451
+  - 128
+  size: 18
+  halign: center
+- text: 3P
+  at:
+  - 940
+  - 173
+  size: 18
+  halign: center
+- text: 3N
+  at:
+  - 1012
+  - 173
+  size: 18
+  halign: center
+- text: 3L
+  at:
+  - 1085
+  - 173
+  size: 18
+  halign: center
+- text: 3J
+  at:
+  - 1158
+  - 173
+  size: 18
+  halign: center
+- text: 3H
+  at:
+  - 1232
+  - 173
+  size: 18
+  halign: center
+- text: 3F
+  at:
+  - 1304
+  - 174
+  size: 18
+  halign: center
+- text: 3D
+  at:
+  - 1378
+  - 174
+  size: 18
+  halign: center
+- text: 3B
+  at:
+  - 1451
+  - 174
+  size: 18
+  halign: center
+- text: 4Y
+  at:
+  - 1579
+  - 26
+  size: 18
+  halign: center
+- text: 4W
+  at:
+  - 1653
+  - 26
+  size: 18
+  halign: center
+- text: 4U
+  at:
+  - 1726
+  - 26
+  size: 18
+  halign: center
+- text: 4S
+  at:
+  - 1818
+  - 26
+  size: 18
+  halign: center
+- text: 4Q
+  at:
+  - 1891
+  - 26
+  size: 18
+  halign: center
+- text: 4O
+  at:
+  - 1964
+  - 26
+  size: 18
+  halign: center
+- text: 4M
+  at:
+  - 2036
+  - 26
+  size: 18
+  halign: center
+- text: L/W
+  at:
+  - 1579
+  - 72
+  size: 18
+  halign: center
+- text: G/W
+  at:
+  - 1653
+  - 71
+  size: 18
+  halign: center
+- text: Y
+  at:
+  - 1727
+  - 72
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 1818
+  - 72
+  size: 18
+  halign: center
+- text: L/O
+  at:
+  - 1891
+  - 72
+  size: 18
+  halign: center
+- text: Y
+  at:
+  - 1964
+  - 72
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 2037
+  - 73
+  size: 18
+  halign: center
+- text: '*'
+  at:
+  - 1580
+  - 127
+  size: 18
+  halign: center
+- text: G
+  at:
+  - 1653
+  - 127
+  size: 18
+  halign: center
+- text: Y/B
+  at:
+  - 1727
+  - 127
+  size: 18
+  halign: center
+- text: Y/R
+  at:
+  - 1818
+  - 127
+  size: 18
+  halign: center
+- text: BR
+  at:
+  - 1891
+  - 127
+  size: 18
+  halign: center
+- text: Y/W
+  at:
+  - 1964
+  - 127
+  size: 18
+  halign: center
+- text: 4Z
+  at:
+  - 1579
+  - 173
+  size: 18
+  halign: center
+- text: 4X
+  at:
+  - 1652
+  - 172
+  size: 18
+  halign: center
+- text: 4V
+  at:
+  - 1726
+  - 172
+  size: 18
+  halign: center
+- text: 4T
+  at:
+  - 1818
+  - 172
+  size: 18
+  halign: center
+- text: 4R
+  at:
+  - 1891
+  - 172
+  size: 18
+  halign: center
+- text: 4P
+  at:
+  - 1964
+  - 173
+  size: 18
+  halign: center
+- text: 4N
+  at:
+  - 2037
+  - 173
+  size: 18
+  halign: center
+wires: []
+unreadable:
+- where: section 4 (right block), last column (4N/4M), bottom cell, around (2025, 128); visible ink x 2006-2049, y 117-143
+  note: 'The wire-colour code in the bottom (4N) cell is cut off at the right edge of the image (x 2049). Only the fragment "BR/" is visible: "B" (x 2006-2018), "R" (x 2022-2035) and a rising diagonal slash starting at (2039, 139) that runs into the right image edge at x 2049, y 117-120; whatever follows the slash is outside the image. No colour label is recorded for this cell (not a legend problem - the code is incomplete). The top cell of the same column ("*", ink x 2027-2046) and the pin labels 4M (top, ink x 2024-2048) and 4N (bottom, ink x 2024-2049, clipped at the edge but legible) are transcribed under labels.'
+omitted:
+- what: Three bordered two-column pinout table grids (sections 1, 3 and 4), including the outer borders, the middle horizontal divider, all cell divider walls and the three blank spacer columns (section 1 after 1V/1U at x 78-96 and after 1F/1E at x 681-699; section 4 after 4V/4U at x 1762-1780)
+  where: block 1 outer ~[5, 43, 848, 158] (walls x 5-7, 78-80, 96-98, 169-171, 242-244, 314-316, 388-390, 461-464, 535-537, 608-610, 681-683, 699-701, 772-775, 846-848; top border y ~43-48, middle divider y ~98-103, bottom border y ~153-158); block 3 outer ~[902, 43, 1489, 156] (walls x 902-904, 974-977, 1047-1050, 1120-1122, 1193-1196, 1267-1269, 1340-1342, 1413-1415, 1486-1489; divider y ~98-101); block 4 outer ~[1541, 42, 2050, 156] clipped (walls x 1541-1544, 1615-1617, 1688-1690, 1762-1764, 1780-1783, 1854-1856, 1926-1928, 1999-2001; divider y ~97-100); the blank spacer columns are bounded by the top and bottom borders and have no middle divider
+  why: Schema v2 has no table/grid or connector-face/pinout element, and the grid is not an electrical component or wire; inventing components/pins/wires to draw it would misrepresent the source. Every populated cell's printed pin id and colour code (except the clipped fragment below) is transcribed as a free-standing label at its measured ink centre; the grid art itself is not represented (same convention as the sibling B1-01 strip page).
+- what: 'Clip at the right edge: the rest of the 4N/4M column (remainder of the bottom cell''s wire-colour code after "BR/", the right border wall of that cell - the middle/right border is absent, horizontal rules run to the image edge), and any further pin columns or sections to the right beyond x 2049'
+  where: x >= 2050 (the last visible column starts at the wall x 1999-2001 and is only 50 px wide in the 2050-px image versus the ~73 px pitch of the other columns; the expected closing wall at ~x 2072 is outside the image). The top border (y ~43-46), middle divider (y ~98-101) and bottom border (y ~154-156) all run into the right edge x 2049.
+  why: Source image is clipped at the right edge; whatever lies right of x 2049 is absent from the source and must not be reconstructed from memory or from other copies. status is partial.
+- what: Connector title/heading, section headings, pinout legend, view-direction note or asterisk footnote
+  where: Not present anywhere in the 2050x192 strip; the margins above the pin ids (y < 19), below the bottom pin ids (y > 183) and the three gaps between the blocks (x 849-901 and x 1490-1540) are blank apart from what is listed
+  why: The strip contains only the pin ids, cell colour codes/"*" marks and grid lines; no heading text is printed on the image (the connector title in the manifest comes from the surrounding manual pages, not this image).

@@ -1,0 +1,52 @@
+schema: 2
+page:
+  id: b1-05-power-steering-pressure-switch-f
+  title: B1-05 Power Steering Pressure Switch (F)
+  source_page: 3447
+  image_size:
+  - 224
+  - 198
+  status: partial
+  verified: false
+components:
+- id: power_steering_pressure_switch
+  type: box
+  name: POWER STEERING PRESSURE SWITCH
+  box:
+  - 8
+  - 14
+  - 202
+  - 191
+  label_position: none
+labels:
+- text: R/G
+  at:
+  - 69
+  - 76
+  halign: center
+- text: B/Y
+  at:
+  - 142
+  - 75
+  halign: center
+- text: B/L
+  at:
+  - 68
+  - 131
+  halign: center
+- text: R/W
+  at:
+  - 142
+  - 130
+  halign: center
+wires: []
+omitted:
+- what: 'Rounded connector housing outline, nested shell rings and locating tabs: top-centre tab, bottom-centre tab, left/right side latch blocks, inner rounded rings and chamfered inner ring'
+  where: outer housing ~[8, 14, 202, 191] with rounded corners; top tab x≈67-142, y≈5-14; bottom tab x≈96-112, y≈174-188; left latch block x≈8-24, y≈74-90; right latch block x≈185-202, y≈74-90; rings at ~[22, 28, 188, 177] and ±[51-157, 38-40] / ±[53-156, 165-168]
+  why: Schema v2 has no connector-face housing element; the `box` component carries only the plain outer rectangle.
+- what: Internal cavity divider walls (one vertical, one horizontal)
+  where: vertical divider x≈103-106, y≈47-158; horizontal divider y≈101-104, x≈31-178
+  why: Schema v2 has no element for internal dividers of a connector-face / component box.
+- what: Cavity/terminal pin positions and their wire-colour assignments (2x2 cavity grid, one colour code per cavity)
+  where: upper-left cavity x≈34-103, y≈49-101 (R/G); upper-right cavity x≈106-176, y≈49-101 (B/Y); lower-left cavity x≈34-103, y≈104-156 (B/L); lower-right cavity x≈106-176, y≈104-156 (R/W)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the 'every declared pin is wired' rule, so the colour codes are kept as free-standing `labels` and no electrical connection is inferred.

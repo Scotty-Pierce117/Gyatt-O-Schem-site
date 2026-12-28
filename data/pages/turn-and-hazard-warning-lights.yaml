@@ -1,0 +1,944 @@
+schema: 2
+page:
+  id: turn-and-hazard-warning-lights
+  title: Turn And Hazard Warning Lights
+  source_page: 3431
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+splices:
+- id: sp_main
+  at:
+  - 557
+  - 92
+  radius: 7
+- id: sp_go
+  at:
+  - 701
+  - 801
+  radius: 8
+- id: sp_gy
+  at:
+  - 1021
+  - 856
+  radius: 8
+- id: sp_fed_go
+  at:
+  - 1340
+  - 599
+  radius: 8
+- id: sp_fed_gy
+  at:
+  - 1340
+  - 654
+  radius: 8
+- id: sp_gb
+  at:
+  - 1753
+  - 800
+  radius: 8
+- id: sp_rear
+  at:
+  - 1753
+  - 1414
+  radius: 8
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 22
+  - 43
+  - 155
+  - 108
+  pins:
+    neg:
+    - 52
+    - 92
+    pos:
+    - 125
+    - 92
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1068
+  - 136
+  - 1326
+  - 263
+  pins:
+    b1:
+    - 1238
+    - 161
+    ig1:
+    - 1220
+    - 245
+- id: canada_left
+  type: box
+  name: CANADA
+  label_position: none
+  box:
+  - 143
+  - 769
+  - 554
+  - 1436
+- id: canada_right
+  type: box
+  name: CANADA
+  label_position: none
+  box:
+  - 1194
+  - 767
+  - 1608
+  - 1433
+- id: federal_california
+  type: box
+  name: FEDERAL AND CALIFORNIA
+  label_position: none
+  box:
+  - 1215
+  - 526
+  - 1466
+  - 740
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 420
+    - 92
+    right:
+    - 509
+    - 92
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 603
+    - 184
+    right:
+    - 696
+    - 184
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    left:
+    - 1667
+    - 298
+    right:
+    - 1726
+    - 298
+- id: hazard_fuse
+  type: fuse
+  name: HAZARD
+  rating: 15A
+  pins:
+    left:
+    - 1667
+    - 396
+    right:
+    - 1726
+    - 396
+- id: front_lh_lamp
+  type: lamp
+  name: FRONT LH
+  rating: 27W
+  pins:
+    top:
+    - 702
+    - 1045
+    bottom:
+    - 702
+    - 1135
+- id: front_rh_lamp
+  type: lamp
+  name: FRONT RH
+  rating: 27W
+  pins:
+    top:
+    - 1022
+    - 1045
+    bottom:
+    - 1022
+    - 1135
+- id: rear_lh_lamp
+  type: lamp
+  name: REAR LH
+  rating: 27W
+  pins:
+    top:
+    - 1753
+    - 1045
+    bottom:
+    - 1753
+    - 1135
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 361
+  - 92
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 749
+  - 184
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1537
+  - 298
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1852
+  - 298
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1238
+  - 114
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1220
+  - 277
+  boxed: true
+- id: X-32a
+  label: X-32
+  axis: h
+  at:
+  - 1194
+  - 599
+  boxed: true
+- id: X-32b
+  label: X-32
+  axis: h
+  at:
+  - 1488
+  - 599
+  boxed: true
+- id: X-24
+  axis: v
+  at:
+  - 1753
+  - 906
+  boxed: true
+- id: E-12a
+  label: E-12
+  axis: v
+  at:
+  - 702
+  - 1022
+- id: E-12b
+  label: E-12
+  axis: v
+  at:
+  - 702
+  - 1152
+- id: E-13a
+  label: E-13
+  axis: v
+  at:
+  - 1022
+  - 1022
+- id: E-13b
+  label: E-13
+  axis: v
+  at:
+  - 1022
+  - 1152
+- id: E-19a
+  label: E-19
+  axis: v
+  at:
+  - 1753
+  - 1022
+- id: E-19b
+  label: E-19
+  axis: v
+  at:
+  - 1753
+  - 1152
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 52
+    - 1449
+    right:
+    - 88
+    - 1471
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 702
+  - 1471
+  radius: 23
+- id: '4'
+  kind: point
+  number: 4
+  at:
+  - 1022
+  - 1471
+  radius: 23
+- id: '9'
+  kind: point
+  number: 9
+  at:
+  - 1753
+  - 1471
+  radius: 23
+- id: '10'
+  kind: point
+  number: 10
+  at:
+  - 1800
+  - 1470
+  radius: 23
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 558
+  - 32
+  halign: center
+- text: MAIN
+  at:
+  - 458
+  - 55
+  halign: center
+- text: 80A
+  at:
+  - 463
+  - 120
+  halign: center
+- text: BTN
+  at:
+  - 650
+  - 138
+  halign: center
+- text: 40A
+  at:
+  - 650
+  - 199
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1697
+  - 233
+  halign: center
+- text: METER
+  at:
+  - 1696
+  - 270
+  halign: center
+- text: 15A
+  at:
+  - 1698
+  - 326
+  halign: center
+- text: HAZARD
+  at:
+  - 1697
+  - 372
+  halign: center
+- text: 15A
+  at:
+  - 1698
+  - 427
+  halign: center
+- text: BULB TRADE NUMBER
+  at:
+  - 167
+  - 336
+  halign: left
+- text: FRONT TURN AND HAZARD WARNING LIGHTS
+  at:
+  - 167
+  - 361
+  halign: left
+- text: ': 1157NA (27W/8W)'
+  at:
+  - 190
+  - 386
+  halign: left
+- text: REAR TURN AND HAZARD WARNING LIGHTS
+  at:
+  - 167
+  - 414
+  halign: left
+- text: ': 1156 (27W)'
+  at:
+  - 190
+  - 440
+  halign: left
+- text: D
+  at:
+  - 1112
+  - 154
+  halign: center
+- text: B2
+  at:
+  - 1158
+  - 164
+  halign: center
+- text: C
+  at:
+  - 1218
+  - 156
+  halign: center
+- text: B1
+  at:
+  - 1257
+  - 164
+  halign: center
+- text: ST
+  at:
+  - 1088
+  - 193
+  halign: center
+- text: 'OFF'
+  at:
+  - 1300
+  - 188
+  halign: center
+- text: 'OFF'
+  at:
+  - 1173
+  - 225
+  halign: center
+- text: IG2
+  at:
+  - 1120
+  - 247
+  halign: center
+- text: IG1
+  at:
+  - 1246
+  - 247
+  halign: center
+- text: ACC
+  at:
+  - 1297
+  - 247
+  halign: center
+- text: FEDERAL AND
+  at:
+  - 1340
+  - 512
+  halign: center
+- text: CALIFORNIA
+  at:
+  - 1331
+  - 537
+  halign: center
+- text: F
+  at:
+  - 1161
+  - 618
+  halign: center
+- text: G
+  at:
+  - 1164
+  - 678
+  halign: center
+- text: D
+  at:
+  - 1518
+  - 618
+  halign: center
+- text: H
+  at:
+  - 1518
+  - 675
+  halign: center
+- text: '45'
+  at:
+  - 299
+  - 1178
+  halign: center
+- text: '44'
+  at:
+  - 398
+  - 1178
+  halign: center
+- text: DAYTIME RUNNING LIGHT
+  at:
+  - 162
+  - 1219
+  halign: left
+- text: (DRL) CONTROL MODULE
+  at:
+  - 162
+  - 1247
+  halign: left
+- text: (SECTION E-2)
+  at:
+  - 172
+  - 1277
+  halign: left
+- text: '43'
+  at:
+  - 1350
+  - 1178
+  halign: center
+- text: '42'
+  at:
+  - 1451
+  - 1178
+  halign: center
+- text: DAYTIME RUNNING LIGHT
+  at:
+  - 1211
+  - 1219
+  halign: left
+- text: (DRL) CONTROL MODULE
+  at:
+  - 1220
+  - 1247
+  halign: left
+- text: (SECTION E-2)
+  at:
+  - 1220
+  - 1277
+  halign: left
+- text: CANADA
+  at:
+  - 362
+  - 1437
+  halign: center
+- text: CANADA
+  at:
+  - 1406
+  - 1433
+  halign: center
+- text: TURN
+  at:
+  - 798
+  - 1140
+  halign: left
+- text: AND
+  at:
+  - 798
+  - 1164
+  halign: left
+- text: HAZARD
+  at:
+  - 798
+  - 1189
+  halign: left
+- text: WARNING
+  at:
+  - 798
+  - 1214
+  halign: left
+- text: LIGHTS
+  at:
+  - 798
+  - 1240
+  halign: left
+- text: FRONT
+  at:
+  - 756
+  - 1347
+  halign: left
+- text: COMBINATION
+  at:
+  - 756
+  - 1375
+  halign: left
+- text: LIGHTS
+  at:
+  - 756
+  - 1403
+  halign: left
+- text: TURN
+  at:
+  - 1851
+  - 1136
+  halign: left
+- text: AND
+  at:
+  - 1850
+  - 1165
+  halign: left
+- text: HAZARD
+  at:
+  - 1850
+  - 1191
+  halign: left
+- text: WARNING
+  at:
+  - 1850
+  - 1218
+  halign: left
+- text: LIGHTS
+  at:
+  - 1850
+  - 1244
+  halign: left
+- text: REAR
+  at:
+  - 1812
+  - 1314
+  halign: left
+- text: COMBINATION
+  at:
+  - 1812
+  - 1341
+  halign: left
+- text: LIGHTS
+  at:
+  - 1812
+  - 1368
+  halign: left
+- text: E-20
+  at:
+  - 2016
+  - 1022
+  halign: center
+- text: E-20
+  at:
+  - 2015
+  - 1148
+  halign: center
+wires:
+- id: w_bat_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_batt_pos
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_out
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_main_w
+  from: splice:sp_main
+  to: ignition_switch.b1
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-11a
+  waypoints:
+  - - 1238
+    - 92
+  verified: false
+- id: w_btn_in
+  from: splice:sp_main
+  to: btn_fuse.left
+  waypoints:
+  - - 557
+    - 184
+  verified: false
+- id: w_hazard_in
+  from: btn_fuse.right
+  to: hazard_fuse.left
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-04a
+  waypoints:
+  - - 960
+    - 184
+  - - 960
+    - 396
+  verified: false
+- id: w_hazard_out
+  from: hazard_fuse.right
+  to:
+  - 2049
+  - 396
+  connectors:
+  - X-04b
+  verified: false
+- id: w_meter_in
+  from: ignition_switch.ig1
+  to: meter_fuse.left
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  - X-04a
+  waypoints:
+  - - 1220
+    - 298
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.right
+  to:
+  - 2049
+  - 298
+  connectors:
+  - X-04b
+  verified: false
+- id: w_go_left
+  from: splice:sp_go
+  to: splice:sp_fed_go
+  color: G/O
+  zones:
+  - zone: F
+  connectors:
+  - X-32a
+  waypoints:
+  - - 701
+    - 599
+  verified: false
+- id: w_go_right
+  from: splice:sp_fed_go
+  to: splice:sp_gb
+  color: G/B
+  zones:
+  - zone: F
+  connectors:
+  - X-32b
+  waypoints:
+  - - 1753
+    - 599
+  verified: false
+- id: w_gy_up
+  from: splice:sp_gy
+  to: splice:sp_fed_gy
+  color: G/Y
+  zones:
+  - zone: F
+  connectors:
+  - X-32a
+  waypoints:
+  - - 1021
+    - 654
+  verified: false
+- id: w_gy_right
+  from: splice:sp_fed_gy
+  to:
+  - 2049
+  - 654
+  color: G/W
+  zones:
+  - zone: F
+  connectors:
+  - X-32b
+  verified: false
+- id: w_go_down
+  from: splice:sp_go
+  to: front_lh_lamp.top
+  color: G/O
+  zones:
+  - zone: F
+  connectors:
+  - E-12a
+  verified: false
+- id: w_lh_gnd
+  from: front_lh_lamp.bottom
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-12b
+  verified: false
+- id: w_gy_lamp
+  from: splice:sp_gy
+  to: front_rh_lamp.top
+  color: G/Y
+  zones:
+  - zone: F
+  connectors:
+  - E-13a
+  verified: false
+- id: w_rh_gnd
+  from: front_rh_lamp.bottom
+  to: ground:4
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-13b
+  verified: false
+- id: w_drl_go
+  from:
+  - 299
+  - 1153
+  to: splice:sp_go
+  color: G/O
+  zones:
+  - zone: F
+  waypoints:
+  - - 299
+    - 801
+  verified: false
+- id: w_drl_gy
+  from:
+  - 397
+  - 1153
+  to: splice:sp_gy
+  color: G/Y
+  zones:
+  - zone: F
+  waypoints:
+  - - 397
+    - 856
+  verified: false
+- id: w_gb_left
+  from: splice:sp_gb
+  to:
+  - 1350
+  - 1153
+  color: G/B
+  zones:
+  - zone: F
+  waypoints:
+  - - 1350
+    - 800
+  verified: false
+- id: w_gb_right
+  from: splice:sp_gb
+  to:
+  - 2049
+  - 800
+  color: G/B
+  zones:
+  - zone: F
+  verified: false
+- id: w_gw_left
+  from:
+  - 1449
+  - 1153
+  to:
+  - 2049
+  - 854
+  color: G/W
+  zones:
+  - zone: F
+  waypoints:
+  - - 1449
+    - 854
+  verified: false
+- id: w_gb_down
+  from: splice:sp_gb
+  to: rear_lh_lamp.top
+  color: G/B
+  zones:
+  - zone: F
+    until: X-24
+  - zone: R
+    after: X-24
+  connectors:
+  - X-24
+  - E-19a
+  verified: false
+- id: w_rl_gnd
+  from: rear_lh_lamp.bottom
+  to: splice:sp_rear
+  color: B
+  zones:
+  - zone: R
+  connectors:
+  - E-19b
+  verified: false
+- id: w_rear_right
+  from: splice:sp_rear
+  to:
+  - 2049
+  - 1414
+  verified: false
+- id: w_rear_gnd
+  from: splice:sp_rear
+  to: ground:9
+  verified: false
+- id: w_gnd_g1
+  from: ground:G.right
+  to: ground:1
+  verified: false
+- id: w_gnd_1_4
+  from: ground:1
+  to: ground:4
+  verified: false
+- id: w_gnd_4_9
+  from: ground:4
+  to: ground:9
+  verified: false
+- id: w_gnd_10_edge
+  from: ground:10
+  to:
+  - 2049
+  - 1470
+  verified: false
+crossings:
+- wires:
+  - w_go_down
+  - w_drl_gy
+  at:
+  - 701
+  - 856
+- wires:
+  - w_gy_right
+  - w_go_right
+  at:
+  - 1753
+  - 654
+- wires:
+  - w_gw_left
+  - w_gb_down
+  at:
+  - 1753
+  - 854
+unreadable:
+- where: right edge, colour code after METER 15A fuse (x~2010-2049, y~285-310)
+  note: Only "B/" and a tiny fragment of the following character are visible; the rest of the colour code is cut off by the right image edge. Colour code left off w_meter_out.
+- where: right edge, colour code after HAZARD 15A fuse (x~2010-2049, y~380-405)
+  note: Only "B/" and the left stroke of the following character are visible; the rest of the colour code is cut off by the right image edge. Colour code left off w_hazard_out.
+- where: right edge at y~942-958 (x~2048-2049)
+  note: A clipped left stroke of a single character touches the right edge at mid-height; the glyph cannot be identified. Not modelled.
+- where: lower right edge, E-20 designations and partial lamp (x~1984-2049, y~1012-1160)
+  note: '"E-20" is legible twice (y~1012-1032 and y~1140-1155) but its final character reaches the cut; below/between them only the left arc of a 27W-style lamp circle (x~2026-2049, y~1045-1126) and tiny fragments of the rating text (leading "2" stroke, x~2048-2049, y~1073-1097) are visible. The rear RH lamp and E-20 connector body are cut off; recorded in `omitted` and the visible "E-20" text as labels.'
+omitted:
+- what: 'Everything to the right of the clipped right edge (x >= 2050): the continuations of the METER and HAZARD fuse outputs after their clipped "B/..." colour codes (y~298, 396), the right continuation of the G/W wire (y~654), the G/B wire (y~800), the G/W wire (y~854), of the horizontal branch from splice sp_rear (y~1414) and of the bottom ground bus from point 10 (y~1470); the right end of the X-24 dashed connector link lines; the remainder of the clipped colour labels "B/..."; the rear RH 27W lamp and the E-20 connector (body, chevrons, wiring) at the lower right; the clipped character stroke at y~942-958; and any further components, wires, captions, connectors or off-page destinations on that side.'
+  where: right edge x=2049/2050, full height; wire lines reach the edge at y~652 (G/W), 799 (G/B), 854 (G/W), 1414 and 1469; other ink touches the edge at y~290, 385, 905-913 (dashed X-24 link lines), 942-958, 1012-1155 (E-20 / partial lamp)
+  why: source image clipped at right edge - not reconstructed (clipped-source policy)
+- what: 'IGNITION SWITCH internal mechanical multi-position contact drawing: B2 arm from (1135,163) to its contact circle (~1172,200); C/B1 node (1238,161) with arm to OFF contact circle (~1300,200) and branches to a middle contact circle (~1195,200) wired down to the IG1 junction dot (1220,245) and to the ACC contact circle (~1266,213); ST stub circle (~1094,203) on the left; IG2 circle (~1136,232) with stub to the bottom border; ACC stub to the bottom border; dashed wiper arcs. Captions D, B2, C, B1, ST, OFF (x2), IG2, IG1, ACC are in `labels`; only the two externally wired nodes (b1 = C/B1, ig1 = IG1 junction) are declared pins.'
+  where: inside component ignition_switch, box [1068,136,1326,263]
+  why: schema v2 has no coil-less mechanical / multi-position switch element; `contact` internals require closes_when.coil
+- what: 'Downward off-page references 45 and 44 (left) and 43 and 42 (right) to the Daytime Running Light (DRL) CONTROL MODULE (SECTION E-2): filled downward arrowheads (base y~1113, tip y~1153), numbered circles (centres [299,1178], [398,1178], [1350,1178], [1451,1178], radius ~23) and the horizontal bracket lines with end ticks beneath each pair (left y~1205 x 266-432; right y~1204 x 1317-1484). Wires w_drl_go, w_drl_gy, w_gb_left and w_gw_left end at bare coordinates at the arrow tips; circle numbers and caption lines are in `labels`.'
+  where: 'left: x~276-432, y~1113-1205; right: x~1327-1484, y~1113-1204'
+  why: schema v2 offpage.direction allows only left|right; these arrows point down
+- what: 'Dashed market-variant enclosures: left CANADA dashed rectangle (x 143-554, y 769-1436), right CANADA dashed rectangle (x 1194-1608, y 767-1433), FEDERAL AND CALIFORNIA dashed rectangle (x 1215-1466, y 526-740, top edge interrupted by the caption). They are modelled as pin-less `box` components (canada_left, canada_right, federal_california) with the captions in `labels`; in the source the outlines are dashed.'
+  where: left Canada box; right Canada box; federal/California box around the two wires between X-32a and X-32b
+  why: schema v2 box component has no dashed-outline style; renderer would draw these solid
+- what: 'Dashed connector-body link lines: X-04a vertical dashed pair (x~1536 and 1545, y~305-390), X-04b vertical dashed pair (x~1848 and 1857, y~305-390), X-32a vertical dashed pair (x~1185 and 1194, y~610-640), X-32b vertical dashed pair (x~1483 and 1492, y~610-640), and X-24 horizontal dashed pair (y~906 and 913) from its chevron to the clipped right edge.'
+  where: beside the chevron groups of X-04a, X-04b, X-32a, X-32b and X-24
+  why: schema v2 has no connector-link line element; each connector occurrence has one `at`

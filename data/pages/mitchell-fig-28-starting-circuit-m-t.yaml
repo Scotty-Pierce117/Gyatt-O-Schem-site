@@ -1,0 +1,569 @@
+schema: 2
+page:
+  id: mitchell-fig-28-starting-circuit-m-t
+  title: 'Fig. 28: Starting Circuit, M/T'
+  source_page: 29
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_wht
+  at:
+  - 609
+  - 1521
+  radius: 10
+- id: sp_blkred
+  at:
+  - 759
+  - 1722
+  radius: 10
+- id: sp_blkblu
+  at:
+  - 1970
+  - 1722
+  radius: 10
+- id: sp_starter_st
+  at:
+  - 759
+  - 2025
+  radius: 10
+- id: sp_starter_bus
+  at:
+  - 759
+  - 2226
+  radius: 10
+- id: sp_starter_motor
+  at:
+  - 1170
+  - 2197
+  radius: 10
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 316
+  - 1782
+  - 397
+  - 2015
+  label_position: none
+  pins:
+    neg:
+    - 357
+    - 2015
+    pos:
+    - 357
+    - 1782
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_position: none
+  box:
+  - 1629
+  - 1089
+  - 2018
+  - 1301
+  pins:
+    top:
+    - 1821
+    - 1089
+    bottom:
+    - 1971
+    - 1301
+- id: starter_interlock_switch
+  type: box
+  name: STARTER INTERLOCK SWITCH
+  label_position: none
+  box:
+  - 1686
+  - 1952
+  - 1849
+  - 2094
+  pins:
+    left:
+    - 1670
+    - 2023
+    right:
+    - 1866
+    - 1974
+- id: starter_motor
+  type: box
+  name: STARTER MOTOR
+  label_position: none
+  box:
+  - 557
+  - 1991
+  - 1212
+  - 2277
+  pins:
+    blk:
+    - 709
+    - 1971
+    blk_red:
+    - 759
+    - 1971
+- id: starter_motor_m
+  type: motor
+  name: M
+  label_position: none
+  center:
+  - 1088
+  - 2090
+  radius: 31
+  pins:
+    left:
+    - 1047
+    - 2090
+    right:
+    - 1131
+    - 2090
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN FUSE
+  rating: 80A
+  pins:
+    top:
+    - 610
+    - 1055
+    bottom:
+    - 610
+    - 1116
+- id: st_sign_fuse
+  type: fuse
+  name: ST SIGN FUSE
+  rating: 10A (1995, 1996)
+  pins:
+    top:
+    - 810
+    - 1055
+    bottom:
+    - 810
+    - 1116
+- id: starter_pullin_coil
+  type: coil
+  part_of: starter_motor
+  pins:
+    top:
+    - 759
+    - 2092
+    bottom:
+    - 759
+    - 2174
+- id: starter_holdin_coil
+  type: coil
+  part_of: starter_motor
+  pins:
+    top:
+    - 912
+    - 2092
+    bottom:
+    - 912
+    - 2174
+- id: starter_field_coil
+  type: coil
+  part_of: starter_motor
+  pins:
+    top:
+    - 1004
+    - 2093
+    bottom:
+    - 1005
+    - 2173
+- id: starter_contact
+  type: contact
+  part_of: starter_motor
+  state: open
+  closes_when:
+    coil: starter_pullin_coil
+    state: energized
+  pins:
+    in:
+    - 709
+    - 2090
+    out:
+    - 659
+    - 2175
+labels:
+- text: MAIN FUSE
+  at:
+  - 1017
+  - 1031
+  halign: left
+- text: BLOCK
+  at:
+  - 1017
+  - 1066
+  halign: left
+- text: (RIGHT REAR
+  at:
+  - 1017
+  - 1104
+  halign: left
+- text: CORNER OF ENGINE
+  at:
+  - 1017
+  - 1140
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1017
+  - 1176
+  halign: left
+- text: (1995,
+  at:
+  - 814
+  - 1621
+  halign: left
+- text: 1996)
+  at:
+  - 814
+  - 1659
+  halign: left
+- text: NCA
+  at:
+  - 330
+  - 2090
+  halign: center
+- text: 'OFF'
+  at:
+  - 1685
+  - 1174
+  halign: center
+- text: ACC
+  at:
+  - 1748
+  - 1244
+  halign: center
+- text: RUN
+  at:
+  - 1897
+  - 1246
+  halign: center
+- text: START
+  at:
+  - 1946
+  - 1174
+  halign: center
+- text: IGNITION
+  at:
+  - 2030
+  - 1109
+  halign: left
+- text: SWITCH
+  at:
+  - 2030
+  - 1150
+  halign: left
+- text: 1C
+  at:
+  - 1372
+  - 1912
+  halign: center
+  size: 14
+- text: ENGINE CONTROL
+  at:
+  - 1420
+  - 2140
+  halign: center
+- text: MODULE
+  at:
+  - 1420
+  - 2176
+  halign: center
+- text: (1995, 1996)
+  at:
+  - 1417
+  - 2216
+  halign: center
+- text: (BEHIND
+  at:
+  - 1417
+  - 2251
+  halign: center
+- text: PASSENGER'S
+  at:
+  - 1420
+  - 2287
+  halign: center
+- text: SEAT)
+  at:
+  - 1418
+  - 2323
+  halign: center
+- text: STARTER
+  at:
+  - 1767
+  - 2128
+  halign: center
+- text: INTERLOCK
+  at:
+  - 1770
+  - 2165
+  halign: center
+- text: SWITCH
+  at:
+  - 1768
+  - 2201
+  halign: center
+- text: (BEHIND LEFT SIDE
+  at:
+  - 1764
+  - 2238
+  halign: center
+- text: OF DASH)
+  at:
+  - 1767
+  - 2273
+  halign: center
+- text: INSTRUMENT
+  at:
+  - 2126
+  - 2086
+  halign: center
+- text: CLUSTER
+  at:
+  - 2126
+  - 2123
+  halign: center
+- text: SYSTEM
+  at:
+  - 2126
+  - 2158
+  halign: center
+- text: STARTER MOTOR
+  at:
+  - 886
+  - 2310
+  halign: center
+wires:
+- id: w_main_blk
+  from: main_fuse.top
+  to: starter_motor.blk
+  color: B
+  waypoints:
+  - - 610
+    - 1033
+  - - 560
+    - 1033
+  - - 560
+    - 1572
+  - - 709
+    - 1572
+  verified: false
+- id: w_main_fuse_wht
+  from: main_fuse.bottom
+  to: splice:sp_wht
+  color: W
+  verified: false
+- id: w_wht_ign
+  from: splice:sp_wht
+  to: ignition_switch.top
+  color: W
+  waypoints:
+  - - 1566
+    - 1521
+  - - 1566
+    - 1015
+  - - 1821
+    - 1015
+  verified: false
+- id: w_stsign_blkred
+  from: st_sign_fuse.top
+  to: splice:sp_blkred
+  color: B/R
+  waypoints:
+  - - 810
+    - 1033
+  - - 759
+    - 1033
+  verified: false
+- id: w_stsign_vio
+  from: st_sign_fuse.bottom
+  to:
+  - 1415
+  - 1923
+  color: V
+  waypoints:
+  - - 810
+    - 1470
+  - - 1415
+    - 1470
+  verified: false
+- id: w_starter_blkred
+  from: splice:sp_blkred
+  to: starter_motor.blk_red
+  color: B/R
+  verified: false
+- id: w_interlock_blkred
+  from: splice:sp_blkred
+  to: starter_interlock_switch.left
+  color: B/R
+  waypoints:
+  - - 1566
+    - 1722
+  - - 1566
+    - 2023
+  verified: false
+- id: w_batt_blk
+  from: battery.pos
+  to: starter_motor.blk
+  color: B
+  waypoints:
+  - - 357
+    - 1722
+  - - 662
+    - 1722
+  - - 662
+    - 1930
+  verified: false
+- id: w_batt_neg
+  from: battery.neg
+  to:
+  - 357
+  - 2214
+  verified: false
+- id: w_ign_blkblu
+  from: ignition_switch.bottom
+  to: splice:sp_blkblu
+  color: B/L
+  verified: false
+- id: w_interlock_blkblu
+  from: splice:sp_blkblu
+  to: starter_interlock_switch.right
+  color: B/L
+  waypoints:
+  - - 1970
+    - 1974
+  verified: false
+- id: w_cluster_blkblu
+  from: splice:sp_blkblu
+  to:
+  - 2122
+  - 2053
+  color: B/L
+  waypoints:
+  - - 2122
+    - 1722
+  verified: false
+- id: w_starter_main_lead
+  from: starter_motor.blk
+  to: starter_contact.in
+  verified: false
+- id: w_starter_st_lead
+  from: starter_motor.blk_red
+  to: splice:sp_starter_st
+  verified: false
+- id: w_starter_pullin_top
+  from: splice:sp_starter_st
+  to: starter_pullin_coil.top
+  verified: false
+- id: w_starter_holdin_top
+  from: splice:sp_starter_st
+  to: starter_holdin_coil.top
+  waypoints:
+  - - 912
+    - 2025
+  verified: false
+- id: w_starter_contact_out
+  from: starter_contact.out
+  to: splice:sp_starter_bus
+  waypoints:
+  - - 660
+    - 2227
+  verified: false
+- id: w_starter_pullin_bottom
+  from: splice:sp_starter_bus
+  to: starter_pullin_coil.bottom
+  verified: false
+- id: w_starter_field_bottom
+  from: splice:sp_starter_bus
+  to: starter_field_coil.bottom
+  waypoints:
+  - - 1012
+    - 2227
+  - - 1012
+    - 2174
+  verified: false
+- id: w_starter_field_top
+  from: starter_field_coil.top
+  to: starter_motor_m.left
+  waypoints:
+  - - 1008
+    - 2090
+  verified: false
+- id: w_starter_motor_right
+  from: starter_motor_m.right
+  to: splice:sp_starter_motor
+  waypoints:
+  - - 1170
+    - 2090
+  verified: false
+- id: w_starter_holdin_bottom
+  from: starter_holdin_coil.bottom
+  to: splice:sp_starter_motor
+  waypoints:
+  - - 912
+    - 2197
+  verified: false
+- id: w_starter_ground
+  from: splice:sp_starter_motor
+  to:
+  - 1170
+  - 2270
+  verified: false
+crossings:
+- wires:
+  - w_wht_ign
+  - w_stsign_blkred
+  at:
+  - 759
+  - 1521
+- wires:
+  - w_wht_ign
+  - w_stsign_vio
+  at:
+  - 1415
+  - 1521
+- wires:
+  - w_stsign_vio
+  - w_interlock_blkred
+  at:
+  - 1415
+  - 1722
+- wires:
+  - w_starter_field_bottom
+  - w_starter_holdin_bottom
+  at:
+  - 1012
+  - 2197
+omitted:
+- what: Dashed MAIN FUSE BLOCK enclosure (dashed rectangle); its caption MAIN FUSE / BLOCK / (RIGHT REAR / CORNER OF ENGINE / COMPARTMENT) is transcribed as labels
+  where: dashed box x=500-1005, y=1017-1254 (upper left)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style. Its two fuses (MAIN FUSE 80A, ST SIGN FUSE 10A) are transcribed individually
+- what: Dashed ENGINE CONTROL MODULE enclosure (dashed rectangle, empty); its caption ENGINE CONTROL / MODULE / (1995, 1996) / (BEHIND / PASSENGER'S / SEAT) and terminal code 1C are transcribed as labels
+  where: dashed box x=1358-1472, y=1943-2106 (bottom centre); the VIO wire ends at the cup above at bare coordinate [1415, 1923]
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'IGNITION SWITCH internal mechanism and its dashed enclosure outline: pivot dot (1818,1126), switch blade with arrowhead from pivot to the OFF square contact (1748,1196), ACC contact dot (1793,1221), RUN contact dot (1843,1221), START square contact (1886,1196) with the arm running right to (1971,1196) and down to the bottom exit, plus the top/bottom entry arrows; the two externally wired terminals are modelled as ignition_switch pins top/bottom'
+  where: inside/around ignition_switch box [1629,1089,2018,1301] (upper right)
+  why: coil-less multi-position mechanical key switch cannot be modelled by schema v2 contact (requires closes_when.coil); the schema box outline is solid where the source is dashed; position captions OFF / ACC / RUN / START are in labels
+- what: 'STARTER INTERLOCK SWITCH internal mechanism: three contact dots at (1811,1975), (1725,2025) and (1810,2074), the switch blade with arrowhead from the left common dot (1725,2025) to the lower-right dot (1810,2074), and the terminal arrows pointing left (at 1686,2025) and right (at 1849,1975); the two externally wired terminals are modelled as starter_interlock_switch pins left/right'
+  where: inside starter_interlock_switch box [1686,1952,1849,2094] (lower right)
+  why: coil-less mechanical switch - schema v2 contact requires closes_when.coil; its two external terminals are the component pins; caption in labels
+- what: 'STARTER MOTOR non-representable internal art: the open mechanical switch blade with arrowhead from pivot dot (659,2175) up-left to the unconnected blade-tip dot (610,2090), and the horizontal dashed mechanical-link line at y~2133-2134 from x~633 to x~912 crossing the switch blade and all three windings'
+  where: inside starter_motor box [557,1991,1212,2277] (bottom left)
+  why: the drawn switch blade is open (tip on the unconnected dot at (610,2090), not the fixed contact (709,2090)); the electrical switch is modelled as contact internal starter_contact (state open, closes_when starter_pullin_coil) with pins at the fixed contact (709,2090) and pivot (659,2175), while the blade/arrowhead art and the dashed mechanical-link line have no schema element. The three coils, contact, circle-M motor, three internal junction dots, 11 internal leads and the field/hold-in crossing inside the box are all modelled
+- what: 'Uncoded chassis-ground glyphs: battery negative cable ground glyph (dot with three decreasing horizontal bars, glyph at x~344-370, y~2214-2255, centre ~(357,2232)) and the uncoded starter motor case-ground glyph on/under the starter motor box bottom border (dot at ~(1170,2270), bars x~1150-1192 at y~2285-2296)'
+  where: bottom left under battery negative cable; bottom border of STARTER MOTOR box at x~1170
+  why: glyphs carry no ground code; schema grounds need an id/code and model harness or numbered point grounds. The battery NCA lead ends at bare coordinate [357,2214] and the starter internal ground lead w_starter_ground ends at bare coordinate [1170,2270]
+- what: 'Inline semicircular connector-half (cup) symbols: four below the MAIN FUSE BLOCK bottom border at x~560, 610, 759, 810 (y~1256-1285); above IGNITION SWITCH at (1821,~1055-1082); below IGNITION SWITCH at (1971,~1303-1318); above ENGINE CONTROL MODULE at (1415,~1925-1940); above STARTER MOTOR at (709,~1972-1990) and (759,~1972-1990); left of STARTER INTERLOCK SWITCH at (1670,2023) and right of it at (1866,1974)'
+  where: at the component and fuse-block boundaries listed
+  why: Mitchell connector halves/cups carry no printed factory connector IDs, so schema connectors[] cannot model them; the cups are inline decoration at boundaries, not electrical nodes, and wires pass through or end at them
+- what: 'Wire arrowheads and pointer/destination arrows: downward arrowheads at the MAIN FUSE BLOCK bottom border at x=560, 610, 759, 810 (tips y~1254); upward arrowheads inside the STARTER MOTOR top border at x=709 and 759; upward arrowhead inside IGNITION SWITCH top border at x=1821 (tip y~1089) and downward arrowhead inside IGNITION SWITCH bottom border at x=1971 (tip y~1301); left/right terminal arrows inside STARTER INTERLOCK SWITCH; filled downward destination arrowhead at (2122, tip y=2053) for INSTRUMENT CLUSTER SYSTEM; left-pointing annotation arrow with tip at (764,1642) pointing at the BLK/RED lead for the (1995, 1996) year note'
+  where: at the fuse block, switch and starter-motor boundaries and at the annotated wires listed
+  why: schema v2 has no wire arrowhead or pointer-arrow decoration; wires are drawn plain between their endpoints, and the destination/system text and year note are transcribed as labels
+- what: 'Light-grey dashed line style of the WHT wire: the vertical segment from the MAIN FUSE bottom terminal to splice sp_wht (x=610, y=1254-1511) is drawn as light-grey dashes, and the rest of the WHT wire (splice sp_wht to IGNITION SWITCH) is drawn as a light-grey line'
+  where: x=610, y=1254-1511 (vertical WHT segment); WHT loop from (610,1521) to IGNITION SWITCH top
+  why: schema v2 has no dashed or grey wire style; the conductors are transcribed as normal wires with colour W

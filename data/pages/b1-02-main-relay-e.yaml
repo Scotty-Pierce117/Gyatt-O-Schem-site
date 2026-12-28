@@ -1,0 +1,62 @@
+schema: 2
+page:
+  id: b1-02-main-relay-e
+  title: B1-02 Main Relay (E)
+  source_page: 3447
+  image_size:
+  - 176
+  - 140
+  status: partial
+  verified: false
+components:
+- id: main_relay
+  type: box
+  name: MAIN RELAY
+  box:
+  - 7
+  - 15
+  - 156
+  - 132
+  label_position: none
+labels:
+- text: W/G
+  at:
+  - 45
+  - 32
+  halign: center
+- text: W/G
+  at:
+  - 45
+  - 62
+  halign: center
+- text: B/W
+  at:
+  - 118
+  - 30
+  halign: center
+- text: B/W
+  at:
+  - 118
+  - 60
+  halign: center
+- text: W/R
+  at:
+  - 45
+  - 104
+  halign: center
+- text: B
+  at:
+  - 118
+  - 102
+  halign: center
+wires: []
+omitted:
+- what: Connector-face locating tab, bevelled top corners and heavy border outline
+  where: top-centre tab at x≈72-92, y≈5-15; bevelled top corners around [7-16, 15-20] and [147-156, 15-20]; outer border [7, 15, 156, 132]
+  why: Schema v2 has no connector-face housing element; the `box` component carries only the plain outer rectangle.
+- what: Internal cavity divider walls (one vertical, one horizontal)
+  where: vertical divider at x≈81-83, y≈14-132; horizontal divider at y≈74-76, x≈7-157
+  why: Schema v2 has no element for internal dividers of a connector-face / component box.
+- what: Cavity/terminal pin positions and their wire-colour assignments (2x2 cavity grid; upper two cavities each list two colour codes)
+  where: upper-left cavity x≈11-80, y≈18-73 (W/G, W/G); upper-right cavity x≈84-153, y≈18-73 (B/W, B/W); lower-left cavity x≈11-80, y≈77-128 (W/R); lower-right cavity x≈84-153, y≈77-128 (B)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the 'every declared pin is wired' rule, so the colour codes are kept as free-standing `labels` and no electrical connection is inferred.

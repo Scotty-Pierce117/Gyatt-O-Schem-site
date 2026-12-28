@@ -1,0 +1,467 @@
+schema: 2
+page:
+  id: power-windows
+  title: Power Windows
+  source_page: 3464
+  image_size:
+  - 1568
+  - 1488
+  status: partial
+  verified: false
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 25
+  - 30
+  - 154
+  - 94
+  pins:
+    neg:
+    - 53
+    - 80
+    pos:
+    - 127
+    - 80
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1052
+  - 126
+  - 1309
+  - 250
+  pins:
+    feed:
+    - 1119
+    - 154
+    out:
+    - 1119
+    - 219
+- id: power_window_switch
+  type: box
+  name: POWER WINDOW SWITCH
+  label_position: above
+  box:
+  - 282
+  - 440
+  - 1402
+  - 716
+  pins:
+    power:
+    - 373
+    - 716
+    lh_open:
+    - 539
+    - 716
+    lh_close:
+    - 704
+    - 716
+    rh_open:
+    - 879
+    - 716
+    rh_close:
+    - 1044
+    - 716
+    ground:
+    - 1282
+    - 716
+- id: lh_regulator
+  type: motor
+  name: LH POWER WINDOW REGULATOR
+  label_lines:
+  - LH
+  label_position: below
+  center:
+  - 622
+  - 1301
+  radius: 36
+  pins:
+    left:
+    - 574
+    - 1301
+    right:
+    - 669
+    - 1301
+- id: rh_regulator
+  type: motor
+  name: RH POWER WINDOW REGULATOR
+  label_lines:
+  - RH
+  label_position: below
+  center:
+  - 961
+  - 1301
+  radius: 36
+  pins:
+    left:
+    - 914
+    - 1301
+    right:
+    - 1008
+    - 1301
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 600
+    - 80
+    right:
+    - 693
+    - 80
+- id: power_window_fuse
+  type: fuse
+  rating: 30A
+  pins:
+    left:
+    - 616
+    - 302
+    right:
+    - 677
+    - 302
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 499
+  - 80
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 795
+  - 80
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1119
+  - 110
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1119
+  - 269
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 500
+  - 302
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 795
+  - 302
+  boxed: true
+- id: K-01
+  axis: v
+  at:
+  - 373
+  - 734
+- id: X-20
+  axis: v
+  at:
+  - 373
+  - 888
+  boxed: true
+- id: X-23
+  axis: v
+  at:
+  - 879
+  - 888
+  boxed: true
+- id: X-26
+  axis: v
+  at:
+  - 540
+  - 1072
+  boxed: true
+- id: X-28
+  axis: v
+  at:
+  - 879
+  - 1072
+  boxed: true
+- id: K-02
+  axis: v
+  at:
+  - 540
+  - 1229
+- id: K-03
+  axis: v
+  at:
+  - 879
+  - 1229
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 53
+    - 1432
+    right:
+    - 88
+    - 1458
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 1282
+  - 1458
+  radius: 23
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 1328
+  - 1458
+  radius: 23
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 643
+  - 17
+- text: FUSE BLOCK
+  at:
+  - 645
+  - 234
+- text: (POWER WIND)
+  at:
+  - 645
+  - 266
+- text: POWER WINDOW REGULATOR
+  at:
+  - 791
+  - 1425
+- text: OPEN
+  at:
+  - 469
+  - 564
+- text: CLOSE
+  at:
+  - 781
+  - 563
+- text: OPEN
+  at:
+  - 809
+  - 619
+- text: CLOSE
+  at:
+  - 1122
+  - 618
+- text: OPEN
+  at:
+  - 649
+  - 1355
+- text: OPEN
+  at:
+  - 988
+  - 1354
+wires:
+- id: w1
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w2
+  from: main_fuse.right
+  to: ignition_switch.feed
+  color: W
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1119
+    - 80
+  verified: false
+- id: w3
+  from: ignition_switch.out
+  to: power_window_fuse.right
+  color: B/R
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  - X-04b
+  waypoints:
+  - - 1119
+    - 302
+  verified: false
+- id: w4
+  from: power_window_fuse.left
+  to: power_window_switch.power
+  color: B/W
+  zones:
+  - zone: F
+    after: X-04a
+    until: X-20
+    along: h
+  - zone: I
+    after: X-20
+    along: v
+  connectors:
+  - X-04a
+  - X-20
+  - K-01
+  waypoints:
+  - - 142
+    - 302
+  - - 142
+    - 1029
+  - - 373
+    - 1029
+  verified: false
+- id: w5
+  from: power_window_switch.lh_open
+  to: lh_regulator.left
+  color: G/R
+  zones:
+  - zone: I
+    after: K-01
+    until: X-20
+  - zone: F
+    after: X-20
+    until: X-26
+  - zone: DR1
+    after: X-26
+  connectors:
+  - K-01
+  - X-20
+  - X-26
+  - K-02
+  waypoints:
+  - - 539
+    - 1301
+  verified: false
+- id: w6
+  from: power_window_switch.lh_close
+  to: lh_regulator.right
+  color: G
+  zones:
+  - zone: I
+    after: K-01
+    until: X-20
+  - zone: F
+    after: X-20
+    until: X-26
+  - zone: DR1
+    after: X-26
+  connectors:
+  - K-01
+  - X-20
+  - X-26
+  - K-02
+  waypoints:
+  - - 704
+    - 1301
+  verified: false
+- id: w7
+  from: power_window_switch.rh_open
+  to: rh_regulator.left
+  color: R/B
+  zones:
+  - zone: I
+    after: K-01
+    until: X-23
+  - zone: F
+    after: X-23
+    until: X-28
+  - zone: DR2
+    after: X-28
+  connectors:
+  - K-01
+  - X-23
+  - X-28
+  - K-03
+  waypoints:
+  - - 879
+    - 1301
+  verified: false
+- id: w8
+  from: power_window_switch.rh_close
+  to: rh_regulator.right
+  color: R/G
+  zones:
+  - zone: I
+    after: K-01
+    until: X-23
+  - zone: F
+    after: X-23
+    until: X-28
+  - zone: DR2
+    after: X-28
+  connectors:
+  - K-01
+  - X-23
+  - X-28
+  - K-03
+  waypoints:
+  - - 1044
+    - 1301
+  verified: false
+- id: w9
+  from: power_window_switch.ground
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+    after: K-01
+  connectors:
+  - K-01
+  verified: false
+- id: w10
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w11
+  from: ground:G.right
+  to: ground:7
+  verified: false
+- id: w12
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w13
+  from: ground:8
+  to:
+  - 1514
+  - 1458
+  verified: false
+omitted:
+- what: 'Colour codes printed on the DR2 side of connector X-28: G/R on w7 and G on w8 (upstream F side is R/B and R/G)'
+  where: wires w7/w8, zone DR2, labels near (879,1140) and (1044,1140)
+  why: schema v2 wire.color holds one colour code per wire and connectors do not split a wire; the F-side colour is recorded, the DR2-side colour cannot be
+- what: 'POWER WINDOW SWITCH internal mechanism: two common buses (top +12V bus y 479, x 373-1067; second ground bus y 521, x 562-1282), four wiper poles pivoting from the second bus at x 562, 682 (y 568) and x 901, 1021 (y 624), fixed OPEN/CLOSE contacts on the top bus above the output stems, and the OPEN/CLOSE captions'
+  where: inside component power_window_switch, box [282, 440, 1402, 716]
+  why: schema v2 internals only model contact elements closed by a coil (contact requires closes_when.coil); a mechanical multi-position switch has no coil and no representable contact type, so the mechanism is left for a schema/symbol extension
+- what: 'IGNITION SWITCH internal mechanism: key-position contacts and wipers for terminals B2/D, B1/C, ST, IG2, IG1, ACC and the OFF position labels'
+  where: inside component ignition_switch, box [1052, 126, 1309, 250]
+  why: schema v2 internals only model contact elements closed by a coil (contact requires closes_when.coil); a mechanical multi-position switch has no coil and no representable contact type, so the mechanism is left for a schema/symbol extension
+- what: Regulator outer rectangles around the motor symbols (LH [482, 1244, 762, 1376], RH [822, 1244, 1102, 1376])
+  where: around components lh_regulator and rh_regulator, carrying the ->OPEN arrows
+  why: schema v2 motor components have center/radius but no box field, so the enclosing rectangle cannot be drawn
+- what: Direction arrows (->) drawn before the OPEN captions inside both regulator boxes
+  where: inside lh_regulator at approx x 564-612, y 1355 and inside rh_regulator at approx x 903-951, y 1355
+  why: schema v2 has no free-standing arrow/line annotation primitive; the OPEN captions are kept as labels

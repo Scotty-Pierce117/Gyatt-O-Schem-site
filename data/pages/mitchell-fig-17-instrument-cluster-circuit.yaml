@@ -1,0 +1,4187 @@
+schema: 2
+page:
+  id: mitchell-fig-17-instrument-cluster-circuit
+  title: 'Fig. 17: Instrument Cluster Circuit'
+  source_page: 18
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+components:
+- id: instrument_cluster
+  type: box
+  name: INSTRUMENT CLUSTER
+  box:
+  - 355
+  - 652
+  - 806
+  - 2613
+  label_position: none
+  pins:
+    p_1a:
+    - 858
+    - 1103
+    p_1b:
+    - 858
+    - 1129
+    p_1c:
+    - 858
+    - 1156
+    p_1d:
+    - 858
+    - 1182
+    p_1e:
+    - 858
+    - 1209
+    p_1f:
+    - 858
+    - 1235
+    p_1g:
+    - 858
+    - 1262
+    p_1h:
+    - 858
+    - 1288
+    p_1i:
+    - 858
+    - 1315
+    p_1j:
+    - 858
+    - 1342
+    p_1k:
+    - 858
+    - 1367
+    p_1l:
+    - 858
+    - 1393
+    p_2a:
+    - 858
+    - 1499
+    p_2b:
+    - 858
+    - 1526
+    p_2c:
+    - 858
+    - 1553
+    p_2d:
+    - 858
+    - 1579
+    p_2e:
+    - 858
+    - 1606
+    p_2f:
+    - 858
+    - 1632
+    p_2h:
+    - 858
+    - 1685
+    p_2i:
+    - 858
+    - 1712
+    p_2j:
+    - 858
+    - 1738
+    p_2k:
+    - 858
+    - 1765
+    p_2l:
+    - 858
+    - 1792
+    p_3a:
+    - 858
+    - 1898
+    p_3b:
+    - 858
+    - 1925
+- id: tachometer
+  type: box
+  name: TACHOMETER
+  box:
+  - 381
+  - 678
+  - 541
+  - 783
+  label_position: none
+  pins:
+    p1:
+    - 541
+    - 705
+    p2:
+    - 541
+    - 731
+    p3:
+    - 541
+    - 758
+- id: fuel_gauge
+  type: box
+  name: FUEL GAUGE
+  box:
+  - 381
+  - 809
+  - 541
+  - 916
+  label_position: none
+  pins:
+    p1:
+    - 541
+    - 836
+    p2:
+    - 541
+    - 862
+    p3:
+    - 541
+    - 889
+- id: coolant_gauge
+  type: box
+  name: COOLANT TEMPERATURE GAUGE
+  box:
+  - 381
+  - 942
+  - 541
+  - 1049
+  label_position: none
+  pins:
+    p1:
+    - 541
+    - 969
+    p2:
+    - 541
+    - 995
+    p3:
+    - 541
+    - 1022
+- id: oil_gauge
+  type: box
+  name: OIL PRESSURE GAUGE
+  box:
+  - 381
+  - 1075
+  - 541
+  - 1182
+  label_position: none
+  pins:
+    p1:
+    - 541
+    - 1102
+    p2:
+    - 541
+    - 1128
+    p3:
+    - 541
+    - 1155
+- id: brake_fluid_sensor
+  type: box
+  name: BRAKE FLUID LEVEL SENSOR
+  box:
+  - 831
+  - 2003
+  - 957
+  - 2190
+  label_position: none
+  pins:
+    top_right:
+    - 957
+    - 2031
+    bot_right:
+    - 957
+    - 2163
+- id: brake_switch
+  type: box
+  name: BRAKE SWITCH
+  box:
+  - 849
+  - 2464
+  - 924
+  - 2550
+  label_position: none
+  pins:
+    top:
+    - 886
+    - 2464
+- id: oil_pressure_switch
+  type: box
+  name: OIL PRESSURE SWITCH
+  box:
+  - 2150
+  - 2385
+  - 2226
+  - 2471
+  label_position: none
+  pins:
+    top:
+    - 2187
+    - 2385
+- id: coolant_temp_sensor
+  type: box
+  name: COOLANT TEMP SENSOR
+  box:
+  - 2166
+  - 2597
+  - 2207
+  - 2684
+  label_position: none
+  pins:
+    top:
+    - 2187
+    - 2597
+- id: washer_fluid_sensor
+  type: box
+  name: WASHER FLUID LEVEL SENSOR (W/ABS)
+  box:
+  - 2114
+  - 2030
+  - 2213
+  - 2216
+  label_position: none
+  pins:
+    blu:
+    - 2114
+    - 2057
+    blk:
+    - 2114
+    - 2189
+- id: vehicle_speed_sensor
+  type: box
+  name: VEHICLE SPEED SENSOR
+  box:
+  - 491
+  - 2458
+  - 538
+  - 2559
+  label_position: none
+  pins:
+    top:
+    - 514
+    - 2461
+    bottom:
+    - 514
+    - 2553
+internals:
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1098
+    - 559
+    bottom:
+    - 1098
+    - 604
+- id: st_sign_fuse
+  type: fuse
+  name: ST SIGN FUSE
+  rating: 10A
+  pins:
+    top:
+    - 1418
+    - 553
+    bottom:
+    - 1418
+    - 604
+- id: fuel_gauge_sender
+  type: resistor
+  name: FUEL GAUGE SENDER
+  pins:
+    top:
+    - 2187
+    - 525
+    bottom:
+    - 2187
+    - 601
+- id: l_rear_defog
+  type: lamp
+  name: REAR DEFOG IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 1208
+    bottom:
+    - 514
+    - 1261
+- id: l_check_engine
+  type: lamp
+  name: CHECK ENGINE IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 1287
+    bottom:
+    - 514
+    - 1341
+- id: l_charge
+  type: lamp
+  name: CHARGE IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 1394
+    bottom:
+    - 514
+    - 1447
+- id: l_abs
+  type: lamp
+  name: ABS (95) / ANTI-LOCK (96) IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 567
+    - 1473
+    bottom:
+    - 567
+    - 1527
+- id: l_seat_belt
+  type: lamp
+  name: SEAT BELT IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 1553
+    bottom:
+    - 514
+    - 1606
+- id: l_washer
+  type: lamp
+  name: WASHER IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 1633
+    bottom:
+    - 514
+    - 1684
+- id: l_airbag
+  type: lamp
+  name: AIR BAG IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 1711
+    bottom:
+    - 514
+    - 1764
+- id: l_brake
+  type: lamp
+  name: BRAKE IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 1791
+    bottom:
+    - 514
+    - 1844
+- id: l_hold
+  type: lamp
+  name: HOLD IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 445
+    - 1950
+    bottom:
+    - 445
+    - 2003
+- id: l_left_turn
+  type: lamp
+  name: LEFT TURN IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 2030
+    bottom:
+    - 514
+    - 2083
+- id: l_right_turn
+  type: lamp
+  name: RIGHT TURN IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 2110
+    bottom:
+    - 514
+    - 2163
+- id: l_retract
+  type: lamp
+  name: RETRACT IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 2189
+    bottom:
+    - 514
+    - 2242
+- id: l_beam
+  type: lamp
+  name: BEAM IND
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 2269
+    bottom:
+    - 514
+    - 2322
+- id: l_unused
+  type: lamp
+  name: 4USED
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 514
+    - 2349
+    bottom:
+    - 514
+    - 2402
+- id: r_charge_1
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    left:
+    - 568
+    - 1350
+    right:
+    - 611
+    - 1350
+- id: r_charge_2
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    left:
+    - 568
+    - 1367
+    right:
+    - 611
+    - 1367
+- id: r_washer
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    left:
+    - 541
+    - 1684
+    right:
+    - 584
+    - 1684
+- id: r_brake_v
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 620
+    - 1870
+    bottom:
+    - 620
+    - 1924
+- id: r_brake_h
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    left:
+    - 648
+    - 1924
+    right:
+    - 691
+    - 1924
+- id: diode_charge
+  type: diode
+  part_of: instrument_cluster
+  pins:
+    anode:
+    - 566
+    - 1394
+    cathode:
+    - 577
+    - 1394
+splices:
+- id: sp_tach_top
+  at:
+  - 727
+  - 705
+- id: sp_fuel_top
+  at:
+  - 727
+  - 836
+- id: sp_cool_top
+  at:
+  - 727
+  - 969
+- id: sp_oil_top
+  at:
+  - 727
+  - 1102
+- id: sp_busa_1288
+  at:
+  - 727
+  - 1288
+- id: sp_busa_1350
+  at:
+  - 727
+  - 1350
+- id: sp_busa_1367
+  at:
+  - 727
+  - 1367
+- id: sp_busa_1447
+  at:
+  - 727
+  - 1447
+- id: sp_busa_1473
+  at:
+  - 727
+  - 1473
+- id: sp_busa_1553
+  at:
+  - 727
+  - 1553
+- id: sp_busa_1633
+  at:
+  - 727
+  - 1633
+- id: sp_busa_1711
+  at:
+  - 727
+  - 1711
+- id: sp_busa_1791
+  at:
+  - 727
+  - 1791
+- id: sp_thick_862
+  at:
+  - 700
+  - 862
+- id: sp_thick_995
+  at:
+  - 700
+  - 995
+- id: sp_thick_1128
+  at:
+  - 700
+  - 1128
+- id: sp_res_mid
+  at:
+  - 541
+  - 1367
+- id: sp_res_bot
+  at:
+  - 541
+  - 1394
+- id: sp_busb_1975
+  at:
+  - 727
+  - 1975
+- id: sp_busb_2030
+  at:
+  - 727
+  - 2030
+- id: sp_busb_2110
+  at:
+  - 727
+  - 2110
+- id: sp_busb_2190
+  at:
+  - 727
+  - 2190
+- id: sp_busb_2270
+  at:
+  - 727
+  - 2270
+- id: sp_busb_2428
+  at:
+  - 727
+  - 2428
+- id: sp_brake_bot
+  at:
+  - 541
+  - 1844
+- id: sp_brake_res_top
+  at:
+  - 620
+  - 1870
+- id: sp_brake_res_bot
+  at:
+  - 620
+  - 1924
+- id: sp_fuse_blk
+  at:
+  - 1098
+  - 1765
+- id: sp_yelblk
+  at:
+  - 1815
+  - 1156
+- id: sp_grnred_996
+  at:
+  - 1841
+  - 996
+- id: sp_grnred_1632
+  at:
+  - 1841
+  - 1632
+- id: sp_blkwht_bus
+  at:
+  - 1311
+  - 1288
+- id: sp_blkwht_bot
+  at:
+  - 1311
+  - 2428
+- id: sp_blu_grn
+  at:
+  - 1660
+  - 970
+- id: sp_1d_top
+  at:
+  - 1124
+  - 2031
+- id: sp_1d_low
+  at:
+  - 1124
+  - 2163
+- id: sp_red_brake
+  at:
+  - 1124
+  - 2428
+- id: sp_b85_gnd
+  at:
+  - 1073
+  - 2163
+- id: sp_sender_gnd
+  at:
+  - 2107
+  - 651
+- id: sp_gnd201
+  at:
+  - 1205
+  - 1738
+- id: sp_was_gnd
+  at:
+  - 2028
+  - 2189
+- id: sp_brn_1341
+  at:
+  - 1788
+  - 1341
+grounds:
+- id: G404
+  kind: point
+  at:
+  - 1913
+  - 651
+  radius: 26
+- id: G202
+  kind: point
+  at:
+  - 1852
+  - 1871
+  radius: 26
+- id: G201
+  kind: point
+  at:
+  - 1205
+  - 2030
+  radius: 26
+- id: G104
+  kind: point
+  at:
+  - 1073
+  - 2350
+  radius: 26
+- id: G104_2
+  kind: point
+  at:
+  - 1864
+  - 2189
+  radius: 26
+labels:
+- text: INSTRUMENT CLUSTER
+  at:
+  - 545
+  - 2650
+  halign: center
+  size: 15
+- text: A15
+  at:
+  - 545
+  - 2665
+  halign: center
+  size: 22
+- text: TACHOMETER
+  at:
+  - 462
+  - 735
+  halign: center
+  size: 14
+- text: P2
+  at:
+  - 460
+  - 738
+  halign: center
+  size: 22
+- text: FUEL
+  at:
+  - 462
+  - 852
+  halign: center
+  size: 14
+- text: GAUGE
+  at:
+  - 462
+  - 870
+  halign: center
+  size: 14
+- text: P4
+  at:
+  - 460
+  - 860
+  halign: center
+  size: 22
+- text: COOLANT
+  at:
+  - 462
+  - 978
+  halign: center
+  size: 14
+- text: TEMPERATURE
+  at:
+  - 462
+  - 996
+  halign: center
+  size: 14
+- text: GAUGE
+  at:
+  - 462
+  - 1014
+  halign: center
+  size: 14
+- text: P3
+  at:
+  - 460
+  - 998
+  halign: center
+  size: 22
+- text: OIL
+  at:
+  - 462
+  - 1118
+  halign: center
+  size: 14
+- text: PRESSURE
+  at:
+  - 462
+  - 1136
+  halign: center
+  size: 14
+- text: GAUGE
+  at:
+  - 462
+  - 1154
+  halign: center
+  size: 14
+- text: P1
+  at:
+  - 460
+  - 1128
+  halign: center
+  size: 22
+- text: REAR
+  at:
+  - 425
+  - 1213
+  halign: left
+  size: 13
+- text: DEFOG
+  at:
+  - 425
+  - 1231
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 445
+  - 1249
+  halign: left
+  size: 13
+- text: H71
+  at:
+  - 425
+  - 1224
+  halign: left
+  size: 20
+- text: CHECK
+  at:
+  - 425
+  - 1293
+  halign: left
+  size: 13
+- text: ENGINE
+  at:
+  - 425
+  - 1311
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 450
+  - 1329
+  halign: left
+  size: 13
+- text: H72
+  at:
+  - 425
+  - 1304
+  halign: left
+  size: 20
+- text: CHARGE
+  at:
+  - 425
+  - 1409
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 450
+  - 1427
+  halign: left
+  size: 13
+- text: H73
+  at:
+  - 425
+  - 1420
+  halign: left
+  size: 20
+- text: ABS (95)
+  at:
+  - 450
+  - 1487
+  halign: left
+  size: 13
+- text: ANTI-LOCK (96)
+  at:
+  - 425
+  - 1505
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 470
+  - 1523
+  halign: left
+  size: 13
+- text: H77
+  at:
+  - 425
+  - 1498
+  halign: left
+  size: 20
+- text: SEAT BELT
+  at:
+  - 425
+  - 1575
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 450
+  - 1593
+  halign: left
+  size: 13
+- text: H79
+  at:
+  - 425
+  - 1586
+  halign: left
+  size: 20
+- text: WASHER
+  at:
+  - 425
+  - 1653
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 450
+  - 1671
+  halign: left
+  size: 13
+- text: H76
+  at:
+  - 425
+  - 1664
+  halign: left
+  size: 20
+- text: AIR BAG
+  at:
+  - 425
+  - 1730
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 450
+  - 1748
+  halign: left
+  size: 13
+- text: H78
+  at:
+  - 425
+  - 1741
+  halign: left
+  size: 20
+- text: BRAKE
+  at:
+  - 425
+  - 1808
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 455
+  - 1826
+  halign: left
+  size: 13
+- text: H4
+  at:
+  - 420
+  - 1820
+  halign: left
+  size: 20
+- text: HOLD
+  at:
+  - 360
+  - 1950
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 380
+  - 1968
+  halign: left
+  size: 13
+- text: H74
+  at:
+  - 455
+  - 1978
+  halign: left
+  size: 22
+- text: (1996-97)
+  at:
+  - 500
+  - 1892
+  halign: center
+  size: 13
+- text: (95)
+  at:
+  - 570
+  - 1974
+  halign: center
+  size: 13
+- text: LEFT TURN
+  at:
+  - 405
+  - 2048
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 445
+  - 2067
+  halign: left
+  size: 13
+- text: H6
+  at:
+  - 420
+  - 2060
+  halign: left
+  size: 20
+- text: RIGHT TURN
+  at:
+  - 405
+  - 2128
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 445
+  - 2147
+  halign: left
+  size: 13
+- text: H7
+  at:
+  - 420
+  - 2140
+  halign: left
+  size: 20
+- text: RETRACT
+  at:
+  - 405
+  - 2208
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 450
+  - 2227
+  halign: left
+  size: 13
+- text: H75
+  at:
+  - 420
+  - 2220
+  halign: left
+  size: 20
+- text: BEAM
+  at:
+  - 425
+  - 2287
+  halign: left
+  size: 13
+- text: IND
+  at:
+  - 450
+  - 2306
+  halign: left
+  size: 13
+- text: E35
+  at:
+  - 420
+  - 2378
+  halign: left
+  size: 22
+- text: (4USED)
+  at:
+  - 425
+  - 2398
+  halign: left
+  size: 13
+- text: VEHICLE
+  at:
+  - 420
+  - 2488
+  halign: left
+  size: 13
+- text: SPEED
+  at:
+  - 430
+  - 2506
+  halign: left
+  size: 13
+- text: SENSOR
+  at:
+  - 420
+  - 2524
+  halign: left
+  size: 13
+- text: B2
+  at:
+  - 435
+  - 2517
+  halign: left
+  size: 22
+- text: 2K
+  at:
+  - 790
+  - 700
+  halign: right
+  size: 13
+- text: 1H
+  at:
+  - 790
+  - 753
+  halign: right
+  size: 13
+- text: 1A
+  at:
+  - 790
+  - 884
+  halign: right
+  size: 13
+- text: 2L
+  at:
+  - 790
+  - 1017
+  halign: right
+  size: 13
+- text: 2J
+  at:
+  - 790
+  - 1123
+  halign: right
+  size: 13
+- text: 2B
+  at:
+  - 790
+  - 1150
+  halign: right
+  size: 13
+- text: 3A
+  at:
+  - 790
+  - 1203
+  halign: right
+  size: 13
+- text: 3B
+  at:
+  - 790
+  - 1256
+  halign: right
+  size: 13
+- text: 1C
+  at:
+  - 790
+  - 1336
+  halign: right
+  size: 13
+- text: 1G
+  at:
+  - 790
+  - 1389
+  halign: right
+  size: 13
+- text: 1K
+  at:
+  - 790
+  - 1522
+  halign: right
+  size: 13
+- text: 1B
+  at:
+  - 790
+  - 1601
+  halign: right
+  size: 13
+- text: 1L
+  at:
+  - 790
+  - 1679
+  halign: right
+  size: 13
+- text: 1E
+  at:
+  - 790
+  - 1759
+  halign: right
+  size: 13
+- text: 1D
+  at:
+  - 790
+  - 1839
+  halign: right
+  size: 13
+- text: 1I
+  at:
+  - 790
+  - 1919
+  halign: right
+  size: 13
+- text: 1J
+  at:
+  - 790
+  - 1998
+  halign: right
+  size: 13
+- text: 2A
+  at:
+  - 790
+  - 2078
+  halign: right
+  size: 13
+- text: 2C
+  at:
+  - 790
+  - 2158
+  halign: right
+  size: 13
+- text: 1F
+  at:
+  - 790
+  - 2237
+  halign: right
+  size: 13
+- text: 2E
+  at:
+  - 790
+  - 2317
+  halign: right
+  size: 13
+- text: 2H
+  at:
+  - 790
+  - 2344
+  halign: right
+  size: 13
+- text: 2I
+  at:
+  - 790
+  - 2397
+  halign: right
+  size: 13
+- text: 2D
+  at:
+  - 790
+  - 2423
+  halign: right
+  size: 13
+- text: 2F
+  at:
+  - 790
+  - 2581
+  halign: right
+  size: 13
+- text: 1A
+  at:
+  - 864
+  - 1098
+  halign: left
+  size: 13
+- text: 1B
+  at:
+  - 864
+  - 1124
+  halign: left
+  size: 13
+- text: 1C
+  at:
+  - 864
+  - 1151
+  halign: left
+  size: 13
+- text: 1D
+  at:
+  - 864
+  - 1177
+  halign: left
+  size: 13
+- text: 1E
+  at:
+  - 864
+  - 1204
+  halign: left
+  size: 13
+- text: 1F
+  at:
+  - 864
+  - 1230
+  halign: left
+  size: 13
+- text: 1G
+  at:
+  - 864
+  - 1257
+  halign: left
+  size: 13
+- text: 1H
+  at:
+  - 864
+  - 1283
+  halign: left
+  size: 13
+- text: 1I
+  at:
+  - 864
+  - 1310
+  halign: left
+  size: 13
+- text: 1J
+  at:
+  - 864
+  - 1337
+  halign: left
+  size: 13
+- text: 1K
+  at:
+  - 864
+  - 1362
+  halign: left
+  size: 13
+- text: 1L
+  at:
+  - 864
+  - 1388
+  halign: left
+  size: 13
+- text: 2A
+  at:
+  - 864
+  - 1494
+  halign: left
+  size: 13
+- text: 2B
+  at:
+  - 864
+  - 1521
+  halign: left
+  size: 13
+- text: 2C
+  at:
+  - 864
+  - 1548
+  halign: left
+  size: 13
+- text: 2D
+  at:
+  - 864
+  - 1574
+  halign: left
+  size: 13
+- text: 2E
+  at:
+  - 864
+  - 1601
+  halign: left
+  size: 13
+- text: 2F
+  at:
+  - 864
+  - 1627
+  halign: left
+  size: 13
+- text: 2G
+  at:
+  - 864
+  - 1655
+  halign: left
+  size: 13
+- text: 2H
+  at:
+  - 864
+  - 1680
+  halign: left
+  size: 13
+- text: 2I
+  at:
+  - 864
+  - 1707
+  halign: left
+  size: 13
+- text: 2J
+  at:
+  - 864
+  - 1733
+  halign: left
+  size: 13
+- text: 2K
+  at:
+  - 864
+  - 1760
+  halign: left
+  size: 13
+- text: 2L
+  at:
+  - 864
+  - 1787
+  halign: left
+  size: 13
+- text: 3A
+  at:
+  - 864
+  - 1893
+  halign: left
+  size: 13
+- text: 3B
+  at:
+  - 864
+  - 1920
+  halign: left
+  size: 13
+- text: A/T
+  at:
+  - 1035
+  - 1420
+  halign: left
+  size: 14
+- text: A/T
+  at:
+  - 1355
+  - 899
+  halign: center
+  size: 13
+- text: M/T
+  at:
+  - 1485
+  - 899
+  halign: center
+  size: 13
+- text: W/O
+  at:
+  - 1180
+  - 2277
+  halign: left
+  size: 13
+- text: DRL
+  at:
+  - 1190
+  - 2296
+  halign: left
+  size: 13
+- text: HOT IN START
+  at:
+  - 1098
+  - 492
+  halign: center
+  size: 14
+- text: AND RUN
+  at:
+  - 1098
+  - 512
+  halign: center
+  size: 14
+- text: A59
+  at:
+  - 1211
+  - 556
+  halign: left
+  size: 22
+- text: BLOCK
+  at:
+  - 1208
+  - 571
+  halign: left
+  size: 14
+- text: (LEFT KICK
+  at:
+  - 1199
+  - 592
+  halign: left
+  size: 14
+- text: PANEL)
+  at:
+  - 1193
+  - 610
+  halign: left
+  size: 14
+- text: A49
+  at:
+  - 1532
+  - 540
+  halign: left
+  size: 22
+- text: MAIN FUSE
+  at:
+  - 1532
+  - 540
+  halign: left
+  size: 14
+- text: BLOCK
+  at:
+  - 1532
+  - 559
+  halign: left
+  size: 14
+- text: (RIGHT REAR
+  at:
+  - 1532
+  - 580
+  halign: left
+  size: 14
+- text: CORNER OF ENGINE
+  at:
+  - 1532
+  - 599
+  halign: left
+  size: 14
+- text: COMPARTMENT)
+  at:
+  - 1532
+  - 619
+  halign: left
+  size: 14
+- text: FUEL TANK
+  at:
+  - 1955
+  - 522
+  halign: center
+  size: 14
+- text: UNIT
+  at:
+  - 1985
+  - 542
+  halign: center
+  size: 14
+- text: FUEL GAUGE
+  at:
+  - 2125
+  - 540
+  halign: center
+  size: 14
+- text: SENDER
+  at:
+  - 2125
+  - 560
+  halign: center
+  size: 14
+- text: B83
+  at:
+  - 2125
+  - 586
+  halign: center
+  size: 24
+- text: G404
+  at:
+  - 1858
+  - 651
+  halign: center
+  size: 14
+- text: JC-03
+  at:
+  - 1970
+  - 694
+  halign: center
+  size: 14
+- text: (LEFT REAR
+  at:
+  - 1970
+  - 714
+  halign: center
+  size: 14
+- text: WHEEL WELL)
+  at:
+  - 1970
+  - 734
+  halign: center
+  size: 14
+- text: A81
+  at:
+  - 2150
+  - 836
+  halign: center
+  size: 22
+- text: ENGINE
+  at:
+  - 2170
+  - 832
+  halign: center
+  size: 13
+- text: CONTROL MODULE
+  at:
+  - 2160
+  - 852
+  halign: center
+  size: 14
+- text: (BEHIND RIGHT SEAT)
+  at:
+  - 2160
+  - 872
+  halign: center
+  size: 14
+- text: 1E
+  at:
+  - 2055
+  - 750
+  halign: center
+  size: 12
+- text: 1M
+  at:
+  - 2055
+  - 777
+  halign: center
+  size: 12
+- text: A36
+  at:
+  - 2155
+  - 1070
+  halign: center
+  size: 22
+- text: TRANSMISSION
+  at:
+  - 2155
+  - 1088
+  halign: center
+  size: 14
+- text: CONTROL MODULE
+  at:
+  - 2155
+  - 1106
+  halign: center
+  size: 14
+- text: (BEHIND LEFT
+  at:
+  - 2155
+  - 1124
+  halign: center
+  size: 14
+- text: SIDE OF I/P)
+  at:
+  - 2155
+  - 1142
+  halign: center
+  size: 14
+- text: 1B
+  at:
+  - 2060
+  - 962
+  halign: center
+  size: 12
+- text: 1P
+  at:
+  - 2060
+  - 988
+  halign: center
+  size: 12
+- text: 2I
+  at:
+  - 2060
+  - 1015
+  halign: center
+  size: 12
+- text: A68
+  at:
+  - 2150
+  - 1232
+  halign: center
+  size: 22
+- text: CRUISE CONTROL MODULE
+  at:
+  - 2140
+  - 1234
+  halign: center
+  size: 14
+- text: (LEFT KICK PANEL)
+  at:
+  - 2140
+  - 1252
+  halign: center
+  size: 14
+- text: P
+  at:
+  - 2062
+  - 1174
+  halign: center
+  size: 12
+- text: DATA LINK CONNECTOR
+  at:
+  - 2150
+  - 1368
+  halign: center
+  size: 14
+- text: (LEFT SIDE OF ENGINE
+  at:
+  - 2150
+  - 1388
+  halign: center
+  size: 14
+- text: COMPARTMENT)
+  at:
+  - 2150
+  - 1408
+  halign: center
+  size: 14
+- text: E14
+  at:
+  - 2150
+  - 1366
+  halign: center
+  size: 20
+- text: N19
+  at:
+  - 2165
+  - 1522
+  halign: center
+  size: 24
+- text: SAS MODULE
+  at:
+  - 2165
+  - 1572
+  halign: center
+  size: 14
+- text: (CENTER OF I/P)
+  at:
+  - 2165
+  - 1592
+  halign: center
+  size: 14
+- text: 1F
+  at:
+  - 2060
+  - 1465
+  halign: center
+  size: 12
+- text: SHORTING
+  at:
+  - 2005
+  - 1492
+  halign: center
+  size: 13
+- text: BAR
+  at:
+  - 2040
+  - 1512
+  halign: center
+  size: 13
+- text: A29
+  at:
+  - 2160
+  - 1683
+  halign: center
+  size: 22
+- text: AUDIO UNIT
+  at:
+  - 2160
+  - 1677
+  halign: center
+  size: 14
+- text: (BEHIND CENTER CONSOLE)
+  at:
+  - 2160
+  - 1695
+  halign: center
+  size: 14
+- text: 1H
+  at:
+  - 2060
+  - 1624
+  halign: center
+  size: 12
+- text: Z9
+  at:
+  - 2165
+  - 1818
+  halign: center
+  size: 24
+- text: AD
+  at:
+  - 2070
+  - 1756
+  halign: center
+  size: 12
+- text: AM
+  at:
+  - 2070
+  - 1863
+  halign: center
+  size: 12
+- text: SHORTING
+  at:
+  - 2000
+  - 1790
+  halign: center
+  size: 13
+- text: BAR
+  at:
+  - 2040
+  - 1810
+  halign: center
+  size: 13
+- text: ABS CONTROL MODULE
+  at:
+  - 2160
+  - 1908
+  halign: center
+  size: 14
+- text: (BEHIND RIGHT SEAT)
+  at:
+  - 2160
+  - 1928
+  halign: center
+  size: 14
+- text: Y1
+  at:
+  - 2160
+  - 1952
+  halign: center
+  size: 24
+- text: G202
+  at:
+  - 1795
+  - 1871
+  halign: center
+  size: 14
+- text: JC-02
+  at:
+  - 1885
+  - 1915
+  halign: center
+  size: 14
+- text: (LEFT SIDE
+  at:
+  - 1885
+  - 1935
+  halign: center
+  size: 14
+- text: OF I/P)
+  at:
+  - 1885
+  - 1953
+  halign: center
+  size: 14
+- text: G104
+  at:
+  - 1805
+  - 2168
+  halign: center
+  size: 14
+- text: JC-01
+  at:
+  - 1895
+  - 2240
+  halign: center
+  size: 14
+- text: (REAR LEFT
+  at:
+  - 1890
+  - 2260
+  halign: center
+  size: 14
+- text: FRONT FENDER)
+  at:
+  - 1880
+  - 2280
+  halign: center
+  size: 14
+- text: JC-01
+  at:
+  - 1005
+  - 2310
+  halign: center
+  size: 14
+- text: (REAR LEFT
+  at:
+  - 1000
+  - 2330
+  halign: center
+  size: 14
+- text: FRONT FENDER)
+  at:
+  - 990
+  - 2350
+  halign: center
+  size: 14
+- text: G104
+  at:
+  - 1073
+  - 2380
+  halign: center
+  size: 14
+- text: G201
+  at:
+  - 1205
+  - 2065
+  halign: center
+  size: 14
+- text: (RIGHT SIDE
+  at:
+  - 1205
+  - 2085
+  halign: center
+  size: 14
+- text: OF I/P)
+  at:
+  - 1205
+  - 2103
+  halign: center
+  size: 14
+- text: B85
+  at:
+  - 900
+  - 2228
+  halign: left
+  size: 22
+- text: BRAKE FLUID
+  at:
+  - 880
+  - 2214
+  halign: left
+  size: 14
+- text: LEVEL SENSOR
+  at:
+  - 880
+  - 2232
+  halign: left
+  size: 14
+- text: (LEFT REAR
+  at:
+  - 880
+  - 2252
+  halign: left
+  size: 14
+- text: OF ENGINE
+  at:
+  - 880
+  - 2270
+  halign: left
+  size: 14
+- text: COMPARTMENT)
+  at:
+  - 880
+  - 2288
+  halign: left
+  size: 14
+- text: S186
+  at:
+  - 985
+  - 2495
+  halign: left
+  size: 22
+- text: BRAKE SWITCH
+  at:
+  - 980
+  - 2505
+  halign: left
+  size: 14
+- text: (BELOW CENTER
+  at:
+  - 980
+  - 2523
+  halign: left
+  size: 14
+- text: CONSOLE)
+  at:
+  - 980
+  - 2541
+  halign: left
+  size: 14
+- text: K09
+  at:
+  - 2165
+  - 2245
+  halign: left
+  size: 22
+- text: WASHER FLUID
+  at:
+  - 2145
+  - 2238
+  halign: center
+  size: 14
+- text: LEVEL SENSOR (W/ABS)
+  at:
+  - 2145
+  - 2258
+  halign: center
+  size: 14
+- text: (LEFT FRONT OF ENGINE
+  at:
+  - 2145
+  - 2278
+  halign: center
+  size: 14
+- text: COMPARTMENT)
+  at:
+  - 2145
+  - 2298
+  halign: center
+  size: 14
+- text: B84
+  at:
+  - 2115
+  - 2415
+  halign: left
+  size: 22
+- text: OIL PRESSURE
+  at:
+  - 2060
+  - 2408
+  halign: center
+  size: 14
+- text: SWITCH
+  at:
+  - 2060
+  - 2428
+  halign: center
+  size: 14
+- text: (TOP OF ENGINE)
+  at:
+  - 2060
+  - 2448
+  halign: center
+  size: 14
+- text: B20
+  at:
+  - 2120
+  - 2622
+  halign: left
+  size: 22
+- text: COOLANT TEMPERATURE
+  at:
+  - 2040
+  - 2614
+  halign: center
+  size: 14
+- text: SENSOR
+  at:
+  - 2040
+  - 2634
+  halign: center
+  size: 14
+- text: (TOP OF ENGINE)
+  at:
+  - 2040
+  - 2654
+  halign: center
+  size: 14
+- text: K08
+  at:
+  - 1135
+  - 2766
+  halign: center
+  size: 22
+- text: DAYTIME RUNNING
+  at:
+  - 1150
+  - 2758
+  halign: center
+  size: 14
+- text: LIGHTS (DRL)
+  at:
+  - 1145
+  - 2776
+  halign: center
+  size: 14
+- text: CONTROL MODULE
+  at:
+  - 1160
+  - 2794
+  halign: center
+  size: 14
+- text: (BEHIND LEFT SIDE
+  at:
+  - 1150
+  - 2812
+  halign: center
+  size: 14
+- text: OF I/P)
+  at:
+  - 1130
+  - 2830
+  halign: center
+  size: 13
+- text: T
+  at:
+  - 1330
+  - 2764
+  halign: center
+  size: 22
+- text: IGNITION
+  at:
+  - 1310
+  - 2758
+  halign: center
+  size: 14
+- text: COIL
+  at:
+  - 1310
+  - 2778
+  halign: center
+  size: 14
+- text: K15
+  at:
+  - 1438
+  - 2762
+  halign: center
+  size: 22
+- text: IGNITION
+  at:
+  - 1443
+  - 2758
+  halign: center
+  size: 14
+- text: COIL
+  at:
+  - 1443
+  - 2778
+  halign: center
+  size: 14
+- text: S142
+  at:
+  - 1590
+  - 2760
+  halign: center
+  size: 22
+- text: REAR WINDOW
+  at:
+  - 1640
+  - 2758
+  halign: center
+  size: 14
+- text: DEFROSTER SWITCH
+  at:
+  - 1640
+  - 2778
+  halign: center
+  size: 14
+- text: (LEFT SIDE OF
+  at:
+  - 1640
+  - 2798
+  halign: center
+  size: 14
+- text: I/P)
+  at:
+  - 1640
+  - 2816
+  halign: center
+  size: 14
+- text: TNS RELAY
+  at:
+  - 1445
+  - 2262
+  halign: center
+  size: 14
+- text: (LEFT REAR OF
+  at:
+  - 1445
+  - 2280
+  halign: center
+  size: 14
+- text: ENGINE
+  at:
+  - 1445
+  - 2298
+  halign: center
+  size: 14
+- text: COMPARTMENT)
+  at:
+  - 1445
+  - 2316
+  halign: center
+  size: 14
+- text: STARTING/
+  at:
+  - 900
+  - 778
+  halign: center
+  size: 14
+- text: CHARGING SYSTEM
+  at:
+  - 910
+  - 798
+  halign: center
+  size: 14
+- text: (ALTERNATOR)
+  at:
+  - 910
+  - 818
+  halign: center
+  size: 14
+- text: E32
+  at:
+  - 982
+  - 808
+  halign: center
+  size: 22
+- text: HEADLIGHTS SYSTEM
+  at:
+  - 905
+  - 900
+  halign: center
+  size: 14
+- text: (RETRACTABLE
+  at:
+  - 945
+  - 920
+  halign: center
+  size: 14
+- text: HEADLIGHT
+  at:
+  - 945
+  - 940
+  halign: center
+  size: 14
+- text: ACTUATOR)
+  at:
+  - 935
+  - 960
+  halign: center
+  size: 14
+- text: E18
+  at:
+  - 990
+  - 922
+  halign: center
+  size: 22
+- text: WARNING SYSTEM
+  at:
+  - 915
+  - 1020
+  halign: center
+  size: 14
+- text: E36
+  at:
+  - 980
+  - 1020
+  halign: center
+  size: 22
+- text: STARTING SYSTEM
+  at:
+  - 1570
+  - 770
+  halign: left
+  size: 14
+- text: E32
+  at:
+  - 1530
+  - 770
+  halign: center
+  size: 22
+- text: EXTERIOR LIGHTS
+  at:
+  - 1540
+  - 1262
+  halign: center
+  size: 14
+- text: SYSTEM
+  at:
+  - 1540
+  - 1284
+  halign: center
+  size: 14
+- text: (FLASHER UNIT)
+  at:
+  - 1540
+  - 1322
+  halign: center
+  size: 14
+- text: E16
+  at:
+  - 1540
+  - 1306
+  halign: center
+  size: 22
+- text: HEADLIGHTS SYSTEM
+  at:
+  - 1450
+  - 1594
+  halign: center
+  size: 14
+- text: (LIGHT SWITCH)
+  at:
+  - 1430
+  - 1624
+  halign: center
+  size: 14
+- text: E18
+  at:
+  - 1390
+  - 1614
+  halign: center
+  size: 22
+- text: INTERIOR LIGHTS
+  at:
+  - 1585
+  - 1664
+  halign: center
+  size: 14
+- text: SYSTEM
+  at:
+  - 1560
+  - 1684
+  halign: center
+  size: 14
+- text: (PANEL LIGHT
+  at:
+  - 1585
+  - 1702
+  halign: center
+  size: 14
+- text: CONTROL SWITCH)
+  at:
+  - 1605
+  - 1722
+  halign: center
+  size: 14
+- text: E12
+  at:
+  - 1545
+  - 1716
+  halign: center
+  size: 22
+wires:
+- id: w_1a_yel
+  from: instrument_cluster.p_1a
+  to: fuel_gauge_sender.top
+  color: Y
+  waypoints:
+  - - 1788
+    - 1103
+  - - 1788
+    - 492
+  - - 2187
+    - 492
+  verified: false
+- id: w_1b_ltgrn
+  from: instrument_cluster.p_1b
+  to:
+  - 1030
+  - 1023
+  color: LG
+  waypoints:
+  - - 1072
+    - 1129
+  - - 1072
+    - 1023
+  verified: false
+- id: w_1c_yelblk
+  from: instrument_cluster.p_1c
+  to: splice:sp_yelblk
+  color: Y/B
+  verified: false
+- id: w_yelblk_a81
+  from: splice:sp_yelblk
+  to:
+  - 2107
+  - 757
+  color: Y/B
+  waypoints:
+  - - 1815
+    - 757
+  verified: false
+- id: w_yelblk_dlc
+  from: splice:sp_yelblk
+  to:
+  - 2213
+  - 1314
+  color: Y/B
+  waypoints:
+  - - 1815
+    - 1314
+  verified: false
+- id: w_1d_bluyel_a
+  from: instrument_cluster.p_1d
+  to: splice:sp_1d_top
+  color: L/Y
+  waypoints:
+  - - 1124
+    - 1182
+  verified: false
+- id: w_bf_top
+  from: brake_fluid_sensor.top_right
+  to: splice:sp_1d_top
+  color: L/Y
+  verified: false
+- id: w_1d_bluyel_mid
+  from: splice:sp_1d_top
+  to: splice:sp_1d_low
+  color: L/Y
+  verified: false
+- id: w_bf_blk
+  from: brake_fluid_sensor.bot_right
+  to: splice:sp_b85_gnd
+  color: B
+  verified: false
+- id: w_b85_gnd
+  from: splice:sp_b85_gnd
+  to: ground:G104
+  color: B
+  verified: false
+- id: w_red_upper
+  from: splice:sp_1d_low
+  to: splice:sp_red_brake
+  color: R
+  verified: false
+- id: w_red_brake_sw
+  from: splice:sp_red_brake
+  to: brake_switch.top
+  color: R
+  waypoints:
+  - - 886
+    - 2428
+  verified: false
+- id: w_red_drl
+  from: splice:sp_red_brake
+  to:
+  - 1124
+  - 2650
+  color: R
+  verified: false
+- id: w_drl_bluyel
+  from: splice:sp_1d_low
+  to:
+  - 1150
+  - 2650
+  color: L/Y
+  waypoints:
+  - - 1150
+    - 2163
+  verified: false
+- id: w_1e_brn
+  from: instrument_cluster.p_1e
+  to: splice:sp_brn_1341
+  color: BR
+  waypoints:
+  - - 1788
+    - 1209
+  verified: false
+- id: w_brn_dlc
+  from: splice:sp_brn_1341
+  to:
+  - 2213
+  - 1340
+  color: BR
+  verified: false
+- id: w_sas_red
+  from: splice:sp_brn_1341
+  to:
+  - 2107
+  - 1473
+  color: R
+  waypoints:
+  - - 1788
+    - 1473
+  verified: false
+- id: w_1f_grnblu
+  from: instrument_cluster.p_1f
+  to:
+  - 1030
+  - 917
+  color: G/L
+  waypoints:
+  - - 1151
+    - 1235
+  - - 1151
+    - 917
+  verified: false
+- id: w_1g_whtblk
+  from: instrument_cluster.p_1g
+  to:
+  - 1030
+  - 810
+  color: W/B
+  waypoints:
+  - - 1179
+    - 1262
+  - - 1179
+    - 810
+  verified: false
+- id: w_1h_blkwht
+  from: instrument_cluster.p_1h
+  to: splice:sp_blkwht_bus
+  color: B/W
+  verified: false
+- id: w_1i_blkblu
+  from: instrument_cluster.p_1i
+  to:
+  - 1418
+  - 916
+  color: B/L
+  waypoints:
+  - - 1418
+    - 1315
+  verified: false
+- id: w_1j_blublk
+  from: instrument_cluster.p_1j
+  to: splice:sp_blu_grn
+  color: L/B
+  waypoints:
+  - - 1205
+    - 1342
+  - - 1205
+    - 970
+  verified: false
+- id: w_blu_grn
+  from: splice:sp_blu_grn
+  to:
+  - 2107
+  - 970
+  color: L/G
+  verified: false
+- id: w_1k_bluyel
+  from: instrument_cluster.p_1k
+  to:
+  - 2107
+  - 1765
+  color: L/Y
+  waypoints:
+  - - 1763
+    - 1367
+  - - 1763
+    - 1765
+  verified: false
+- id: w_1l_blu
+  from: instrument_cluster.p_1l
+  to: washer_fluid_sensor.blu
+  color: L
+  waypoints:
+  - - 1735
+    - 1393
+  - - 1735
+    - 2057
+  verified: false
+- id: w_2a_grnblk
+  from: instrument_cluster.p_2a
+  to:
+  - 1522
+  - 1326
+  color: G/B
+  waypoints:
+  - - 1522
+    - 1499
+  verified: false
+- id: w_2b_yelred
+  from: instrument_cluster.p_2b
+  to: oil_pressure_switch.top
+  color: Y/R
+  waypoints:
+  - - 1708
+    - 1526
+  - - 1708
+    - 2348
+  - - 2187
+    - 2348
+  verified: false
+- id: w_2c_grnwht
+  from: instrument_cluster.p_2c
+  to:
+  - 1549
+  - 1326
+  color: G/W
+  waypoints:
+  - - 1549
+    - 1553
+  verified: false
+- id: w_2d_blk
+  from: instrument_cluster.p_2d
+  to: splice:sp_gnd201
+  color: B
+  waypoints:
+  - - 1205
+    - 1579
+  verified: false
+- id: w_2e_redwht
+  from: instrument_cluster.p_2e
+  to:
+  - 1351
+  - 1606
+  color: R/W
+  verified: false
+- id: w_2f_grnred
+  from: instrument_cluster.p_2f
+  to: splice:sp_grnred_1632
+  color: G/R
+  verified: false
+- id: w_audio_1h
+  from: splice:sp_grnred_1632
+  to:
+  - 2107
+  - 1632
+  color: G/R
+  verified: false
+- id: w_2h_redblk
+  from: instrument_cluster.p_2h
+  to:
+  - 1442
+  - 2137
+  color: R/B
+  waypoints:
+  - - 1442
+    - 1685
+  verified: false
+- id: w_2i_red
+  from: instrument_cluster.p_2i
+  to:
+  - 1484
+  - 1712
+  color: R
+  verified: false
+- id: w_2j_blk
+  from: instrument_cluster.p_2j
+  to: splice:sp_gnd201
+  color: B
+  verified: false
+- id: w_gnd_sas
+  from: splice:sp_gnd201
+  to:
+  - 2107
+  - 1526
+  color: B
+  waypoints:
+  - - 1896
+    - 1738
+  - - 1896
+    - 1526
+  verified: false
+- id: w_gnd201
+  from: splice:sp_gnd201
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_2k_blkyel
+  from: instrument_cluster.p_2k
+  to: splice:sp_fuse_blk
+  color: B/Y
+  verified: false
+- id: w_2l_blkblu
+  from: instrument_cluster.p_2l
+  to: coolant_temp_sensor.top
+  color: B/L
+  waypoints:
+  - - 1682
+    - 1792
+  - - 1682
+    - 2561
+  - - 2187
+    - 2561
+  verified: false
+- id: w_3a_blkyel
+  from: instrument_cluster.p_3a
+  to: splice:sp_fuse_blk
+  color: B/Y
+  waypoints:
+  - - 1098
+    - 1898
+  verified: false
+- id: w_3b_blured
+  from: instrument_cluster.p_3b
+  to:
+  - 1629
+  - 2650
+  color: L/R
+  waypoints:
+  - - 1629
+    - 1925
+  verified: false
+- id: w_meter_feed
+  from:
+  - 1098
+  - 545
+  to: meter_fuse.top
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.bottom
+  to: splice:sp_fuse_blk
+  color: B/Y
+  verified: false
+- id: w_stsig_vio
+  from: st_sign_fuse.top
+  to:
+  - 1390
+  - 890
+  color: V
+  waypoints:
+  - - 1390
+    - 553
+  verified: false
+- id: w_stsig_blkred
+  from: st_sign_fuse.bottom
+  to:
+  - 1511
+  - 757
+  color: B/R
+  waypoints:
+  - - 1418
+    - 757
+  verified: false
+- id: w_stsig_blublu
+  from:
+  - 1511
+  - 784
+  to:
+  - 1442
+  - 890
+  color: B/L
+  waypoints:
+  - - 1442
+    - 784
+  verified: false
+- id: w_g404
+  from: ground:G404
+  to: splice:sp_sender_gnd
+  color: B
+  verified: false
+- id: w_sender_gnd
+  from: splice:sp_sender_gnd
+  to: fuel_gauge_sender.bottom
+  color: B
+  waypoints:
+  - - 2187
+    - 651
+  verified: false
+- id: w_grnred_1m
+  from:
+  - 2107
+  - 784
+  to: splice:sp_grnred_996
+  color: G/R
+  waypoints:
+  - - 1841
+    - 784
+  verified: false
+- id: w_grnred_a36
+  from: splice:sp_grnred_996
+  to:
+  - 2107
+  - 996
+  color: G/R
+  verified: false
+- id: w_grnred_a68
+  from: splice:sp_grnred_996
+  to:
+  - 2107
+  - 1182
+  color: G/R
+  waypoints:
+  - - 1868
+    - 1023
+  - - 1868
+    - 1182
+  verified: false
+- id: w_grnred_down
+  from: splice:sp_grnred_996
+  to: splice:sp_grnred_1632
+  color: G/R
+  verified: false
+- id: w_blkwht_top
+  from: splice:sp_blkwht_bus
+  to:
+  - 2107
+  - 1023
+  color: B/W
+  waypoints:
+  - - 1311
+    - 1023
+  verified: false
+- id: w_blkwht_mid
+  from: splice:sp_blkwht_bus
+  to: splice:sp_blkwht_bot
+  color: B/W
+  verified: false
+- id: w_blkwht_box2
+  from: splice:sp_blkwht_bot
+  to:
+  - 1311
+  - 2650
+  color: B/W
+  verified: false
+- id: w_blkwht_box3
+  from: splice:sp_blkwht_bot
+  to:
+  - 1442
+  - 2650
+  color: B/W
+  waypoints:
+  - - 1442
+    - 2428
+  verified: false
+- id: w_z9_blk
+  from: ground:G202
+  to:
+  - 2107
+  - 1871
+  color: B
+  verified: false
+- id: w_washer_blk
+  from: washer_fluid_sensor.blk
+  to: splice:sp_was_gnd
+  color: B
+  verified: false
+- id: w_washer_gnd
+  from: splice:sp_was_gnd
+  to: ground:G104_2
+  color: B
+  verified: false
+- id: w_tach_top_a
+  from: tachometer.p1
+  to: splice:sp_tach_top
+  verified: false
+- id: w_tach_top_b
+  from: splice:sp_tach_top
+  to: instrument_cluster.p_2k
+  waypoints:
+  - - 806
+    - 705
+  - - 806
+    - 1765
+  verified: false
+- id: w_tach_mid
+  from: tachometer.p2
+  to: splice:sp_thick_862
+  waypoints:
+  - - 700
+    - 731
+  verified: false
+- id: w_tach_bot
+  from: tachometer.p3
+  to: instrument_cluster.p_1h
+  waypoints:
+  - - 806
+    - 758
+  - - 806
+    - 1288
+  verified: false
+- id: w_fuel_top
+  from: fuel_gauge.p1
+  to: splice:sp_fuel_top
+  verified: false
+- id: w_fuel_mid
+  from: fuel_gauge.p2
+  to: splice:sp_thick_862
+  verified: false
+- id: w_fuel_bot
+  from: fuel_gauge.p3
+  to: instrument_cluster.p_1a
+  waypoints:
+  - - 806
+    - 889
+  - - 806
+    - 1103
+  verified: false
+- id: w_cool_top
+  from: coolant_gauge.p1
+  to: splice:sp_cool_top
+  verified: false
+- id: w_cool_mid
+  from: coolant_gauge.p2
+  to: splice:sp_thick_995
+  verified: false
+- id: w_cool_bot
+  from: coolant_gauge.p3
+  to: instrument_cluster.p_2l
+  waypoints:
+  - - 806
+    - 1022
+  - - 806
+    - 1792
+  verified: false
+- id: w_oil_top
+  from: oil_gauge.p1
+  to: splice:sp_oil_top
+  verified: false
+- id: w_oil_mid_a
+  from: oil_gauge.p2
+  to: splice:sp_thick_1128
+  verified: false
+- id: w_oil_mid_b
+  from: splice:sp_thick_1128
+  to: instrument_cluster.p_2j
+  waypoints:
+  - - 806
+    - 1128
+  - - 806
+    - 1738
+  verified: false
+- id: w_oil_bot
+  from: oil_gauge.p3
+  to: instrument_cluster.p_2b
+  waypoints:
+  - - 806
+    - 1155
+  - - 806
+    - 1526
+  verified: false
+- id: w_thick_2
+  from: splice:sp_thick_862
+  to: splice:sp_thick_995
+  verified: false
+- id: w_thick_3
+  from: splice:sp_thick_995
+  to: splice:sp_thick_1128
+  verified: false
+- id: w_busa_1
+  from: splice:sp_tach_top
+  to: splice:sp_fuel_top
+  verified: false
+- id: w_busa_2
+  from: splice:sp_fuel_top
+  to: splice:sp_cool_top
+  verified: false
+- id: w_busa_3
+  from: splice:sp_cool_top
+  to: splice:sp_oil_top
+  verified: false
+- id: w_busa_4
+  from: splice:sp_oil_top
+  to: splice:sp_busa_1288
+  verified: false
+- id: w_busa_5
+  from: splice:sp_busa_1288
+  to: splice:sp_busa_1350
+  verified: false
+- id: w_busa_6
+  from: splice:sp_busa_1350
+  to: splice:sp_busa_1367
+  verified: false
+- id: w_busa_7
+  from: splice:sp_busa_1367
+  to: splice:sp_busa_1447
+  verified: false
+- id: w_busa_8
+  from: splice:sp_busa_1447
+  to: splice:sp_busa_1473
+  verified: false
+- id: w_busa_9
+  from: splice:sp_busa_1473
+  to: splice:sp_busa_1553
+  verified: false
+- id: w_busa_10
+  from: splice:sp_busa_1553
+  to: splice:sp_busa_1633
+  verified: false
+- id: w_busa_11
+  from: splice:sp_busa_1633
+  to: splice:sp_busa_1711
+  verified: false
+- id: w_busa_12
+  from: splice:sp_busa_1711
+  to: splice:sp_busa_1791
+  verified: false
+- id: w_defog_top
+  from: l_rear_defog.top
+  to: instrument_cluster.p_3a
+  waypoints:
+  - - 806
+    - 1208
+  - - 806
+    - 1898
+  verified: false
+- id: w_defog_bot
+  from: l_rear_defog.bottom
+  to: instrument_cluster.p_3b
+  waypoints:
+  - - 806
+    - 1261
+  - - 806
+    - 1925
+  verified: false
+- id: w_check_top
+  from: l_check_engine.top
+  to: splice:sp_busa_1288
+  verified: false
+- id: w_check_bot
+  from: l_check_engine.bottom
+  to: instrument_cluster.p_1c
+  waypoints:
+  - - 806
+    - 1341
+  - - 806
+    - 1156
+  verified: false
+- id: w_charge_top_a
+  from: l_charge.top
+  to: splice:sp_res_bot
+  verified: false
+- id: w_res1_left
+  from: r_charge_1.left
+  to: splice:sp_res_mid
+  waypoints:
+  - - 541
+    - 1350
+  verified: false
+- id: w_res2_left
+  from: r_charge_2.left
+  to: splice:sp_res_mid
+  verified: false
+- id: w_res_mid_bot
+  from: splice:sp_res_mid
+  to: splice:sp_res_bot
+  verified: false
+- id: w_res1_right
+  from: r_charge_1.right
+  to: splice:sp_busa_1350
+  verified: false
+- id: w_res2_right
+  from: r_charge_2.right
+  to: splice:sp_busa_1367
+  verified: false
+- id: w_charge_diode_in
+  from: splice:sp_res_bot
+  to: diode_charge.anode
+  verified: false
+- id: w_charge_diode_out
+  from: diode_charge.cathode
+  to: instrument_cluster.p_1g
+  waypoints:
+  - - 806
+    - 1394
+  - - 806
+    - 1262
+  verified: false
+- id: w_charge_bot
+  from: l_charge.bottom
+  to: splice:sp_busa_1447
+  verified: false
+- id: w_abs_top
+  from: l_abs.top
+  to: splice:sp_busa_1473
+  verified: false
+- id: w_abs_bot
+  from: l_abs.bottom
+  to: instrument_cluster.p_1k
+  waypoints:
+  - - 806
+    - 1527
+  - - 806
+    - 1367
+  verified: false
+- id: w_seat_top
+  from: l_seat_belt.top
+  to: splice:sp_busa_1553
+  verified: false
+- id: w_seat_bot
+  from: l_seat_belt.bottom
+  to: instrument_cluster.p_1b
+  waypoints:
+  - - 806
+    - 1606
+  - - 806
+    - 1129
+  verified: false
+- id: w_washer_top
+  from: l_washer.top
+  to: splice:sp_busa_1633
+  verified: false
+- id: w_washer_bot_a
+  from: l_washer.bottom
+  to: r_washer.left
+  verified: false
+- id: w_washer_bot_b
+  from: r_washer.right
+  to: instrument_cluster.p_1l
+  waypoints:
+  - - 806
+    - 1684
+  - - 806
+    - 1393
+  verified: false
+- id: w_airbag_top
+  from: l_airbag.top
+  to: splice:sp_busa_1711
+  verified: false
+- id: w_airbag_bot
+  from: l_airbag.bottom
+  to: instrument_cluster.p_1e
+  waypoints:
+  - - 806
+    - 1764
+  - - 806
+    - 1209
+  verified: false
+- id: w_brake_top
+  from: l_brake.top
+  to: splice:sp_busa_1791
+  verified: false
+- id: w_brake_bot_a
+  from: l_brake.bottom
+  to: splice:sp_brake_bot
+  verified: false
+- id: w_brake_bot_b
+  from: splice:sp_brake_bot
+  to: instrument_cluster.p_1d
+  waypoints:
+  - - 806
+    - 1844
+  - - 806
+    - 1182
+  verified: false
+- id: w_brake_sym_in
+  from: splice:sp_brake_bot
+  to:
+  - 541
+  - 1878
+  verified: false
+- id: w_brake_sym_lead
+  from: splice:sp_brake_res_top
+  to:
+  - 578
+  - 1884
+  waypoints:
+  - - 592
+    - 1870
+  verified: false
+- id: w_brake_sym_bot
+  from:
+  - 563
+  - 1920
+  to: splice:sp_brake_res_bot
+  waypoints:
+  - - 563
+    - 1924
+  verified: false
+- id: w_brake_res_v_top
+  from: r_brake_v.top
+  to: splice:sp_brake_res_top
+  verified: false
+- id: w_brake_res_v_bot
+  from: r_brake_v.bottom
+  to: splice:sp_brake_res_bot
+  verified: false
+- id: w_brake_res_h_in
+  from: r_brake_h.left
+  to: splice:sp_brake_res_bot
+  verified: false
+- id: w_brake_res_h_out
+  from: r_brake_h.right
+  to: instrument_cluster.p_1i
+  waypoints:
+  - - 806
+    - 1924
+  - - 806
+    - 1315
+  verified: false
+- id: w_hold_top
+  from: l_hold.top
+  to:
+  - 510
+  - 1950
+  verified: false
+- id: w_hold_9697
+  from:
+  - 523
+  - 1939
+  to: splice:sp_busa_1791
+  waypoints:
+  - - 754
+    - 1939
+  - - 754
+    - 1791
+  verified: false
+- id: w_hold_95
+  from:
+  - 525
+  - 1975
+  to: splice:sp_busb_1975
+  verified: false
+- id: w_hold_bot
+  from: l_hold.bottom
+  to: instrument_cluster.p_1j
+  waypoints:
+  - - 806
+    - 2003
+  - - 806
+    - 1342
+  verified: false
+- id: w_busb_top
+  from: splice:sp_brake_res_top
+  to: splice:sp_busb_1975
+  waypoints:
+  - - 727
+    - 1870
+  verified: false
+- id: w_busb_1
+  from: splice:sp_busb_1975
+  to: splice:sp_busb_2030
+  verified: false
+- id: w_busb_2
+  from: splice:sp_busb_2030
+  to: splice:sp_busb_2110
+  verified: false
+- id: w_busb_3
+  from: splice:sp_busb_2110
+  to: splice:sp_busb_2190
+  verified: false
+- id: w_busb_4
+  from: splice:sp_busb_2190
+  to: splice:sp_busb_2270
+  verified: false
+- id: w_busb_5
+  from: splice:sp_busb_2270
+  to: splice:sp_busb_2428
+  verified: false
+- id: w_lturn_top
+  from: l_left_turn.top
+  to: splice:sp_busb_2030
+  verified: false
+- id: w_lturn_bot
+  from: l_left_turn.bottom
+  to: instrument_cluster.p_2a
+  waypoints:
+  - - 806
+    - 2083
+  - - 806
+    - 1499
+  verified: false
+- id: w_rturn_top
+  from: l_right_turn.top
+  to: splice:sp_busb_2110
+  verified: false
+- id: w_rturn_bot
+  from: l_right_turn.bottom
+  to: instrument_cluster.p_2c
+  waypoints:
+  - - 806
+    - 2163
+  - - 806
+    - 1553
+  verified: false
+- id: w_retract_top
+  from: l_retract.top
+  to: splice:sp_busb_2190
+  verified: false
+- id: w_retract_bot
+  from: l_retract.bottom
+  to: instrument_cluster.p_1f
+  waypoints:
+  - - 806
+    - 2242
+  - - 806
+    - 1235
+  verified: false
+- id: w_beam_top
+  from: l_beam.top
+  to: splice:sp_busb_2270
+  verified: false
+- id: w_beam_bot
+  from: l_beam.bottom
+  to: instrument_cluster.p_2e
+  waypoints:
+  - - 806
+    - 2322
+  - - 806
+    - 1606
+  verified: false
+- id: w_unused_top
+  from: l_unused.top
+  to: instrument_cluster.p_2h
+  waypoints:
+  - - 806
+    - 2349
+  - - 806
+    - 1685
+  verified: false
+- id: w_unused_bot
+  from: l_unused.bottom
+  to: instrument_cluster.p_2i
+  waypoints:
+  - - 806
+    - 2402
+  - - 806
+    - 1712
+  verified: false
+- id: w_vss_top
+  from: vehicle_speed_sensor.top
+  to: splice:sp_busb_2428
+  waypoints:
+  - - 514
+    - 2428
+  verified: false
+- id: w_vss_2d
+  from: splice:sp_busb_2428
+  to: instrument_cluster.p_2d
+  waypoints:
+  - - 806
+    - 2428
+  - - 806
+    - 1579
+  verified: false
+- id: w_vss_bot
+  from: vehicle_speed_sensor.bottom
+  to: instrument_cluster.p_2f
+  waypoints:
+  - - 514
+    - 2586
+  - - 806
+    - 2586
+  - - 806
+    - 1632
+  verified: false
+omitted:
+- what: Dashed enclosure around METER FUSE (block, left kick panel)
+  where: '[1064,545,1202,617]'
+  why: schema v2 box has no dashed outline style; fuse internal transcribed
+- what: Dashed enclosure around ST SIGN FUSE / MAIN FUSE BLOCK (right rear corner of engine compartment)
+  where: '[1361,546,1517,615]'
+  why: schema v2 box has no dashed outline style; fuse internal transcribed
+- what: Dashed FUEL TANK UNIT / FUEL GAUGE SENDER enclosure
+  where: '[2027,510,2218,616]'
+  why: schema v2 box has no dashed outline style; sender resistor internal transcribed
+- what: Dashed module enclosure A81 (engine control module, behind right seat)
+  where: '[2117,727,2202,815]'
+  why: schema v2 box has no dashed outline style; wires end at pin brace coordinates
+- what: Dashed module enclosure A36 (transmission control module, behind left side of I/P)
+  where: '[2117,939,2202,1052]'
+  why: schema v2 box has no dashed outline style; wires end at pin brace coordinates
+- what: Dashed module enclosure A68 (cruise control module, left kick panel)
+  where: '[2117,1152,2202,1211]'
+  why: schema v2 box has no dashed outline style; wires end at pin brace coordinates
+- what: Dashed module enclosure N19 (SAS module, center of I/P)
+  where: '[2117,1444,2202,1557]'
+  why: schema v2 box has no dashed outline style; wires end at pin brace coordinates
+- what: Dashed module enclosure A29 (audio unit, behind center console)
+  where: '[2117,1602,2202,1663]'
+  why: schema v2 box has no dashed outline style; wires end at pin brace coordinates
+- what: Dashed module enclosure Z9 (ABS control module, behind right seat)
+  where: '[2117,1734,2202,1886]'
+  why: schema v2 box has no dashed outline style; wires end at pin brace coordinates
+- what: Dashed junction-connector boxes JC-03 (with G404), JC-02 (with G202), JC-01 (two occurrences with G104) and their connector braces
+  where: '[1914,624,1974,678], [1851,1843,1911,1897], [1045,2295,1098,2350], [1864,2163,1922,2215]'
+  why: schema v2 has no dashed junction-connector box; grounds and wires transcribed
+- what: Dashed enclosure of DAYTIME RUNNING LIGHTS (DRL) CONTROL MODULE
+  where: '[1094,2651,1181,2737]'
+  why: schema v2 box has no dashed outline style; wires end at brace coordinate
+- what: Dashed enclosure of TNS RELAY
+  where: '[1413,2146,1474,2232]'
+  why: schema v2 box has no dashed outline style; wire ends at brace coordinate
+- what: Dashed enclosure of IGNITION COIL (marked T)
+  where: '[1280,2651,1341,2737]'
+  why: schema v2 box has no dashed outline style; wire ends at brace coordinate
+- what: Dashed enclosure of IGNITION COIL (K15)
+  where: '[1413,2651,1474,2737]'
+  why: schema v2 box has no dashed outline style; wire ends at brace coordinate
+- what: Dashed enclosure of REAR WINDOW DEFROSTER SWITCH (S142)
+  where: '[1600,2651,1661,2737]'
+  why: schema v2 box has no dashed outline style; wire ends at brace coordinate
+- what: Destination/system arrowheads on stub wire ends (starting/charging, headlights, warning, exterior lights, interior lights, starting system)
+  where: arrow tips at [1030,810], [1030,917], [1030,1023], [1522,1326], [1549,1326], [1511,757], [1511,784], [1351,1606], [1484,1712]
+  why: schema offpage symbol requires an integer reference not printed in Mitchell; wires end at bare coordinates with destination text in labels
+- what: 'Internal switch/resistor/ground art of sensor and switch boxes: BRAKE FLUID LEVEL SENSOR B85 (switch, resistor, ground glyph), BRAKE SWITCH S186 (switch blade, ground glyph), OIL PRESSURE SWITCH B84 (switch blade, ground glyph), COOLANT TEMP SENSOR B20 (thermistor, ground glyph), WASHER FLUID LEVEL SENSOR K09 (switch, resistor)'
+  where: inside boxes [831,2003,957,2190], [849,2464,924,2550], [2150,2385,2226,2471], [2166,2597,2207,2684], [2114,2030,2213,2216]
+  why: coil-less mechanical switches/thermistor art cannot be modelled as schema v2 contact (closes_when.coil required) / no sensor type; boxes carry pins
+- what: VEHICLE SPEED SENSOR internal reed-switch blade/contact art (open blade between the two leads)
+  where: inside vehicle_speed_sensor box [491,2458,538,2559], blade gap at y~2506-2518
+  why: coil-less mechanical reed switch not representable as schema v2 contact (requires closes_when.coil); box carries the two pins
+- what: Unidentified circular symbol with horizontal bar, vertical lead and diagonal arrow/dot in BRAKE lamp lower circuit (between brake lamp bottom wire and resistor network)
+  where: circle r~24 at (563,1897), leads to (541,1844) and (594,1870)/(594,1924)
+  why: symbol has no printed caption and no matching schema v2 type; wires end at its boundary
+- what: Model-year alternative bracket (1996-97)/(95) at HOLD lamp (H74) with its two alternative feed lines
+  where: bracket at (515,1950-1975); branches [523,1939]-[754,1939]-[754,1791] joining the brake-lamp top/bus-A wire at the dot (727,1791), and [525,1975]-[727,1975]
+  why: schema v2 cannot express alternative wiring by model year; branches are drawn as separate wires and bracket is omitted
+- what: SHORTING BAR thick curved bars linking the N19 (SAS module) pins 1F/BLK and the Z9 (ABS module) pins AD/AM
+  where: beside N19 box at (2090,1473)-(2107,1526) and beside Z9 box at (2090,1765)-(2107,1871)
+  why: graphic shorting-bar art has no schema v2 element; captions are labels and pins are wire endpoints
+- what: A/T vs M/T alternative wiring bracket on cluster pin 1I (VIO from ST SIGN fuse vs BLK/BLU to starting system)
+  where: bracket at (1418,905); left branch at x=1390, right branch at x=1442
+  why: schema v2 cannot express model alternatives; three wires end at bare bracket coordinates
+- what: 'Alternative printed colour for cluster pin 1I wire: "BLK/BLU OR VIO" (VIO alternative not stored in wire.color)'
+  where: cluster pin list row 1I at y~1315 and external wire w_1i_blkblu
+  why: schema allows one colour per wire; alternative year/model colour
+- what: Harness colour-change connector brace on the BLU/BLK -> BLU/GRN wire between cluster pin 1J and A36 pin 1B (no connector ID printed)
+  where: '{ brace at (1660,970)'
+  why: schema v2 has no inline connector-brace / colour-change element; modelled as splice sp_blu_grn joining two coloured wire segments
+- what: Leader arrows with annotations "A/T" (pointing to 1J wire) and "W/O DRL" (pointing to RED wire x=1124) and model-year / bracket graphics
+  where: '"A/T" arrow at (1014,1344)-(1030,1420); "W/O DRL" arrow at (1124,2265)-(1175,2280)'
+  why: annotation leader arrows are not wires; annotation text transcribed as labels
+- what: Dashed-line style of certain ground/extension wires (BLK dashed runs to G201, JC-01, JC-03)
+  where: dashed segments along x=1205 (1738-2030), x=1073 (2163-2350), y=2189 (1922-2028), y=651 (1975-2107)
+  why: schema v2 wires have no dashed line style; conductors are modelled continuous
+- what: Cluster connector brace symbols (curly braces) beside pin list and at module pins
+  where: x~836-858 (cluster pin list) and module pin braces at x~2107
+  why: graphical connector brace not represented in schema v2; pins are wire endpoints
+- what: Small filled power-feed arrow marker above METER FUSE labelled HOT IN START AND RUN
+  where: (1098,545)
+  why: feed marker symbol not a schema element; label and short bare-ended stub wire transcribed
+unreadable:
+- where: bold reference codes overprinted on cluster lamp captions (H73, H76, H77, H78, H79)
+  note: bold reference-code digits overlap the caption text; readings are best-effort (H73 charge, H76 washer, H77 ABS, H78 air bag lamp, H79 seat belt). H71, H72, H74, H75, H4, H6, H7 and E35 are clear.
+- where: bold reference code overprinted on BEAM IND caption at (420,2299)
+  note: the overprinted code digits are merged with the caption letters; not recoverable as a distinct code (no duplicate guess recorded)
+- where: best-effort overprinted reference codes E14 (data link connector), A29 (audio unit), A59 (meter fuse block), K09 (washer fluid level sensor), T (ignition coil)
+  note: bold reference-code glyphs are heavily overprinted on the captions; labels hold the best readings, recorded here as not fully confirmed
+- where: first word of the METER fuse-block caption at (1208,552) behind bold A59
+  note: caption word (probably FUSE, cf. MAIN FUSE BLOCK) is overprinted by bold A59 and is not legibly separable
+- where: cluster lamp caption line 1 at (425,1727) behind bold reference code H78
+  note: caption word is overprinted by the bold code; only "IND" is clearly legible on line 2; "AIR BAG" is a best reading (partial strokes and SAS module wiring)
+crossings:
+- wires:
+  - w_1a_yel
+  - w_1b_ltgrn
+  at:
+  - 1072
+  - 1103
+- wires:
+  - w_1a_yel
+  - w_1f_grnblu
+  at:
+  - 1151
+  - 1103
+- wires:
+  - w_1a_yel
+  - w_1g_whtblk
+  at:
+  - 1179
+  - 1103
+- wires:
+  - w_1a_yel
+  - w_1i_blkblu
+  at:
+  - 1418
+  - 1103
+- wires:
+  - w_1a_yel
+  - w_1j_blublk
+  at:
+  - 1205
+  - 1103
+- wires:
+  - w_1a_yel
+  - w_blu_grn
+  at:
+  - 1788
+  - 970
+- wires:
+  - w_1a_yel
+  - w_meter_out
+  at:
+  - 1098
+  - 1103
+- wires:
+  - w_1a_yel
+  - w_blkwht_top
+  at:
+  - 1311
+  - 1103
+- wires:
+  - w_1a_yel
+  - w_blkwht_top
+  at:
+  - 1788
+  - 1023
+- wires:
+  - w_1c_yelblk
+  - w_1f_grnblu
+  at:
+  - 1151
+  - 1156
+- wires:
+  - w_1c_yelblk
+  - w_1g_whtblk
+  at:
+  - 1179
+  - 1156
+- wires:
+  - w_1c_yelblk
+  - w_1i_blkblu
+  at:
+  - 1418
+  - 1156
+- wires:
+  - w_1c_yelblk
+  - w_1j_blublk
+  at:
+  - 1205
+  - 1156
+- wires:
+  - w_1c_yelblk
+  - w_meter_out
+  at:
+  - 1098
+  - 1156
+- wires:
+  - w_1c_yelblk
+  - w_blkwht_top
+  at:
+  - 1311
+  - 1156
+- wires:
+  - w_yelblk_a81
+  - w_blu_grn
+  at:
+  - 1815
+  - 970
+- wires:
+  - w_yelblk_a81
+  - w_blkwht_top
+  at:
+  - 1815
+  - 1023
+- wires:
+  - w_yelblk_dlc
+  - w_grnred_down
+  at:
+  - 1841
+  - 1314
+- wires:
+  - w_1d_bluyel_a
+  - w_1e_brn
+  at:
+  - 1124
+  - 1209
+- wires:
+  - w_1d_bluyel_a
+  - w_1f_grnblu
+  at:
+  - 1124
+  - 1235
+- wires:
+  - w_1d_bluyel_a
+  - w_1g_whtblk
+  at:
+  - 1124
+  - 1262
+- wires:
+  - w_1d_bluyel_a
+  - w_1h_blkwht
+  at:
+  - 1124
+  - 1288
+- wires:
+  - w_1d_bluyel_a
+  - w_1i_blkblu
+  at:
+  - 1124
+  - 1315
+- wires:
+  - w_1d_bluyel_a
+  - w_1j_blublk
+  at:
+  - 1124
+  - 1342
+- wires:
+  - w_1d_bluyel_a
+  - w_1k_bluyel
+  at:
+  - 1124
+  - 1367
+- wires:
+  - w_1d_bluyel_a
+  - w_1l_blu
+  at:
+  - 1124
+  - 1393
+- wires:
+  - w_1d_bluyel_a
+  - w_2a_grnblk
+  at:
+  - 1124
+  - 1499
+- wires:
+  - w_1d_bluyel_a
+  - w_2b_yelred
+  at:
+  - 1124
+  - 1526
+- wires:
+  - w_1d_bluyel_a
+  - w_2c_grnwht
+  at:
+  - 1124
+  - 1553
+- wires:
+  - w_1d_bluyel_a
+  - w_2d_blk
+  at:
+  - 1124
+  - 1579
+- wires:
+  - w_1d_bluyel_a
+  - w_2e_redwht
+  at:
+  - 1124
+  - 1606
+- wires:
+  - w_1d_bluyel_a
+  - w_2f_grnred
+  at:
+  - 1124
+  - 1632
+- wires:
+  - w_1d_bluyel_a
+  - w_2h_redblk
+  at:
+  - 1124
+  - 1685
+- wires:
+  - w_1d_bluyel_a
+  - w_2i_red
+  at:
+  - 1124
+  - 1712
+- wires:
+  - w_1d_bluyel_a
+  - w_2j_blk
+  at:
+  - 1124
+  - 1738
+- wires:
+  - w_1d_bluyel_a
+  - w_2l_blkblu
+  at:
+  - 1124
+  - 1792
+- wires:
+  - w_1d_bluyel_a
+  - w_3b_blured
+  at:
+  - 1124
+  - 1925
+- wires:
+  - w_1d_bluyel_a
+  - w_meter_out
+  at:
+  - 1098
+  - 1182
+- wires:
+  - w_1e_brn
+  - w_1f_grnblu
+  at:
+  - 1151
+  - 1209
+- wires:
+  - w_1e_brn
+  - w_1g_whtblk
+  at:
+  - 1179
+  - 1209
+- wires:
+  - w_1e_brn
+  - w_1i_blkblu
+  at:
+  - 1418
+  - 1209
+- wires:
+  - w_1e_brn
+  - w_1j_blublk
+  at:
+  - 1205
+  - 1209
+- wires:
+  - w_1e_brn
+  - w_meter_out
+  at:
+  - 1098
+  - 1209
+- wires:
+  - w_1e_brn
+  - w_blkwht_top
+  at:
+  - 1311
+  - 1209
+- wires:
+  - w_sas_red
+  - w_grnred_down
+  at:
+  - 1841
+  - 1473
+- wires:
+  - w_1f_grnblu
+  - w_meter_out
+  at:
+  - 1098
+  - 1235
+- wires:
+  - w_1f_grnblu
+  - w_meter_out
+  at:
+  - 1098
+  - 917
+- wires:
+  - w_1g_whtblk
+  - w_meter_out
+  at:
+  - 1098
+  - 1262
+- wires:
+  - w_1g_whtblk
+  - w_meter_out
+  at:
+  - 1098
+  - 810
+- wires:
+  - w_1h_blkwht
+  - w_1j_blublk
+  at:
+  - 1205
+  - 1288
+- wires:
+  - w_1h_blkwht
+  - w_meter_out
+  at:
+  - 1098
+  - 1288
+- wires:
+  - w_1i_blkblu
+  - w_1j_blublk
+  at:
+  - 1205
+  - 1315
+- wires:
+  - w_1i_blkblu
+  - w_1j_blublk
+  at:
+  - 1418
+  - 970
+- wires:
+  - w_1i_blkblu
+  - w_meter_out
+  at:
+  - 1098
+  - 1315
+- wires:
+  - w_1i_blkblu
+  - w_blkwht_top
+  at:
+  - 1418
+  - 1023
+- wires:
+  - w_1i_blkblu
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1315
+- wires:
+  - w_1j_blublk
+  - w_meter_out
+  at:
+  - 1098
+  - 1342
+- wires:
+  - w_blu_grn
+  - w_grnred_1m
+  at:
+  - 1841
+  - 970
+- wires:
+  - w_1k_bluyel
+  - w_2a_grnblk
+  at:
+  - 1522
+  - 1367
+- wires:
+  - w_1k_bluyel
+  - w_2c_grnwht
+  at:
+  - 1549
+  - 1367
+- wires:
+  - w_1k_bluyel
+  - w_2f_grnred
+  at:
+  - 1763
+  - 1632
+- wires:
+  - w_1k_bluyel
+  - w_gnd_sas
+  at:
+  - 1763
+  - 1738
+- wires:
+  - w_1k_bluyel
+  - w_meter_out
+  at:
+  - 1098
+  - 1367
+- wires:
+  - w_1k_bluyel
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1367
+- wires:
+  - w_1l_blu
+  - w_2a_grnblk
+  at:
+  - 1522
+  - 1393
+- wires:
+  - w_1l_blu
+  - w_2c_grnwht
+  at:
+  - 1549
+  - 1393
+- wires:
+  - w_1l_blu
+  - w_2f_grnred
+  at:
+  - 1735
+  - 1632
+- wires:
+  - w_1l_blu
+  - w_gnd_sas
+  at:
+  - 1735
+  - 1738
+- wires:
+  - w_1l_blu
+  - w_meter_out
+  at:
+  - 1098
+  - 1393
+- wires:
+  - w_1l_blu
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1393
+- wires:
+  - w_2a_grnblk
+  - w_meter_out
+  at:
+  - 1098
+  - 1499
+- wires:
+  - w_2a_grnblk
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1499
+- wires:
+  - w_2b_yelred
+  - w_2c_grnwht
+  at:
+  - 1549
+  - 1526
+- wires:
+  - w_2b_yelred
+  - w_2f_grnred
+  at:
+  - 1708
+  - 1632
+- wires:
+  - w_2b_yelred
+  - w_gnd_sas
+  at:
+  - 1708
+  - 1738
+- wires:
+  - w_2b_yelred
+  - w_meter_out
+  at:
+  - 1098
+  - 1526
+- wires:
+  - w_2b_yelred
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1526
+- wires:
+  - w_2c_grnwht
+  - w_meter_out
+  at:
+  - 1098
+  - 1553
+- wires:
+  - w_2c_grnwht
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1553
+- wires:
+  - w_2d_blk
+  - w_2e_redwht
+  at:
+  - 1205
+  - 1606
+- wires:
+  - w_2d_blk
+  - w_2f_grnred
+  at:
+  - 1205
+  - 1632
+- wires:
+  - w_2d_blk
+  - w_2h_redblk
+  at:
+  - 1205
+  - 1685
+- wires:
+  - w_2d_blk
+  - w_2i_red
+  at:
+  - 1205
+  - 1712
+- wires:
+  - w_2d_blk
+  - w_meter_out
+  at:
+  - 1098
+  - 1579
+- wires:
+  - w_2e_redwht
+  - w_meter_out
+  at:
+  - 1098
+  - 1606
+- wires:
+  - w_2e_redwht
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1606
+- wires:
+  - w_2f_grnred
+  - w_meter_out
+  at:
+  - 1098
+  - 1632
+- wires:
+  - w_2f_grnred
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1632
+- wires:
+  - w_audio_1h
+  - w_gnd_sas
+  at:
+  - 1896
+  - 1632
+- wires:
+  - w_2h_redblk
+  - w_2i_red
+  at:
+  - 1442
+  - 1712
+- wires:
+  - w_2h_redblk
+  - w_gnd_sas
+  at:
+  - 1442
+  - 1738
+- wires:
+  - w_2h_redblk
+  - w_2l_blkblu
+  at:
+  - 1442
+  - 1792
+- wires:
+  - w_2h_redblk
+  - w_3b_blured
+  at:
+  - 1442
+  - 1925
+- wires:
+  - w_2h_redblk
+  - w_meter_out
+  at:
+  - 1098
+  - 1685
+- wires:
+  - w_2h_redblk
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1685
+- wires:
+  - w_2i_red
+  - w_meter_out
+  at:
+  - 1098
+  - 1712
+- wires:
+  - w_2i_red
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1712
+- wires:
+  - w_2j_blk
+  - w_meter_out
+  at:
+  - 1098
+  - 1738
+- wires:
+  - w_gnd_sas
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1738
+- wires:
+  - w_gnd201
+  - w_2l_blkblu
+  at:
+  - 1205
+  - 1792
+- wires:
+  - w_gnd201
+  - w_3b_blured
+  at:
+  - 1205
+  - 1925
+- wires:
+  - w_2l_blkblu
+  - w_3a_blkyel
+  at:
+  - 1098
+  - 1792
+- wires:
+  - w_2l_blkblu
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1792
+- wires:
+  - w_3b_blured
+  - w_blkwht_mid
+  at:
+  - 1311
+  - 1925
+- wires:
+  - w_grnred_down
+  - w_blkwht_top
+  at:
+  - 1841
+  - 1023
+- wires:
+  - w_tach_mid
+  - w_tach_bot
+  at:
+  - 700
+  - 758
+- wires:
+  - w_tach_mid
+  - w_fuel_top
+  at:
+  - 700
+  - 836
+- wires:
+  - w_tach_bot
+  - w_busa_1
+  at:
+  - 727
+  - 758
+- wires:
+  - w_fuel_bot
+  - w_thick_2
+  at:
+  - 700
+  - 889
+- wires:
+  - w_fuel_bot
+  - w_busa_2
+  at:
+  - 727
+  - 889
+- wires:
+  - w_cool_top
+  - w_thick_2
+  at:
+  - 700
+  - 969
+- wires:
+  - w_cool_bot
+  - w_thick_3
+  at:
+  - 700
+  - 1022
+- wires:
+  - w_cool_bot
+  - w_busa_3
+  at:
+  - 727
+  - 1022
+- wires:
+  - w_oil_top
+  - w_thick_3
+  at:
+  - 700
+  - 1102
+- wires:
+  - w_oil_mid_b
+  - w_busa_4
+  at:
+  - 727
+  - 1128
+- wires:
+  - w_oil_bot
+  - w_busa_4
+  at:
+  - 727
+  - 1155
+- wires:
+  - w_busa_4
+  - w_defog_top
+  at:
+  - 727
+  - 1208
+- wires:
+  - w_busa_4
+  - w_defog_bot
+  at:
+  - 727
+  - 1261
+- wires:
+  - w_busa_5
+  - w_check_bot
+  at:
+  - 727
+  - 1341
+- wires:
+  - w_busa_7
+  - w_charge_diode_out
+  at:
+  - 727
+  - 1394
+- wires:
+  - w_busa_9
+  - w_abs_bot
+  at:
+  - 727
+  - 1527
+- wires:
+  - w_busa_10
+  - w_seat_bot
+  at:
+  - 727
+  - 1606
+- wires:
+  - w_busa_11
+  - w_washer_bot_b
+  at:
+  - 727
+  - 1684
+- wires:
+  - w_busa_12
+  - w_airbag_bot
+  at:
+  - 727
+  - 1764
+- wires:
+  - w_brake_bot_b
+  - w_hold_9697
+  at:
+  - 754
+  - 1844
+- wires:
+  - w_brake_res_h_out
+  - w_hold_9697
+  at:
+  - 754
+  - 1924
+- wires:
+  - w_brake_res_h_out
+  - w_busb_top
+  at:
+  - 727
+  - 1924
+- wires:
+  - w_hold_9697
+  - w_busb_top
+  at:
+  - 727
+  - 1939
+- wires:
+  - w_hold_bot
+  - w_busb_1
+  at:
+  - 727
+  - 2003
+- wires:
+  - w_busb_2
+  - w_lturn_bot
+  at:
+  - 727
+  - 2083
+- wires:
+  - w_busb_3
+  - w_rturn_bot
+  at:
+  - 727
+  - 2163
+- wires:
+  - w_busb_4
+  - w_retract_bot
+  at:
+  - 727
+  - 2242
+- wires:
+  - w_busb_5
+  - w_beam_bot
+  at:
+  - 727
+  - 2322
+- wires:
+  - w_busb_5
+  - w_unused_top
+  at:
+  - 727
+  - 2349
+- wires:
+  - w_busb_5
+  - w_unused_bot
+  at:
+  - 727
+  - 2402
+- wires:
+  - w_grnred_a68
+  - w_blkwht_top
+  at:
+  - 1868
+  - 1023

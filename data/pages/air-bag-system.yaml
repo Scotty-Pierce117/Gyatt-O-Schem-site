@@ -1,0 +1,573 @@
+schema: 2
+page:
+  id: air-bag-system
+  title: Air Bag System
+  source_page: 3415
+  image_size:
+  - 2050
+  - 1536
+  status: partial
+  verified: false
+splices:
+- id: sp1
+  at:
+  - 1742
+  - 386
+  radius: 8
+- id: sp2
+  at:
+  - 1869
+  - 934
+  radius: 8
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 26
+  - 45
+  - 158
+  - 113
+  pins:
+    neg:
+    - 56
+    - 97
+    pos:
+    - 130
+    - 97
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1192
+  - 186
+  - 1449
+  - 313
+  pins:
+    b1:
+    - 1362
+    - 216
+    ig1:
+    - 1343
+    - 296
+- id: sas_unit
+  type: box
+  name: SAS UNIT
+  label_position: none
+  box:
+  - 1074
+  - 675
+  - 1642
+  - 1516
+- id: clock_spring
+  type: box
+  name: CLOCK SPRING
+  label_lines:
+  - CLOCK
+  - SPRING
+  label_position: right
+  box:
+  - 378
+  - 1175
+  - 691
+  - 1223
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 629
+    - 97
+    right:
+    - 723
+    - 97
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    left:
+    - 1816
+    - 201
+    right:
+    - 1878
+    - 201
+- id: engine_fuse
+  type: fuse
+  name: ENGINE
+  rating: 15A
+  pins:
+    left:
+    - 1816
+    - 386
+    right:
+    - 1878
+    - 386
+- id: driver_airbag
+  type: resistor
+  pins:
+    left:
+    - 512
+    - 1385
+    right:
+    - 556
+    - 1385
+- id: passenger_airbag
+  type: resistor
+  pins:
+    left:
+    - 1336
+    - 1385
+    right:
+    - 1378
+    - 1385
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 470
+  - 97
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 881
+  - 97
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1362
+  - 164
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1343
+  - 330
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1670
+  - 386
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 2025
+  - 201
+  boxed: true
+- id: S-01a
+  label: S-01
+  axis: v
+  at:
+  - 408
+  - 566
+- id: S-01b
+  label: S-01
+  axis: v
+  at:
+  - 408
+  - 751
+- id: S-04
+  axis: v
+  at:
+  - 408
+  - 1063
+- id: S-02
+  axis: v
+  at:
+  - 408
+  - 1340
+- id: S-03
+  axis: v
+  at:
+  - 1230
+  - 1340
+- id: X-33
+  axis: v
+  at:
+  - 1869
+  - 880
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 55
+    - 1456
+    right:
+    - 89
+    - 1482
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 674
+  - 35
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1842
+  - 461
+  halign: center
+- text: SAS UNIT
+  at:
+  - 1575
+  - 654
+  halign: center
+- text: FEDERAL AND CALIFORNIA
+  at:
+  - 1366
+  - 1518
+  halign: center
+- text: DRIVER-SIDE
+  at:
+  - 506
+  - 1427
+  halign: center
+- text: AIR BAG MODULE
+  at:
+  - 534
+  - 1453
+  halign: center
+- text: PASSENGER-SIDE
+  at:
+  - 1356
+  - 1427
+  halign: center
+- text: AIR BAG MODULE
+  at:
+  - 1356
+  - 1453
+  halign: center
+- text: D
+  at:
+  - 1238
+  - 207
+  halign: center
+- text: B2
+  at:
+  - 1281
+  - 215
+  halign: center
+- text: C
+  at:
+  - 1342
+  - 204
+  halign: center
+- text: B1
+  at:
+  - 1386
+  - 214
+  halign: center
+- text: ST
+  at:
+  - 1209
+  - 242
+  halign: center
+- text: 'OFF'
+  at:
+  - 1423
+  - 238
+  halign: center
+- text: 'OFF'
+  at:
+  - 1297
+  - 276
+  halign: center
+- text: IG2
+  at:
+  - 1235
+  - 296
+  halign: center
+- text: IG1
+  at:
+  - 1369
+  - 297
+  halign: center
+- text: ACC
+  at:
+  - 1418
+  - 296
+  halign: center
+- text: Y
+  at:
+  - 408
+  - 611
+  halign: center
+- text: V
+  at:
+  - 1047
+  - 611
+  halign: center
+- text: O
+  at:
+  - 407
+  - 703
+  halign: center
+- text: M
+  at:
+  - 662
+  - 703
+  halign: center
+- text: K
+  at:
+  - 1230
+  - 703
+  halign: center
+- text: I
+  at:
+  - 1485
+  - 703
+  halign: center
+- text: Q
+  at:
+  - 1869
+  - 703
+  halign: center
+- text: '55'
+  at:
+  - 1869
+  - 1136
+  halign: center
+- text: DATA LINK
+  at:
+  - 1861
+  - 1181
+  halign: center
+- text: CONNECTOR
+  at:
+  - 1851
+  - 1204
+  halign: center
+- text: (SECTION U)
+  at:
+  - 1869
+  - 1237
+  halign: center
+- text: 1C
+  at:
+  - 1913
+  - 862
+  halign: center
+- text: 2C
+  at:
+  - 1910
+  - 908
+  halign: center
+wires:
+- id: w_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w1
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w2
+  from: main_fuse.right
+  to: ignition_switch.b1
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1362
+    - 97
+  verified: false
+- id: w3
+  from: ignition_switch.ig1
+  to: splice:sp1
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  - X-04a
+  waypoints:
+  - - 1343
+    - 386
+  verified: false
+- id: w_meter_in
+  from: splice:sp1
+  to: meter_fuse.left
+  waypoints:
+  - - 1742
+    - 201
+  verified: false
+- id: w_engine_in
+  from: splice:sp1
+  to: engine_fuse.left
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.right
+  to:
+  - 2049
+  - 201
+  connectors:
+  - X-04b
+  verified: false
+- id: w_engine_out
+  from: engine_fuse.right
+  to:
+  - 2049
+  - 386
+  connectors:
+  - X-04b
+  verified: false
+- id: w_y_loop
+  from:
+  - 408
+  - 583
+  to:
+  - 1047
+  - 583
+  waypoints:
+  - - 408
+    - 405
+  - - 1047
+    - 405
+  color: Y
+  zones:
+  - zone: F
+  connectors:
+  - S-01a
+  verified: false
+- id: w_gw
+  from:
+  - 408
+  - 731
+  to: driver_airbag.left
+  waypoints:
+  - - 408
+    - 1385
+  color: G/W
+  zones:
+  - zone: F
+  connectors:
+  - S-01b
+  - S-04
+  - S-02
+  verified: false
+- id: w_g
+  from:
+  - 662
+  - 731
+  to: driver_airbag.right
+  waypoints:
+  - - 662
+    - 1385
+  color: G
+  zones:
+  - zone: F
+  connectors:
+  - S-01b
+  - S-04
+  - S-02
+  verified: false
+- id: w_rb
+  from:
+  - 1230
+  - 731
+  to: passenger_airbag.left
+  waypoints:
+  - - 1230
+    - 1385
+  color: R/B
+  zones:
+  - zone: F
+  connectors:
+  - S-01b
+  - S-03
+  verified: false
+- id: w_r
+  from:
+  - 1485
+  - 731
+  to: passenger_airbag.right
+  waypoints:
+  - - 1485
+    - 1385
+  color: R
+  zones:
+  - zone: F
+  connectors:
+  - S-01b
+  - S-03
+  verified: false
+- id: w_br_top
+  from:
+  - 1869
+  - 731
+  to: splice:sp2
+  color: BR
+  zones:
+  - zone: F
+  connectors:
+  - S-01b
+  - X-33
+  verified: false
+- id: w_br_right
+  from: splice:sp2
+  to:
+  - 2049
+  - 934
+  verified: false
+- id: w_br_dlc
+  from: splice:sp2
+  to:
+  - 1869
+  - 1114
+  color: BR
+  zones:
+  - zone: F
+  verified: false
+- id: w_bus
+  from: ground:G.right
+  to:
+  - 2049
+  - 1482
+  verified: false
+crossings: []
+unreadable: []
+omitted:
+- what: 'Everything to the right of the clipped right edge (x >= 2050): the continuation of the METER (y 201) and ENGINE (y 386) fuse-block output wires beyond X-04b, the right part of the boxed X-04b label frame, the right continuation of the S-01 heavy bracket (rails y 583 and y 731) and any further S-01 pins / connector outline, the right continuation of the BR branch from splice sp2 (y 934), the right continuation of the bottom ground bus (y 1482), and any further components, captions, connections or off-page destinations on that side.'
+  where: right edge x=2049/2050, full height; ink touches the right edge at y 201, 386, 413-447 (X-04b box), 583, 731, 934 and 1482
+  why: source image clipped at right edge — not reconstructed (clipped-source policy)
+- what: 'Heavy-line S-01 connector body bracket (top rail y~583 x 212-2049, bottom rail y~731 x 212-2049, left closed end x~214 joining the two rails) and seven lettered pin circles attached to it: Y (408,611), V (1047,611), O (407,703), M (662,703), K (1230,703), I (1485,703), Q (1869,703). The pin letters are transcribed in `labels`; the seven wires start/end at bare coordinates on the bracket where they meet the circle pins.'
+  where: x 212-2049, y 580-735 (the bracket is cut off at the right edge)
+  why: schema v2 has no connector-body outline or connector pin-circle element; connector entries carry only one `at` coordinate and a `boxed` flag
+- what: 'IGNITION SWITCH internal mechanical multi-position contact symbol: B2 arm from node (1259,216) to OFF contact (1306,256), C/B1 arm from node (1362,216) to OFF contact (1409,256), ST stub circle (1213,256) on the left border, IG2 terminal circle (1259,280) with stub to the bottom border, middle contact circle (1326,242) wired down/right to the IG1 junction dot (1343,296), ACC contact circle (1393,274) with arm from (1352,246) and stub to the bottom border, plus the dashed wiper arcs. Terminal/position captions D, B2, C, B1, ST, OFF (x2), IG2, IG1, ACC are in `labels`; only the two externally wired terminals (C/B1 = pin b1, IG1 = pin ig1) are modelled as pins.'
+  where: inside component ignition_switch, box [1192, 186, 1449, 313]
+  why: schema v2 has no coil-less mechanical / multi-position switch element; `contact` internals require closes_when.coil
+- what: 'Two current-flow arrows (up-pointing arrows drawn beside wires per the manual''s ''Current symbol''): one beside the G/W wire at x~389, y 957-1005; one beside the R/B wire at x~1211, y 1122-1169'
+  where: beside wires w_gw (left of x=408) and w_rb (left of x=1230)
+  why: schema v2 has no free-standing arrow annotation primitive
+- what: 'Downstream colour codes printed on the two driver-side squib wires after connector S-04 (one colour per wire; connectors do not split a wire): left wire R (printed at y~1118 and again y~1266) and right wire GY (printed at y~1116 and again y~1266); the upstream colours G/W and G are recorded on w_gw and w_g'
+  where: wires w_gw (x~408, y 1075-1385) and w_g (x~662, y 1075-1385), above and below the clock spring box
+  why: schema v2 wire.color holds one colour code per wire and connectors do not split a wire (same convention as power-windows); the lower codes are also printed without a zone symbol
+- what: 'Downward off-page reference 55 (DATA LINK CONNECTOR, SECTION U): filled downward arrowhead (base y~1071, tip y~1114), numbered circle 55 (centre 1869,1136) and the three caption lines; the wire w_br_dlc ends at a bare coordinate at the arrow tip, and the circle number and captions are in `labels`'
+  where: x~1846-1948, y 1071-1250, right-hand side
+  why: schema v2 offpage.direction allows only left|right; this arrow points down
+- what: 'Dashed connector-body link lines between chevron groups (pairs of dashed lines): S-01a top at y~564 and y~574 (from x~420 to the clipped right edge); S-01b bottom at y~748 and y~757; S-04 at y~1052 and y~1060; S-02 at y~1328 and y~1336; S-03 at y~1328 and y~1336; and vertical dashed link lines for X-04b at x~2016 and x~2025 (between y~220 and y~370)'
+  where: beside the chevron groups of connectors S-01, S-04, S-02, S-03 and X-04b
+  why: schema v2 has no connector-link line element; each connector occurrence is one entry at one chevron position

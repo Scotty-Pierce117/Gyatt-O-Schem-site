@@ -1,0 +1,444 @@
+schema: 2
+page:
+  id: ground-points
+  title: Ground Points
+  source_page: 3413
+  image_size:
+  - 2050
+  - 1216
+  status: partial
+  verified: false
+splices:
+- id: sp_1a
+  at:
+  - 1009
+  - 97
+  radius: 7
+- id: sp_1b
+  at:
+  - 1009
+  - 142
+  radius: 7
+- id: sp_1c
+  at:
+  - 1009
+  - 188
+  radius: 7
+- id: sp_top1
+  at:
+  - 733
+  - 234
+  radius: 7
+- id: sp_2a
+  at:
+  - 1009
+  - 371
+  radius: 7
+- id: sp_2b
+  at:
+  - 1009
+  - 417
+  radius: 7
+- id: sp_2c
+  at:
+  - 1009
+  - 463
+  radius: 7
+- id: sp_3
+  at:
+  - 733
+  - 693
+  radius: 7
+connectors:
+- id: JC-01
+  axis: h
+  at:
+  - 965
+  - 142
+- id: JC-02
+  axis: h
+  at:
+  - 965
+  - 417
+- id: X-15
+  axis: v
+  at:
+  - 733
+  - 1014
+  boxed: true
+grounds:
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 1122
+  - 142
+  radius: 23
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 1122
+  - 416
+  radius: 23
+- id: '3'
+  kind: point
+  number: 3
+  at:
+  - 1122
+  - 601
+  radius: 23
+- id: 3b
+  kind: point
+  number: 3
+  at:
+  - 1122
+  - 646
+  radius: 23
+- id: '4'
+  kind: point
+  number: 4
+  at:
+  - 1122
+  - 784
+  radius: 23
+- id: 4b
+  kind: point
+  number: 4
+  at:
+  - 1122
+  - 830
+  radius: 23
+- id: '5'
+  kind: point
+  number: 5
+  at:
+  - 1122
+  - 943
+  radius: 23
+- id: '6'
+  kind: point
+  number: 6
+  at:
+  - 1122
+  - 1057
+  radius: 23
+labels:
+- text: TO
+  at:
+  - 5
+  - 588
+  size: 16
+  halign: left
+- text: EACH
+  at:
+  - 5
+  - 615
+  size: 16
+  halign: left
+- text: UNIT
+  at:
+  - 5
+  - 643
+  size: 16
+  halign: left
+- text: WITH ABS
+  at:
+  - 285
+  - 340
+  size: 16
+  halign: left
+- text: FRONT
+  at:
+  - 1247
+  - 490
+  size: 16
+  halign: left
+- text: HARNESS
+  at:
+  - 1247
+  - 519
+  size: 16
+  halign: left
+- text: INJECTION
+  at:
+  - 1249
+  - 1084
+  size: 16
+  halign: left
+- text: HARNESS
+  at:
+  - 1249
+  - 1113
+  size: 16
+  halign: left
+- text: TO
+  at:
+  - 1465
+  - 197
+  size: 16
+  halign: left
+- text: EACH
+  at:
+  - 1465
+  - 226
+  size: 16
+  halign: left
+- text: UNIT
+  at:
+  - 1465
+  - 255
+  size: 16
+  halign: left
+wires:
+- id: w1_1
+  from:
+  - 140
+  - 51
+  to: splice:sp_1a
+  waypoints:
+  - - 1009
+    - 51
+  color: B
+  connectors:
+  - JC-01
+  verified: false
+- id: w1_2
+  from:
+  - 140
+  - 97
+  to: splice:sp_1a
+  color: B
+  connectors:
+  - JC-01
+  verified: false
+- id: w1_3
+  from:
+  - 140
+  - 142
+  to: splice:sp_1b
+  color: B
+  connectors:
+  - JC-01
+  verified: false
+- id: w1_4
+  from:
+  - 140
+  - 188
+  to: splice:sp_1c
+  color: B
+  connectors:
+  - JC-01
+  verified: false
+- id: w1_5
+  from:
+  - 140
+  - 234
+  to: splice:sp_top1
+  color: B
+  verified: false
+- id: w1_5b
+  from: splice:sp_top1
+  to: splice:sp_1c
+  waypoints:
+  - - 1009
+    - 234
+  color: B
+  connectors:
+  - JC-01
+  verified: false
+- id: w_bus1_ab
+  from: splice:sp_1a
+  to: splice:sp_1b
+  verified: false
+- id: w_bus1_bc
+  from: splice:sp_1b
+  to: splice:sp_1c
+  verified: false
+- id: w_g1
+  from: splice:sp_1b
+  to: ground:1
+  verified: false
+- id: w_branch1
+  from: splice:sp_top1
+  to: splice:sp_2a
+  waypoints:
+  - - 733
+    - 326
+  - - 1009
+    - 326
+  color: B
+  connectors:
+  - JC-02
+  verified: false
+- id: w2_1
+  from:
+  - 140
+  - 371
+  to: splice:sp_2a
+  color: B
+  connectors:
+  - JC-02
+  verified: false
+- id: w2_2
+  from:
+  - 140
+  - 417
+  to: splice:sp_2b
+  color: B
+  connectors:
+  - JC-02
+  verified: false
+- id: w2_3
+  from:
+  - 140
+  - 463
+  to: splice:sp_2c
+  color: B
+  connectors:
+  - JC-02
+  verified: false
+- id: w2_4
+  from:
+  - 140
+  - 509
+  to: splice:sp_2c
+  waypoints:
+  - - 1009
+    - 509
+  color: B
+  connectors:
+  - JC-02
+  verified: false
+- id: w_bus2_ab
+  from: splice:sp_2a
+  to: splice:sp_2b
+  verified: false
+- id: w_bus2_bc
+  from: splice:sp_2b
+  to: splice:sp_2c
+  verified: false
+- id: w_g2
+  from: splice:sp_2b
+  to: ground:2
+  verified: false
+- id: w3_1
+  from:
+  - 140
+  - 602
+  to: ground:3
+  color: B/LG
+  verified: false
+- id: w3_2
+  from:
+  - 140
+  - 647
+  to: ground:3b
+  color: B
+  verified: false
+- id: w3_3
+  from:
+  - 140
+  - 693
+  to: splice:sp_3
+  color: B
+  verified: false
+- id: w3_3b
+  from: splice:sp_3
+  to: ground:3b
+  waypoints:
+  - - 1056
+    - 693
+  color: B
+  verified: false
+- id: w3_branch
+  from: splice:sp_3
+  to: ground:6
+  waypoints:
+  - - 733
+    - 1057
+  color: B
+  connectors:
+  - X-15
+  verified: false
+- id: w4_1
+  from:
+  - 140
+  - 785
+  to: ground:4
+  color: B
+  verified: false
+- id: w4_2
+  from:
+  - 140
+  - 830
+  to: ground:4b
+  color: B
+  verified: false
+- id: w5
+  from:
+  - 140
+  - 945
+  to: ground:5
+  color: B
+  verified: false
+- id: w6_2
+  from:
+  - 140
+  - 1106
+  to: ground:6
+  waypoints:
+  - - 1054
+    - 1105
+  color: B
+  verified: false
+- id: w_r1
+  from:
+  - 1599
+  - 51
+  to:
+  - 2049
+  - 51
+  color: B
+  verified: false
+- id: w_r2
+  from:
+  - 1599
+  - 256
+  to:
+  - 2049
+  - 256
+  color: B
+  verified: false
+crossings:
+- wires:
+  - w3_branch
+  - w4_1
+  at:
+  - 733
+  - 785
+- wires:
+  - w3_branch
+  - w4_2
+  at:
+  - 733
+  - 830
+- wires:
+  - w3_branch
+  - w5
+  at:
+  - 733
+  - 945
+omitted:
+- what: 'Right-hand harness continuation beyond the image edge: far ends/destinations of the two horizontal B wires (y~51 and y~256) and the right side of the right-hand harness outline'
+  where: right edge x >= 2049, right-hand harness region x 1545-2049, y 15-430
+  why: source image clipped at right edge
+- what: 'Harness outline brackets: left harness outline (left vertical x~85 y 39-1188, angled corners, right boundary x~1236 y 37-1184 with inward notch to ~(1209,977) separating FRONT HARNESS from INJECTION HARNESS) and right harness left bracket (vertical x~1545 y 39-407 with angled corner segments)'
+  where: left harness outline x 85-1236, y 15-1209; right harness bracket x 1545-1580, y 15-430
+  why: schema v2 has no harness-outline/bracket element; harness names are transcribed under labels
+- what: Curved leader line/arrow from the WITH ABS annotation down to the top wire of the point-2 group
+  where: x 212-276, y 336-372; arrow tip touches the y~371 wire at x~213
+  why: annotation leader arrow is not representable in schema v2; the WITH ABS text is transcribed as a label
+- what: Dashed vertical connector-body link lines between the chevron pairs of multi-wire connectors JC-01 (x~967, y 51-234) and JC-02 (x~967, y 326-509)
+  where: x~967, y 51-234 and y 326-509
+  why: schema connector occurrences carry a single `at` point and no connector-body/dashed-link geometry

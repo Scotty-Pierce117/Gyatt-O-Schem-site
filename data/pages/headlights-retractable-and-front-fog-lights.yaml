@@ -1,0 +1,1532 @@
+schema: 2
+page:
+  id: headlights-retractable-and-front-fog-lights
+  title: Headlights, Retractable Headlight System, Front Fog Lights (Option)
+  source_page: 3430
+  image_size:
+  - 2050
+  - 1520
+  status: partial
+  verified: false
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  label_position: none
+  box:
+  - 20
+  - 46
+  - 153
+  - 113
+  pins:
+    neg:
+    - 50
+    - 113
+    pos:
+    - 124
+    - 113
+- id: headlight_relay
+  type: box
+  name: HEADLIGHT RELAY
+  label_lines:
+  - HEADLIGHT
+  - RELAY
+  label_position: right
+  box:
+  - 256
+  - 449
+  - 467
+  - 543
+- id: headlight_switch
+  type: box
+  name: HEADLIGHT SWITCH
+  label_lines:
+  - HEADLIGHT
+  - SWITCH
+  label_position: right
+  box:
+  - 76
+  - 762
+  - 686
+  - 982
+  pins:
+    rl:
+    - 115
+    - 762
+    wb:
+    - 298
+    - 762
+    ly:
+    - 423
+    - 762
+    lg:
+    - 527
+    - 762
+    hi:
+    - 225
+    - 982
+    lo:
+    - 320
+    - 982
+    d_out:
+    - 527
+    - 982
+- id: tns_relay
+  type: box
+  name: TNS RELAY
+  label_lines:
+  - TNS
+  - RELAY
+  label_position: right
+  box:
+  - 751
+  - 760
+  - 964
+  - 877
+- id: lh_headlight
+  type: box
+  name: HEADLIGHTS LH
+  label_position: none
+  box:
+  - 169
+  - 1207
+  - 378
+  - 1320
+- id: rh_headlight
+  type: box
+  name: HEADLIGHTS RH
+  label_position: none
+  box:
+  - 618
+  - 1206
+  - 826
+  - 1319
+- id: front_fog_switch
+  type: box
+  name: FRONT FOG LIGHT SWITCH
+  label_lines:
+  - FRONT
+  - FOG
+  - LIGHT
+  - SWITCH
+  label_position: none
+  box:
+  - 1167
+  - 1129
+  - 1260
+  - 1175
+  pins:
+    left:
+    - 1186
+    - 1152
+    right:
+    - 1241
+    - 1152
+- id: clipped_module
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 1889
+  - 390
+  - 2050
+  - 613
+  pins:
+    wb_in:
+    - 1931
+    - 390
+    rl_in:
+    - 2023
+    - 390
+    rw_out:
+    - 1931
+    - 613
+    b_out:
+    - 2023
+    - 613
+- id: module_inner
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 1978
+  - 473
+  - 2050
+  - 560
+  pins:
+    top_left:
+    - 1999
+    - 473
+    top_right:
+    - 2023
+    - 473
+    bottom_left:
+    - 1999
+    - 560
+    bottom_right:
+    - 2023
+    - 560
+internals:
+- id: retractor_fuse
+  type: fuse
+  name: RETRACTOR
+  rating: 30A
+  pins:
+    left:
+    - 425
+    - 50
+    right:
+    - 518
+    - 50
+- id: head_fuse
+  type: fuse
+  name: HEAD
+  rating: 30A
+  pins:
+    left:
+    - 425
+    - 142
+    right:
+    - 518
+    - 142
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 425
+    - 234
+    right:
+    - 518
+    - 234
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 572
+    - 234
+    right:
+    - 666
+    - 234
+- id: tail_fuse
+  type: fuse
+  name: TAIL
+  rating: 15A
+  pins:
+    top:
+    - 921
+    - 440
+    bottom:
+    - 921
+    - 500
+- id: headlight_relay_coil
+  type: coil
+  part_of: headlight_relay
+  pins:
+    top:
+    - 423
+    - 465
+    bottom:
+    - 423
+    - 523
+- id: headlight_relay_contact
+  type: contact
+  part_of: headlight_relay
+  pins:
+    in:
+    - 298
+    - 466
+    out:
+    - 298
+    - 517
+  state: open
+  closes_when:
+    coil: headlight_relay_coil
+    state: energized
+- id: tns_relay_coil
+  type: coil
+  part_of: tns_relay
+  pins:
+    top:
+    - 842
+    - 770
+    bottom:
+    - 842
+    - 840
+- id: tns_relay_contact
+  type: contact
+  part_of: tns_relay
+  pins:
+    in:
+    - 921
+    - 778
+    out:
+    - 921
+    - 832
+  state: open
+  closes_when:
+    coil: tns_relay_coil
+    state: energized
+- id: lh_lamp
+  type: lamp
+  part_of: lh_headlight
+  name: HEADLIGHTS LH
+  rating: 60W/40W
+  pins:
+    rw:
+    - 226
+    - 1228
+    rb:
+    - 322
+    - 1228
+    bottom:
+    - 275
+    - 1300
+- id: rh_lamp
+  type: lamp
+  part_of: rh_headlight
+  name: HEADLIGHTS RH
+  rating: 60W/40W
+  pins:
+    rb:
+    - 675
+    - 1228
+    rw:
+    - 771
+    - 1228
+    bottom:
+    - 722
+    - 1300
+- id: fog_lamp_lh
+  type: lamp
+  name: FRONT FOG LIGHT LH
+  pins:
+    top:
+    - 1655
+    - 1331
+    bottom:
+    - 1655
+    - 1393
+- id: fog_lamp_rh
+  type: lamp
+  name: FRONT FOG LIGHT RH
+  pins:
+    top:
+    - 1765
+    - 1331
+    bottom:
+    - 1765
+    - 1393
+- id: d1
+  type: diode
+  part_of: clipped_module
+  pins:
+    anode:
+    - 1931
+    - 412
+    cathode:
+    - 1931
+    - 427
+- id: d2
+  type: diode
+  part_of: clipped_module
+  pins:
+    cathode:
+    - 1931
+    - 515
+    anode:
+    - 1931
+    - 533
+- id: d3
+  type: diode
+  part_of: clipped_module
+  pins:
+    anode:
+    - 1950
+    - 587
+    cathode:
+    - 1976
+    - 587
+connectors:
+- id: X-01a
+  label: X-01
+  axis: h
+  at:
+  - 368
+  - 50
+  boxed: true
+- id: X-01b
+  label: X-01
+  axis: h
+  at:
+  - 716
+  - 50
+  boxed: true
+- id: X-02
+  axis: h
+  at:
+  - 368
+  - 142
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 716
+  - 234
+  boxed: true
+- id: X-08
+  axis: h
+  at:
+  - 882
+  - 50
+  boxed: true
+- id: X-10
+  axis: h
+  at:
+  - 882
+  - 142
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: v
+  at:
+  - 921
+  - 393
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: v
+  at:
+  - 921
+  - 547
+  boxed: true
+- id: X-21
+  axis: v
+  at:
+  - 1177
+  - 652
+  boxed: true
+- id: X-20a
+  label: X-20
+  axis: h
+  at:
+  - 938
+  - 1152
+  boxed: true
+- id: X-20b
+  label: X-20
+  axis: h
+  at:
+  - 1492
+  - 1152
+  boxed: true
+- id: E-03a
+  label: E-03
+  axis: v
+  at:
+  - 423
+  - 430
+- id: E-03b
+  label: E-03
+  axis: v
+  at:
+  - 423
+  - 561
+- id: D-03a
+  label: D-03
+  axis: v
+  at:
+  - 528
+  - 745
+- id: D-03b
+  label: D-03
+  axis: v
+  at:
+  - 528
+  - 1008
+- id: E-06a
+  label: E-06
+  axis: v
+  at:
+  - 1931
+  - 358
+- id: E-06b
+  label: E-06
+  axis: v
+  at:
+  - 1931
+  - 643
+- id: E-08a
+  label: E-08
+  axis: v
+  at:
+  - 921
+  - 743
+- id: E-08b
+  label: E-08
+  axis: v
+  at:
+  - 921
+  - 897
+- id: E-09
+  axis: v
+  at:
+  - 1655
+  - 1180
+- id: E-10a
+  label: E-10
+  axis: h
+  at:
+  - 1148
+  - 1152
+- id: E-10b
+  label: E-10
+  axis: h
+  at:
+  - 1278
+  - 1152
+- id: E-01a
+  label: E-01
+  axis: v
+  at:
+  - 322
+  - 1191
+- id: E-01b
+  label: E-01
+  axis: v
+  at:
+  - 275
+  - 1340
+- id: E-02a
+  label: E-02
+  axis: v
+  at:
+  - 676
+  - 1191
+- id: E-02b
+  label: E-02
+  axis: v
+  at:
+  - 722
+  - 1338
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 50
+    - 1453
+    right:
+    - 84
+    - 1478
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 137
+  - 1481
+  radius: 22
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 275
+  - 1481
+  radius: 22
+- id: '4'
+  kind: point
+  number: 4
+  at:
+  - 723
+  - 1481
+  radius: 22
+- id: 1b
+  kind: point
+  number: 1
+  at:
+  - 2024
+  - 1480
+  radius: 21
+offpages:
+- id: op_41
+  number: 41
+  at:
+  - 1281
+  - 312
+  direction: right
+  text:
+  - DAYTIME RUNNING LIGHT
+  - (DRL) CONTROL MODULE
+  - (SECTION E-2)
+- id: op_34
+  number: 34
+  at:
+  - 1281
+  - 502
+  direction: right
+  bracket: true
+  text:
+  - INSTRUMENT CLUSTER
+  - (SECTION C-b)
+  - ILLUMINATION LIGHTS
+  - (SECTION I-1)
+  - AUDIO UNIT
+  - (SECTION J-1, 2)
+- id: op_20
+  number: 20
+  at:
+  - 1281
+  - 805
+  direction: right
+  bracket: true
+  text:
+  - ENGINE CONTROL
+  - MODULE (ECM)
+  - (SECTION B-1c)
+  - PARKING LIGHTS
+  - FRONT SIDE MARKER LIGHTS
+  - LICENCE PLATE LIGHTS
+  - REAR SIDE MARKER LIGHTS
+  - TAILLIGHTS
+  - (SECTION E-3)
+- id: op_39
+  number: 39
+  at:
+  - 1282
+  - 962
+  direction: right
+  bracket: true
+  text:
+  - INSTRUMENT CLUSTER
+  - (SECTION C-b)
+splices:
+- id: sp_x02
+  at:
+  - 397
+  - 142
+  radius: 8
+- id: sp_rl_top
+  at:
+  - 988
+  - 142
+  radius: 8
+- id: sp_rl_a
+  at:
+  - 422
+  - 352
+  radius: 8
+- id: sp_rl_d
+  at:
+  - 298
+  - 352
+  radius: 8
+- id: sp_relay_out
+  at:
+  - 298
+  - 586
+  radius: 8
+- id: sp_wb41
+  at:
+  - 1041
+  - 312
+  radius: 8
+- id: sp_tns
+  at:
+  - 921
+  - 699
+  radius: 8
+- id: sp_rb
+  at:
+  - 1177
+  - 805
+  radius: 8
+- id: sp_rw_39
+  at:
+  - 1178
+  - 1036
+  radius: 8
+- id: sp_rw
+  at:
+  - 226
+  - 1036
+  radius: 8
+- id: sp_rw_rh
+  at:
+  - 772
+  - 1036
+  radius: 8
+- id: sp_rb_lh
+  at:
+  - 321
+  - 1153
+  radius: 8
+- id: sp_rb_rh
+  at:
+  - 675
+  - 1153
+  radius: 8
+- id: sp_fog_j
+  at:
+  - 1655
+  - 1205
+  radius: 8
+- id: sp_fog_rail_lh
+  at:
+  - 1655
+  - 1478
+  radius: 10
+- id: sp_fog_rail_rh
+  at:
+  - 1765
+  - 1478
+  radius: 10
+- id: sp_m1
+  at:
+  - 1931
+  - 444
+  radius: 8
+- id: sp_m2
+  at:
+  - 1999
+  - 444
+  radius: 8
+- id: sp_m3
+  at:
+  - 2023
+  - 444
+  radius: 8
+- id: sp_m4
+  at:
+  - 1931
+  - 587
+  radius: 8
+- id: sp_m5
+  at:
+  - 2023
+  - 586
+  radius: 8
+labels:
+- text: BATTERY
+  at:
+  - 87
+  - 34
+  halign: center
+- text: MAIN FUSE BLOCK
+  at:
+  - 521
+  - 293
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 856
+  - 470
+  halign: center
+- text: D
+  at:
+  - 282
+  - 414
+  halign: center
+- text: A
+  at:
+  - 408
+  - 414
+  halign: center
+- text: PASSING
+  at:
+  - 182
+  - 800
+  halign: left
+- text: LIGHT
+  at:
+  - 182
+  - 833
+  halign: left
+- text: SWITCH
+  at:
+  - 182
+  - 859
+  halign: left
+- text: DIMMER
+  at:
+  - 222
+  - 886
+  halign: center
+- text: SWITCH
+  at:
+  - 227
+  - 913
+  halign: center
+- text: HEADLIGHT
+  at:
+  - 440
+  - 901
+  halign: center
+- text: SWITCH
+  at:
+  - 440
+  - 928
+  halign: center
+- text: 'OFF'
+  at:
+  - 478
+  - 810
+  halign: center
+- text: TNS
+  at:
+  - 560
+  - 787
+  halign: center
+- text: HEAD
+  at:
+  - 578
+  - 828
+  halign: center
+- text: F
+  at:
+  - 394
+  - 726
+  halign: center
+- text: HI
+  at:
+  - 264
+  - 964
+  halign: center
+- text: LO
+  at:
+  - 350
+  - 964
+  halign: center
+- text: D
+  at:
+  - 500
+  - 1010
+  halign: center
+- text: B
+  at:
+  - 825
+  - 722
+  halign: center
+- text: A
+  at:
+  - 902
+  - 722
+  halign: center
+- text: HEADLIGHTS
+  at:
+  - 497
+  - 1257
+  halign: center
+- text: 60W/40W
+  at:
+  - 274
+  - 1264
+  halign: center
+- text: LH
+  at:
+  - 401
+  - 1318
+  halign: center
+- text: 60W/40W
+  at:
+  - 722
+  - 1264
+  halign: center
+- text: RH
+  at:
+  - 585
+  - 1318
+  halign: center
+- text: BULB TRADE NUMBER
+  at:
+  - 1048
+  - 1379
+  halign: center
+- text: 'HEADLIGHTS: H6024 (60W/40W)'
+  at:
+  - 1115
+  - 1408
+  halign: center
+- text: CANADA
+  at:
+  - 1275
+  - 251
+  halign: center
+- text: OPTION
+  at:
+  - 1408
+  - 1085
+  halign: center
+- text: H
+  at:
+  - 1129
+  - 1134
+  halign: center
+- text: FRONT
+  at:
+  - 1195
+  - 1201
+  halign: center
+- text: FOG
+  at:
+  - 1185
+  - 1228
+  halign: center
+- text: LIGHT
+  at:
+  - 1197
+  - 1256
+  halign: center
+- text: SWITCH
+  at:
+  - 1202
+  - 1283
+  halign: center
+- text: FRONT
+  at:
+  - 1855
+  - 1243
+  halign: center
+- text: FOG
+  at:
+  - 1842
+  - 1271
+  halign: center
+- text: LIGHTS
+  at:
+  - 1860
+  - 1300
+  halign: center
+- text: LH
+  at:
+  - 1655
+  - 1362
+  halign: center
+- text: RH
+  at:
+  - 1765
+  - 1362
+  halign: center
+- text: TIM
+  at:
+  - 1997
+  - 519
+  halign: left
+wires:
+- id: w_batt_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_bat_pos
+  from: battery.pos
+  to: splice:sp_x02
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  waypoints:
+  - - 124
+    - 142
+  verified: false
+- id: w_top_feed
+  from:
+  - 350
+  - 142
+  to: retractor_fuse.left
+  connectors:
+  - X-01a
+  waypoints:
+  - - 244
+    - 105
+  - - 244
+    - 50
+  verified: false
+- id: w_top_out
+  from: retractor_fuse.right
+  to:
+  - 2049
+  - 47
+  color: BR
+  zones:
+  - zone: E
+    after: X-01b
+    until: X-08
+  - zone: F
+    after: X-08
+  connectors:
+  - X-01b
+  - X-08
+  verified: false
+- id: w_head_in
+  from: splice:sp_x02
+  to: head_fuse.left
+  verified: false
+- id: w_head_out
+  from: head_fuse.right
+  to: splice:sp_rl_top
+  color: R/L
+  zones:
+  - zone: E
+    after: X-01b
+    until: X-10
+  connectors:
+  - X-01b
+  - X-10
+  verified: false
+- id: w_main_in
+  from: splice:sp_x02
+  to: main_fuse.left
+  waypoints:
+  - - 397
+    - 234
+  verified: false
+- id: w_main_btn
+  from: main_fuse.right
+  to: btn_fuse.left
+  verified: false
+- id: w_btn_out
+  from: btn_fuse.right
+  to: tail_fuse.top
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-04a
+  waypoints:
+  - - 921
+    - 234
+  verified: false
+- id: w_tail_out
+  from: tail_fuse.bottom
+  to: splice:sp_tns
+  color: W/L
+  zones:
+  - zone: F
+  connectors:
+  - X-04b
+  verified: false
+- id: w_rl_mod
+  from: splice:sp_rl_top
+  to: clipped_module.rl_in
+  color: R/L
+  zones:
+  - zone: F
+  connectors:
+  - E-06a
+  waypoints:
+  - - 2021
+    - 142
+  verified: false
+- id: w_rl_rail1
+  from: splice:sp_rl_top
+  to: splice:sp_rl_a
+  color: R/L
+  zones:
+  - zone: F
+  waypoints:
+  - - 988
+    - 352
+  verified: false
+- id: w_rl_rail2
+  from: splice:sp_rl_a
+  to: splice:sp_rl_d
+  verified: false
+- id: w_rl_rail3
+  from: splice:sp_rl_d
+  to: headlight_switch.rl
+  color: R/L
+  zones:
+  - zone: F
+  connectors:
+  - D-03a
+  waypoints:
+  - - 115
+    - 352
+  verified: false
+- id: w_relay_coil_in
+  from: splice:sp_rl_a
+  to: headlight_relay_coil.top
+  connectors:
+  - E-03a
+  verified: false
+- id: w_relay_contact_in
+  from: splice:sp_rl_d
+  to: headlight_relay_contact.in
+  connectors:
+  - E-03a
+  verified: false
+- id: w_relay_contact_out
+  from: headlight_relay_contact.out
+  to: splice:sp_relay_out
+  connectors:
+  - E-03b
+  verified: false
+- id: w_ly
+  from: headlight_relay_coil.bottom
+  to: headlight_switch.ly
+  color: L/Y
+  zones:
+  - zone: F
+  connectors:
+  - E-03b
+  - D-03a
+  verified: false
+- id: w_wb_trunk
+  from: splice:sp_relay_out
+  to: splice:sp_wb41
+  waypoints:
+  - - 1041
+    - 586
+  verified: false
+- id: w_wb_41
+  from: splice:sp_wb41
+  to: offpage:op_41
+  color: W/B
+  zones:
+  - zone: F
+  verified: false
+- id: w_wb_mod
+  from: splice:sp_wb41
+  to: clipped_module.wb_in
+  color: W/B
+  zones:
+  - zone: F
+  connectors:
+  - E-06a
+  waypoints:
+  - - 1041
+    - 197
+  - - 1931
+    - 197
+  verified: false
+- id: w_wb_switch
+  from: splice:sp_relay_out
+  to: headlight_switch.wb
+  color: W/B
+  zones:
+  - zone: F
+  connectors:
+  - D-03a
+  verified: false
+- id: w_lg
+  from: headlight_switch.lg
+  to: tns_relay_coil.bottom
+  color: LG
+  zones:
+  - zone: F
+  connectors:
+  - D-03a
+  - E-08a
+  waypoints:
+  - - 527
+    - 663
+  - - 782
+    - 663
+  - - 782
+    - 857
+  - - 841
+    - 857
+  verified: false
+- id: w_hi
+  from: headlight_switch.hi
+  to: splice:sp_rw
+  connectors:
+  - D-03b
+  verified: false
+- id: w_rw_rail1
+  from: splice:sp_rw
+  to: splice:sp_rw_rh
+  verified: false
+- id: w_rw_lh
+  from: splice:sp_rw
+  to: lh_lamp.rw
+  color: R/W
+  zones:
+  - zone: F
+  connectors:
+  - E-01a
+  verified: false
+- id: w_rw_rail2
+  from: splice:sp_rw_rh
+  to: splice:sp_rw_39
+  verified: false
+- id: w_rw_rh
+  from: splice:sp_rw_rh
+  to: rh_lamp.rw
+  color: R/W
+  zones:
+  - zone: F
+  connectors:
+  - E-02a
+  verified: false
+- id: w_rw_rail3
+  from: splice:sp_rw_39
+  to: clipped_module.rw_out
+  color: R/W
+  zones:
+  - zone: F
+  connectors:
+  - E-06b
+  waypoints:
+  - - 1932
+    - 1036
+  verified: false
+- id: w_rw_39
+  from: splice:sp_rw_39
+  to: offpage:op_39
+  waypoints:
+  - - 1178
+    - 962
+  verified: false
+- id: w_lo
+  from: headlight_switch.lo
+  to: splice:sp_rb_lh
+  color: R/B
+  zones:
+  - zone: F
+  connectors:
+  - D-03b
+  verified: false
+- id: w_rb_lh
+  from: splice:sp_rb_lh
+  to: lh_lamp.rb
+  connectors:
+  - E-01a
+  verified: false
+- id: w_rb_lh_rh
+  from: splice:sp_rb_lh
+  to: splice:sp_rb_rh
+  color: R/B
+  zones:
+  - zone: F
+  verified: false
+- id: w_rb_rh
+  from: splice:sp_rb_rh
+  to: rh_lamp.rb
+  connectors:
+  - E-02a
+  verified: false
+- id: w_d_out
+  from: headlight_switch.d_out
+  to: ground:2
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - D-03b
+  waypoints:
+  - - 527
+    - 1127
+  - - 137
+    - 1127
+  verified: false
+- id: w_tns_coil_in
+  from: splice:sp_tns
+  to: tns_relay_coil.top
+  connectors:
+  - E-08a
+  waypoints:
+  - - 842
+    - 699
+  verified: false
+- id: w_tns_contact_in
+  from: splice:sp_tns
+  to: tns_relay_contact.in
+  connectors:
+  - E-08a
+  verified: false
+- id: w_tns_out
+  from: tns_relay_contact.out
+  to: splice:sp_rb
+  color: R/B
+  zones:
+  - zone: F
+  connectors:
+  - E-08b
+  waypoints:
+  - - 921
+    - 933
+  - - 1177
+    - 933
+  verified: false
+- id: w_rb_34
+  from: splice:sp_rb
+  to: offpage:op_34
+  color: R/B
+  zones:
+  - zone: F
+    until: X-21
+  - zone: I
+    after: X-21
+  connectors:
+  - X-21
+  waypoints:
+  - - 1177
+    - 502
+  verified: false
+- id: w_rb_20
+  from: splice:sp_rb
+  to: offpage:op_20
+  verified: false
+- id: w_lh_gnd
+  from: lh_lamp.bottom
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-01b
+  verified: false
+- id: w_rh_gnd
+  from: rh_lamp.bottom
+  to: ground:4
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-02b
+  verified: false
+- id: w_fog_in
+  from: splice:sp_rb_rh
+  to: front_fog_switch.left
+  color: R/B
+  zones:
+  - zone: I
+    after: X-20a
+  connectors:
+  - X-20a
+  - E-10a
+  verified: false
+- id: w_fog_out
+  from: front_fog_switch.right
+  to: splice:sp_fog_j
+  color: G/Y
+  zones:
+  - zone: I
+    until: X-20b
+  - zone: F
+    after: X-20b
+  connectors:
+  - E-10b
+  - X-20b
+  - E-09
+  waypoints:
+  - - 1655
+    - 1152
+  verified: false
+- id: w_fog_lh_top
+  from: splice:sp_fog_j
+  to: fog_lamp_lh.top
+  verified: false
+- id: w_fog_lh_bot
+  from: fog_lamp_lh.bottom
+  to: splice:sp_fog_rail_lh
+  verified: false
+- id: w_fog_rh_top
+  from: splice:sp_fog_j
+  to: fog_lamp_rh.top
+  waypoints:
+  - - 1765
+    - 1205
+  verified: false
+- id: w_fog_rh_bot
+  from: fog_lamp_rh.bottom
+  to: splice:sp_fog_rail_rh
+  verified: false
+- id: w_mod_b_gnd
+  from: clipped_module.b_out
+  to: ground:1b
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - E-06b
+  verified: false
+- id: w_mod_d1_in
+  from: clipped_module.wb_in
+  to: d1.anode
+  verified: false
+- id: w_mod_d1_out
+  from: d1.cathode
+  to: splice:sp_m1
+  verified: false
+- id: w_mod_m1_m2
+  from: splice:sp_m1
+  to: splice:sp_m2
+  verified: false
+- id: w_mod_m1_d2
+  from: splice:sp_m1
+  to: d2.cathode
+  verified: false
+- id: w_mod_d2_a
+  from: d2.anode
+  to: splice:sp_m4
+  verified: false
+- id: w_mod_m2_in
+  from: splice:sp_m2
+  to: module_inner.top_left
+  verified: false
+- id: w_mod_m2_edge
+  from: splice:sp_m2
+  to:
+  - 2049
+  - 407
+  waypoints:
+  - - 1999
+    - 407
+  verified: false
+- id: w_mod_m3_edge
+  from: splice:sp_m3
+  to:
+  - 2049
+  - 444
+  verified: false
+- id: w_mod_rl_in
+  from: clipped_module.rl_in
+  to: splice:sp_m3
+  verified: false
+- id: w_mod_m3_in
+  from: splice:sp_m3
+  to: module_inner.top_right
+  verified: false
+- id: w_mod_m4_d3
+  from: splice:sp_m4
+  to: d3.anode
+  verified: false
+- id: w_mod_d3_out
+  from: d3.cathode
+  to: module_inner.bottom_left
+  waypoints:
+  - - 1999
+    - 587
+  verified: false
+- id: w_mod_m4_out
+  from: clipped_module.rw_out
+  to: splice:sp_m4
+  verified: false
+- id: w_mod_m5_in
+  from: module_inner.bottom_right
+  to: splice:sp_m5
+  verified: false
+- id: w_mod_m5_out
+  from: splice:sp_m5
+  to: clipped_module.b_out
+  verified: false
+- id: w_mod_m5_edge
+  from: splice:sp_m5
+  to:
+  - 2049
+  - 586
+  verified: false
+- id: w_g_2
+  from: ground:G.right
+  to: ground:2
+  verified: false
+- id: w_2_1
+  from: ground:2
+  to: ground:1
+  verified: false
+- id: w_1_4
+  from: ground:1
+  to: ground:4
+  verified: false
+- id: w_4_fog_lh
+  from: ground:4
+  to: splice:sp_fog_rail_lh
+  verified: false
+- id: w_fog_lh_rh
+  from: splice:sp_fog_rail_lh
+  to: splice:sp_fog_rail_rh
+  verified: false
+- id: w_fog_rh_1b
+  from: splice:sp_fog_rail_rh
+  to: ground:1b
+  verified: false
+crossings:
+- wires:
+  - w_btn_out
+  - w_rl_rail1
+  at:
+  - 921
+  - 352
+- wires:
+  - w_wb_trunk
+  - w_tail_out
+  at:
+  - 921
+  - 586
+- wires:
+  - w_wb_trunk
+  - w_ly
+  at:
+  - 423
+  - 586
+- wires:
+  - w_mod_m2_edge
+  - w_mod_rl_in
+  at:
+  - 2023
+  - 407
+- wires:
+  - w_rw_rail1
+  - w_lo
+  at:
+  - 322
+  - 1036
+- wires:
+  - w_rw_rail1
+  - w_d_out
+  at:
+  - 527
+  - 1036
+- wires:
+  - w_d_out
+  - w_rw_lh
+  at:
+  - 226
+  - 1127
+- wires:
+  - w_d_out
+  - w_lo
+  at:
+  - 322
+  - 1127
+- wires:
+  - w_fog_in
+  - w_rw_rh
+  at:
+  - 772
+  - 1153
+unreadable:
+- where: clipped right-hand module inner block, x~1990-2049, y~505-530
+  note: Only the letters "TIM" are visible before the right image edge cuts the rest of the printed title; the remainder of the word is missing. Recorded as the visible fragment in `labels` only.
+- where: right edge x~2048-2049, y~805-1304
+  note: A 1-2 px wide vertical line hugs the right image edge for ~500 px; whatever it belongs to (wire, box side or bracket) lies outside the visible area and cannot be identified.
+- where: right edge horizontals leaving the clipped module, y~407, 444 and 586 (x=2049)
+  note: Three horizontal lines run from the module to the right image edge; their destinations and any components beyond the edge are cut off.
+omitted:
+- what: 'Everything to the right of the clipped right edge (x >= 2050): the continuation of BR (F) at y~47 past [2049,47]; the right-hand remainder of the clipped module box (visible part 1889-2049 x 390-613) including the rest of its inner "TIM..." block, the continuation of the three horizontals leaving it at y~407, 444 and 586, the vertical edge line at x~2048 (y~805-1304), the remainder of the printed title after "TIM", and any further components, wires, captions or connectors on that side.'
+  where: right edge x=2049/2050, full height; clipped ink at y~46-48 (BR wire), y~390-615 (module body and inner block), y~407/444/586 (module horizontals) and y~805-1304 (edge vertical)
+  why: source image clipped at right edge — not reconstructed (clipped-source policy)
+- what: 'Dashed connector-link lines: vertical dashes between the X-01b chevrons on the BR (y=50) and R/L (y=142) wires at x~715 (y~76-117); horizontal dash pairs between the two chevrons of E-03a, E-03b (x 313-406), D-03a (x 130-515), D-03b (x 240-515), E-01a (x 240-310), E-02a (x 690-760), E-06a, E-06b (x 1945-2010), E-08a (x 795-905); dash pairs between E-08a/E-08b and the E-06 chevrons across the module'
+  where: beside the chevron groups of the multi-wire connectors X-01b, E-03a/b, D-03a/b, E-01a, E-02a, E-06a/b, E-08a
+  why: schema v2 has no connector-link line element; each connector occurrence is one entry at one chevron coordinate
+- what: 'Dashed annotation enclosures: "CANADA" dashed box around the DRL off-page caption (approx 1060-1797 x 240-372), "OPTION" dashed box (approx 860-1945 x 1084-1320) and the inner dashed "FRONT FOG LIGHTS" box around the two fog lamps (approx 1537-1945 x 1320-1509)'
+  where: top right (CANADA), lower right (OPTION, FRONT FOG LIGHTS)
+  why: schema v2 has no annotation-box element; the captions CANADA and OPTION are recorded in `labels`, and the lamp captions/ratings are modelled as fog_lamp_lh / fog_lamp_rh
+- what: 'HEADLIGHT SWITCH internal manual switch drawings: PASSING LIGHT SWITCH (contacts at x~116, y~798/851 with tilted blade), DIMMER SWITCH (common at [299,869], blade to LO junction dot [322,923], HI contact [277,923], passing-light rail y~939 with junction dot [226,939]), HEADLIGHT SWITCH twin poles (pivots [362,819] and [499,819], contacts [396,851] and [527,851], OFF contact, TNS/HEAD contact pair at [527,810] / [560,828], common rail y~874 with junction dot [531,874]) and the F / D terminal letters'
+  where: inside headlight_switch box [76,762,686,982]
+  why: schema v2 `contact` internals require closes_when.coil and these are hand-operated switches with no coil; only the seven externally wired terminal positions are pins
+- what: 'FRONT FOG LIGHT SWITCH internal blade: two hollow contact circles [1186,1152] and [1241,1152] joined by an open tilted blade'
+  where: inside front_fog_switch box [1167,1129,1260,1175]
+  why: schema v2 `contact` internals require closes_when.coil and this is a hand-operated switch with no coil; the two contacts are declared as the box component's pins
+- what: Dual-filament lamp outlines (rounded 60W/40W bulb pictograms inside the headlight boxes) and the dashed lamp circles of the two fog lamps
+  where: inside lh_headlight [169,1207,378,1320], rh_headlight [618,1206,826,1319], fog lamps at [1655,1362] and [1765,1362]
+  why: drawn as lamp symbols and modelled as `lamp` internals (lh_lamp, rh_lamp, fog_lamp_lh, fog_lamp_rh)
+- what: Dashed styling of the optional fog-light circuit (dashed lamp leads and dashed lamp circles); modelled as ordinary wires/lamps because schema v2 has no optional/dashed flag
+  where: OPTION region, x~1530-1950, y~1085-1509
+  why: schema v2 has no dashed/optional attribute on wires, lamps or splices

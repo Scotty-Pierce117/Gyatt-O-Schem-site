@@ -1,0 +1,50 @@
+schema: 2
+page:
+  id: b1-08-egr-solenoid-valve-vent-f
+  title: B1-08 EGR Solenoid Valve (Vent) (F)
+  source_page: 3447
+  image_size:
+  - 192
+  - 94
+  status: partial
+  verified: false
+components:
+- id: egr_solenoid_valve_vent
+  type: box
+  name: EGR SOLENOID VALVE (VENT)
+  box:
+  - 8
+  - 17
+  - 182
+  - 74
+  label_position: none
+labels:
+- text: Y
+  at:
+  - 59
+  - 46
+  size: 20
+  halign: center
+- text: W/R
+  at:
+  - 132
+  - 46
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: Chamfered/bevelled left and right end walls of the housing (bevelled corners joining the horizontal walls to the outer end walls)
+  where: left end wall x 8-10, y 28-66, bevels from (10, 28) up to (22, 18) and from (10, 66) down to (22, 74); right end wall x 180-182, y 27-65, bevels from (169, 18) up to (180, 27) and from (169, 74) down to (180, 65); the thick horizontal walls run y 17-20 and y 72-74 across x ~20-172; two inner vertical end-cap walls at x 22-24 and x 166-169, y 18-74 (full-height) joining the horizontal walls inside the bevelled ends
+  why: Schema v2 `box` components are square-cornered rectangles only; the bevelled ends and heavy stroke of the housing are not expressible.
+- what: 'Two square locating loops/tabs on the housing: one protruding above the top wall and one protruding below the bottom wall'
+  where: top tab outer box x 88-104, y 5-20 (loop opening x 91-100, y 9-17), centred slightly left of the cavity divider; bottom tab outer box x 124-140, y 72-86 (loop opening x 127-136, y 75-83)
+  why: Schema v2 has no tab / notch element for component housings.
+- what: Full-height vertical cavity divider wall splitting the housing interior into two cavities
+  where: x 94-97, y 17-74
+  why: Schema v2 has no connector-face / cavity-grid element; connectors[] models an inline chevron on a wire run only.
+- what: Cavity/terminal pin positions and their wire-colour assignments (2 side-by-side cavities, one colour code per cavity)
+  where: left cavity x ~25-93, y ~21-71 (Y); right cavity x ~98-166, y ~21-71 (W/R)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the 'every declared pin is wired' rule, so the two legible cavity colour codes are kept as free-standing `labels` and no electrical connection or terminal mapping is inferred.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 192x94 image; the only printed text is the two cavity codes Y and W/R
+  why: The "B1-08 EGR Solenoid Valve (Vent) (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); the cavity-to-terminal mapping is not inferred.

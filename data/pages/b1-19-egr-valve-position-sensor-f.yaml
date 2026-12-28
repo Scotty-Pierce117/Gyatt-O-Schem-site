@@ -1,0 +1,62 @@
+schema: 2
+page:
+  id: b1-19-egr-valve-position-sensor-f
+  title: B1-19 EGR Valve Position Sensor (F)
+  source_page: 3447
+  image_size:
+  - 288
+  - 172
+  status: partial
+  verified: false
+components:
+- id: egr_valve_position_sensor
+  type: box
+  name: EGR VALVE POSITION SENSOR
+  box:
+  - 5
+  - 20
+  - 268
+  - 165
+  label_position: none
+labels:
+- text: LG/R
+  at:
+  - 64
+  - 92
+  size: 20
+  halign: center
+- text: LG/W
+  at:
+  - 136
+  - 92
+  size: 20
+  halign: center
+- text: B/L
+  at:
+  - 209
+  - 92
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Connector housing drawing: rounded outer housing outline with rounded corners and thick border stroke (only the plain rectangle [5, 20, 268, 165] is carried by the `box` component)'
+  where: outer housing walls at x≈5-8 (left, straight run y≈52-130), x≈266-268 (right, straight run y≈52-131), y≈20-22 (top, straight run x≈38-234, interrupted by the top locating tab opening x≈102-171), y≈162-165 (bottom, straight run x≈36-236); rounded corners of roughly 30-35 px radius
+  why: Schema v2 `box` components are square-cornered rectangles only; the rounded corners and heavy stroke (with slight scan raggedness) of the housing are not expressible.
+- what: Raised top locating tab carrying a small framed non-text latch/clip mark (two opposing wedge shapes flanking central horizontal bars)
+  where: tab outer x≈98-174, y≈5-22 (top bar y≈5-8 x≈99-174; left wall x≈98-101, right wall x≈172-174; open at its bottom onto the housing interior between x≈102 and x≈171); framed mark rectangle x≈110-163, y≈20-33 (left wall x≈110-112, right wall x≈160-163, top border merging with the housing top wall line y≈20-22, bottom border merging with the second contour's top band y≈30-33); interior wedges / horizontal bars within x≈113-159, y≈23-30
+  why: Schema v2 has no tab / latch / housing-symbol element for component housings; the framed mark is non-text drawing art (not transcribed as a label).
+- what: Inner rounded seal contour (second rounded rectangle) running inside the outer housing behind the cavity box
+  where: rounded rectangle approx [17, 30, 256, 153]; top band y≈30-33 (x≈44-228), bottom band y≈150-153 (x≈39-233), side walls x≈17-19 (straight run y≈54-131) and x≈254-256 (straight run y≈54-131), with rounded corners
+  why: Non-electrical housing art; schema v2 has no element for an inner seal contour.
+- what: Left and right side latch blocks bridging the outer housing wall and the inner seal contour at cavity-box bottom height (small hollow rectangles with a visible opening)
+  where: left block outer x≈5-19, y≈104-120 (top bar y≈104-107, bottom bar y≈118-120, opening x≈9-16 y≈108-117); right block outer x≈254-268, y≈104-120 (top bar y≈104-107, bottom bar y≈118-120, opening x≈257-264 y≈108-117)
+  why: Schema v2 has no side latch / keying block element for component housings.
+- what: Inner rounded contour behind the cavity box, visible above and below the cavity box (rounded arch / flange; no side segments visible outside the cavity box)
+  where: top band y≈49-52 (x≈47-226) with corner arcs curving down to the cavity top wall y≈63 near x≈40 and x≈232 (arcs along x≈40-46, y≈53-62 and x≈224-232, y≈53-62); bottom band y≈132-135 (x≈48-225) with corner arcs curving up to the cavity bottom wall y≈120 near x≈40 and x≈232 (arcs along x≈40-44, y≈121-131 and x≈230-234, y≈121-131)
+  why: Non-electrical housing art; schema v2 has no element for a nested inner contour behind a cavity grid.
+- what: '1x3 cavity box, its two internal vertical dividers, and the per-cavity colour assignments (left to right: LG/R, LG/W, B/L)'
+  where: 'cavity box [26, 63, 246, 120] (left wall x≈26-28, right wall x≈244-247, top wall y≈63-66, bottom wall y≈118-120); vertical dividers x≈98-101 and x≈172-174 (both y≈63-120); cells: left x≈29-97 (LG/R), middle x≈102-171 (LG/W), right x≈175-243 (B/L)'
+  why: Schema v2 has no connector-face / cavity-grid element; connectors[] models an inline chevron on a wire run only. The three legible cavity colour codes are transcribed as free-standing labels at their measured centres; the grid art itself is not represented, and no connector or pin is invented.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 288x172 image; the only printed content is the housing drawing and the three cavity codes LG/R, LG/W, B/L (margins blank outside x≈5-268, y≈5-165)
+  why: The "B1-19 EGR Valve Position Sensor (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); the cavity-to-terminal mapping is not inferred.

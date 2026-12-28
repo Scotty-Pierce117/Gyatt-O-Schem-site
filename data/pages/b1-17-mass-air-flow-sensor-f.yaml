@@ -1,0 +1,65 @@
+schema: 2
+page:
+  id: b1-17-mass-air-flow-sensor-f
+  title: B1-17 Mass Air Flow Sensor (Include Intake Air Temperature Sensor) (F)
+  source_page: 3447
+  image_size:
+  - 512
+  - 142
+  status: partial
+  verified: false
+components:
+- id: mass_air_flow_sensor
+  type: box
+  name: MASS AIR FLOW SENSOR (INCLUDE INTAKE AIR TEMPERATURE SENSOR)
+  box:
+  - 8
+  - 22
+  - 492
+  - 136
+  label_position: none
+labels:
+- text: B/LG
+  at:
+  - 104
+  - 78
+  size: 20
+  halign: center
+- text: B/L
+  at:
+  - 177
+  - 78
+  size: 20
+  halign: center
+- text: R/B
+  at:
+  - 250
+  - 78
+  size: 20
+  halign: center
+- text: R/W
+  at:
+  - 323
+  - 78
+  size: 20
+  halign: center
+- text: W/R
+  at:
+  - 396
+  - 78
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: Elongated pointed connector housing outline, nested inner shell ring, raised top-centre bump with boxed X latch mark, and left/right side latch blocks
+  where: 'Outer pointed shell [8, 22, 492, 136] (full ink envelope reaches y 5 at the raised top bump): left tip x≈8-11 at y≈70, right tip x≈488-492 at y≈70, straight top edge y≈22-24 (x≈70-195 and x≈310-440), bottom edge y≈132-136 (x≈55-445), sloped/rounded ends; raised top bump x≈195-310, y≈5-24; boxed X mark in bump [226, 16, 274, 38]; inner rounded shell ring top y≈35-38, bottom y≈118-122, left side x≈39-43 (y≈57-101), right side x≈458-461 (y≈57-101); left latch block [26, 71, 41, 87]; right latch block [459, 70, 473, 86]'
+  why: Schema v2 has no connector-face housing element; the `box` component carries only the plain outer rectangle [8, 22, 492, 136] (excluding the raised top bump).
+- what: 1x5 cavity table outline and its four vertical divider walls
+  where: Cavity block [66, 49, 433, 107]; vertical dividers at x≈140-142, x≈212-215, x≈284-287 and x≈358-360 (y≈49-107)
+  why: Schema v2 has no element for connector-face cavity grids or internal dividers of a component box.
+- what: Cavity/terminal pin positions and their wire-colour assignments (single row of 5 cavities, one colour code per cavity)
+  where: cavity 1 x≈68-140 (B/LG); cavity 2 x≈142-212 (B/L); cavity 3 x≈215-284 (R/B); cavity 4 x≈287-358 (R/W); cavity 5 x≈360-431 (W/R); all y≈51-104
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule, so the colour codes are kept as free-standing `labels` and no electrical connection is inferred.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 512x142 image; the only printed content is the housing drawing and the five cavity codes B/LG, B/L, R/B, R/W, W/R
+  why: The "B1-17 Mass Air Flow Sensor (Include Intake Air Temperature Sensor) (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); the cavity-to-terminal mapping is not inferred.

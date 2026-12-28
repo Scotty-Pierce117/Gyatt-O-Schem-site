@@ -1,0 +1,904 @@
+schema: 2
+page:
+  id: mitchell-fig-04-data-link-connector-circuit
+  title: 'Fig. 4: Data Link Connector Circuit'
+  source_page: 5
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+components:
+- id: dlc2
+  type: box
+  name: DATA LINK CONNECTOR 2
+  label_position: none
+  box:
+  - 1039
+  - 645
+  - 1265
+  - 709
+  pins:
+    p1:
+    - 1078
+    - 726
+    p2:
+    - 1124
+    - 726
+    p3:
+    - 1173
+    - 726
+    p4:
+    - 1220
+    - 726
+- id: dlc
+  type: box
+  name: DATA LINK CONNECTOR
+  label_position: none
+  box:
+  - 1321
+  - 640
+  - 1872
+  - 755
+  pins:
+    fab:
+    - 1361
+    - 772
+    kln:
+    - 1409
+    - 772
+    plus_b:
+    - 1456
+    - 772
+    ig_neg:
+    - 1502
+    - 772
+    ten:
+    - 1549
+    - 772
+    f_p:
+    - 1597
+    - 772
+    tfa:
+    - 1645
+    - 772
+    tbs:
+    - 1693
+    - 772
+    fbs:
+    - 1741
+    - 772
+    gnd1:
+    - 1786
+    - 772
+    gnd2:
+    - 1834
+    - 772
+internals:
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 464
+    - 621
+    bottom:
+    - 464
+    - 677
+- id: stop_fuse
+  type: fuse
+  name: STOP FUSE
+  rating: 15A
+  pins:
+    top:
+    - 651
+    - 621
+    bottom:
+    - 651
+    - 677
+- id: air_bag_ind
+  type: lamp
+  name: AIR BAG IND
+  pins:
+    top:
+    - 464
+    - 1063
+    bottom:
+    - 464
+    - 1150
+grounds:
+- id: G201
+  kind: point
+  at:
+  - 1124
+  - 1064
+  radius: 20
+- id: G125
+  kind: point
+  at:
+  - 1834
+  - 1112
+  radius: 20
+- id: G125_b
+  kind: point
+  at:
+  - 1173
+  - 1233
+  radius: 20
+- id: G104
+  kind: point
+  at:
+  - 1786
+  - 1301
+  radius: 20
+splices:
+- id: sp_brn
+  at:
+  - 1361
+  - 1388
+- id: sp_whtblk_dlc2
+  at:
+  - 1409
+  - 1104
+- id: sp_g201_dlc2
+  at:
+  - 1124
+  - 868
+- id: sp_g125b_dlc2
+  at:
+  - 1173
+  - 963
+- id: sp_whtred_a
+  at:
+  - 1125
+  - 1861
+- id: sp_whtred_b
+  at:
+  - 1456
+  - 1861
+- id: sp_bw
+  at:
+  - 1124
+  - 2381
+- id: sp_blkgrn
+  at:
+  - 1645
+  - 2380
+- id: sp_ltgrn
+  at:
+  - 1597
+  - 2051
+- id: sp_gnd104
+  at:
+  - 1786
+  - 1010
+- id: sp_gnd125
+  at:
+  - 1834
+  - 963
+labels:
+- text: DATA LINK
+  at:
+  - 1154
+  - 515
+  halign: center
+- text: CONNECTOR 2
+  at:
+  - 1154
+  - 550
+  halign: center
+- text: (BELOW CENTER
+  at:
+  - 1154
+  - 587
+  halign: center
+- text: OF DASH)
+  at:
+  - 1153
+  - 622
+  halign: center
+- text: DATA LINK CONNECTOR
+  at:
+  - 1595
+  - 574
+  halign: center
+- text: (LEFT SIDE OF ENGINE COMPT)
+  at:
+  - 1595
+  - 611
+  halign: center
+- text: FAB
+  at:
+  - 1361
+  - 710
+  size: 12
+  halign: center
+- text: KLN
+  at:
+  - 1409
+  - 710
+  size: 12
+  halign: center
+- text: +B
+  at:
+  - 1456
+  - 710
+  size: 12
+  halign: center
+- text: IG-
+  at:
+  - 1502
+  - 710
+  size: 12
+  halign: center
+- text: TEN
+  at:
+  - 1549
+  - 710
+  size: 12
+  halign: center
+- text: F/P
+  at:
+  - 1597
+  - 710
+  size: 12
+  halign: center
+- text: TFA
+  at:
+  - 1645
+  - 710
+  size: 12
+  halign: center
+- text: TBS
+  at:
+  - 1693
+  - 710
+  size: 12
+  halign: center
+- text: FBS
+  at:
+  - 1741
+  - 710
+  size: 12
+  halign: center
+- text: GND
+  at:
+  - 1786
+  - 710
+  size: 12
+  halign: center
+- text: GND
+  at:
+  - 1834
+  - 710
+  size: 12
+  halign: center
+- text: HOT IN RUN
+  at:
+  - 450
+  - 529
+  halign: center
+- text: AND START
+  at:
+  - 451
+  - 563
+  halign: center
+- text: HOT AT
+  at:
+  - 660
+  - 529
+  halign: center
+- text: ALL TIMES
+  at:
+  - 660
+  - 563
+  halign: center
+- text: FUSE
+  at:
+  - 797
+  - 594
+  halign: left
+- text: BLOCK
+  at:
+  - 797
+  - 629
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 797
+  - 665
+  halign: left
+- text: OF DASH)
+  at:
+  - 797
+  - 700
+  halign: left
+- text: 2K
+  at:
+  - 421
+  - 936
+  halign: left
+- text: 1E
+  at:
+  - 422
+  - 1222
+  halign: left
+- text: INSTRUMENT
+  at:
+  - 635
+  - 991
+  halign: left
+- text: CLUSTER
+  at:
+  - 635
+  - 1026
+  halign: left
+- text: AIR
+  at:
+  - 511
+  - 1068
+  halign: left
+- text: BAG
+  at:
+  - 513
+  - 1104
+  halign: left
+- text: IND
+  at:
+  - 513
+  - 1138
+  halign: left
+- text: (RIGHT SIDE
+  at:
+  - 916
+  - 1098
+  halign: left
+- text: OF I/P)
+  at:
+  - 996
+  - 1133
+  halign: left
+- text: (FRONT OF
+  at:
+  - 1096
+  - 1320
+  halign: left
+- text: ENGINE)
+  at:
+  - 1114
+  - 1355
+  halign: left
+- text: (FRONT OF
+  at:
+  - 1871
+  - 1143
+  halign: left
+- text: ENGINE)
+  at:
+  - 1871
+  - 1178
+  halign: left
+- text: (REAR LEFT
+  at:
+  - 1850
+  - 1336
+  halign: left
+- text: FRONT FENDER)
+  at:
+  - 1850
+  - 1371
+  halign: left
+- text: Q
+  at:
+  - 630
+  - 1462
+  halign: left
+- text: SUPPLEMENTAL
+  at:
+  - 428
+  - 1565
+  halign: left
+- text: RESTRAINT MODULE
+  at:
+  - 428
+  - 1600
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 428
+  - 1635
+  halign: left
+- text: SIDE OF DASH)
+  at:
+  - 428
+  - 1670
+  halign: left
+- text: MAIN RELAY
+  at:
+  - 428
+  - 1945
+  halign: left
+- text: (RIGHT REAR OF
+  at:
+  - 428
+  - 1981
+  halign: left
+- text: ENGINE COMPT)
+  at:
+  - 428
+  - 2015
+  halign: left
+- text: ENGINE
+  at:
+  - 1125
+  - 1541
+  halign: center
+- text: CONTROLS
+  at:
+  - 1125
+  - 1576
+  halign: center
+- text: SYSTEM
+  at:
+  - 1125
+  - 1610
+  halign: center
+- text: INSTRUMENT
+  at:
+  - 1125
+  - 1970
+  halign: center
+- text: CLUSTER
+  at:
+  - 1125
+  - 2004
+  halign: center
+- text: (TACHOMETER)
+  at:
+  - 1125
+  - 2040
+  halign: center
+- text: 1D
+  at:
+  - 632
+  - 2265
+  halign: left
+- text: 4B
+  at:
+  - 628
+  - 2313
+  halign: left
+- text: 4L
+  at:
+  - 628
+  - 2360
+  halign: left
+- text: 1I
+  at:
+  - 632
+  - 2407
+  halign: left
+- text: 1U
+  at:
+  - 632
+  - 2454
+  halign: left
+- text: 1A
+  at:
+  - 632
+  - 2502
+  halign: left
+- text: ENGINE CONTROL
+  at:
+  - 438
+  - 2601
+  halign: left
+- text: MODULE
+  at:
+  - 438
+  - 2635
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 438
+  - 2671
+  halign: left
+- text: SEAT)
+  at:
+  - 438
+  - 2706
+  halign: left
+- text: AT
+  at:
+  - 1937
+  - 1604
+  halign: left
+- text: P
+  at:
+  - 1954
+  - 1652
+  halign: left
+- text: ANTILOCK
+  at:
+  - 1998
+  - 1746
+  halign: left
+- text: BRAKE
+  at:
+  - 2047
+  - 1780
+  halign: left
+- text: CONTROL
+  at:
+  - 2004
+  - 1815
+  halign: left
+- text: MODULE
+  at:
+  - 2022
+  - 1849
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 1929
+  - 1884
+  halign: left
+- text: RIGHT SEAT)
+  at:
+  - 1965
+  - 1919
+  halign: left
+- text: FUEL PUMP
+  at:
+  - 1981
+  - 2134
+  halign: left
+- text: RELAY
+  at:
+  - 2053
+  - 2168
+  halign: left
+- text: (BEHIND LEFT
+  at:
+  - 1948
+  - 2206
+  halign: left
+- text: SIDE OF DASH)
+  at:
+  - 1932
+  - 2238
+  halign: left
+- text: COOLING FAN
+  at:
+  - 1953
+  - 2463
+  halign: left
+- text: RELAY
+  at:
+  - 2058
+  - 2498
+  halign: left
+- text: (RIGHT REAR OF
+  at:
+  - 1915
+  - 2534
+  halign: left
+- text: ENGINE COMPT)
+  at:
+  - 1918
+  - 2568
+  halign: left
+wires:
+- id: w_meter_supply
+  from:
+  - 464
+  - 584
+  to: meter_fuse.top
+  verified: false
+- id: w_stop_supply
+  from:
+  - 651
+  - 584
+  to: stop_fuse.top
+  verified: false
+- id: w_meter_blk_yel
+  from: meter_fuse.bottom
+  to: air_bag_ind.top
+  color: B/Y
+  verified: false
+- id: w_stop_wht_grn
+  from: stop_fuse.bottom
+  to: dlc2.p1
+  color: W/G
+  waypoints:
+  - - 651
+    - 916
+  - - 1078
+    - 916
+  verified: false
+- id: w_instr_brn
+  from: air_bag_ind.bottom
+  to: splice:sp_brn
+  color: BR
+  waypoints:
+  - - 464
+    - 1388
+  verified: false
+- id: w_dlc2_p2_blk_top
+  from: dlc2.p2
+  to: splice:sp_g201_dlc2
+  color: B
+  verified: false
+- id: w_dlc2_p2_blk_gnd
+  from: splice:sp_g201_dlc2
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_dlc2_p3_blk_ltgrn_top
+  from: dlc2.p3
+  to: splice:sp_g125b_dlc2
+  color: B/LG
+  verified: false
+- id: w_dlc2_p3_blk_ltgrn_gnd
+  from: splice:sp_g125b_dlc2
+  to: ground:G125_b
+  color: B/LG
+  verified: false
+- id: w_dlc2_p4_whtblk
+  from: dlc2.p4
+  to: splice:sp_whtblk_dlc2
+  color: W/B
+  waypoints:
+  - - 1220
+    - 1104
+  verified: false
+- id: w_fab_brn
+  from: dlc.fab
+  to: splice:sp_brn
+  color: BR
+  verified: false
+- id: w_srs_brn
+  from:
+  - 603
+  - 1483
+  to: splice:sp_brn
+  color: BR
+  waypoints:
+  - - 1361
+    - 1483
+  verified: false
+- id: w_kln_top
+  from: dlc.kln
+  to: splice:sp_whtblk_dlc2
+  color: W/B
+  verified: false
+- id: w_kln_low
+  from: splice:sp_whtblk_dlc2
+  to:
+  - 603
+  - 2286
+  color: W/B
+  waypoints:
+  - - 1409
+    - 2286
+  verified: false
+- id: w_plusb_top
+  from: dlc.plus_b
+  to: splice:sp_whtred_b
+  color: W/R
+  verified: false
+- id: w_whtred_relay
+  from:
+  - 603
+  - 1861
+  to: splice:sp_whtred_a
+  color: W/R
+  verified: false
+- id: w_whtred_mid
+  from: splice:sp_whtred_a
+  to: splice:sp_whtred_b
+  color: W/R
+  verified: false
+- id: w_whtred_arrow
+  from: splice:sp_whtred_a
+  to:
+  - 1125
+  - 1644
+  color: W/R
+  verified: false
+- id: w_plusb_ecm
+  from: splice:sp_whtred_b
+  to:
+  - 603
+  - 2335
+  color: W/R
+  waypoints:
+  - - 1456
+    - 2335
+  verified: false
+- id: w_ig_dlc
+  from: dlc.ig_neg
+  to: splice:sp_bw
+  color: B/W
+  waypoints:
+  - - 1502
+    - 2381
+  verified: false
+- id: w_ecm_4l
+  from:
+  - 603
+  - 2381
+  to: splice:sp_bw
+  color: B/W
+  verified: false
+- id: w_tach_arrow
+  from: splice:sp_bw
+  to:
+  - 1124
+  - 2070
+  color: B/W
+  verified: false
+- id: w_ten_dlc
+  from: dlc.ten
+  to:
+  - 603
+  - 2428
+  color: LG/Y
+  waypoints:
+  - - 1549
+    - 2428
+  verified: false
+- id: w_fp_top
+  from: dlc.f_p
+  to: splice:sp_ltgrn
+  color: LG
+  verified: false
+- id: w_ltgrn_relay
+  from: splice:sp_ltgrn
+  to:
+  - 1977
+  - 2051
+  color: LG
+  verified: false
+- id: w_ltgrn_ecm
+  from: splice:sp_ltgrn
+  to:
+  - 603
+  - 2476
+  color: LG
+  waypoints:
+  - - 1597
+    - 2476
+  verified: false
+- id: w_tfa_top
+  from: dlc.tfa
+  to: splice:sp_blkgrn
+  color: B/G
+  verified: false
+- id: w_blkgrn_relay
+  from: splice:sp_blkgrn
+  to:
+  - 1977
+  - 2380
+  color: B/G
+  verified: false
+- id: w_blkgrn_ecm
+  from: splice:sp_blkgrn
+  to:
+  - 603
+  - 2521
+  color: B/G
+  waypoints:
+  - - 1645
+    - 2521
+  verified: false
+- id: w_tbs_abs
+  from: dlc.tbs
+  to:
+  - 1977
+  - 1671
+  color: W/L
+  waypoints:
+  - - 1693
+    - 1671
+  verified: false
+- id: w_fbs_abs
+  from: dlc.fbs
+  to:
+  - 1977
+  - 1625
+  color: W/B
+  waypoints:
+  - - 1741
+    - 1625
+  verified: false
+- id: w_gnd1_top
+  from: dlc.gnd1
+  to: splice:sp_gnd104
+  color: B
+  verified: false
+- id: w_gnd1_gnd104
+  from: splice:sp_gnd104
+  to: ground:G104
+  color: B
+  verified: false
+- id: w_gnd2_top
+  from: dlc.gnd2
+  to: splice:sp_gnd125
+  color: B
+  verified: false
+- id: w_gnd2_gnd125
+  from: splice:sp_gnd125
+  to: ground:G125
+  color: B
+  verified: false
+crossings:
+- wires:
+  - w_dlc2_p4_whtblk
+  - w_fab_brn
+  at:
+  - 1361
+  - 1104
+- wires:
+  - w_kln_low
+  - w_whtred_mid
+  at:
+  - 1409
+  - 1861
+- wires:
+  - w_kln_low
+  - w_tach_arrow
+  at:
+  - 1124
+  - 2286
+- wires:
+  - w_plusb_ecm
+  - w_tach_arrow
+  at:
+  - 1124
+  - 2335
+- wires:
+  - w_ltgrn_relay
+  - w_tfa_top
+  at:
+  - 1645
+  - 2051
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); caption FUSE / BLOCK / (LEFT SIDE / OF DASH) transcribed as labels
+  where: box [409, 584, 787, 710], upper-left of diagram
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed INSTRUMENT CLUSTER enclosure; caption INSTRUMENT / CLUSTER transcribed as labels
+  where: box [409, 981, 626, 1181], left
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; its lamp is transcribed as internal air_bag_ind
+- what: Dashed SUPPLEMENTAL RESTRAINT MODULE enclosure and its right-side connector brace; caption lines transcribed as labels
+  where: box [434, 1428, 587, 1537], brace at x~590-603, y~1471-1493
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the BRN wire ends at bare coordinate [603,1483] at the brace
+- what: Dashed MAIN RELAY enclosure and its right-side connector brace; caption lines transcribed as labels
+  where: box [434, 1806, 587, 1915], brace at x~590-603, y~1849-1872
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the WHT/RED wire ends at bare coordinate [603,1861] at the brace
+- what: Dashed ENGINE CONTROL MODULE enclosure and its six right-side connector cups; caption and pin codes 1D/4B/4L/1I/1U/1A transcribed as labels
+  where: box [434, 2233, 587, 2576], cups at x~588-603, y~2274-2297, 2323-2344, 2370-2392, 2416-2439, 2463-2486, 2512-2533
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the six wires end at bare coordinates [603,2286/2335/2381/2428/2476/2521] at the cups
+- what: Dashed ANTILOCK BRAKE CONTROL MODULE enclosure and its two left-side connector cups; caption and pin codes AT/P transcribed as labels
+  where: box [1994, 1570, 2147, 1726], cups at x~1977-1993, y~1612-1637 and 1660-1683
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the WHT/BLK and WHT/BLU wires end at bare coordinates [1977,1625] and [1977,1671] at the cups
+- what: Dashed FUEL PUMP RELAY enclosure and its left-side connector cup; caption lines transcribed as labels
+  where: box [1994, 1996, 2147, 2105], cup at x~1977-1993, y~2038-2062
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the LT GRN wire ends at bare coordinate [1977,2051] at the cup
+- what: Dashed COOLING FAN RELAY enclosure and its left-side connector cup; caption lines transcribed as labels
+  where: box [1994, 2327, 2147, 2434], cup at x~1977-1993, y~2368-2392
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; the BLK/GRN wire ends at bare coordinate [1977,2380] at the cup
+- what: 'Arrowheads: power-source up-arrows at FUSE BLOCK top border (463,584) and (651,584); fuse-block bottom down-arrows at (463,~709) and (651,~709); INSTRUMENT CLUSTER entry up-arrow at (463,~981) and exit down-arrow at (463,~1180); system continuation up-arrows under ENGINE CONTROLS SYSTEM at (1125,1644) and under INSTRUMENT CLUSTER (TACHOMETER) at (1124,2070)'
+  where: at the FUSE BLOCK and INSTRUMENT CLUSTER borders and at the two caption continuation arrows in the centre of the page
+  why: schema v2 has no arrowhead decoration and offpages require an integer page/figure number not printed in Mitchell; wires end at the arrow-tip coordinates as bare ends and the destination captions are labels
+- what: 'Mitchell terminal cup / brace connector-half marks at wire ends: DLC2 bottom x=1078,1124,1173,1220 (y~710-726); DATA LINK CONNECTOR bottom x=1361,1409,1456,1502,1549,1597,1645,1693,1741,1786,1834 (y~756-772); FUSE BLOCK bottom at (463,651) (y~711-726); INSTRUMENT CLUSTER above 2K (463, y~965-980) and below 1E (463, y~1187-1201); the module/relay braces and cups listed above'
+  where: at component/dashed-module wire boundaries throughout the diagram
+  why: Mitchell connector-half marks carry no printed connector IDs; schema v2 connectors model chevron occurrences with an id; these are inline decoration at pin/socket boundaries and the wires attach directly at the pin or bare coordinates
+- what: 'Non-standard wire line styles: (a) dashed portions of the four chassis-ground leads (DLC2 pin 2 BLK from splice (1124,868) to G201; DLC2 pin 3 BLK/LT GRN from splice (1173,963) to G125_b; GND1 BLK from splice (1786,1010) to G104; GND2 BLK from splice (1834,963) to G125; the four lower ground leads are drawn as single black dashes, including the BLK/LT GRN one); and (b) the double-line drawing of two-colour wires (every wire whose printed colour contains ''/'', 21 wires total; 20 of them are drawn as two parallel coloured strokes (base + stripe): B/Y, W/G, B/LG upper lead, W/B, W/R, B/W, LG/Y, B/G, W/L, while single-colour wires (BRN, BLK, LT GRN and the uncoloured fuse supply stubs) are single strokes and the lower BLK/LT GRN ground lead is single black dashes)'
+  where: centre-left ground leads x~1124, 1173, 1786, 1834; all two-colour wire runs (vertical DLC columns x=1409-1834 plus the DLC2 pin 3/4 and fuse-output verticals, and the ECM/ABS/relay horizontals y=916, 1104, 1625, 1671, 1861, 2335, 2380, 2381, 2428, 2521)
+  why: schema v2 draws every wire as a single solid stroke coloured by its base/stripe code; the electrical connectivity and colour codes are preserved on the wires
+- what: 'Mitchell fuse and indicator-lamp symbol art: fuses drawn as two solid terminal dots joined by an S-curve, indicator lamp drawn as a circle (~r=42 at (464,1107)) with an S-shaped filament and oval'
+  where: METER FUSE (463,621-677), STOP FUSE (651,621-677), AIR BAG IND (464,1107)
+  why: modelled with the schema fuse and lamp internals (renderer draws open-circle fuse terminals with a wave and a standard crossed-circle lamp); differences are cosmetic only
+unreadable: []

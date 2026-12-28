@@ -1,0 +1,53 @@
+schema: 2
+page:
+  id: b1-03-ignition-coil-inj
+  title: B1-03 Ignition Coil (INJ)
+  source_page: 3447
+  image_size:
+  - 368
+  - 180
+  status: partial
+  verified: false
+components:
+- id: ignition_coil
+  type: box
+  name: IGNITION COIL
+  box:
+  - 7
+  - 24
+  - 349
+  - 172
+  label_position: none
+labels:
+- text: BR
+  at:
+  - 68
+  - 98
+  size: 20
+  halign: center
+- text: B
+  at:
+  - 142
+  - 98
+  size: 20
+  halign: center
+- text: '*'
+  at:
+  - 216
+  - 98
+  size: 20
+  halign: center
+- text: L
+  at:
+  - 288
+  - 98
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Connector face / housing line-art beyond the plain housing rectangle: the rounded outer corners, inner housing contour, rounded cavity-carrier outline, the four-cavity box row with its dividers, the top latch tab with its crossed-square (X) box, and the left and right side notches'
+  where: Whole drawing x≈7–349, y≈5–172; the `ignition_coil` box component carries only the plain outer housing rectangle [7, 24, 349, 172]; cavity boxes [30, 69]–[326, 127] with dividers at x≈105, 179, 253; top latch tab x≈138–220, y≈5–26; crossed box x≈146–212, y≈20–39
+  why: Schema v2 `box` components draw only a plain axis-aligned rectangle, so the rounded corners/contours, latch tab, crossed box, side notches and internal cavity grid have no element; connectors[] models an inline chevron on a wire run, and adding devices or wires to draw the extra line-art would misrepresent the source. All four legible cavity glyphs are transcribed as labels at their measured centres.
+- what: Printed connector identifier "B1-03" / heading "B1-03 Ignition Coil (INJ)", cavity pin numbers, and any wiring or terminal connections
+  where: Not present anywhere in the 368×180 image; the only printed content is the housing drawing and the four cavity glyphs BR, B, *, L
+  why: The identifier and title come from the manual manifest, not from the image. No pin numbers, terminals, wires, grounds, splices or off-page references are drawn, so wires is empty and no electrical connections are invented.

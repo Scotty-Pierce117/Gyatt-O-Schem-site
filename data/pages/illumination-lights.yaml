@@ -1,0 +1,503 @@
+schema: 2
+page:
+  id: illumination-lights
+  title: Illumination Lights
+  source_page: 3438
+  image_size:
+  - 2050
+  - 1360
+  status: partial
+  verified: false
+splices:
+- id: sp_top1
+  at:
+  - 178
+  - 201
+- id: sp_top2
+  at:
+  - 647
+  - 201
+- id: sp_top3
+  at:
+  - 1077
+  - 201
+- id: sp_top4
+  at:
+  - 1503
+  - 201
+- id: sp_top5
+  at:
+  - 1933
+  - 201
+- id: sp_bot1
+  at:
+  - 287
+  - 1018
+- id: sp_bot2
+  at:
+  - 647
+  - 1018
+- id: sp_bot3
+  at:
+  - 1077
+  - 1018
+- id: sp_bot4
+  at:
+  - 1503
+  - 1018
+- id: sp_bot5
+  at:
+  - 1933
+  - 1018
+- id: sp_s1
+  at:
+  - 178
+  - 484
+- id: sp_s2
+  at:
+  - 271
+  - 484
+- id: sp_s3
+  at:
+  - 287
+  - 763
+- id: sp_s4
+  at:
+  - 178
+  - 763
+components:
+- id: panel_light_control_switch
+  type: box
+  name: PANEL LIGHT CONTROL SWITCH
+  label_lines:
+  - PANEL
+  - LIGHT
+  - CONTROL
+  - SWITCH
+  label_position: right
+  box:
+  - 130
+  - 427
+  - 325
+  - 795
+  pins:
+    top:
+    - 178
+    - 427
+    bottom_left:
+    - 178
+    - 795
+    bottom_right:
+    - 287
+    - 795
+internals:
+- id: plcs_lamp
+  type: lamp
+  part_of: panel_light_control_switch
+  pins:
+    left:
+    - 198
+    - 484
+    right:
+    - 252
+    - 484
+- id: plcs_diode
+  type: diode
+  part_of: panel_light_control_switch
+  pins:
+    anode:
+    - 224
+    - 763
+    cathode:
+    - 241
+    - 763
+- id: heater_lamp
+  type: lamp
+  name: HEATER CONTROL UNIT ILLUMINATION
+  pins:
+    top:
+    - 647
+    - 566
+    bottom:
+    - 647
+    - 657
+- id: ashtray_lamp
+  type: lamp
+  name: ASHTRAY ILLUMINATION
+  pins:
+    top:
+    - 1077
+    - 566
+    bottom:
+    - 1077
+    - 657
+- id: hazard_lamp
+  type: lamp
+  name: HAZARD WARNING AND RETRACTABLE HEADLIGHT SWITCH ILLUMINATION
+  pins:
+    top:
+    - 1503
+    - 566
+    bottom:
+    - 1503
+    - 657
+- id: e10_lamp
+  type: lamp
+  pins:
+    top:
+    - 1933
+    - 566
+    bottom:
+    - 1933
+    - 657
+connectors:
+- id: I-01a
+  label: I-01
+  axis: v
+  at:
+  - 178
+  - 408
+- id: I-01b
+  label: I-01
+  axis: v
+  at:
+  - 178
+  - 812
+- id: I-02a
+  label: I-02
+  axis: v
+  at:
+  - 647
+  - 548
+- id: I-02b
+  label: I-02
+  axis: v
+  at:
+  - 647
+  - 675
+- id: I-03a
+  label: I-03
+  axis: v
+  at:
+  - 1077
+  - 548
+- id: I-03b
+  label: I-03
+  axis: v
+  at:
+  - 1077
+  - 675
+- id: E-07a
+  label: E-07
+  axis: v
+  at:
+  - 1503
+  - 548
+- id: E-07b
+  label: E-07
+  axis: v
+  at:
+  - 1503
+  - 675
+- id: E-10a
+  label: E-10
+  axis: v
+  at:
+  - 1933
+  - 548
+- id: E-10b
+  label: E-10
+  axis: v
+  at:
+  - 1933
+  - 675
+grounds:
+- id: G
+  kind: harness
+  pins:
+    right:
+    - 86
+    - 1329
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 178
+  - 1329
+  radius: 23
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 223
+  - 1329
+  radius: 23
+offpages:
+- id: op_34
+  number: 34
+  at:
+  - 652
+  - 36
+  direction: left
+  text:
+  - TNS RELAY
+  - (SECTION E-1)
+- id: op_40
+  number: 40
+  at:
+  - 650
+  - 1184
+  direction: left
+  bracket: true
+  text:
+  - INSTRUMENT
+  - CLUSTER
+  - (SECTION C-b)
+  - AUDIO UNIT
+  - (SECTION J-1)
+labels:
+- text: A
+  at:
+  - 1952
+  - 530
+  halign: center
+wires:
+- id: w_feed
+  from: splice:sp_top1
+  to: offpage:op_34
+  color: R/B
+  zones:
+  - zone: I
+  waypoints:
+  - - 178
+    - 36
+  verified: false
+- id: w_rail_1
+  from: splice:sp_top1
+  to: splice:sp_top2
+  verified: false
+- id: w_rail_2
+  from: splice:sp_top2
+  to: splice:sp_top3
+  verified: false
+- id: w_rail_3
+  from: splice:sp_top3
+  to: splice:sp_top4
+  verified: false
+- id: w_rail_4
+  from: splice:sp_top4
+  to: splice:sp_top5
+  verified: false
+- id: w_rail_5
+  from: splice:sp_top5
+  to:
+  - 2049
+  - 201
+  verified: false
+- id: w_b1_top
+  from: splice:sp_top1
+  to: panel_light_control_switch.top
+  color: R/B
+  zones:
+  - zone: I
+  connectors:
+  - I-01a
+  verified: false
+- id: w_sw_entry
+  from: panel_light_control_switch.top
+  to: splice:sp_s1
+  verified: false
+- id: w_sw_lamp_l
+  from: splice:sp_s1
+  to: plcs_lamp.left
+  verified: false
+- id: w_sw_lamp_r
+  from: plcs_lamp.right
+  to: splice:sp_s2
+  verified: false
+- id: w_sw_rail
+  from: splice:sp_s2
+  to: splice:sp_s3
+  waypoints:
+  - - 287
+    - 484
+  verified: false
+- id: w_sw_diode_k
+  from: plcs_diode.cathode
+  to: splice:sp_s3
+  verified: false
+- id: w_sw_out_r
+  from: splice:sp_s3
+  to: panel_light_control_switch.bottom_right
+  verified: false
+- id: w_sw_diode_a
+  from: splice:sp_s4
+  to: plcs_diode.anode
+  verified: false
+- id: w_sw_out_l
+  from: splice:sp_s4
+  to: panel_light_control_switch.bottom_left
+  verified: false
+- id: w_b1_bot
+  from: panel_light_control_switch.bottom_left
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+  connectors:
+  - I-01b
+  verified: false
+- id: w_b1_ret
+  from: panel_light_control_switch.bottom_right
+  to: splice:sp_bot1
+  color: R
+  zones:
+  - zone: I
+  connectors:
+  - I-01b
+  verified: false
+- id: w_op40
+  from: splice:sp_bot1
+  to: offpage:op_40
+  color: R
+  zones:
+  - zone: I
+  waypoints:
+  - - 287
+    - 1184
+  verified: false
+- id: w_b2_top
+  from: splice:sp_top2
+  to: heater_lamp.top
+  color: R/B
+  zones:
+  - zone: I
+  connectors:
+  - I-02a
+  verified: false
+- id: w_b2_bot
+  from: heater_lamp.bottom
+  to: splice:sp_bot2
+  color: R
+  zones:
+  - zone: I
+  connectors:
+  - I-02b
+  verified: false
+- id: w_b3_top
+  from: splice:sp_top3
+  to: ashtray_lamp.top
+  color: R/B
+  zones:
+  - zone: I
+  connectors:
+  - I-03a
+  verified: false
+- id: w_b3_bot
+  from: ashtray_lamp.bottom
+  to: splice:sp_bot3
+  color: R
+  zones:
+  - zone: I
+  connectors:
+  - I-03b
+  verified: false
+- id: w_b4_top
+  from: splice:sp_top4
+  to: hazard_lamp.top
+  color: R/B
+  zones:
+  - zone: I
+  connectors:
+  - E-07a
+  verified: false
+- id: w_b4_bot
+  from: hazard_lamp.bottom
+  to: splice:sp_bot4
+  color: R
+  zones:
+  - zone: I
+  connectors:
+  - E-07b
+  verified: false
+- id: w_b5_top
+  from: splice:sp_top5
+  to: e10_lamp.top
+  color: R/B
+  zones:
+  - zone: I
+  connectors:
+  - E-10a
+  verified: false
+- id: w_b5_bot
+  from: e10_lamp.bottom
+  to: splice:sp_bot5
+  color: R
+  zones:
+  - zone: I
+  connectors:
+  - E-10b
+  verified: false
+- id: w_bot_1
+  from: splice:sp_bot1
+  to: splice:sp_bot2
+  verified: false
+- id: w_bot_2
+  from: splice:sp_bot2
+  to: splice:sp_bot3
+  verified: false
+- id: w_bot_3
+  from: splice:sp_bot3
+  to: splice:sp_bot4
+  verified: false
+- id: w_bot_4
+  from: splice:sp_bot4
+  to: splice:sp_bot5
+  verified: false
+- id: w_bot_5
+  from: splice:sp_bot5
+  to:
+  - 2049
+  - 1018
+  verified: false
+- id: w_gnd_1
+  from: ground:G.right
+  to: ground:7
+  verified: false
+- id: w_gnd_2
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w_gnd_3
+  from: ground:8
+  to:
+  - 2049
+  - 1327
+  verified: false
+omitted:
+- what: Continuation of the top R/B feed rail beyond the clipped right edge and any further lamp branches connected to it to the right of x=1933
+  where: wire w_rail_5 ends at bare coordinate [2049, 201]; rail runs y~201 from x=171 to x=2049
+  why: source image clipped at right edge
+- what: Continuation of the bottom R return rail beyond the clipped right edge and any further branches connected to it to the right of x=1933
+  where: wire w_bot_5 ends at bare coordinate [2049, 1018]; rail runs y~1018 from x=280 to x=2049
+  why: source image clipped at right edge
+- what: Continuation of the bottom ground rail to the right of ground point 8 (and anything else it grounds further right)
+  where: wire w_gnd_3 ends at bare coordinate [2049, 1327]; rail runs y~1327 from x=246 to x=2049
+  why: source image clipped at right edge
+- what: 'Rest of the E-10 lamp caption: eight text lines starting at x~1990, of which six are cut off at the right edge and two end before it. Visible fragments: FRO… (4th glyph only partly visible at the edge, could be N or M), FOG (complete word), LIGH…, AND (complete word), REAR…, DEFR…, SWI…, ILLU… (full wording unknown)'
+  where: right edge, x 1988-2049, y 505-722, right of lamp e10_lamp
+  why: source image clipped at right edge
+- what: Dashed grouping enclosure drawn around the E-10 branch (left dashed edge x=1815 from y=244 to y=975; top dashed line y=244 and bottom dashed line y=975 running right to the clipped edge) and its label, of which only one rounded glyph (resembling D, O or 0) at x≈2030-2045, y≈233-253 is visible; whether further circuits/branches are enclosed to the right is unknown
+  where: x 1815-2049, y 233-976
+  why: source image clipped at right edge; schema v2 also has no dashed grouping-enclosure primitive
+- what: 'PANEL LIGHT CONTROL SWITCH internal network not expressible in schema v2: transistor symbol (base bar x~247, y 545-570, base lead from the dimmer block at (211,556), emitter diagonal to rail x=270 at y~546, collector diagonal to rail x=270 at y~568), unlabelled inner rectangle [153,591,256,650], wiper arrow (x=205, y 650-689) over the zigzag rheostat (x~192-232, y~675-694) with leads to the rectangle bottom at x=178 and x=232, and the internal wires (x=178 from splice sp_s1 down to the rectangle top; x=270 from splice sp_s2 to the emitter and from the collector down to y~720, left to x=178 and down to splice sp_s4)'
+  where: inside component panel_light_control_switch, box [130, 427, 325, 795]
+  why: schema v2 internals only offer fuse/coil/contact/lamp/diode/resistor; there is no transistor element and no dimmer-block / rheostat-with-wiper element. The representable lamp (plcs_lamp) and diode (plcs_diode) and the internal junction dots (sp_s1..sp_s4) are declared and wired.
+- what: Dashed (rather than solid) outline of the E-10 lamp circle; the lamp itself is declared as internal e10_lamp
+  where: lamp e10_lamp, circle centred ~[1933, 611], r~45.5
+  why: schema v2 has no dashed-style flag for internals
+unreadable:
+- where: right edge, x 1988-2049, y 505-722 (caption of lamp e10_lamp)
+  note: 'eight caption lines are visible, of which six are clipped by the right edge and two are complete words. Visible fragments per line: "FRO…" (only the left part of a 4th glyph is visible at the edge; could be N or M, so "FROM" cannot be confirmed), "FOG" (complete word, ends before the edge), "LIGH…", "AND" (complete word, ends before the edge), "REAR…", "DEFR…", "SWI…", "ILLU…"; the full wording cannot be read from this image'
+- where: dashed enclosure label at top right, x≈2030-2045, y≈233-253
+  note: a single rounded glyph is visible (resembling "D", "O" or "0"); the rest of the label is cut off at the right edge

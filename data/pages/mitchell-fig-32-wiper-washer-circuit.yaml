@@ -1,0 +1,713 @@
+schema: 2
+page:
+  id: mitchell-fig-32-wiper-washer-circuit
+  title: 'Fig. 32: Wiper/Washer Circuit'
+  source_page: 33
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_fuse
+  at:
+  - 699
+  - 821
+- id: sp_rail
+  at:
+  - 699
+  - 986
+- id: sp_wiper_pivot
+  at:
+  - 1386
+  - 986
+- id: sp_low
+  at:
+  - 1361
+  - 1199
+- id: sp_off
+  at:
+  - 888
+  - 1199
+- id: sp_washer
+  at:
+  - 1976
+  - 1483
+- id: sp_blu_red_motor
+  at:
+  - 1125
+  - 2475
+- id: sp_blu_wht_motor
+  at:
+  - 1503
+  - 2475
+- id: sp_motor_gnd
+  at:
+  - 1268
+  - 2704
+- id: sp_jc02
+  at:
+  - 1644
+  - 1977
+- id: sp_jc01
+  at:
+  - 1976
+  - 2590
+components:
+- id: wiper_switch
+  type: box
+  name: WIPER SWITCH
+  label_position: none
+  box:
+  - 735
+  - 1042
+  - 1460
+  - 1310
+  pins:
+    feed:
+    - 1076
+    - 1279
+    pivot:
+    - 1386
+    - 1059
+    high:
+    - 1322
+    - 1122
+    low:
+    - 1361
+    - 1146
+    mist:
+    - 1031
+    - 1199
+    int:
+    - 1408
+    - 1146
+    common:
+    - 888
+    - 1146
+    'off':
+    - 930
+    - 1122
+- id: washer_switch
+  type: box
+  name: WASHER SWITCH
+  label_position: none
+  box:
+  - 1905
+  - 1205
+  - 2040
+  - 1320
+  pins:
+    'off':
+    - 1930
+    - 1219
+    pivot:
+    - 1976
+    - 1297
+- id: int_relay
+  type: box
+  name: INT RELAY
+  label_position: none
+  box:
+  - 651
+  - 1387
+  - 1030
+  - 1585
+  pins:
+    pivot:
+    - 888
+    - 1387
+    n_out:
+    - 793
+    - 1585
+    int_contact:
+    - 1030
+    - 1434
+    coil_common:
+    - 1030
+    - 1483
+- id: windshield_wiper_motor
+  type: box
+  name: WINDSHIELD WIPER MOTOR
+  label_position: none
+  box:
+  - 433
+  - 2348
+  - 1590
+  - 2759
+- id: wiper_motor
+  type: motor
+  name: WINDSHIELD WIPER MOTOR
+  label_position: none
+  center:
+  - 1314
+  - 2475
+  radius: 28
+  pins:
+    left:
+    - 1274
+    - 2475
+    right:
+    - 1353
+    - 2475
+    bottom:
+    - 1313
+    - 2516
+- id: windshield_washer_motor
+  type: box
+  name: WINDSHIELD WASHER MOTOR
+  label_position: none
+  box:
+  - 1921
+  - 1830
+  - 2030
+  - 1984
+- id: washer_motor
+  type: motor
+  name: WINDSHIELD WASHER MOTOR
+  label_position: none
+  center:
+  - 1976
+  - 1911
+  radius: 28
+  pins:
+    top:
+    - 1976
+    - 1867
+    bottom:
+    - 1976
+    - 1947
+internals:
+- id: wiper_fuse
+  type: fuse
+  name: WIPER FUSE
+  rating: 20A
+  pins:
+    top:
+    - 699
+    - 618
+    bottom:
+    - 699
+    - 673
+grounds:
+- id: G202
+  kind: point
+  at:
+  - 1644
+  - 2031
+  radius: 26
+- id: G104
+  kind: point
+  at:
+  - 1976
+  - 2640
+  radius: 26
+labels:
+- text: HOT IN RUN
+  at:
+  - 612
+  - 562
+  halign: left
+- text: FUSE
+  at:
+  - 853
+  - 590
+  halign: left
+- text: BLOCK
+  at:
+  - 853
+  - 623
+  halign: left
+- text: © 1996 VFTC
+  at:
+  - 2007
+  - 550
+  halign: left
+- text: (COMBINATION SWITCH)
+  at:
+  - 1663
+  - 845
+  halign: left
+- text: WINDSHIELD
+  at:
+  - 1663
+  - 879
+  halign: left
+- text: WIPER & WASHER SWITCH
+  at:
+  - 1663
+  - 914
+  halign: left
+- text: WIPER SWITCH
+  at:
+  - 996
+  - 1065
+  halign: left
+- text: 'OFF'
+  at:
+  - 951
+  - 1131
+  halign: left
+- text: MIST
+  at:
+  - 995
+  - 1180
+  halign: left
+- text: 'OFF'
+  at:
+  - 1472
+  - 1130
+  halign: left
+- text: HIGH
+  at:
+  - 1223
+  - 1113
+  halign: left
+- text: LOW
+  at:
+  - 1282
+  - 1166
+  halign: left
+- text: INT
+  at:
+  - 1426
+  - 1174
+  halign: left
+- text: INT
+  at:
+  - 735
+  - 1473
+  halign: left
+- text: RELAY
+  at:
+  - 689
+  - 1507
+  halign: left
+- text: N
+  at:
+  - 752
+  - 1623
+  halign: left
+- text: WASHER
+  at:
+  - 1831
+  - 1328
+  halign: left
+- text: SWITCH
+  at:
+  - 1854
+  - 1360
+  halign: left
+- text: O
+  at:
+  - 1605
+  - 1624
+  halign: left
+- text: JC-02
+  at:
+  - 1710
+  - 1947
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 1678
+  - 2102
+  halign: left
+- text: OF I/P)
+  at:
+  - 1678
+  - 2138
+  halign: left
+- text: JC-01
+  at:
+  - 2043
+  - 2556
+  halign: left
+- text: (REAR OF
+  at:
+  - 2000
+  - 2726
+  halign: left
+- text: LEFT FRONT
+  at:
+  - 2002
+  - 2758
+  halign: left
+- text: FENDER)
+  at:
+  - 2002
+  - 2792
+  halign: left
+- text: WINDSHIELD
+  at:
+  - 2038
+  - 1856
+  halign: left
+- text: WASHER
+  at:
+  - 2038
+  - 1893
+  halign: left
+- text: MOTOR
+  at:
+  - 2038
+  - 1931
+  halign: left
+- text: (LEFT FRONT
+  at:
+  - 2038
+  - 1970
+  halign: left
+- text: OF ENGINE
+  at:
+  - 2038
+  - 2007
+  halign: left
+- text: COMPART-
+  at:
+  - 2038
+  - 2044
+  halign: left
+- text: MENT)
+  at:
+  - 2038
+  - 2082
+  halign: left
+- text: (W/ABS)
+  at:
+  - 2038
+  - 2116
+  halign: left
+- text: RIGHT REAR
+  at:
+  - 2038
+  - 2155
+  halign: left
+- text: OF ENGINE
+  at:
+  - 2038
+  - 2191
+  halign: left
+- text: COMPART-
+  at:
+  - 2038
+  - 2230
+  halign: left
+- text: MENT)
+  at:
+  - 2038
+  - 2266
+  halign: left
+- text: (W/O ABS)
+  at:
+  - 2038
+  - 2303
+  halign: left
+- text: WINDSHIELD
+  at:
+  - 1608
+  - 2371
+  halign: left
+- text: WIPER MOTOR
+  at:
+  - 1608
+  - 2404
+  halign: left
+- text: (RIGHT REAR OF
+  at:
+  - 1608
+  - 2438
+  halign: left
+- text: ENGINE
+  at:
+  - 1608
+  - 2471
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1608
+  - 2506
+  halign: left
+wires:
+- id: w_hot_in
+  from:
+  - 699
+  - 570
+  to: wiper_fuse.top
+  verified: false
+- id: w_fuse_out
+  from: wiper_fuse.bottom
+  to: splice:sp_fuse
+  color: L
+  verified: false
+- id: w_blu_left
+  from: splice:sp_fuse
+  to:
+  - 747
+  - 2555
+  color: L
+  waypoints:
+  - - 510
+    - 821
+  - - 510
+    - 2555
+  verified: false
+- id: w_blu_feed_switch
+  from: splice:sp_fuse
+  to: splice:sp_rail
+  color: L
+  verified: false
+- id: w_rail_left
+  from: splice:sp_rail
+  to: splice:sp_wiper_pivot
+  verified: false
+- id: w_rail_right
+  from: splice:sp_wiper_pivot
+  to: washer_switch.off
+  waypoints:
+  - - 1930
+    - 986
+  verified: false
+- id: w_rail_feed_contact
+  from: splice:sp_rail
+  to: wiper_switch.feed
+  waypoints:
+  - - 700
+    - 1341
+  - - 1076
+    - 1341
+  verified: false
+- id: w_pivot_feed
+  from: splice:sp_wiper_pivot
+  to: wiper_switch.pivot
+  verified: false
+- id: w_blu_red
+  from: wiper_switch.high
+  to: splice:sp_blu_red_motor
+  color: L/R
+  waypoints:
+  - - 1125
+    - 1122
+  verified: false
+- id: w_mist_low
+  from: wiper_switch.mist
+  to: splice:sp_low
+  verified: false
+- id: w_low_contact
+  from: wiper_switch.low
+  to: splice:sp_low
+  verified: false
+- id: w_blu_wht
+  from: splice:sp_low
+  to: splice:sp_blu_wht_motor
+  color: L/W
+  waypoints:
+  - - 1503
+    - 1199
+  verified: false
+- id: w_int_line
+  from: wiper_switch.int
+  to: int_relay.int_contact
+  waypoints:
+  - - 1408
+    - 1434
+  verified: false
+- id: w_common_a
+  from: wiper_switch.common
+  to: splice:sp_off
+  verified: false
+- id: w_common_b
+  from: splice:sp_off
+  to: int_relay.pivot
+  verified: false
+- id: w_off_lead
+  from: wiper_switch.off
+  to: splice:sp_off
+  waypoints:
+  - - 936
+    - 1122
+  - - 936
+    - 1199
+  verified: false
+- id: w_blu_yel
+  from: int_relay.n_out
+  to:
+  - 793
+  - 2476
+  color: L/Y
+  verified: false
+- id: w_washer_pivot
+  from: washer_switch.pivot
+  to: splice:sp_washer
+  verified: false
+- id: w_relay_common
+  from: int_relay.coil_common
+  to: splice:sp_washer
+  verified: false
+- id: w_blu_org
+  from: splice:sp_washer
+  to: washer_motor.top
+  color: L/O
+  verified: false
+- id: w_washer_blk
+  from: washer_motor.bottom
+  to: splice:sp_jc01
+  color: B
+  verified: false
+- id: w_jc01_branch
+  from: splice:sp_jc01
+  to:
+  - 1934
+  - 2590
+  verified: false
+- id: w_jc01_gnd
+  from: splice:sp_jc01
+  to: ground:G104
+  verified: false
+- id: w_blk_combo
+  from:
+  - 1551
+  - 1581
+  to: splice:sp_jc02
+  color: B
+  waypoints:
+  - - 1551
+    - 1530
+  - - 1644
+    - 1530
+  verified: false
+- id: w_jc02_branch
+  from: splice:sp_jc02
+  to:
+  - 1601
+  - 1977
+  verified: false
+- id: w_jc02_gnd
+  from: splice:sp_jc02
+  to: ground:G202
+  verified: false
+- id: w_blu_red_motor
+  from: splice:sp_blu_red_motor
+  to: wiper_motor.left
+  verified: false
+- id: w_blu_red_sup
+  from: splice:sp_blu_red_motor
+  to:
+  - 1125
+  - 2557
+  verified: false
+- id: w_blu_wht_motor
+  from: splice:sp_blu_wht_motor
+  to: wiper_motor.right
+  verified: false
+- id: w_blu_wht_sup
+  from: splice:sp_blu_wht_motor
+  to:
+  - 1503
+  - 2557
+  verified: false
+- id: w_motor_bottom
+  from: wiper_motor.bottom
+  to:
+  - 1313
+  - 2570
+  verified: false
+- id: w_motor_sw_gnd_a
+  from:
+  - 840
+  - 2555
+  to: splice:sp_motor_gnd
+  waypoints:
+  - - 840
+    - 2704
+  verified: false
+- id: w_motor_sw_gnd_b
+  from:
+  - 1268
+  - 2648
+  to: splice:sp_motor_gnd
+  verified: false
+- id: w_motor_gnd
+  from: splice:sp_motor_gnd
+  to:
+  - 1268
+  - 2760
+  verified: false
+crossings:
+- wires:
+  - w_blu_red
+  - w_mist_low
+  at:
+  - 1125
+  - 1199
+- wires:
+  - w_blu_red
+  - w_int_line
+  at:
+  - 1125
+  - 1434
+- wires:
+  - w_blu_red
+  - w_relay_common
+  at:
+  - 1125
+  - 1483
+- wires:
+  - w_blu_wht
+  - w_int_line
+  at:
+  - 1408
+  - 1199
+- wires:
+  - w_blu_wht
+  - w_relay_common
+  at:
+  - 1503
+  - 1483
+- wires:
+  - w_rail_feed_contact
+  - w_common_b
+  at:
+  - 888
+  - 1341
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); caption FUSE / BLOCK is transcribed as labels and WIPER FUSE 20A as an internal
+  where: bbox [645, 570, 848, 707] (upper left of diagram)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed (COMBINATION SWITCH) WINDSHIELD WIPER & WASHER SWITCH enclosure (dashed rectangle); its caption lines are transcribed as labels and its contents (wiper_switch, washer_switch, int_relay, internal wires) individually
+  where: bbox [588, 932, 2072, 1657] (upper-middle of diagram)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style; conventions say not to create components for dashed enclosures
+- what: Dashed JC-02 enclosure (with entry cup/up-arrow at top and left-pointing branch arrow inside); splice sp_jc02, branch stub w_jc02_branch and ground G202 are transcribed
+  where: bbox [1591, 1925, 1700, 2035] (below BLK lead from combo switch)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed JC-01 enclosure (with entry cup/up-arrow at top and left-pointing branch arrow inside); splice sp_jc01, branch stub w_jc01_branch and ground G104 are transcribed
+  where: bbox [1922, 2540, 2031, 2647] (below BLK lead from washer motor)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'Coil-less WIPER SWITCH internal mechanism: blades (865,1059)-(930,1122) with arrowhead near OFF, (1031,1199)-(984,1279) with arrowhead, (1386,1059)-(1450,1122) with arrowhead near OFF; bare contact square (800,1122), bare contact dot (842,1146), bare OFF contact square (1450,1122), and internal tie lead (865,1059)-(747,1059)-(747,1300)-(984,1300)-(984,1279) joining the two left-blade contact dots'
+  where: inside synthetic wiper_switch box [735,1042,1460,1310] and at (1450,1122)
+  why: coil-less mechanical switch cannot be a schema v2 `contact` (requires closes_when.coil); externally wired terminals are modelled as wiper_switch pins with wires ending there, position captions are in labels
+- what: Coil-less WASHER SWITCH internal blade (1976,1297)-(2022,1219) with arrowhead and bare contact dot (2022,1219)
+  where: inside synthetic washer_switch box [1905,1205,2040,1320]
+  why: coil-less mechanical switch cannot be a schema v2 `contact` (requires closes_when.coil); the two externally wired terminals are washer_switch pins
+- what: 'INT RELAY internal switch mechanism and undrawn coil: pivot dot (888,1435), blade (888,1435)-(843,1516) with arrowhead, right contact dot (935,1516), internal leads (843,1516)-(793,1516)-(793,1585), (935,1516)-(983,1516)-(983,1434)-(1030,1434) and (888,1387)-(888,1435); no coil winding is drawn in the box'
+  where: inside int_relay box [651,1387,1030,1585]
+  why: coil-less mechanical switch art; schema v2 `contact` requires closes_when.coil and there is no drawn coil to reference; externally wired attachments are int_relay pins and the relay-edge wire from the washer common ends at pin coil_common
+- what: 'Wiper-motor internal coil-less switch mechanism: blades (793,2476)-(840,2555) and (1313,2570)-(1268,2648) with arrowheads, bare contact dot (1360,2648), and contact dots that are wire endpoints at (747,2555), (793,2476), (840,2555), (1313,2570), (1268,2648)'
+  where: inside windshield_wiper_motor box [433,2348,1590,2759]
+  why: coil-less mechanical switch drawing; schema v2 `contact` requires closes_when.coil; wires end at the contact dots as bare coordinates
+- what: 'Two unlabelled noise-suppressor / capacitor-to-chassis-ground symbols: horizontal bar at y=2557 (x=1107-1142 and x=1485-1520), curved arc below (y~2566-2575), lead down to an uncoded chassis-ground glyph (dot with three bars, y~2632-2664)'
+  where: inside windshield_wiper_motor box at x=1125 and x=1503, y=2557-2664
+  why: schema v2 has no capacitor/varistor/suppressor internal type and the ground glyph has no printed ground code; the two wires w_blu_red_sup and w_blu_wht_sup end at bare symbol-boundary coordinates [1125,2557] and [1503,2557]
+- what: 'Uncoded chassis-ground glyphs with no printed ground code: combo-switch internal ground glyph at (1551,1581) (dot plus bars at y~1598-1608) and wiper-motor bottom-border ground glyph at (1268,2760) (dot on box bottom border plus bars at y~2775-2784)'
+  where: at (1551,1581) inside the dashed combo switch; at (1268,2760) on the wiper motor box bottom border
+  why: schema ground ids are the printed Mitchell ground codes (conventions model coded point grounds only); wires start/end at the glyph coordinates as bare end coordinates
+- what: 'Inline semicircular connector-half (cup) symbols and entry/exit arrowheads at enclosure/component boundaries: FUSE BLOCK top up-arrow at (699,~570-610) and bottom down-arrow at (699,~680-706) plus bottom cup (699,~710-721); combo-switch top cup (700,~910-930) and up-arrow (700,~932-945), bottom down-arrows and cups at x=793, 1125, 1503, 1644, 1976 (y~1640-1676); wiper-motor box top entry cups at x=510, 793, 1125, 1503 (y~2330-2346) and internal up-arrowheads (y~2354-2399); washer-motor housing top/bottom cups at (1976,~1812-1829) and (1976,~1986-2005) and internal up/down arrowheads; JC-02 top cup/up-arrow at (1644,~1909-1940) and JC-01 top cup/up-arrow at (1976,~2520-2556)'
+  where: at the FUSE BLOCK, combo switch, wiper motor box, washer motor housing and JC-02/JC-01 boundaries listed
+  why: Mitchell connector-half cups and wire-entry arrowheads carry no printed connector IDs (schema connectors require ids and model chevron occurrences); they are decorative boundary marks and the wires pass through them continuously
+- what: 'Destination/system arrowheads and branch arrows: HOT IN RUN up-arrow inside the FUSE BLOCK top (tip at [699,570]), and the left-pointing branch arrows inside JC-02 (tip [1601,1977]) and JC-01 (tip [1934,2590]) with no destination text printed'
+  where: FUSE BLOCK top; inside JC-02 and JC-01
+  why: schema offpages require an integer off-page reference number, which Mitchell does not print; wires end at the printed arrow-tip coordinates as bare ends (JC branches) or at the fuse pin
+- what: Dashed horizontal guide line inside the WIPER SWITCH illustration (y=1082, x=889-1412, below the WIPER SWITCH caption)
+  where: combo switch, x=889-1412, y=1082
+  why: dashed illustration/position guide line, not a conductor; schema wires have no dashed line style
+unreadable: []

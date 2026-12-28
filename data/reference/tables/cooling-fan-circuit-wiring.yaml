@@ -1,0 +1,104 @@
+schema: reference-table-1
+id: cooling-fan-circuit-wiring
+kind: circuit_wiring
+title: Cooling Fan System — conductors, colours, zones and connector occurrences
+provenance:
+- pages/cooling-fan.yaml (wires w1-w9, fuses, connectors, grounds)
+- notes/cooling-fan.md (source page 3455; Mitchell reference verification)
+- '[internal]/verify/cooling-fan-verify.md'
+- manual.yaml page cooling-fan (source image [source image], metadata only; not embedded)
+columns:
+- key: wire
+  label: Wire id
+  type: text
+- key: colour
+  label: Printed colour code
+  type: colour
+- key: zones
+  label: Zone(s)
+  type: text
+- key: connectors
+  label: Connector occurrences
+  type: text
+- key: from
+  label: From
+  type: text
+- key: to
+  label: To
+  type: text
+- key: notes
+  label: Notes
+  type: text
+rows:
+- wire: w1
+  colour: B
+  zones: E
+  connectors: X-02
+  from: battery.pos
+  to: main_fuse.left
+  notes: Battery positive to MAIN 80A fuse in the MAIN FUSE BLOCK.
+- wire: w2
+  colour: null
+  zones: ''
+  connectors: ''
+  from: main_fuse.right
+  to: cooling_fan_fuse.right
+  notes: No colour code printed on this link.
+- wire: w3
+  colour: B/R
+  zones: E
+  connectors: X-01, B3-01a
+  from: cooling_fan_fuse.left
+  to: relay_contact.in
+  notes: COOLING FAN fuse output to cooling fan relay contact.
+- wire: w4
+  colour: B/W
+  zones: E
+  connectors: B3-01a
+  from: relay_coil.in
+  to: offpage:op_63
+  notes: Relay coil feed; off-page 63 MAIN RELAY (SECTION B-1a).
+- wire: w5
+  colour: Y
+  zones: E (after B3-01b); F (after X-10)
+  connectors: B3-01b, X-10, B3-02a
+  from: relay_contact.out
+  to: motor.top
+  notes: Relay contact to cooling fan motor feed.
+- wire: w6
+  colour: B/G
+  zones: E (after B3-01b); F (after X-10)
+  connectors: B3-01b, X-10
+  from: relay_coil.out
+  to: offpage:op_13
+  notes: Relay coil return; off-page 13 ECM (SECTION B-1c) and DATA LINK CONNECTOR (SECTION U).
+- wire: w7
+  colour: B
+  zones: F
+  connectors: B3-02b
+  from: motor.bottom
+  to: ground:1
+  notes: Motor ground return to factory numbered ground point 1; equivalence to Mitchell G104 is unresolved.
+- wire: w8
+  colour: null
+  zones: ''
+  connectors: ''
+  from: battery.neg
+  to: ground:G.top
+  notes: Battery negative to harness ground G; no colour code printed.
+- wire: w9
+  colour: null
+  zones: ''
+  connectors: ''
+  from: ground:G.right
+  to: '[1516, 1457]'
+  notes: Harness ground G continuation to page-edge bare coordinate; no colour code printed.
+notes:
+- Colour codes use the manual.yaml legend; null means no colour code is printed on the factory page.
+- Zones are transcribed from the factory page; Mitchell Fig. 5 prints no zone letters.
+- Fuse ratings and the Mitchell-vs-factory COOLING FAN rating conflict are recorded in cooling-fan-fuse-specs.
+unresolved:
+- topic: Ground point 1 vs Mitchell G104
+  reason: The factory page labels the motor return ground as point 1; Mitchell Fig. 5 shows JUNCTION CONNECTOR 1 and G104. Neither source states that point 1 is G104.
+- topic: Upstream battery/MAIN feed omitted by Mitchell Fig. 5
+  reason: Wires w1, w2, w8 and w9 are on the factory cooling-fan page but not drawn on Mitchell Fig. 5; their physical relationships are recorded only on the factory side.

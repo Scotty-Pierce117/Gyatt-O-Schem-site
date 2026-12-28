@@ -1,0 +1,506 @@
+schema: 2
+page:
+  id: mitchell-fig-07-defogger-circuit
+  title: 'Fig. 7: Defogger Circuit'
+  source_page: 8
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_meter_yel
+  at:
+  - 1062
+  - 1471
+- id: sp_wiper_blu
+  at:
+  - 1566
+  - 1471
+- id: sp_ind_red
+  at:
+  - 912
+  - 1873
+- id: sp_relay_out
+  at:
+  - 1768
+  - 1873
+- id: sp_defroster_blk
+  at:
+  - 2069
+  - 2176
+- id: sp_gnd_blk
+  at:
+  - 1869
+  - 2276
+components:
+- id: rear_defroster_relay
+  type: box
+  name: REAR WINDOW DEFROSTER RELAY
+  label_position: none
+  box:
+  - 1510
+  - 1641
+  - 1899
+  - 1803
+- id: rear_defroster_switch
+  type: box
+  name: REAR WINDOW DEFROSTER SWITCH
+  label_position: none
+  box:
+  - 981
+  - 2103
+  - 1144
+  - 2244
+  pins:
+    left:
+    - 981
+    - 2175
+    right:
+    - 1144
+    - 2124
+- id: rear_window_defroster
+  type: box
+  name: REAR WINDOW DEFROSTER
+  label_position: none
+  box:
+  - 2182
+  - 1944
+  - 2261
+  - 2105
+internals:
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1062
+    - 1108
+    bottom:
+    - 1062
+    - 1165
+- id: wiper_fuse
+  type: fuse
+  name: WIPER FUSE
+  rating: 20A
+  pins:
+    top:
+    - 1566
+    - 1108
+    bottom:
+    - 1566
+    - 1165
+- id: defog_fuse
+  type: fuse
+  name: DEFOG FUSE
+  rating: 10A
+  pins:
+    top:
+    - 1818
+    - 1108
+    bottom:
+    - 1818
+    - 1165
+- id: rear_defroster_indicator
+  type: lamp
+  name: REAR DEFROSTER INDICATOR
+  pins:
+    top:
+    - 608
+    - 1554
+    bottom:
+    - 608
+    - 1646
+- id: relay_coil
+  type: coil
+  name: REAR WINDOW DEFROSTER RELAY
+  part_of: rear_defroster_relay
+  pins:
+    top:
+    - 1566
+    - 1641
+    bottom:
+    - 1566
+    - 1803
+- id: relay_contact
+  type: contact
+  name: REAR WINDOW DEFROSTER RELAY
+  part_of: rear_defroster_relay
+  state: open
+  closes_when:
+    coil: relay_coil
+    state: energized
+  pins:
+    in:
+    - 1818
+    - 1641
+    out:
+    - 1768
+    - 1803
+- id: defroster_grid
+  type: resistor
+  name: REAR WINDOW DEFROSTER
+  part_of: rear_window_defroster
+  pins:
+    top:
+    - 2222
+    - 1944
+    bottom:
+    - 2222
+    - 2105
+grounds:
+- id: G400
+  kind: point
+  at:
+  - 1668
+  - 2276
+  radius: 26
+labels:
+- text: HOT IN
+  at:
+  - 1062
+  - 996
+  halign: center
+- text: RUN OR START
+  at:
+  - 1059
+  - 1029
+  halign: center
+- text: HOT IN RUN
+  at:
+  - 1566
+  - 1029
+  halign: center
+- text: HOT AT
+  at:
+  - 1816
+  - 996
+  halign: center
+- text: ALL TIMES
+  at:
+  - 1815
+  - 1029
+  halign: center
+- text: FUSE
+  at:
+  - 2038
+  - 1082
+  halign: left
+- text: BLOCK
+  at:
+  - 2038
+  - 1118
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 2038
+  - 1157
+  halign: left
+- text: PANEL)
+  at:
+  - 2038
+  - 1194
+  halign: left
+- text: REAR
+  at:
+  - 542
+  - 1557
+  halign: right
+- text: DEFROSTER
+  at:
+  - 542
+  - 1593
+  halign: right
+- text: INDICATOR
+  at:
+  - 542
+  - 1630
+  halign: right
+- text: INSTRUMENT CLUSTER
+  at:
+  - 482
+  - 1751
+  halign: center
+- text: REAR WINDOW
+  at:
+  - 1921
+  - 1655
+  halign: left
+- text: DEFROSTER RELAY
+  at:
+  - 1921
+  - 1692
+  halign: left
+- text: (CENTER REAR
+  at:
+  - 1921
+  - 1729
+  halign: left
+- text: OF TRUNK)
+  at:
+  - 1921
+  - 1765
+  halign: left
+- text: REAR
+  at:
+  - 2156
+  - 1966
+  halign: right
+- text: WINDOW
+  at:
+  - 2157
+  - 2004
+  halign: right
+- text: DEFROSTER
+  at:
+  - 2157
+  - 2042
+  halign: right
+- text: ENGINE CONTROL
+  at:
+  - 328
+  - 2055
+  halign: left
+- text: MODULE
+  at:
+  - 328
+  - 2092
+  halign: left
+- text: (BEHIND RIGHT SEAT)
+  at:
+  - 328
+  - 2128
+  halign: left
+- text: 1J
+  at:
+  - 522
+  - 1956
+  halign: left
+- text: NCA
+  at:
+  - 858
+  - 2088
+  halign: center
+- text: REAR WINDOW
+  at:
+  - 1064
+  - 2277
+  halign: center
+- text: DEFROSTER SWITCH
+  at:
+  - 1063
+  - 2313
+  halign: center
+- text: (LEFT FRONT SIDE
+  at:
+  - 1612
+  - 2312
+  halign: right
+- text: OF TRUNK)
+  at:
+  - 1612
+  - 2347
+  halign: right
+wires:
+- id: w_meter_supply
+  from:
+  - 1062
+  - 1069
+  to: meter_fuse.top
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.bottom
+  to: splice:sp_meter_yel
+  color: B/Y
+  verified: false
+- id: w_meter_indicator
+  from: splice:sp_meter_yel
+  to: rear_defroster_indicator.top
+  color: B/Y
+  waypoints:
+  - - 1062
+    - 1520
+  - - 608
+    - 1520
+  verified: false
+- id: w_indicator_out
+  from: rear_defroster_indicator.bottom
+  to: splice:sp_ind_red
+  color: L/R
+  waypoints:
+  - - 608
+    - 1673
+  - - 912
+    - 1673
+  verified: false
+- id: w_blured_harn
+  from: splice:sp_ind_red
+  to:
+  - 1163
+  - 1873
+  color: L/R
+  verified: false
+- id: w_blkblu_coil
+  from:
+  - 1178
+  - 1873
+  to: relay_coil.bottom
+  color: L/B
+  waypoints:
+  - - 1566
+    - 1873
+  verified: false
+- id: w_wiper_supply
+  from:
+  - 1566
+  - 1069
+  to: wiper_fuse.top
+  verified: false
+- id: w_wiper_out
+  from: wiper_fuse.bottom
+  to: splice:sp_wiper_blu
+  color: L
+  verified: false
+- id: w_wiper_coil
+  from: splice:sp_wiper_blu
+  to: relay_coil.top
+  color: L
+  verified: false
+- id: w_defog_supply
+  from:
+  - 1818
+  - 1069
+  to: defog_fuse.top
+  verified: false
+- id: w_defog_contact
+  from: defog_fuse.bottom
+  to: relay_contact.in
+  color: R
+  verified: false
+- id: w_nca_switch
+  from: splice:sp_ind_red
+  to: rear_defroster_switch.left
+  waypoints:
+  - - 912
+    - 2175
+  verified: false
+- id: w_relay_contact_out
+  from: relay_contact.out
+  to: splice:sp_relay_out
+  verified: false
+- id: w_ecm_redwht
+  from:
+  - 506
+  - 1973
+  to: splice:sp_relay_out
+  color: R/W
+  waypoints:
+  - - 1768
+    - 1973
+  verified: false
+- id: w_redwht_harn
+  from: splice:sp_relay_out
+  to:
+  - 2004
+  - 1873
+  color: R/W
+  verified: false
+- id: w_blkblu_defroster
+  from:
+  - 2019
+  - 1873
+  to: defroster_grid.top
+  color: B/L
+  waypoints:
+  - - 2222
+    - 1873
+  verified: false
+- id: w_defroster_blk
+  from: defroster_grid.bottom
+  to: splice:sp_defroster_blk
+  color: B
+  waypoints:
+  - - 2222
+    - 2176
+  verified: false
+- id: w_defroster_blk_harn
+  from: splice:sp_defroster_blk
+  to:
+  - 1817
+  - 2176
+  color: B
+  verified: false
+- id: w_vio_harn
+  from:
+  - 1802
+  - 2176
+  to:
+  - 1313
+  - 2124
+  color: V
+  waypoints:
+  - - 1566
+    - 2176
+  - - 1566
+    - 2124
+  verified: false
+- id: w_yel_switch
+  from: rear_defroster_switch.right
+  to:
+  - 1296
+  - 2124
+  color: Y
+  verified: false
+- id: w_blk_gnd_rail
+  from: splice:sp_defroster_blk
+  to: splice:sp_gnd_blk
+  color: B
+  waypoints:
+  - - 2069
+    - 2276
+  verified: false
+- id: w_blk_ground
+  from: ground:G400
+  to: splice:sp_gnd_blk
+  color: B
+  verified: false
+crossings:
+- wires:
+  - w_nca_switch
+  - w_ecm_redwht
+  at:
+  - 912
+  - 1973
+unreadable: []
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle containing METER FUSE 15A, WIPER FUSE 20A and DEFOG FUSE 10A); caption FUSE / BLOCK / (LEFT KICK / PANEL) is transcribed as labels
+  where: bbox [1003, 1068, 2013, 1203] (top centre of diagram)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style. Fuses, supply stubs and output leads are transcribed individually.
+- what: Dashed INSTRUMENT CLUSTER enclosure containing the REAR DEFROSTER INDICATOR lamp; captions REAR DEFROSTER INDICATOR and INSTRUMENT CLUSTER are transcribed as labels, the lamp as internal rear_defroster_indicator
+  where: bbox [306, 1470, 692, 1723] (middle left)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: Dashed ENGINE CONTROL MODULE enclosure; captions ENGINE CONTROL / MODULE / (BEHIND RIGHT SEAT) and 1J are transcribed as labels; the RED/WHT lead starts at bare coordinate [506, 1973] at the cup on the enclosure right edge
+  where: bbox [326, 1917, 489, 2031] (lower left)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'REAR WINDOW DEFROSTER SWITCH coil-less mechanical switch mechanism: left contact/pivot dot at (1020,2175) fed from the left pin, diagonal switch blade with arrowhead to the unconnected lower-right fixed contact dot at (1105,2225), upper-right fixed contact dot at (1105,2125) wired to the right pin, and the left/right entry arrows at the box borders'
+  where: inside component rear_defroster_switch box [981, 2103, 1144, 2244]
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; only the two externally wired terminals are modelled as box pins (left, right)
+- what: 'REAR WINDOW DEFROSTER RELAY internal blade/linkage art: pivot dot at (1819,1680) below the RED top terminal, diagonal blade with arrowhead to the unconnected blade-tip dot at (1868,1766), bottom-centre fixed contact dot at (1768,1762), and the horizontal dashed mechanical-link line at y~1718 from the coil midpoint x~1566 to the blade; the electrical relay is modelled by coil relay_coil and open contact relay_contact'
+  where: inside component rear_defroster_relay box [1510, 1641, 1899, 1803]
+  why: schematic switch-blade/linkage art only (renderer draws its own coil/contact/mechanical-link symbols); the contact internal carries the electrical model with pins at the box top/bottom borders
+- what: 'Arrowheads: up-pointing supply arrowheads at the dashed FUSE BLOCK top border above METER FUSE (x=1062), WIPER FUSE (x=1566) and DEFOG FUSE (x=1818) (tips y~1069); down-pointing arrowheads at the FUSE BLOCK bottom border below each fuse (tips y~1201); open V wire-entry/exit arrowheads at the INSTRUMENT CLUSTER right border (694,1520) and (694,1673), REAR WINDOW DEFROSTER RELAY top border (1566,1641) and (1818,1641) and bottom border (1566,1803) and (1768,1803), REAR WINDOW DEFROSTER box top border (2222,1944) and bottom border (2222,2105); the FUSE BLOCK top supply arrow tips are the bare wire starts [1062,1069], [1566,1069], [1818,1069]'
+  where: at the FUSE BLOCK, INSTRUMENT CLUSTER, relay box and defroster box boundaries listed
+  why: schema v2 has no wire arrowhead decoration (and offpages requires an integer reference number/direction); wires are drawn plain between their endpoints
+- what: 'Inline semicircular connector-half (cup) symbols: below the FUSE BLOCK bottom border at (1062,~1212), (1566,~1212) and (1818,~1212); on the INSTRUMENT CLUSTER right border at (700,~1520) and (700,~1673); above the REAR WINDOW DEFROSTER RELAY top border at (1566,~1631) and (1818,~1631); below the relay bottom border at (1566,~1812) and (1768,~1812); right of the ENGINE CONTROL MODULE dashed box at (502,~1973); above the REAR WINDOW DEFROSTER box at (2222,~1934) and below it at (2222,~2115); left of the REAR WINDOW DEFROSTER SWITCH at (972,~2175) and right of it at (1158,~2124); and four inline two-half (paired-cup) connectors mid-wire at (1163/1178,1873) between the BLU/RED and BLU/BLK spans, at (2004/2019,1873) between the RED/WHT and BLK/BLU spans, at (1296/1313,2124) between the YEL and VIO spans, and at (1802/1817,2176) between the VIO and BLK spans'
+  where: at the boundaries and mid-wire positions listed
+  why: 'Mitchell connector halves carry no printed connector ID/reference code; schema v2 connectors require an id and model chevron connector occurrences. The cups are inline decoration, not separate electrical nodes: boundary cups are passed through by the continuous wires, and the four two-half mid-wire connectors split the colour-changing conductors into separate wires ending at the bare coordinates either side of the cup'
+- what: 'Dashed wire line styles: the BLK/YEL lead from METER FUSE bottom to splice sp_meter_yel (x=1062, y=1165-1471), the BLU lead from WIPER FUSE bottom to splice sp_wiper_blu (x=1566, y=1165-1471), and the BLK lead from G400 to splice sp_gnd_blk (y=2276, x~1668-1869) are drawn as dashed lines in the source'
+  where: on the three wire spans listed
+  why: schema v2 wires have no dash/line-style property; the affected wires are modelled as continuous plain wires with their printed colours B/Y, L and B
+- what: Printed 'NCA' wire designation on the lead from splice sp_ind_red to the REAR WINDOW DEFROSTER SWITCH left pin (wire stored without a colour code); label NCA transcribed at [858,2088]
+  where: label at x~827-890, y~2077-2099; wire x=912 y=1873-2175 then y=2175 x=912-981
+  why: NCA is not a colour code in the manual legend (wires with no printed colour name carry no `color` field)
+- what: 'Rear window defroster heater-grid symbol art: the square-wave/meander heating-element path inside the REAR WINDOW DEFROSTER box (x~2206-2238, y~2000-2062) and the top/bottom vertical terminal stems are drawn as a meander, whereas the schema resistor internal defroster_grid is rendered as a zig-zag between the same top/bottom pins'
+  where: inside component rear_window_defroster box [2182, 1944, 2261, 2105]
+  why: schema v2 resistor element has one zig-zag symbol; the electrical heating-element load is modelled as resistor defroster_grid between pins [2222,1944] and [2222,2105]

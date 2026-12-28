@@ -1,0 +1,71 @@
+schema: 2
+page:
+  id: b1-20-throttle-position-sensor-f
+  title: B1-20 Throttle Position Sensor (F)
+  source_page: 3447
+  image_size:
+  - 368
+  - 164
+  status: partial
+  verified: false
+components:
+- id: throttle_position_sensor
+  type: box
+  name: THROTTLE POSITION SENSOR
+  box:
+  - 10
+  - 16
+  - 353
+  - 158
+  label_position: none
+labels:
+- text: LG/W
+  at:
+  - 70
+  - 86
+  size: 20
+  halign: center
+- text: R/B
+  at:
+  - 143
+  - 87
+  size: 20
+  halign: center
+- text: R
+  at:
+  - 217
+  - 87
+  size: 20
+  halign: center
+- text: B/L
+  at:
+  - 291
+  - 87
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Connector housing drawing: rounded outer housing outline with rounded corners and thick border stroke (only the plain rectangle [10, 16, 353, 158] is carried by the `box` component)'
+  where: outer housing walls at x≈10-13 (left, straight run y≈53-121), x≈350-353 (right, straight run y≈45-128), y≈16-20 (top, straight run x≈40-315), y≈154-158 (bottom, straight run x≈50-310); rounded corners of roughly 30-38 px radius
+  why: Schema v2 `box` components are square-cornered rectangles only; the rounded corners and heavy stroke (with slight scan raggedness) of the housing are not expressible.
+- what: 'Two hollow external locating tabs on the top edge of the housing: a left tab and a right tab (both open at the housing top wall)'
+  where: left tab outer x≈92-108, y≈6-19 (top bar y≈6-8, side walls x≈92-94 and x≈106-108, opening x≈95-105 y≈9-16); right tab outer x≈253-270, y≈5-19 (top bar y≈6-8, side walls x≈254-256 and x≈268-270, opening x≈257-267 y≈9-16)
+  why: Schema v2 has no tab / notch element for component housings.
+- what: Inner rounded seal contour (second rounded rectangle) running around the inside of the outer housing, behind the cavity box
+  where: rounded rectangle approx [24, 30, 340, 144]; visible as top band y≈30-33 (x≈45-320) and bottom band y≈141-144 (x≈48-315), with side walls x≈24-26 (straight run y≈55-114) and x≈337-340 (straight run y≈48-120) and rounded corners
+  why: Non-electrical housing art; schema v2 has no element for an inner seal contour.
+- what: 'Inner rounded contour framing the cavity box: a third rounded rectangle behind the cavity box, visible above and below the cavity box and at its short exposed side segments'
+  where: rounded rectangle approx [51, 44, 313, 130]; top band y≈44-47 (x≈55-308), bottom band y≈127-130 (x≈57-306), left side x≈51-54 (visible y≈50-57 and y≈117-125), right side x≈309-313 (visible y≈48-57 and y≈117-124), small rounded corners at (51-57, 44-50) and (51-57, 125-130)
+  why: Non-electrical housing art; schema v2 has no element for a nested inner contour behind a cavity grid.
+- what: Left and right side latch blocks bridging the outer housing wall and the inner seal contour at mid-height (small hollow rectangles with a visible opening)
+  where: left block outer x≈10-26, y≈99-116 (top bar y≈99-102, bottom bar y≈113-116, opening x≈16-23 y≈103-112); right block outer x≈337-353, y≈99-116 (top bar y≈99-102, bottom bar y≈113-115, opening x≈341-347 y≈103-112)
+  why: Schema v2 has no side latch / keying block element for component housings.
+- what: Bottom-centre hollow loop / notch hanging below the cavity box down to the inner contour's bottom band
+  where: outer x≈173-189, y≈116-127 (left wall x≈173-175, right wall x≈186-189, bottom bar y≈125-127, opening x≈176-185 y≈117-124); open at its top onto the cavity box bottom wall y≈113-116
+  why: Non-electrical housing art; schema v2 has no tab / notch element for component housings.
+- what: '1x4 cavity box, its three internal vertical dividers, and the per-cavity colour assignments (left to right: LG/W, R/B, R, B/L)'
+  where: 'cavity box [33, 58, 330, 116] (left wall x≈33-35, right wall x≈328-330, top wall y≈58-61, bottom wall y≈113-116); vertical dividers x≈106-108, x≈179-182 and x≈253-256 (all y≈58-116); cells: 1 x≈35-106 (LG/W), 2 x≈108-179 (R/B), 3 x≈182-253 (R), 4 x≈256-328 (B/L)'
+  why: Schema v2 has no connector-face / cavity-grid element; connectors[] models an inline chevron on a wire run only. The four legible cavity colour codes are transcribed as free-standing labels at their measured centres; the grid art itself is not represented, and no connector or pin is invented.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 368x164 image; the only printed content is the housing drawing and the four cavity codes LG/W, R/B, R, B/L (margins blank outside x≈10-353, y≈5-158)
+  why: The "B1-20 Throttle Position Sensor (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); the cavity-to-terminal mapping is not inferred.

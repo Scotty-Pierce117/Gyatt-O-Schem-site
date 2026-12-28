@@ -1,0 +1,50 @@
+schema: 2
+page:
+  id: b1-09-purge-solenoid-valve-f
+  title: B1-09 Purge Solenoid Valve (F)
+  source_page: 3447
+  image_size:
+  - 224
+  - 138
+  status: partial
+  verified: false
+components:
+- id: purge_solenoid_valve
+  type: box
+  name: PURGE SOLENOID VALVE
+  box:
+  - 22
+  - 17
+  - 188
+  - 120
+  label_position: none
+labels:
+- text: Y/R
+  at:
+  - 69
+  - 69
+  size: 20
+  halign: center
+- text: W/R
+  at:
+  - 141
+  - 69
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Connector housing drawing: rounded outer housing outline with rounded corners and thick border stroke (only the plain rectangle [22, 17, 188, 120] is carried by the `box` component)'
+  where: outer housing walls at x 22-24 (left, straight run y 35-102), x 186-188 (right, straight run y 40-99), y 17-20 (top, straight run x 41-170), y 117-120 (bottom, straight run x 35-176); rounded corners of roughly 14-20 px radius
+  why: Schema v2 `box` components are square-cornered rectangles only; the rounded corners and heavy stroke of the housing are not expressible.
+- what: 'Five external locating tabs on the housing: two top tabs, left and right side tabs, and one bottom-centre tab'
+  where: top-left tab x 67-83, y 6-17; top-right tab x 126-142, y 6-17; left side tab x 10-22, y 81-98; right side tab x 188-200, y 81-98; bottom-centre tab x 97-113, y 117-131
+  why: Schema v2 has no tab / notch element for component housings.
+- what: Inner rounded contour (seal / gasket line) running behind the cavity box with chamfered ends
+  where: rounded rectangle approx [36, 31, 174, 107]; visible as horizontal bands y 31-34 (x 37-172) above the cavity box and y 104-107 (x 40-171) below it, with chamfered corner segments around (37-41 / 168-172, y 35) and (36-39 / 171-174, y 100)
+  why: Non-electrical housing art; schema v2 has no element for an inner seal contour.
+- what: 1x2 cavity box, its single vertical divider and the per-cavity colour assignment (left cavity Y/R, right cavity W/R)
+  where: cavity box [31, 40, 179, 98] (left wall x 31-33, right wall x 176-179, top y 40-43, bottom y 94-98); vertical divider x 104-106, y 40-98; no horizontal divider; left cell x 33-103 (Y/R), right cell x 106-176 (W/R)
+  why: Schema v2 has no connector-face / cavity-grid element; connectors[] models an inline chevron on a wire run only. The two legible cavity colour codes are transcribed as free-standing labels at their measured centres; the grid art itself is not represented, and no connector or pin is invented.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 224x138 image; the only printed content is the housing drawing and the two cavity codes Y/R, W/R (margins blank outside x 9-200, y 5-132)
+  why: The "B1-09 Purge Solenoid Valve (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared (a declared pin would have to be a wire endpoint); the cavity-to-terminal mapping is not inferred.

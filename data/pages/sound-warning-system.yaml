@@ -1,0 +1,658 @@
+schema: 2
+page:
+  id: sound-warning-system
+  title: Sound Warning System
+  source_page: 3419
+  image_size:
+  - 2050
+  - 1520
+  status: partial
+  verified: false
+splices:
+- id: sp_main
+  at:
+  - 686
+  - 108
+  radius: 7
+- id: sp_bus
+  at:
+  - 1032
+  - 675
+  radius: 7
+- id: sp_x24
+  at:
+  - 602
+  - 820
+  radius: 7
+- id: sp_bot_lh
+  at:
+  - 363
+  - 1488
+  radius: 15
+- id: sp_bot_rh
+  at:
+  - 602
+  - 1488
+  radius: 15
+- id: sp_alarm
+  at:
+  - 1831
+  - 1000
+  radius: 7
+- id: sp_emitter
+  at:
+  - 1912
+  - 1118
+  radius: 7
+- id: sp_out
+  at:
+  - 2006
+  - 1041
+  radius: 7
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 25
+  - 57
+  - 157
+  - 123
+  pins:
+    neg:
+    - 53
+    - 123
+    pos:
+    - 157
+    - 108
+- id: key_reminder_switch
+  type: box
+  name: KEY REMINDER SWITCH
+  label_lines:
+  - KEY
+  - REMINDER
+  - SWITCH
+  label_position: none
+  box:
+  - 1719
+  - 471
+  - 1943
+  - 604
+  pins:
+    top:
+    - 1831
+    - 471
+    bottom:
+    - 1831
+    - 604
+- id: door_switch_lh
+  type: box
+  name: LH
+  label_position: right
+  box:
+  - 340
+  - 1205
+  - 389
+  - 1297
+  pins:
+    top:
+    - 363
+    - 1205
+    bottom:
+    - 363
+    - 1297
+- id: door_switch_rh
+  type: box
+  name: RH
+  label_position: left
+  box:
+  - 579
+  - 1205
+  - 629
+  - 1297
+  pins:
+    top:
+    - 602
+    - 1205
+    bottom:
+    - 602
+    - 1297
+- id: buckle_switch
+  type: box
+  name: BUCKLE SWITCH
+  label_lines:
+  - BUCKLE
+  - SWITCH
+  label_position: right
+  box:
+  - 1009
+  - 1203
+  - 1056
+  - 1296
+  pins:
+    top:
+    - 1032
+    - 1203
+    bottom:
+    - 1032
+    - 1296
+- id: alarm_box
+  type: box
+  name: ALARM
+  label_position: none
+  box:
+  - 1858
+  - 923
+  - 1986
+  - 977
+  pins:
+    top_left:
+    - 1858
+    - 932
+    bottom_left:
+    - 1858
+    - 968
+- id: warning_unit
+  type: box
+  name: WAR
+  label_position: none
+  box:
+  - 1419
+  - 905
+  - 2049
+  - 1287
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 545
+    - 107
+    right:
+    - 636
+    - 107
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 731
+    - 200
+    right:
+    - 819
+    - 200
+- id: room_fuse
+  type: fuse
+  name: ROOM
+  rating: 10A
+  pins:
+    left:
+    - 1541
+    - 199
+    right:
+    - 1601
+    - 199
+- id: d1
+  type: diode
+  part_of: warning_unit
+  pins:
+    anode:
+    - 1709
+    - 1000
+    cathode:
+    - 1692
+    - 1000
+- id: d2
+  type: diode
+  part_of: warning_unit
+  pins:
+    anode:
+    - 1709
+    - 1118
+    cathode:
+    - 1692
+    - 1118
+- id: r1
+  type: resistor
+  part_of: warning_unit
+  pins:
+    top:
+    - 2005
+    - 1066
+    bottom:
+    - 2005
+    - 1093
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 461
+  - 107
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 920
+  - 107
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1385
+  - 199
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1755
+  - 199
+  boxed: true
+- id: X-24
+  axis: v
+  at:
+  - 602
+  - 737
+  boxed: true
+- id: X-25
+  axis: v
+  at:
+  - 1032
+  - 896
+  boxed: true
+- id: T-01
+  axis: v
+  at:
+  - 1562
+  - 884
+- id: T-02
+  axis: v
+  at:
+  - 363
+  - 1186
+- id: T-03
+  axis: v
+  at:
+  - 602
+  - 1186
+- id: T-04a
+  label: T-04
+  axis: v
+  at:
+  - 1032
+  - 1186
+- id: T-04b
+  label: T-04
+  axis: v
+  at:
+  - 1032
+  - 1311
+- id: T-05a
+  label: T-05
+  axis: v
+  at:
+  - 1831
+  - 456
+- id: T-05b
+  label: T-05
+  axis: v
+  at:
+  - 1831
+  - 620
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 52
+    - 1464
+    right:
+    - 88
+    - 1488
+- id: '9'
+  kind: point
+  number: 9
+  at:
+  - 1032
+  - 1487
+  radius: 23
+- id: '10'
+  kind: point
+  number: 10
+  at:
+  - 1077
+  - 1487
+  radius: 23
+offpages:
+- id: op_53
+  number: 53
+  at:
+  - 1085
+  - 463
+  direction: left
+  text:
+  - INTERIOR LIGHT
+  - (SECTION I-2)
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 680
+  - 39
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1568
+  - 136
+  halign: center
+- text: KEY
+  at:
+  - 1785
+  - 500
+  halign: center
+- text: REMINDER
+  at:
+  - 1831
+  - 533
+  halign: center
+- text: SWITCH
+  at:
+  - 1813
+  - 562
+  halign: center
+- text: DOOR
+  at:
+  - 445
+  - 1308
+  halign: center
+- text: SWITCHES
+  at:
+  - 478
+  - 1343
+  halign: center
+- text: ALARM
+  at:
+  - 1923
+  - 952
+  halign: center
+- text: WAR
+  at:
+  - 2026
+  - 1305
+  halign: center
+wires:
+- id: w1
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w2
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w3
+  from: splice:sp_main
+  to: btn_fuse.left
+  waypoints:
+  - - 683
+    - 108
+  - - 683
+    - 200
+  verified: false
+- id: w4
+  from: splice:sp_main
+  to:
+  - 2049
+  - 105
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  verified: false
+- id: w5
+  from: btn_fuse.right
+  to: room_fuse.left
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-04a
+  verified: false
+- id: w6
+  from: room_fuse.right
+  to: key_reminder_switch.top
+  color: L/R
+  zones:
+  - zone: F
+  connectors:
+  - X-04b
+  - T-05a
+  waypoints:
+  - - 1831
+    - 199
+  verified: false
+- id: w7
+  from: key_reminder_switch.bottom
+  to: alarm_box.top_left
+  color: L/Y
+  zones:
+  - zone: F
+  connectors:
+  - T-05b
+  - T-01
+  waypoints:
+  - - 1831
+    - 932
+  verified: false
+- id: w8
+  from: offpage:op_53
+  to: splice:sp_bus
+  color: R/W
+  zones:
+  - zone: F
+  waypoints:
+  - - 1032
+    - 463
+  verified: false
+- id: w9
+  from: splice:sp_bus
+  to: splice:sp_x24
+  connectors:
+  - X-24
+  waypoints:
+  - - 602
+    - 675
+  verified: false
+- id: w10
+  from: splice:sp_bus
+  to: d1.cathode
+  color: R/W
+  zones:
+  - zone: F
+  connectors:
+  - T-01
+  waypoints:
+  - - 1563
+    - 675
+  - - 1563
+    - 1000
+  verified: false
+- id: w11
+  from: splice:sp_x24
+  to: door_switch_lh.top
+  color: R/W
+  zones:
+  - zone: R
+  connectors:
+  - T-02
+  waypoints:
+  - - 363
+    - 820
+  verified: false
+- id: w12
+  from: splice:sp_x24
+  to: door_switch_rh.top
+  color: R/W
+  zones:
+  - zone: R
+  connectors:
+  - T-03
+  verified: false
+- id: w13
+  from: door_switch_lh.bottom
+  to: splice:sp_bot_lh
+  verified: false
+- id: w14
+  from: door_switch_rh.bottom
+  to: splice:sp_bot_rh
+  verified: false
+- id: w15
+  from: ground:G.right
+  to: splice:sp_bot_lh
+  verified: false
+- id: w16
+  from: splice:sp_bot_lh
+  to: splice:sp_bot_rh
+  verified: false
+- id: w17
+  from: splice:sp_bot_rh
+  to: ground:9
+  verified: false
+- id: w18
+  from: buckle_switch.bottom
+  to: ground:9
+  color: B
+  zones:
+  - zone: R
+  connectors:
+  - T-04b
+  verified: false
+- id: w19
+  from: ground:9
+  to: ground:10
+  verified: false
+- id: w20
+  from: ground:10
+  to:
+  - 2049
+  - 1487
+  verified: false
+- id: w21
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w22
+  from: buckle_switch.top
+  to: d2.cathode
+  color: L/W
+  zones:
+  - zone: R
+    until: X-25
+  - zone: F
+    after: X-25
+  connectors:
+  - T-04a
+  - X-25
+  - T-01
+  waypoints:
+  - - 1032
+    - 820
+  - - 1477
+    - 820
+  - - 1477
+    - 1118
+  verified: false
+- id: w23
+  from: d1.anode
+  to: splice:sp_alarm
+  verified: false
+- id: w24
+  from: alarm_box.bottom_left
+  to: splice:sp_alarm
+  waypoints:
+  - - 1831
+    - 968
+  verified: false
+- id: w25
+  from: splice:sp_alarm
+  to:
+  - 1912
+  - 1030
+  waypoints:
+  - - 1912
+    - 1000
+  verified: false
+- id: w26
+  from: d2.anode
+  to: splice:sp_emitter
+  verified: false
+- id: w27
+  from:
+  - 1912
+  - 1052
+  to: splice:sp_emitter
+  verified: false
+- id: w28
+  from: splice:sp_emitter
+  to: r1.bottom
+  waypoints:
+  - - 2005
+    - 1118
+  verified: false
+- id: w29
+  from:
+  - 1936
+  - 1041
+  to: splice:sp_out
+  verified: false
+- id: w30
+  from: splice:sp_out
+  to:
+  - 2049
+  - 1041
+  verified: false
+- id: w31
+  from: splice:sp_out
+  to: r1.top
+  verified: false
+crossings: []
+unreadable:
+- where: just above-right of connector X-25 on the buckle-switch wire, x~1050-1069, y~866-893
+  note: A single printed letter "B" with no harness bracket sits beside the X-25 chevrons. It is ambiguous whether it is a bracket-less wire-colour callout (Black) or a connector cavity/terminal designation. It has not been transcribed as a wire colour; the wire is labelled "L/W (F)" above and "L/W (R)" below X-25.
+omitted:
+- what: Continuation of the W (F) top wire beyond the image edge and whatever it connects to
+  where: top wire from splice sp_main (686,108) running right to the clipped edge at x=2049, y~105
+  why: source image clipped at right edge
+- what: Right-hand part of the outer box (right edge, right-side interior and any further contents) and the rest of its printed title after "WAR"
+  where: box with left edge x~1419, top y~905, bottom y~1287; only the title fragment "WAR" is visible at x 2004-2049, y 1295-1315, cut off at x=2050
+  why: source image clipped at right edge
+- what: Continuation of the transistor output wire beyond the image edge and its destination
+  where: horizontal wire y~1041 from splice sp_out (2006,1041) to the clipped edge at x=2049
+  why: source image clipped at right edge
+- what: Continuation of the bottom ground rail beyond the image edge, and any grounds or connections on it
+  where: bottom rail y~1487 from ground point 10 (1077,1487) to the clipped edge at x=2049
+  why: source image clipped at right edge
+- what: T-01 dashed connector link lines and anything they lead to beyond the image edge (further T-01 chevrons / wires)
+  where: horizontal dashed lines at y~882-895 from the chevrons at x~1477, 1562 and 1831 to the clipped edge at x=2049
+  why: connector link lines are not modelled in schema v2; their right-hand end is also clipped at the right edge
+- what: X-03 connector link lines (two short vertical dashed lines)
+  where: between the X-03 chevrons on the W (F) wire (y~107) and W/R (F) wire (y~199) at x~915-925
+  why: dashed link lines between chevrons of one multi-wire connector are not modelled in schema v2
+- what: Transistor symbol (vertical base bar with two diagonal leads on the left and one horizontal lead on the right)
+  where: inside warning_unit, x~1912-1936, y~1027-1055 (base bar x~1934-1936, y~1027-1055)
+  why: schema v2 internals have no transistor type; the connecting wires end at bare coordinates [1912,1030], [1912,1052] and [1936,1041]
+- what: Door switch internal switch symbol (two hollow contact circles joined by a diagonal blade) in each box
+  where: inside door_switch_lh box [340,1205,389,1297] and door_switch_rh box [579,1205,629,1297]
+  why: schema v2 `contact` internals require closes_when.coil and these are mechanically operated switches with no coil; only the housing boxes and their externally wired top/bottom pins are declared
+- what: Buckle switch internal switch symbol (two solid contact dots joined by a vertical blade) inside the box
+  where: inside buckle_switch box [1009,1203,1056,1296]
+  why: schema v2 `contact` internals require closes_when.coil and this is a mechanically operated switch with no coil; only the housing box and its top/bottom pins are declared

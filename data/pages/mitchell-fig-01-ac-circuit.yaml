@@ -1,0 +1,1546 @@
+schema: 2
+page:
+  id: mitchell-fig-01-ac-circuit
+  title: 'Fig. 1: A/C Circuit'
+  source_page: 2
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_engine
+  at:
+  - 754
+  - 636
+- id: sp_adfan_top
+  at:
+  - 1097
+  - 546
+- id: sp_adfan_out
+  at:
+  - 1097
+  - 758
+- id: sp_wiper
+  at:
+  - 700
+  - 917
+- id: sp_coolfan_neg
+  at:
+  - 1576
+  - 1260
+- id: sp_jc1
+  at:
+  - 1576
+  - 1373
+- id: sp_condfan_neg
+  at:
+  - 2027
+  - 1261
+- id: sp_jc2
+  at:
+  - 2027
+  - 1373
+- id: sp_motor
+  at:
+  - 860
+  - 1951
+- id: sp_r1r2
+  at:
+  - 620
+  - 2055
+- id: sp_r2fuse
+  at:
+  - 700
+  - 2055
+- id: sp_hcu_514
+  at:
+  - 514
+  - 2390
+- id: sp_hcu_node
+  at:
+  - 1364
+  - 2491
+- id: sp_ground_bottom
+  at:
+  - 620
+  - 2693
+components:
+- id: blower_unit
+  type: box
+  name: BLOWER UNIT
+  box:
+  - 428
+  - 1805
+  - 1097
+  - 2170
+  label_position: none
+  pins:
+    feed:
+    - 487
+    - 1805
+    out_ly:
+    - 514
+    - 2170
+    out_lg:
+    - 620
+    - 2170
+    out_lr:
+    - 700
+    - 2170
+    out_lw:
+    - 938
+    - 2170
+- id: blower_motor
+  type: motor
+  name: BLOWER MOTOR
+  center:
+  - 860
+  - 1898
+  radius: 16
+  label_position: none
+  pins:
+    top:
+    - 860
+    - 1876
+    bottom:
+    - 860
+    - 1919
+- id: resistor
+  type: box
+  name: RESISTOR
+  box:
+  - 484
+  - 1988
+  - 900
+  - 2099
+  label_position: none
+- id: heater_control_unit
+  type: box
+  name: HEATER CONTROL UNIT
+  box:
+  - 433
+  - 2356
+  - 1947
+  - 2577
+  label_position: none
+  pins:
+    fan_lo:
+    - 596
+    - 2435
+    fan_me:
+    - 620
+    - 2429
+    fan_h2:
+    - 648
+    - 2435
+    fan_hi:
+    - 661
+    - 2454
+    fan_wiper:
+    - 656
+    - 2465
+    fan_off:
+    - 620
+    - 2480
+    ac_pivot:
+    - 1177
+    - 2402
+    ac_contact:
+    - 1203
+    - 2444
+- id: magnetic_clutch
+  type: box
+  name: MAGNETIC CLUTCH
+  box:
+  - 1041
+  - 1294
+  - 1101
+  - 1390
+  label_position: none
+- id: a_c_relay
+  type: box
+  name: A/C RELAY
+  box:
+  - 1002
+  - 1033
+  - 1234
+  - 1119
+  label_position: none
+- id: cooling_fan_relay
+  type: box
+  name: COOLING FAN RELAY
+  box:
+  - 1387
+  - 952
+  - 1619
+  - 1038
+  label_position: none
+- id: condenser_fan_relay
+  type: box
+  name: CONDENSER FAN RELAY
+  box:
+  - 1837
+  - 952
+  - 2070
+  - 1038
+  label_position: none
+- id: cooling_fan_motor
+  type: motor
+  name: COOLING FAN MOTOR
+  center:
+  - 1576
+  - 1159
+  radius: 17
+  label_position: none
+  pins:
+    top:
+    - 1576
+    - 1118
+    bottom:
+    - 1576
+    - 1200
+- id: condenser_fan_motor
+  type: motor
+  name: CONDENSER FAN MOTOR
+  center:
+  - 2027
+  - 1159
+  radius: 17
+  label_position: none
+  pins:
+    top:
+    - 2027
+    - 1118
+    bottom:
+    - 2027
+    - 1200
+- id: refrigerant_pressure_switch
+  type: box
+  name: REFRIGERANT PRESSURE SWITCH
+  box:
+  - 1510
+  - 1828
+  - 1586
+  - 1940
+  label_position: none
+  pins:
+    top:
+    - 1524
+    - 1828
+    bottom:
+    - 1549
+    - 1940
+- id: temperature_switch
+  type: box
+  name: TEMPERATURE SWITCH
+  box:
+  - 1517
+  - 2092
+  - 1630
+  - 2206
+  label_position: none
+  pins:
+    top:
+    - 1549
+    - 2092
+    bottom:
+    - 1577
+    - 2206
+internals:
+- id: wiper_fuse
+  type: fuse
+  name: WIPER
+  rating: 20A
+  pins:
+    top:
+    - 620
+    - 584
+    bottom:
+    - 620
+    - 611
+- id: engine_fuse
+  type: fuse
+  name: ENGINE
+  rating: 30A
+  pins:
+    top:
+    - 754
+    - 584
+    bottom:
+    - 754
+    - 611
+- id: ad_fan_fuse
+  type: fuse
+  name: AD FAN
+  rating: 20A
+  pins:
+    top:
+    - 1097
+    - 576
+    bottom:
+    - 1097
+    - 606
+- id: cooling_fan_fuse
+  type: fuse
+  name: COOLING FAN
+  rating: 20A
+  pins:
+    top:
+    - 1310
+    - 577
+    bottom:
+    - 1310
+    - 606
+- id: ac_relay_coil
+  type: coil
+  name: A/C RELAY
+  part_of: a_c_relay
+  pins:
+    top:
+    - 1177
+    - 1033
+    bottom:
+    - 1177
+    - 1119
+- id: ac_relay_contact
+  type: contact
+  name: A/C RELAY
+  part_of: a_c_relay
+  pins:
+    in:
+    - 1097
+    - 1033
+    out:
+    - 1071
+    - 1119
+  state: open
+  closes_when:
+    coil: ac_relay_coil
+    state: energized
+- id: cooling_relay_coil
+  type: coil
+  name: COOLING FAN RELAY
+  part_of: cooling_fan_relay
+  pins:
+    top:
+    - 1416
+    - 952
+    bottom:
+    - 1416
+    - 1038
+- id: cooling_relay_contact
+  type: contact
+  name: COOLING FAN RELAY
+  part_of: cooling_fan_relay
+  pins:
+    in:
+    - 1548
+    - 952
+    out:
+    - 1576
+    - 1038
+  state: open
+  closes_when:
+    coil: cooling_relay_coil
+    state: energized
+- id: condenser_relay_coil
+  type: coil
+  name: CONDENSER FAN RELAY
+  part_of: condenser_fan_relay
+  pins:
+    top:
+    - 1868
+    - 952
+    bottom:
+    - 1868
+    - 1038
+- id: condenser_relay_contact
+  type: contact
+  name: CONDENSER FAN RELAY
+  part_of: condenser_fan_relay
+  pins:
+    in:
+    - 2000
+    - 952
+    out:
+    - 2027
+    - 1038
+  state: open
+  closes_when:
+    coil: condenser_relay_coil
+    state: energized
+- id: clutch_coil
+  type: coil
+  name: MAGNETIC CLUTCH
+  part_of: magnetic_clutch
+  pins:
+    top:
+    - 1071
+    - 1294
+    bottom:
+    - 1071
+    - 1390
+- id: resistor_r1
+  type: resistor
+  part_of: resistor
+  pins:
+    left:
+    - 540
+    - 2055
+    right:
+    - 590
+    - 2055
+- id: resistor_r2
+  type: resistor
+  part_of: resistor
+  pins:
+    left:
+    - 632
+    - 2055
+    right:
+    - 688
+    - 2055
+- id: resistor_fuse
+  type: fuse
+  part_of: resistor
+  pins:
+    left:
+    - 742
+    - 2055
+    right:
+    - 773
+    - 2055
+- id: resistor_r3
+  type: resistor
+  part_of: resistor
+  pins:
+    left:
+    - 790
+    - 2055
+    right:
+    - 845
+    - 2055
+- id: diode_ac
+  type: diode
+  part_of: heater_control_unit
+  pins:
+    anode:
+    - 1299
+    - 2491
+    cathode:
+    - 1288
+    - 2491
+- id: diode_temp
+  type: diode
+  part_of: heater_control_unit
+  pins:
+    anode:
+    - 1577
+    - 2407
+    cathode:
+    - 1577
+    - 2419
+grounds:
+- id: G104
+  kind: point
+  at:
+  - 1576
+  - 1428
+  radius: 22
+- id: G202
+  kind: point
+  at:
+  - 2027
+  - 1428
+  radius: 22
+- id: G201
+  kind: point
+  at:
+  - 620
+  - 2778
+  radius: 22
+- id: G202_b
+  kind: point
+  at:
+  - 992
+  - 2778
+  radius: 22
+- id: gnd_magnetic_clutch
+  kind: point
+  at:
+  - 1071
+  - 1402
+  radius: 22
+wires:
+- id: w_heater_supply
+  from:
+  - 487
+  - 544
+  to:
+  - 487
+  - 577
+  verified: false
+- id: w_heater_out
+  from:
+  - 487
+  - 620
+  to: blower_unit.feed
+  color: L
+  verified: false
+- id: w_wiper_supply
+  from:
+  - 620
+  - 544
+  to: wiper_fuse.top
+  verified: false
+- id: w_wiper_in
+  from: wiper_fuse.bottom
+  to: splice:sp_wiper
+  color: L
+  waypoints:
+  - - 620
+    - 917
+  verified: false
+- id: w_engine_supply
+  from:
+  - 754
+  - 544
+  to: engine_fuse.top
+  verified: false
+- id: w_engine_in
+  from: engine_fuse.bottom
+  to: splice:sp_engine
+  color: B/W
+  verified: false
+- id: w_adfan_supply
+  from:
+  - 1097
+  - 517
+  to: splice:sp_adfan_top
+  verified: false
+- id: w_adfan_branch
+  from: splice:sp_adfan_top
+  to:
+  - 1165
+  - 546
+  verified: false
+- id: w_adfan_top
+  from: splice:sp_adfan_top
+  to: ad_fan_fuse.top
+  verified: false
+- id: w_cooling_supply
+  from:
+  - 1310
+  - 517
+  to: cooling_fan_fuse.top
+  verified: false
+- id: w_adfan_out
+  from: ad_fan_fuse.bottom
+  to: splice:sp_adfan_out
+  color: L/Y
+  verified: false
+- id: w_adfan_to_ac
+  from: splice:sp_adfan_out
+  to: ac_relay_contact.in
+  color: L/Y
+  verified: false
+- id: w_adfan_to_cond
+  from: splice:sp_adfan_out
+  to: condenser_relay_contact.in
+  color: L/Y
+  waypoints:
+  - - 2000
+    - 758
+  verified: false
+- id: w_cooling_out
+  from: cooling_fan_fuse.bottom
+  to: cooling_relay_contact.in
+  color: B/R
+  waypoints:
+  - - 1310
+    - 784
+  - - 1548
+    - 784
+  verified: false
+- id: w_engine_to_main
+  from: splice:sp_engine
+  to:
+  - 859
+  - 758
+  color: B/W
+  waypoints:
+  - - 859
+    - 636
+  verified: false
+- id: w_engine_to_cond
+  from: splice:sp_engine
+  to: condenser_relay_coil.top
+  color: B/W
+  waypoints:
+  - - 754
+    - 865
+  - - 1868
+    - 865
+  verified: false
+- id: w_main_to_cool
+  from:
+  - 859
+  - 758
+  to: cooling_relay_coil.top
+  color: B/W
+  waypoints:
+  - - 885
+    - 730
+  - - 1019
+    - 730
+  - - 1019
+    - 810
+  - - 1416
+    - 810
+  verified: false
+- id: w_ac_out
+  from: ac_relay_contact.out
+  to: clutch_coil.top
+  color: B/R
+  verified: false
+- id: w_clutch_gnd
+  from: clutch_coil.bottom
+  to: ground:gnd_magnetic_clutch
+  verified: false
+- id: w_ac_coil_ground
+  from: ac_relay_coil.bottom
+  to:
+  - 2084
+  - 1659
+  color: L/B
+  waypoints:
+  - - 1177
+    - 1659
+  verified: false
+- id: w_cool_coil_ground
+  from: cooling_relay_coil.bottom
+  to:
+  - 2084
+  - 1498
+  color: B/G
+  waypoints:
+  - - 1416
+    - 1498
+  verified: false
+- id: w_cond_coil_ground
+  from: condenser_relay_coil.bottom
+  to:
+  - 2084
+  - 1580
+  color: L/W
+  waypoints:
+  - - 1868
+    - 1580
+  verified: false
+- id: w_wiper_to_ac
+  from: splice:sp_wiper
+  to: ac_relay_coil.top
+  color: L
+  waypoints:
+  - - 1177
+    - 917
+  verified: false
+- id: w_wiper_to_hcu
+  from: splice:sp_wiper
+  to:
+  - 1364
+  - 2405
+  color: L
+  waypoints:
+  - - 700
+    - 1712
+  - - 1364
+    - 1712
+  verified: false
+- id: w_cool_motor_pos
+  from: cooling_relay_contact.out
+  to: cooling_fan_motor.top
+  color: Y
+  verified: false
+- id: w_cool_motor_neg
+  from: cooling_fan_motor.bottom
+  to: splice:sp_coolfan_neg
+  color: B
+  verified: false
+- id: w_coolfan_neg_jc
+  from: splice:sp_coolfan_neg
+  to: splice:sp_jc1
+  color: B
+  verified: false
+- id: w_jc1_branch
+  from: splice:sp_jc1
+  to:
+  - 1551
+  - 1373
+  verified: false
+- id: w_jc1_gnd
+  from: splice:sp_jc1
+  to: ground:G104
+  verified: false
+- id: w_cond_motor_pos
+  from: condenser_relay_contact.out
+  to: condenser_fan_motor.top
+  color: B/Y
+  verified: false
+- id: w_cond_motor_neg
+  from: condenser_fan_motor.bottom
+  to: splice:sp_condfan_neg
+  color: B
+  verified: false
+- id: w_condfan_neg_jc
+  from: splice:sp_condfan_neg
+  to: splice:sp_jc2
+  color: B
+  verified: false
+- id: w_jc2_branch
+  from: splice:sp_jc2
+  to:
+  - 2003
+  - 1373
+  verified: false
+- id: w_jc2_gnd
+  from: splice:sp_jc2
+  to: ground:G202
+  verified: false
+- id: w_ltgnblk
+  from:
+  - 2084
+  - 1740
+  to: refrigerant_pressure_switch.top
+  color: LG/B
+  waypoints:
+  - - 1524
+    - 1740
+  verified: false
+- id: w_blkblu
+  from: refrigerant_pressure_switch.bottom
+  to: temperature_switch.top
+  color: B/L
+  verified: false
+- id: w_grnred
+  from: temperature_switch.bottom
+  to: diode_temp.anode
+  color: G/R
+  verified: false
+- id: w_bluorg
+  from:
+  - 2084
+  - 1817
+  to: heater_control_unit.fan_wiper
+  color: L/O
+  waypoints:
+  - - 1841
+    - 1817
+  - - 1841
+    - 2533
+  - - 656
+    - 2533
+  verified: false
+- id: w_blower_feed
+  from: blower_unit.feed
+  to: blower_motor.top
+  waypoints:
+  - - 487
+    - 1844
+  - - 860
+    - 1844
+  verified: false
+- id: w_motor_neg
+  from: blower_motor.bottom
+  to: splice:sp_motor
+  verified: false
+- id: w_motor_neg_out
+  from: splice:sp_motor
+  to: blower_unit.out_lw
+  waypoints:
+  - - 938
+    - 1951
+  verified: false
+- id: w_r1_feed
+  from: blower_unit.out_ly
+  to: resistor_r1.left
+  waypoints:
+  - - 514
+    - 2055
+  verified: false
+- id: w_r1_r2
+  from: resistor_r1.right
+  to: splice:sp_r1r2
+  verified: false
+- id: w_r2_in
+  from: splice:sp_r1r2
+  to: resistor_r2.left
+  verified: false
+- id: w_r1r2_out
+  from: splice:sp_r1r2
+  to: blower_unit.out_lg
+  verified: false
+- id: w_r2_fuse
+  from: resistor_r2.right
+  to: splice:sp_r2fuse
+  verified: false
+- id: w_fuse_in
+  from: splice:sp_r2fuse
+  to: resistor_fuse.left
+  verified: false
+- id: w_r2fuse_out
+  from: splice:sp_r2fuse
+  to: blower_unit.out_lr
+  verified: false
+- id: w_fuse_r3
+  from: resistor_fuse.right
+  to: resistor_r3.left
+  verified: false
+- id: w_r3_out
+  from: resistor_r3.right
+  to: splice:sp_motor
+  waypoints:
+  - - 860
+    - 2055
+  verified: false
+- id: w_blu_yl_bottom
+  from: blower_unit.out_ly
+  to: splice:sp_hcu_514
+  color: L/Y
+  verified: false
+- id: w_blu_grn_bottom
+  from: blower_unit.out_lg
+  to: heater_control_unit.fan_me
+  color: L/G
+  verified: false
+- id: w_blu_red_bottom
+  from: blower_unit.out_lr
+  to: heater_control_unit.fan_h2
+  color: L/R
+  waypoints:
+  - - 700
+    - 2435
+  verified: false
+- id: w_blu_wht_bottom
+  from: blower_unit.out_lw
+  to: heater_control_unit.fan_hi
+  color: L/W
+  waypoints:
+  - - 938
+    - 2454
+  verified: false
+- id: w_hcu_lo
+  from: splice:sp_hcu_514
+  to: heater_control_unit.fan_lo
+  waypoints:
+  - - 514
+    - 2435
+  verified: false
+- id: w_hcu_acfeed
+  from: splice:sp_hcu_514
+  to: heater_control_unit.ac_pivot
+  waypoints:
+  - - 1177
+    - 2390
+  verified: false
+- id: w_ac_contact_diode
+  from: heater_control_unit.ac_contact
+  to: diode_ac.cathode
+  waypoints:
+  - - 1204
+    - 2491
+  verified: false
+- id: w_diode_ac_out
+  from: diode_ac.anode
+  to: splice:sp_hcu_node
+  verified: false
+- id: w_circle_out
+  from:
+  - 1364
+  - 2464
+  to: splice:sp_hcu_node
+  verified: false
+- id: w_diode_temp_out
+  from: diode_temp.cathode
+  to: splice:sp_hcu_node
+  waypoints:
+  - - 1577
+    - 2491
+  verified: false
+- id: w_hcu_gnd
+  from: splice:sp_ground_bottom
+  to: heater_control_unit.fan_off
+  color: B
+  verified: false
+- id: w_gnd201
+  from: splice:sp_ground_bottom
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_gnd202b
+  from: splice:sp_ground_bottom
+  to: ground:G202_b
+  color: B
+  waypoints:
+  - - 992
+    - 2693
+  verified: false
+crossings:
+- wires:
+  - w_main_to_cool
+  - w_adfan_to_ac
+  at:
+  - 1097
+  - 810
+- wires:
+  - w_adfan_to_cond
+  - w_cooling_out
+  at:
+  - 1310
+  - 758
+- wires:
+  - w_engine_to_cond
+  - w_adfan_to_ac
+  at:
+  - 1097
+  - 865
+- wires:
+  - w_engine_to_cond
+  - w_main_to_cool
+  at:
+  - 1416
+  - 865
+- wires:
+  - w_engine_to_cond
+  - w_cooling_out
+  at:
+  - 1548
+  - 865
+- wires:
+  - w_wiper_to_ac
+  - w_adfan_to_ac
+  at:
+  - 1097
+  - 917
+- wires:
+  - w_cool_coil_ground
+  - w_cond_coil_ground
+  at:
+  - 1868
+  - 1498
+- wires:
+  - w_hcu_acfeed
+  - w_blu_grn_bottom
+  at:
+  - 620
+  - 2390
+- wires:
+  - w_hcu_acfeed
+  - w_blu_red_bottom
+  at:
+  - 700
+  - 2390
+- wires:
+  - w_hcu_acfeed
+  - w_blu_wht_bottom
+  at:
+  - 938
+  - 2390
+labels:
+- text: HOT IN RUN
+  at:
+  - 481
+  - 529
+- text: HOT IN RUN
+  at:
+  - 613
+  - 529
+- text: HOT IN RUN
+  at:
+  - 747
+  - 506
+- text: OR START
+  at:
+  - 747
+  - 524
+- text: HOT AT ALL TIMES
+  at:
+  - 1117
+  - 503
+- text: HOT AT ALL TIMES
+  at:
+  - 1330
+  - 503
+- text: '15'
+  at:
+  - 487
+  - 536
+  size: 10
+- text: '15'
+  at:
+  - 620
+  - 536
+  size: 10
+- text: '15'
+  at:
+  - 754
+  - 536
+  size: 10
+- text: '30'
+  at:
+  - 1099
+  - 512
+  size: 10
+- text: A40
+  at:
+  - 894
+  - 551
+- text: A40
+  at:
+  - 1250
+  - 523
+- text: FUSE
+  at:
+  - 926
+  - 547
+  halign: left
+- text: BLOCK
+  at:
+  - 926
+  - 566
+  halign: left
+- text: MAIN
+  at:
+  - 1424
+  - 524
+  halign: left
+- text: FUSE
+  at:
+  - 1424
+  - 541
+  halign: left
+- text: BLOCK
+  at:
+  - 1424
+  - 558
+  halign: left
+- text: HEATER
+  at:
+  - 509
+  - 563
+  halign: left
+- text: CIRCUIT
+  at:
+  - 509
+  - 582
+  halign: left
+- text: BREAKER
+  at:
+  - 509
+  - 601
+  halign: left
+- text: 30A
+  at:
+  - 509
+  - 620
+  halign: left
+- text: MAIN
+  at:
+  - 887
+  - 771
+  halign: left
+- text: RELAY
+  at:
+  - 887
+  - 790
+  halign: left
+- text: (IN MAIN
+  at:
+  - 887
+  - 808
+  halign: left
+- text: FUSE BOX)
+  at:
+  - 887
+  - 827
+  halign: left
+- text: K35
+  at:
+  - 1338
+  - 1022
+  size: 12
+- text: K105
+  at:
+  - 1888
+  - 932
+  size: 12
+- text: M80
+  at:
+  - 1870
+  - 1120
+  size: 12
+- text: E87
+  at:
+  - 1124
+  - 1296
+  size: 12
+- text: R11
+  at:
+  - 594
+  - 1936
+  size: 12
+- text: X8
+  at:
+  - 1890
+  - 1331
+  size: 12
+- text: A/C RELAY
+  at:
+  - 1286
+  - 1036
+- text: (RIGHT FRONT
+  at:
+  - 1302
+  - 1054
+- text: SIDE OF
+  at:
+  - 1276
+  - 1076
+- text: ENGINE
+  at:
+  - 1276
+  - 1096
+- text: COMPARTMENT)
+  at:
+  - 1310
+  - 1115
+- text: COOLING
+  at:
+  - 1632
+  - 958
+  halign: left
+- text: FAN RELAY
+  at:
+  - 1632
+  - 976
+  halign: left
+- text: (IN MAIN
+  at:
+  - 1632
+  - 995
+  halign: left
+- text: FUSE BLOCK)
+  at:
+  - 1632
+  - 1015
+  halign: left
+- text: CONDENSER
+  at:
+  - 2085
+  - 957
+  halign: left
+- text: FAN RELAY
+  at:
+  - 2085
+  - 978
+  halign: left
+- text: (RIGHT FRONT
+  at:
+  - 2085
+  - 997
+  halign: left
+- text: SIDE OF ENGINE
+  at:
+  - 2082
+  - 1017
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 2082
+  - 1036
+  halign: left
+- text: COOLING
+  at:
+  - 1617
+  - 1117
+  halign: left
+- text: FAN MOTOR
+  at:
+  - 1617
+  - 1132
+  halign: left
+- text: CONDENSER
+  at:
+  - 2066
+  - 1126
+  halign: left
+- text: FAN
+  at:
+  - 2066
+  - 1143
+  halign: left
+- text: (FRONT OF ENGINE
+  at:
+  - 2066
+  - 1161
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 2066
+  - 1180
+  halign: left
+- text: MAGNETIC
+  at:
+  - 1030
+  - 1302
+  halign: right
+- text: CLUTCH
+  at:
+  - 1030
+  - 1320
+  halign: right
+- text: (LEFT FRONT
+  at:
+  - 1030
+  - 1338
+  halign: right
+- text: SIDE OF
+  at:
+  - 1030
+  - 1357
+  halign: right
+- text: ENGINE
+  at:
+  - 1030
+  - 1375
+  halign: right
+- text: COMPARTMENT)
+  at:
+  - 1030
+  - 1397
+  halign: right
+- text: JUNCTION
+  at:
+  - 1637
+  - 1333
+  halign: left
+- text: CONNECTOR 1
+  at:
+  - 1637
+  - 1352
+  halign: left
+- text: (REAR OF LEFT
+  at:
+  - 1641
+  - 1424
+  halign: left
+- text: FRONT FENDER)
+  at:
+  - 1641
+  - 1443
+  halign: left
+- text: JUNCTION
+  at:
+  - 2089
+  - 1332
+  halign: left
+- text: CONNECTOR 2
+  at:
+  - 2089
+  - 1351
+  halign: left
+- text: (BEHIND LEFT
+  at:
+  - 2092
+  - 1424
+  halign: left
+- text: SIDE OF I/P)
+  at:
+  - 2092
+  - 1441
+  halign: left
+- text: REFRIGERANT
+  at:
+  - 1600
+  - 1836
+  halign: left
+- text: PRESSURE
+  at:
+  - 1600
+  - 1853
+  halign: left
+- text: SWITCH
+  at:
+  - 1600
+  - 1873
+  halign: left
+- text: (RIGHT FRONT SIDE
+  at:
+  - 1600
+  - 1893
+  halign: left
+- text: OF ENGINE
+  at:
+  - 1600
+  - 1911
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1600
+  - 1931
+  halign: left
+- text: TEMPERATURE
+  at:
+  - 1638
+  - 2104
+  halign: left
+- text: SWITCH
+  at:
+  - 1638
+  - 2124
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 1638
+  - 2143
+  halign: left
+- text: SIDE OF I/P)
+  at:
+  - 1638
+  - 2163
+  halign: left
+- text: 1A
+  at:
+  - 2001
+  - 1483
+- text: 1L
+  at:
+  - 2065
+  - 1483
+- text: 1B
+  at:
+  - 2001
+  - 1565
+- text: 2S
+  at:
+  - 2065
+  - 1565
+- text: 1G
+  at:
+  - 2001
+  - 1645
+- text: 1J
+  at:
+  - 2065
+  - 1645
+- text: 1K
+  at:
+  - 2001
+  - 1722
+- text: 1Q
+  at:
+  - 2065
+  - 1722
+- text: 1P
+  at:
+  - 2001
+  - 1799
+- text: 1S
+  at:
+  - 2065
+  - 1799
+- text: '1996'
+  at:
+  - 1992
+  - 1875
+- text: '1995'
+  at:
+  - 2051
+  - 1875
+- text: POWERTRAIN
+  at:
+  - 2076
+  - 1899
+  halign: left
+- text: CONTROL MODULE
+  at:
+  - 2035
+  - 1919
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 2063
+  - 1939
+  halign: left
+- text: REAR SEAT)
+  at:
+  - 2092
+  - 1958
+  halign: left
+- text: BLOWER
+  at:
+  - 1109
+  - 1821
+  halign: left
+- text: UNIT
+  at:
+  - 1109
+  - 1841
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 1109
+  - 1861
+  halign: left
+- text: SIDE OF I/P)
+  at:
+  - 1109
+  - 1879
+  halign: left
+- text: BLOWER
+  at:
+  - 886
+  - 1880
+  halign: left
+- text: MOTOR
+  at:
+  - 886
+  - 1900
+  halign: left
+- text: RESISTOR
+  at:
+  - 580
+  - 1975
+  halign: left
+- text: HEATER
+  at:
+  - 1958
+  - 2368
+  halign: left
+- text: CONTROL
+  at:
+  - 1961
+  - 2390
+  halign: left
+- text: UNIT
+  at:
+  - 1961
+  - 2409
+  halign: left
+- text: LO
+  at:
+  - 498
+  - 2434
+- text: ME
+  at:
+  - 593
+  - 2420
+- text: H2
+  at:
+  - 654
+  - 2418
+- text: HI
+  at:
+  - 683
+  - 2445
+- text: 'OFF'
+  at:
+  - 560
+  - 2475
+- text: A/C
+  at:
+  - 1250
+  - 2404
+- text: SWITCH
+  at:
+  - 1263
+  - 2420
+- text: (BEHIND RIGHT SIDE
+  at:
+  - 648
+  - 2788
+  halign: left
+- text: OF INSTRUMENT PANEL)
+  at:
+  - 648
+  - 2806
+  halign: left
+- text: (BEHIND LEFT SIDE
+  at:
+  - 1014
+  - 2795
+  halign: left
+- text: OF INSTRUMENT PANEL)
+  at:
+  - 1015
+  - 2815
+  halign: left
+unreadable:
+- where: BLOWER UNIT caption, first word (x~1109-1135, y~1814-1828)
+  note: Overprinted/duplicated glyphs on the letters BL of 'BLOWER'; the word is still legible as BLOWER but the superimposed extra glyphs are illegible.
+- where: BLOWER MOTOR caption, first word (x~886-912, y~1873-1888)
+  note: Overprinted/duplicated glyphs on the start of 'BLOWER' (resembles a superimposed device code, possibly 'M34', but not legibly readable with certainty); the caption itself is legible as BLOWER MOTOR.
+- where: HEATER CONTROL UNIT caption, first word (x~1958-1980, y~2360-2376)
+  note: Overprinted/duplicated glyphs on HE of 'HEATER'; the word is still legible as HEATER, the superimposed glyphs are illegible.
+- where: POWERTRAIN CONTROL MODULE caption, first word (x~2100-2132, y~1893-1906)
+  note: Overprinted/duplicated glyphs on WE/R of 'POWERTRAIN'; the word is still legible, the superimposed glyphs are illegible.
+- where: REFRIGERANT PRESSURE SWITCH caption, first word (x~1600-1622, y~1828-1843)
+  note: Overprinted/duplicated glyphs on RE of 'REFRIGERANT'; the word is still legible, the superimposed glyphs are illegible.
+- where: TEMPERATURE SWITCH caption, first word (x~1638-1660, y~2097-2111)
+  note: Overprinted/duplicated glyphs on TE of 'TEMPERATURE'; the word is still legible, the superimposed glyphs are illegible.
+omitted:
+- what: Dashed fuse-block enclosure with caption FUSE BLOCK and its terminal/connector chevron art
+  where: bbox [447, 544, 916, 666] (left fuse block containing HEATER CIRCUIT BREAKER, WIPER FUSE, ENGINE FUSE)
+  why: schema v2 `box` draws a solid outline only; dashed enclosures are not modelled. Fuses, supply stubs, branch splice and the A40 code are transcribed individually; the caption FUSE BLOCK is a label.
+- what: Dashed fuse-block enclosure with caption MAIN FUSE BLOCK and its terminal/connector chevron art
+  where: bbox [1044, 517, 1416, 665] (main fuse block containing AD FAN FUSE and COOLING FAN FUSE)
+  why: schema v2 `box` draws a solid outline only; dashed enclosures are not modelled. Fuses, supply stubs, branch splice and the A40 code are transcribed individually; the caption MAIN FUSE BLOCK is a label.
+- what: Dashed MAIN RELAY outline (caption MAIN RELAY (IN MAIN FUSE BOX)) with its single semicircular terminal symbol at (859,758); no relay internals are drawn
+  where: bbox [828, 764, 890, 850], top terminal at [859, 758]
+  why: schema v2 has no dashed outline style and no relay element without drawn coil/contact; the two BLK/WHT wires ending/starting at [859,758] meet at the relay terminal (not joined in the wire graph; see notes).
+- what: Dashed JUNCTION CONNECTOR 1 enclosure and its connector chevrons/art
+  where: bbox [1520, 1323, 1634, 1418]
+  why: dashed enclosure - schema v2 has no dashed box style. Its contents (splice sp_jc1, branch stub, ground G104 lead) are transcribed.
+- what: Dashed JUNCTION CONNECTOR 2 enclosure and its connector chevrons/art
+  where: bbox [1972, 1324, 2084, 1418]
+  why: dashed enclosure - schema v2 has no dashed box style. Its contents (splice sp_jc2, branch stub, ground G202 lead) are transcribed.
+- what: Dashed POWERTRAIN CONTROL MODULE enclosure (caption POWERTRAIN CONTROL MODULE (BEHIND RIGHT REAR SEAT)) plus the dashed connector-side strip with socket notches at x=2084 (y~1491-1811)
+  where: PCM box bbox [2097, 1348, 2190, 1880]; connector-side dashed strip x=2084, y~1491-1811
+  why: dashed enclosure - schema v2 has no dashed box style and no component outline without content; the five wires end at bare coordinates on the connector line x=2084, the pin labels 1A/1L/1B/2S/1G/1J/1K/1Q/1P/1S are labels.
+- what: 'Destination/system arrowheads: fuse-block power-source arrows (HOT IN RUN x3, HOT AT ALL TIMES x2), right-pointing branch arrow from the AD FAN supply splice at (1165,546), left-pointing arrows inside JUNCTION CONNECTOR 1 at (1551,1373) and JUNCTION CONNECTOR 2 at (2003,1373)'
+  where: fuse blocks top edge y~517/544; branch (1097,546)-(1165,546); JC1/JC2 interior
+  why: schema `offpages` requires an integer reference and left/right direction; Mitchell prints no figure/offpage number for these arrows (most have no destination text). Wires end at the bare arrow tips or at the splice dots.
+- what: 'Year annotation arrows under the BLU/ORG PCM wire: up-arrows at x=1993 (from ''1996'') and x=2051 (from ''1995'') pointing at pin labels 1P/1S'
+  where: x=1993 and x=2051, y~1822-1858 (below PCM connector line y=1817)
+  why: annotation arrows, not conductors; transcribed as the labels 1996/1995 and pin labels 1P/1S.
+- what: 'FAN SWITCH mechanical rotary switch internals inside HEATER CONTROL UNIT: fixed contacts LO/ME/H2/HI, curved movable blades/arms, square contact marker at (638,2447), pivot dots, OFF blade to the double-dot contact at (576,2455)-(590,2463) and dot at (620,2480), and the thick linkage to the BLU/ORG lead'
+  where: inside heater_control_unit box, x~570-700, y~2425-2485
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; electrically connected terminals are modelled as heater_control_unit pins (fan_lo, fan_me, fan_h2, fan_hi, fan_wiper, fan_off) with the position captions as labels.
+- what: 'A/C SWITCH mechanical push-switch internals inside HEATER CONTROL UNIT: diagonal blade from pivot dot (1177,2402) to double-dot at (1150,2444) and separate fixed contact dot at (1203,2444)'
+  where: inside heater_control_unit box, x~1145-1210, y~2395-2450
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; the two terminals are modelled as heater_control_unit pins ac_pivot and ac_contact.
+- what: 'Unlabelled circular two-terminal symbol inside HEATER CONTROL UNIT: circle r~24 at (1364,2435) with S-curved element and oval bar, terminal caps top/bottom and up/down arrow marks'
+  where: inside heater_control_unit box, x~1340-1388, y~2405-2464
+  why: symbol type/meaning cannot be determined from this page (same unlabelled symbol appears in the LEMON heater page and was omitted there); schema v2 has no matching type. Leads are transcribed as wires ending at the circle boundary [1364,2405] and [1364,2464].
+- what: 'REFRIGERANT PRESSURE SWITCH internals: diagonal blade, pivot dot at (1549,1891), upper contact dot at (1524,1847), and unconnected fixed contact dot at (1577,1848)'
+  where: inside refrigerant_pressure_switch box [1510,1828,1586,1940]
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; the two external terminals are the component pins top/bottom.
+- what: 'TEMPERATURE SWITCH internals: diagonal blade, pivot dot at (1577,2158), upper contact dot at (1549,2115), and unconnected fixed contact dot at (1601,2115)'
+  where: inside temperature_switch box [1517,2092,1630,2206]
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; the two external terminals are the component pins top/bottom.
+- what: 'Relay symbol art beyond the schema coil/contact primitives: coil winding/core-arc drawings, thick dashed mechanical links from coil core to blade, contact blade stroke marks, the upfront-arrow terminal marks, and the small boxed contact markers (A/C relay small box around the caption word SIDE at [1235,1062,1301,1084]; COOLING FAN RELAY boxed contact marker at [1581,956,1626,980] with tick to y~946)'
+  where: inside a_c_relay [1002,1033,1234,1119], cooling_fan_relay [1387,952,1619,1038], condenser_fan_relay [1837,952,2070,1038]
+  why: schema v2 renders a generic coil and contact between the given pins; the extra symbol artwork is not representable.
+- what: Unlabelled thermal-fuse/circuit-protector curved link symbol between resistor R2 and R3 (modelled as type fuse, no name/rating printed)
+  where: inside resistor box [484,1988,900,2099], between [742,2055] and [773,2055]
+  why: schema has no thermal-protector type; drawn symbol is two terminal dots with a small curved link; closest drawable type fuse.
+- what: Mitchell terminal/connector chevron marks (semicircular socket arcs and in-component arrow terminals) at every component pin, fuse-block bottom/top connector, junction connector and PCM socket
+  where: throughout the diagram
+  why: drawing convention for plug/socket pins; Mitchell prints no connector IDs so they cannot be connectors[] (which require an alphanumeric connector id). Wires attach directly at the pin coordinates.
+- what: HEATER CIRCUIT BREAKER printed symbol (two solid terminal dots at (487,577) and (487,620) joined by a single bow arc)
+  where: left fuse block, x=487, y~577-620
+  why: schema v2 has no circuit-breaker/bimetal type; unsupported symbol omitted and the two leads end at bare terminal-dot coordinates [487,577] and [487,620]; caption HEATER CIRCUIT BREAKER 30A is in labels
+- what: Dashed line segment along the HEATER CONTROL UNIT top border between the BLU and BLU/ORG wire sockets (interrupted at the GRN/RED socket)
+  where: y~2353-2354, x~1371-1824, just above the solid box top edge at y=2356
+  why: dashed connector-side/plug boundary art; schema v2 boxes have a solid outline only

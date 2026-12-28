@@ -1,0 +1,234 @@
+schema: conflict-register-1
+conflicts:
+- id: cooling-fan-fuse-rating
+  page: mitchell-fig-05-cooling-fan-circuit
+  topic: COOLING FAN fuse rating
+  description: Mitchell Fig. 5 prints the COOLING FAN fuse as 20A for 1995-96 and 30A for 1997, while the 1996 factory cooling-fan page (LEMON) prints 30A with no year qualifier.
+  mitchell:
+    value: 20A (1995-96) / 30A (1997)
+    citations:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (internals cooling_fan_fuse.rating)
+    - notes/mitchell-fig-05-cooling-fan-circuit.md (Fuse name/rating and printed year lines)
+    - notes/cooling-fan.md (Mitchell reference verification; Discrepancies)
+    - '[internal]/verify/cooling-fan-verify.md (Discrepancies #1: COOLING FAN fuse rating)'
+    refs:
+    - kind: element
+      id: cooling_fan_fuse
+    - kind: wire
+      id: w_cooling_fuse_out
+  lemon:
+    page: cooling-fan
+    value: 30A
+    citations:
+    - pages/cooling-fan.yaml (internals cooling_fan_fuse.rating)
+    - notes/cooling-fan.md (Mitchell reference verification; COOLING FAN fuse 30A)
+    - '[internal]/verify/cooling-fan-verify.md (Discrepancies #1: factory 1996 page prints 30A)'
+    refs:
+    - kind: element
+      id: cooling_fan_fuse
+    - kind: wire
+      id: w3
+  tables:
+  - cooling-fan-fuse-specs
+  - cooling-fan-circuit-wiring
+  severity: high
+  note: The 1996 factory LEMON page prints 30A with no year qualifier and its page YAML keeps 30A. Per ADR-0001 the canonical Mitchell page retains its printed 1995-96/1997 value as authoritative and shows this conflict note instead of silently merging the ratings.
+- id: cooling-fan-engine-fuse-rating
+  page: mitchell-fig-05-cooling-fan-circuit
+  topic: ENGINE fuse rating
+  description: Mitchell Fig. 5 prints the ENGINE fuse as 30A for 1995-96 and 15A for 1997, while the 1996 factory heater/A-C page (LEMON) prints ENGINE 15A.
+  mitchell:
+    value: 30A (1995-96) / 15A (1997)
+    citations:
+    - pages/mitchell-fig-05-cooling-fan-circuit.yaml (internals engine_fuse.rating)
+    - notes/mitchell-fig-05-cooling-fan-circuit.md (Fuse name/rating)
+    - '[internal]/verify/cooling-fan-verify.md (Discrepancies #2: ENGINE fuse rating)'
+    refs:
+    - kind: element
+      id: engine_fuse
+    - kind: wire
+      id: w_engine_supply
+  lemon:
+    page: heater-air-conditioner-and-condenser-fan
+    value: 15A
+    citations:
+    - pages/heater-air-conditioner-and-condenser-fan.yaml (internals engine_fuse.rating; wire w_engine_out)
+    - '[internal]/verify/cooling-fan-verify.md (Discrepancies #2: factory 1996 A/C page shows ENGINE 15A)'
+    - reference/tables/cooling-fan-fuse-specs.yaml (ENGINE row)
+    refs:
+    - kind: element
+      id: engine_fuse
+    - kind: pin
+      id: engine_fuse.left
+    - kind: pin
+      id: engine_fuse.right
+    - kind: wire
+      id: w_engine_out
+  tables:
+  - cooling-fan-fuse-specs
+  severity: medium
+  note: Mitchell Fig. 5 draws the ENGINE fuse feeding the MAIN RELAY branch; the factory 1996 heater/A-C page shows the same fuse at 15A. The Mitchell 1995-96 30A value stays authoritative on the canonical page with this conflict note.
+- id: daytime-running-lights-headlight-relay-wire-colour
+  page: mitchell-fig-11-exterior-lamps-circuit-w-drl
+  topic: DRL module to headlight-relay wire colour
+  description: Mitchell Fig. 11 labels the DRL control-module output wire to the headlight relay WHT/RED, while the factory LEMON daytime-running-lights page prints W/B on that output to off-page 41 (headlight relay).
+  mitchell:
+    value: WHT/RED (W/R)
+    citations:
+    - pages/mitchell-fig-11-exterior-lamps-circuit-w-drl.yaml (wire w_headlights_arrow color W/R; drl_module pin wht_red)
+    - notes/mitchell-fig-11-exterior-lamps-circuit-w-drl.md (Mitchell reference verification)
+    - '[internal]/verify/daytime-running-lights-verify.md (Discrepancies #1: WHT/RED vs W/B)'
+    refs:
+    - kind: element
+      id: drl_module
+    - kind: pin
+      id: drl_module.wht_red
+    - kind: wire
+      id: w_headlights_arrow
+  lemon:
+    page: daytime-running-lights
+    value: W/B
+    citations:
+    - pages/daytime-running-lights.yaml (wire w_wb color W/B to offpage:op_41)
+    - notes/daytime-running-lights.md (Mitchell reference verification; Discrepancies)
+    - '[internal]/verify/daytime-running-lights-verify.md (Discrepancies #1: factory prints W/B)'
+    refs:
+    - kind: element
+      id: drl_module
+    - kind: element
+      id: op_41
+    - kind: wire
+      id: w_wb
+  severity: medium
+  note: The factory LEMON page YAML keeps the printed W/B. Per ADR-0001 the canonical Mitchell page retains WHT/RED as authoritative and displays this conflict note.
+- id: daytime-running-lights-relay-common-nc
+  page: mitchell-fig-11-exterior-lamps-circuit-w-drl
+  topic: DRL relay common/NC terminal assignment
+  description: Mitchell Fig. 11 draws the DRL relay movable arm/common on G/Y and G/O with the resting (NC) contact on G/W and G/B, while the factory LEMON page draws common on G/W and G/B with NC on G/Y and G/O. The at-rest connections agree, but the energised connections differ.
+  mitchell:
+    value: 'Upper relay: common = GRN/YEL (G/Y), NC = GRN/WHT (G/W); lower relay: common = GRN/ORG (G/O), NC = GRN/BLK (G/B); NO = BLU (L) on both'
+    citations:
+    - pages/mitchell-fig-11-exterior-lamps-circuit-w-drl.yaml (drl_contact_upper and drl_contact_lower common/nc pin wiring; wires w_drl_contact_upper_common, w_drl_contact_upper_nc, w_drl_contact_lower_common, w_drl_contact_lower_nc)
+    - notes/mitchell-fig-11-exterior-lamps-circuit-w-drl.md (DRL relay contact wiring)
+    - '[internal]/verify/daytime-running-lights-verify.md (Discrepancies #2: relay common/NC reversed as drawn)'
+    refs:
+    - kind: element
+      id: drl_contact_upper
+    - kind: element
+      id: drl_contact_lower
+    - kind: wire
+      id: w_drl_contact_upper_common
+    - kind: wire
+      id: w_drl_contact_upper_nc
+    - kind: wire
+      id: w_drl_contact_lower_common
+    - kind: wire
+      id: w_drl_contact_lower_nc
+  lemon:
+    page: daytime-running-lights
+    value: 'Relay 1: common = G/W (output 42), NC = G/Y (output 44); relay 2: common = G/B (output 43), NC = G/O (output 45); NO = L (L/Y feed) on both'
+    citations:
+    - pages/daytime-running-lights.yaml (relay1_contact and relay2_contact common/nc pins; wires w_gw, w_gb, w_gy, w_go)
+    - notes/daytime-running-lights.md (Mitchell reference verification; Agreements and Discrepancies)
+    - '[internal]/verify/daytime-running-lights-verify.md (Discrepancies #2: factory common = G/W, G/B)'
+    refs:
+    - kind: element
+      id: relay1_contact
+    - kind: element
+      id: relay2_contact
+    - kind: wire
+      id: w_gw
+    - kind: wire
+      id: w_gb
+    - kind: wire
+      id: w_gy
+    - kind: wire
+      id: w_go
+  severity: high
+  note: At rest both drawings connect G/W-G/Y and G/B-G/O. When energised, Mitchell as drawn would connect L to G/Y and G/O whereas the factory drawing connects L to G/W and G/B. Mitchell remains authoritative on the canonical page; use this note whenever energised-state behaviour is inferred.
+- id: ecm-pin-4y-wire-colour
+  page: mitchell-fig-08-engine-performance-circuits-1-of-2
+  topic: ECM connector B1-01 pin 4Y wire colour
+  description: Mitchell Fig. 8 lists ECM pin 4Y as BLU/YEL, while all three factory B1-01 ECM strip scans (LEMON) print L/W. Project data cannot adjudicate which source is right.
+  mitchell:
+    value: BLU/YEL (L/Y)
+    citations:
+    - pages/mitchell-fig-08-engine-performance-circuits-1-of-2.yaml (component ecm pin p4y; wire w_ecm_4y color L/Y)
+    - '[internal]/verify/b1-strips-verify.md (Sections 2.2 and 4.1: ECM pin 4Y mismatch)'
+    - '[internal]/verify/verification-summary.md (B1 connector strips: 4Y mismatch)'
+    refs:
+    - kind: element
+      id: ecm
+    - kind: pin
+      id: ecm.p4y
+    - kind: wire
+      id: w_ecm_4y
+  lemon:
+    page: b1-01-engine-control-module-ecm-f2
+    value: L/W
+    citations:
+    - 'pages/b1-01-engine-control-module-ecm-f2.yaml (labels: pin 4Y cell prints L/W)'
+    - pages/b1-01-engine-control-module-ecm-f2-2.yaml and pages/b1-01-engine-control-module-ecm-f2-3.yaml (same 4Y = L/W on landscape scans)
+    - reference/tables/ecm-b1-01-pinout.yaml (row pin 4Y colour L/W; unresolved note)
+    - '[internal]/verify/b1-strips-verify.md (Section 4.1: factory 4Y = L/W on all three scans)'
+  tables:
+  - ecm-b1-01-pinout
+  severity: medium
+  note: All three factory strip scans print 4Y = L/W while Mitchell p09 prints 4Y = BLU/YEL (also mirroring 3P = BLU/YEL); a third source is needed. The LEMON page YAML keeps the printed L/W, and per ADR-0001 the canonical Mitchell page keeps BLU/YEL as authoritative with this conflict note.
+- id: power-antenna-relay-internals
+  page: mitchell-fig-19-power-antenna-circuit
+  topic: Power antenna relay internals
+  description: Mitchell Fig. 19 redraws the power antenna relay internals as a SOLID STATE module with a simplified topology, whereas the factory LEMON power-antenna page shows a discrete network (input diode, R1/R2/R3, D2, coil with flyback diode, two changeover contacts).
+  mitchell:
+    value: SOLID STATE module (3 inputs, 6 bottom pins) with two coil + flyback-diode pairs and two switches; series diode/resistor chain
+    citations:
+    - pages/mitchell-fig-19-power-antenna-circuit.yaml (components solid_state, power_antenna_relay; internals coil_1, diode_1, coil_2, diode_2, resistor_1, diode_3)
+    - notes/mitchell-fig-19-power-antenna-circuit.md (relay internals and SOLID STATE redraw)
+    - '[internal]/verify/power-antenna-verify.md (Discrepancies #2: relay internals redrawn)'
+    refs:
+    - kind: element
+      id: solid_state
+    - kind: element
+      id: power_antenna_relay
+    - kind: element
+      id: coil_1
+    - kind: element
+      id: diode_1
+    - kind: element
+      id: coil_2
+    - kind: element
+      id: diode_2
+    - kind: element
+      id: resistor_1
+    - kind: element
+      id: diode_3
+  lemon:
+    page: power-antenna
+    value: 'Discrete relay network: input diode, R1, R2, R3, D2, coil with flyback diode, two changeover contacts, plus ambiguous hatched element and thick bar'
+    citations:
+    - pages/power-antenna.yaml (power_antenna_relay internals relay_diode_in, relay_resistor_r1, relay_resistor_r2, relay_resistor_r3, relay_diode_2, relay_diode_coil, relay_coil, relay_contact_up, relay_contact_down)
+    - notes/power-antenna.md (What was done; Open questions; Mitchell reference verification)
+    - '[internal]/verify/power-antenna-verify.md (Discrepancies #2 and #3)'
+    refs:
+    - kind: element
+      id: power_antenna_relay
+    - kind: element
+      id: relay_diode_in
+    - kind: element
+      id: relay_resistor_r1
+    - kind: element
+      id: relay_resistor_r2
+    - kind: element
+      id: relay_resistor_r3
+    - kind: element
+      id: relay_diode_2
+    - kind: element
+      id: relay_diode_coil
+    - kind: element
+      id: relay_coil
+    - kind: element
+      id: relay_contact_up
+    - kind: element
+      id: relay_contact_down
+  severity: low
+  note: The factory LEMON page YAML keeps the discrete transcription; the canonical Mitchell page keeps the simplified SOLID STATE redraw as authoritative and links the LEMON page for internal detail. Mitchell's internals must not be used to overwrite the factory relay model.

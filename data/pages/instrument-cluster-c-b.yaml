@@ -1,0 +1,1236 @@
+schema: 2
+page:
+  id: instrument-cluster-c-b
+  title: Instrument Cluster (C-B)
+  source_page: 3437
+  image_size:
+  - 2050
+  - 1536
+  status: partial
+  verified: false
+splices:
+- id: sp_ab_bus1
+  at:
+  - 467
+  - 437
+  radius: 8
+- id: sp_ab_brake
+  at:
+  - 759
+  - 437
+  radius: 8
+- id: sp_brake_bot
+  at:
+  - 759
+  - 600
+  radius: 8
+- id: sp_div
+  at:
+  - 905
+  - 613
+  radius: 8
+- id: sp_ret1
+  at:
+  - 905
+  - 714
+  radius: 8
+- id: sp_ret_lh
+  at:
+  - 1343
+  - 715
+  radius: 6
+- id: sp_ret_rh
+  at:
+  - 1635
+  - 715
+  radius: 6
+- id: sp_ret_retract
+  at:
+  - 1927
+  - 715
+  radius: 6
+- id: sp_brake_1d
+  at:
+  - 759
+  - 971
+  radius: 8
+- id: sp_fed_cal
+  at:
+  - 1083
+  - 971
+  radius: 8
+- id: sp_r_branch
+  at:
+  - 1187
+  - 971
+  radius: 8
+- id: sp_sensor_top
+  at:
+  - 759
+  - 1162
+  radius: 7
+- id: sp_sensor_bot
+  at:
+  - 759
+  - 1290
+  radius: 7
+- id: sp_gnd_pb
+  at:
+  - 1187
+  - 1502
+  radius: 12
+components:
+- id: instrument_cluster
+  type: box
+  name: INSTRUMENT CLUSTER
+  label_position: none
+  box:
+  - 31
+  - 390
+  - 2049
+  - 748
+- id: brake_fluid_level_sensor
+  type: box
+  name: BRAKE FLUID LEVEL SENSOR
+  label_lines:
+  - BRAKE
+  - FLUID
+  - LEVEL
+  - SENSOR
+  label_position: right
+  box:
+  - 710
+  - 1132
+  - 858
+  - 1319
+  pins:
+    top:
+    - 759
+    - 1132
+    bottom:
+    - 759
+    - 1319
+- id: parking_brake_switch
+  type: box
+  name: PARKING BRAKE SWITCH
+  label_lines:
+  - PARKING
+  - BRAKE
+  - SWITCH
+  label_position: right
+  box:
+  - 1163
+  - 1368
+  - 1213
+  - 1456
+  pins:
+    top:
+    - 1188
+    - 1391
+    bottom:
+    - 1188
+    - 1437
+- id: fed_cal_enclosure
+  type: box
+  name: FEDERAL AND CALIFORNIA
+  label_position: none
+  box:
+  - 850
+  - 880
+  - 1114
+  - 1072
+- id: drl_canada_enclosure
+  type: box
+  name: CANADA
+  label_position: none
+  box:
+  - 1380
+  - 1010
+  - 1837
+  - 1443
+internals:
+- id: air_bag_lamp
+  type: lamp
+  name: AIR BAG
+  rating: 2.0W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 467
+    - 473
+    bottom:
+    - 467
+    - 566
+- id: brake_lamp
+  type: lamp
+  name: BRAKE
+  rating: 1.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 759
+    - 473
+    bottom:
+    - 759
+    - 566
+- id: hold_lamp
+  type: lamp
+  name: HOLD
+  rating: 1.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1051
+    - 473
+    bottom:
+    - 1051
+    - 566
+- id: turn_lh_lamp
+  type: lamp
+  name: TURN LH
+  rating: 3.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1343
+    - 473
+    bottom:
+    - 1343
+    - 566
+- id: turn_rh_lamp
+  type: lamp
+  name: TURN RH
+  rating: 3.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1635
+    - 473
+    bottom:
+    - 1635
+    - 566
+- id: retract_lamp
+  type: lamp
+  name: RETRACT
+  rating: 1.4W
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 1927
+    - 473
+    bottom:
+    - 1927
+    - 566
+- id: r_cluster_1
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 905
+    - 493
+    bottom:
+    - 905
+    - 533
+- id: r_cluster_2
+  type: resistor
+  part_of: instrument_cluster
+  pins:
+    top:
+    - 905
+    - 644
+    bottom:
+    - 905
+    - 684
+- id: d_cluster
+  type: diode
+  part_of: instrument_cluster
+  pins:
+    anode:
+    - 824
+    - 614
+    cathode:
+    - 848
+    - 614
+- id: r_fluid_level
+  type: resistor
+  part_of: brake_fluid_level_sensor
+  pins:
+    top:
+    - 834
+    - 1207
+    bottom:
+    - 834
+    - 1246
+connectors:
+- id: X-23
+  axis: h
+  at:
+  - 669
+  - 107
+  boxed: true
+- id: X-20a
+  label: X-20
+  axis: h
+  at:
+  - 669
+  - 290
+  boxed: true
+- id: X-21a
+  label: X-21
+  axis: v
+  at:
+  - 1553
+  - 255
+  boxed: true
+- id: C-01a
+  label: C-01
+  axis: v
+  at:
+  - 905
+  - 378
+- id: C-01b
+  label: C-01
+  axis: v
+  at:
+  - 1343
+  - 378
+- id: C-01c
+  label: C-01
+  axis: v
+  at:
+  - 467
+  - 765
+- id: X-20b
+  label: X-20
+  axis: v
+  at:
+  - 467
+  - 945
+  boxed: true
+- id: X-21b
+  label: X-21
+  axis: v
+  at:
+  - 759
+  - 945
+  boxed: true
+- id: X-32a
+  label: X-32
+  axis: h
+  at:
+  - 1042
+  - 971
+  boxed: true
+- id: X-32b
+  label: X-32
+  axis: h
+  at:
+  - 1128
+  - 971
+  boxed: true
+- id: C-06a
+  label: C-06
+  axis: v
+  at:
+  - 759
+  - 1120
+- id: C-06b
+  label: C-06
+  axis: v
+  at:
+  - 759
+  - 1332
+- id: C-07
+  axis: v
+  at:
+  - 1187
+  - 1350
+- id: X-20c
+  label: X-20
+  axis: v
+  at:
+  - 1187
+  - 1213
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    right:
+    - 106
+    - 1501
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 759
+  - 1502
+  radius: 23
+offpages:
+- id: op_30
+  number: 30
+  at:
+  - 398
+  - 107
+  direction: left
+  text:
+  - TRANSMISSION
+  - CONTROL MODULE
+  - (SECTION H-1)
+- id: op_2
+  number: 2
+  at:
+  - 397
+  - 198
+  direction: left
+  text:
+  - STARTING SYSTEM
+  - (SECTION A-1)
+- id: op_60
+  number: 60
+  at:
+  - 397
+  - 290
+  direction: left
+  text:
+  - STARTING SYSTEM
+  - (SECTION A-2)
+- id: op_62
+  number: 62
+  at:
+  - 296
+  - 437
+  direction: right
+  text:
+  - (SECTION C-a)
+- id: op_31
+  number: 31
+  at:
+  - 1464
+  - 80
+  direction: right
+  text:
+  - FLASHER UNIT
+  - (SECTION F-1)
+- id: op_32
+  number: 32
+  at:
+  - 1461
+  - 151
+  direction: right
+  text:
+  - FLASHER UNIT
+  - (SECTION F-1)
+labels:
+- text: INSTRUMENT CLUSTER
+  at:
+  - 31
+  - 381
+  halign: left
+- text: TRANSMISSION
+  at:
+  - 86
+  - 79
+  halign: left
+- text: CONTROL MODULE
+  at:
+  - 86
+  - 108
+  halign: left
+- text: (SECTION H-1)
+  at:
+  - 95
+  - 135
+  halign: left
+- text: STARTING SYSTEM
+  at:
+  - 66
+  - 196
+  halign: left
+- text: (SECTION A-1)
+  at:
+  - 79
+  - 223
+  halign: left
+- text: STARTING SYSTEM
+  at:
+  - 66
+  - 286
+  halign: left
+- text: (SECTION A-2)
+  at:
+  - 79
+  - 311
+  halign: left
+- text: (SECTION
+  at:
+  - 65
+  - 445
+  halign: left
+- text: C-a)
+  at:
+  - 73
+  - 473
+  halign: left
+- text: FLASHER UNIT
+  at:
+  - 1117
+  - 119
+  halign: left
+- text: (SECTION F-1)
+  at:
+  - 1129
+  - 147
+  halign: left
+- text: AT
+  at:
+  - 910
+  - 67
+  halign: left
+- text: AT
+  at:
+  - 912
+  - 158
+  halign: left
+- text: MT
+  at:
+  - 910
+  - 251
+  halign: left
+- text: AT
+  at:
+  - 504
+  - 251
+  halign: left
+- text: MT
+  at:
+  - 506
+  - 342
+  halign: left
+- text: C-01
+  at:
+  - 814
+  - 374
+  halign: left
+- text: C-01
+  at:
+  - 1244
+  - 374
+  halign: left
+- text: C-01
+  at:
+  - 370
+  - 778
+  halign: left
+- text: 1I
+  at:
+  - 865
+  - 432
+  halign: left
+- text: 1J
+  at:
+  - 1011
+  - 432
+  halign: left
+- text: 2A
+  at:
+  - 1294
+  - 432
+  halign: left
+- text: 2C
+  at:
+  - 1588
+  - 432
+  halign: left
+- text: 1E
+  at:
+  - 428
+  - 740
+  halign: left
+- text: 1D
+  at:
+  - 716
+  - 740
+  halign: left
+- text: AIR
+  at:
+  - 466
+  - 500
+  halign: center
+- text: BAG
+  at:
+  - 466
+  - 527
+  halign: center
+- text: 2.0W
+  at:
+  - 466
+  - 554
+  halign: center
+- text: BRAKE
+  at:
+  - 759
+  - 516
+  halign: center
+- text: 1.4W
+  at:
+  - 759
+  - 543
+  halign: center
+- text: HOLD
+  at:
+  - 1051
+  - 516
+  halign: center
+- text: 1.4W
+  at:
+  - 1051
+  - 543
+  halign: center
+- text: TURN
+  at:
+  - 1343
+  - 506
+  halign: center
+- text: LH
+  at:
+  - 1343
+  - 529
+  halign: center
+- text: 3.4W
+  at:
+  - 1343
+  - 553
+  halign: center
+- text: TURN
+  at:
+  - 1635
+  - 506
+  halign: center
+- text: RH
+  at:
+  - 1635
+  - 529
+  halign: center
+- text: 3.4W
+  at:
+  - 1635
+  - 553
+  halign: center
+- text: RETRACT
+  at:
+  - 1928
+  - 516
+  halign: center
+- text: 1.4W
+  at:
+  - 1928
+  - 543
+  halign: center
+- text: C-06
+  at:
+  - 682
+  - 1126
+  halign: left
+- text: C-06
+  at:
+  - 682
+  - 1344
+  halign: left
+- text: C-07
+  at:
+  - 1100
+  - 1361
+  halign: left
+- text: B
+  at:
+  - 1024
+  - 1004
+  halign: left
+- text: A
+  at:
+  - 1120
+  - 1004
+  halign: left
+- text: FEDERAL AND
+  at:
+  - 885
+  - 1065
+  halign: left
+- text: CALIFORNIA
+  at:
+  - 885
+  - 1092
+  halign: left
+- text: BRAKE
+  at:
+  - 866
+  - 1192
+  halign: left
+- text: FLUID
+  at:
+  - 866
+  - 1220
+  halign: left
+- text: LEVEL
+  at:
+  - 866
+  - 1250
+  halign: left
+- text: SENSOR
+  at:
+  - 866
+  - 1278
+  halign: left
+- text: PARKING
+  at:
+  - 1216
+  - 1392
+  halign: left
+- text: BRAKE
+  at:
+  - 1216
+  - 1421
+  halign: left
+- text: SWITCH
+  at:
+  - 1216
+  - 1448
+  halign: left
+- text: '35'
+  at:
+  - 466
+  - 1245
+  halign: center
+- text: SAS UNIT
+  at:
+  - 367
+  - 1296
+  halign: left
+- text: (SECTION S)
+  at:
+  - 378
+  - 1326
+  halign: left
+- text: '36'
+  at:
+  - 1560
+  - 1284
+  halign: center
+- text: '37'
+  at:
+  - 1653
+  - 1284
+  halign: center
+- text: DAYTIME RUNNING LIGHT
+  at:
+  - 1416
+  - 1342
+  halign: left
+- text: (DRL) CONTROL MODULE
+  at:
+  - 1425
+  - 1376
+  halign: left
+- text: (SECTION E-2)
+  at:
+  - 1436
+  - 1406
+  halign: left
+- text: CANADA
+  at:
+  - 1555
+  - 1448
+  halign: left
+- text: ENGINE CON
+  at:
+  - 1881
+  - 86
+  halign: left
+- text: MODULE (ECM
+  at:
+  - 1881
+  - 115
+  halign: left
+- text: (SECTION B
+  at:
+  - 1905
+  - 146
+  halign: left
+- text: TRANSMISS
+  at:
+  - 1881
+  - 179
+  halign: left
+- text: CONTROL MO
+  at:
+  - 1881
+  - 208
+  halign: left
+- text: (SECTION H
+  at:
+  - 1892
+  - 238
+  halign: left
+- text: CRUISE
+  at:
+  - 1881
+  - 272
+  halign: left
+- text: CONTROL MO
+  at:
+  - 1881
+  - 300
+  halign: left
+- text: (SECTION C
+  at:
+  - 1905
+  - 326
+  halign: left
+- text: X-20
+  at:
+  - 1966
+  - 950
+  halign: left
+- text: RETRA
+  at:
+  - 1955
+  - 1297
+  halign: left
+- text: HEADL
+  at:
+  - 1954
+  - 1324
+  halign: left
+- text: ACTUA
+  at:
+  - 1955
+  - 1353
+  halign: left
+- text: (SECT
+  at:
+  - 1962
+  - 1381
+  halign: left
+wires:
+- id: w1
+  from: offpage:op_30
+  to: hold_lamp.top
+  color: L/G
+  zones:
+  - zone: F
+    until: X-23
+  - zone: I
+    after: X-23
+  connectors:
+  - X-23
+  - C-01a
+  waypoints:
+  - - 1051
+    - 107
+  verified: false
+- id: w2
+  from: offpage:op_2
+  to:
+  - 905
+  - 365
+  color: V
+  zones:
+  - zone: F
+    until: X-20a
+  - zone: I
+    after: X-20a
+  connectors:
+  - X-20a
+  waypoints:
+  - - 633
+    - 198
+  - - 633
+    - 273
+  - - 669
+    - 290
+  - - 707
+    - 273
+  - - 707
+    - 198
+  - - 977
+    - 198
+  - - 977
+    - 315
+  - - 905
+    - 365
+  verified: false
+- id: w3
+  from: offpage:op_60
+  to: r_cluster_1.top
+  color: B/L
+  zones:
+  - zone: F
+    until: X-20a
+  - zone: I
+    after: X-20a
+  connectors:
+  - X-20a
+  - C-01a
+  waypoints:
+  - - 905
+    - 290
+  verified: false
+- id: w4
+  from: offpage:op_62
+  to: splice:sp_ab_bus1
+  verified: false
+- id: w5
+  from: splice:sp_ab_bus1
+  to: splice:sp_ab_brake
+  verified: false
+- id: w6
+  from: splice:sp_ab_bus1
+  to: air_bag_lamp.top
+  verified: false
+- id: w7
+  from: splice:sp_ab_brake
+  to: brake_lamp.top
+  verified: false
+- id: w8
+  from: splice:sp_ab_brake
+  to: hold_lamp.bottom
+  waypoints:
+  - - 947
+    - 437
+  - - 947
+    - 638
+  - - 1051
+    - 638
+  verified: false
+- id: w9
+  from: air_bag_lamp.bottom
+  to:
+  - 467
+  - 1219
+  color: BR
+  zones:
+  - zone: I
+    after: C-01c
+    until: X-20b
+  - zone: F
+    after: X-20b
+  connectors:
+  - C-01c
+  - X-20b
+  verified: false
+- id: w10
+  from: offpage:op_32
+  to: turn_lh_lamp.top
+  color: G/B
+  zones:
+  - zone: F
+    until: X-21a
+  - zone: I
+    after: X-21a
+  connectors:
+  - X-21a
+  - C-01b
+  waypoints:
+  - - 1553
+    - 151
+  - - 1553
+    - 315
+  - - 1343
+    - 315
+  verified: false
+- id: w11
+  from: offpage:op_31
+  to: turn_rh_lamp.top
+  color: G/W
+  zones:
+  - zone: F
+    until: X-21a
+  - zone: I
+    after: X-21a
+  connectors:
+  - X-21a
+  - C-01b
+  waypoints:
+  - - 1635
+    - 80
+  verified: false
+- id: w12
+  from: brake_lamp.bottom
+  to: splice:sp_brake_bot
+  verified: false
+- id: w13
+  from: splice:sp_brake_bot
+  to: d_cluster.anode
+  waypoints:
+  - - 824
+    - 600
+  verified: false
+- id: w14
+  from: d_cluster.cathode
+  to: splice:sp_div
+  verified: false
+- id: w15
+  from: r_cluster_1.bottom
+  to: splice:sp_div
+  verified: false
+- id: w16
+  from: splice:sp_div
+  to: r_cluster_2.top
+  verified: false
+- id: w17
+  from: d_cluster.anode
+  to: splice:sp_ret1
+  waypoints:
+  - - 824
+    - 627
+  - - 823
+    - 712
+  verified: false
+- id: w18
+  from: r_cluster_2.bottom
+  to: splice:sp_ret1
+  verified: false
+- id: w19
+  from: splice:sp_ret1
+  to: splice:sp_ret_lh
+  verified: false
+- id: w20
+  from: turn_lh_lamp.bottom
+  to: splice:sp_ret_lh
+  verified: false
+- id: w21
+  from: splice:sp_ret_lh
+  to: splice:sp_ret_rh
+  verified: false
+- id: w22
+  from: turn_rh_lamp.bottom
+  to: splice:sp_ret_rh
+  verified: false
+- id: w23
+  from: splice:sp_ret_rh
+  to: splice:sp_ret_retract
+  verified: false
+- id: w24
+  from: retract_lamp.bottom
+  to: splice:sp_ret_retract
+  verified: false
+- id: w25
+  from: splice:sp_ret_retract
+  to:
+  - 2049
+  - 711
+  verified: false
+- id: w26
+  from: retract_lamp.top
+  to:
+  - 2049
+  - 437
+  waypoints:
+  - - 1927
+    - 437
+  verified: false
+- id: w27
+  from: splice:sp_brake_bot
+  to: splice:sp_brake_1d
+  color: L/Y
+  zones:
+  - zone: I
+    after: C-01c
+    until: X-21b
+  connectors:
+  - C-01c
+  - X-21b
+  verified: false
+- id: w28
+  from: splice:sp_brake_1d
+  to: brake_fluid_level_sensor.top
+  color: L/Y
+  zones:
+  - zone: F
+  connectors:
+  - C-06a
+  verified: false
+- id: w29
+  from: splice:sp_brake_1d
+  to: splice:sp_fed_cal
+  color: L/Y
+  zones:
+  - zone: F
+  connectors:
+  - X-32a
+  verified: false
+- id: w30
+  from: splice:sp_fed_cal
+  to: splice:sp_r_branch
+  connectors:
+  - X-32b
+  verified: false
+- id: w31
+  from: splice:sp_brake_1d
+  to:
+  - 1653
+  - 1255
+  color: L/Y
+  zones:
+  - zone: F
+  waypoints:
+  - - 814
+    - 951
+  - - 814
+    - 820
+  - - 1653
+    - 820
+  verified: false
+- id: w32
+  from: splice:sp_r_branch
+  to: parking_brake_switch.top
+  color: R
+  zones:
+  - zone: F
+    until: X-20c
+  - zone: I
+    after: X-20c
+    until: C-07
+  connectors:
+  - X-20c
+  - C-07
+  verified: false
+- id: w33
+  from: splice:sp_r_branch
+  to:
+  - 1560
+  - 1215
+  color: R
+  zones:
+  - zone: F
+  waypoints:
+  - - 1560
+    - 971
+  verified: false
+- id: w34
+  from: parking_brake_switch.bottom
+  to: splice:sp_gnd_pb
+  verified: false
+- id: w35
+  from: brake_fluid_level_sensor.top
+  to: splice:sp_sensor_top
+  verified: false
+- id: w36
+  from: splice:sp_sensor_top
+  to:
+  - 759
+  - 1178
+  verified: false
+- id: w37
+  from: splice:sp_sensor_top
+  to: r_fluid_level.top
+  waypoints:
+  - - 834
+    - 1162
+  verified: false
+- id: w38
+  from:
+  - 759
+  - 1271
+  to: splice:sp_sensor_bot
+  verified: false
+- id: w39
+  from: r_fluid_level.bottom
+  to: splice:sp_sensor_bot
+  waypoints:
+  - - 834
+    - 1290
+  verified: false
+- id: w40
+  from: splice:sp_sensor_bot
+  to: brake_fluid_level_sensor.bottom
+  verified: false
+- id: w41
+  from: brake_fluid_level_sensor.bottom
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - C-06b
+  verified: false
+- id: w42
+  from: ground:G.right
+  to: ground:1
+  verified: false
+- id: w43
+  from: ground:1
+  to: splice:sp_gnd_pb
+  verified: false
+- id: w44
+  from: splice:sp_gnd_pb
+  to:
+  - 2049
+  - 1499
+  verified: false
+crossings:
+- wires:
+  - w3
+  - w8
+  at:
+  - 905
+  - 437
+- wires:
+  - w2
+  - w3
+  at:
+  - 669
+  - 290
+unreadable:
+- where: C-01 pin 1I, (905,365) — end of w2 on the w3 vertical
+  note: 'Dot-less T-join: the V (AT) wire from op 2 (w2) runs diagonally into the B/L (MT) vertical x=905 at the C-01 1I chevron with no junction dot. Per the junction rule it is treated as NOT connected: w2 ends at the bare coordinate [905,365]. Question: are the AT (V) and MT (B/L) wires alternatives that both terminate on instrument-cluster pin 1I (in which case they should share a pin / connection), or separate pins? (Transcribed as drawn; no guess made.)'
+- where: FEDERAL AND CALIFORNIA enclosure, solid dot sp_fed_cal at (1083,971)
+  note: 'A solid junction dot sits on the horizontal wire between the X-32a (B) and X-32b (A) chevrons with no third branch drawn. Per the "solid dot = splice" rule it is declared as splice sp_fed_cal joining w29 (L/Y (F)) and w30. Question: is this a real splice / colour-change point (L/Y to R) or an ink artefact? If it is a splice, confirm the colour codes on either side.'
+- where: 'X-20a chevron, (669,290): w2 (V) touching w3 (B/L)'
+  note: 'The V wire dips down to the X-20a chevron and touches the horizontal B/L wire at (669,290) with no dot. Recorded in `crossings` as a plain dot-less crossing (not a connection). Question: confirm the two wires pass through separate pins of connector X-20 and are not joined.'
+- where: right edge x~2042-2049
+  note: 'Clipped fragments that cannot be identified from this image: (a) a pin label above the bottom rail at y~720-737 showing only "1" plus a sliver of the next glyph (its pin/wire are beyond the clip); (b) tiny ink fragments at x 2045-2049, y~833-838, y~845-849 and y~1022-1037 (clipped glyph/line strokes); (c) a thick horizontal bar x 1952-2049 at y~21-24 (clipped box or heading rule); (d) the last visible letters of the clipped captions are cut mid-glyph (see `omitted`; only the complete visible characters are in `labels`).'
+omitted:
+- what: 'Continuation of the INSTRUMENT CLUSTER band beyond the right edge: the top heavy rail (y~390) and bottom heavy rail (y~748), the dashed C-01 connector bodies (C-01b dashed body above the top rail from 2A past 2C to x=2049; C-01c dashed body below the bottom rail from 1E to x=2049 and dashes above the rail x~1562-2049), any further C-01 pins, wires, lamps or captions inside the band to the right of x=2049'
+  where: right edge, x >= 2049, y 370-770
+  why: source image clipped at right edge
+- what: 'Right-hand continuation of the lamp return bus (w25) past [2049,711]: its far end / destination (ground or further lamps) is off-image'
+  where: right edge, x >= 2049, y ~711
+  why: source image clipped at right edge
+- what: 'Right-hand continuation of the RETRACT lamp top feed (w26) past [2049,437]: its source/far end is off-image'
+  where: right edge, x >= 2049, y ~437
+  why: source image clipped at right edge
+- what: 'Right-hand continuation of the bottom ground bus (w44) past [2049,1500]: its far end and any further ground connections are off-image'
+  where: right edge, x >= 2049, y ~1500
+  why: source image clipped at right edge
+- what: 'Boxed connector label "X-20" whose frame is clipped at the right edge (box [1958,927,2049,956]; the right border is cut): its chevron(s), wire(s) and connections are entirely off-image, so it is NOT declared as a connector (the visible text is a label)'
+  where: right edge, x 1958-2049, y 927-956
+  why: source image clipped at right edge
+- what: 'Three destination caption blocks at the top right, cut mid-word at x=2049: "ENGINE CON... / MODULE (ECM... / (SECTION B..." (visible fragments transcribed as labels), "TRANSMISS... / CONTROL MO... / (SECTION H...", and "CRUISE / CONTROL MO... / (SECTION C..." — together with the off-page arrow(s), numbered circle(s) and any off-page wires they belong to (none visible inside the image)'
+  where: top right, x 1881-2049, y 65-330
+  why: source image clipped at right edge
+- what: 'Destination caption at the lower right, cut mid-word at x=2049: visible fragments "RETRA... / HEADL... / ACTUA... / (SECT..." (transcribed as labels), together with its off-page circle/arrow and the wire that would lead to it (not visible inside the image)'
+  where: lower right, x 1954-2049, y 1275-1385
+  why: source image clipped at right edge
+- what: 'Vertical-arrow off-page references 35, 36 and 37: filled triangular arrowheads, numbered circles and the shared bracket bar (150x) under circles 36/37 — 35: downward arrow tip (467,1219), circle centre (466,1245), caption SAS UNIT (SECTION S); 36: upward arrow tip (1560,1215), circle centre (1560,1284); 37: downward arrow tip (1653,1255), circle centre (1653,1284); bracket left vertical x=1520 y 1280-1310, bar y=1310 x 1519-1695, right vertical x=1695 y 1280-1310; DRL captions and CANADA. Wires end at the bare coordinates of the arrow tips; circle numbers and captions are in `labels`'
+  where: 'lower half: (467,1219-1268), (1560,1215-1310), (1653,1255-1310), captions y 1277-1448'
+  why: schema v2 offpage.direction allows only left|right, but these arrows point down (35, 37), up (36) or are vertical/bracket art
+- what: 'AT / MT model-variant annotation pointer arrows: five small open-head arrows with right-angle leaders pointing at wires — AT down to top L/G wire at (886,107); AT up to V (F) at (469,198); AT down to V (I) at (885,198); MT up to B/L (F) at (469,290); MT down to B/L (I) at (885,290). The AT/MT texts are transcribed as labels'
+  where: top left/middle, y 55-345
+  why: schema v2 has no free-standing annotation-arrow primitive
+- what: 'Dashed connector-body lines and multi-wire connector geometry: C-01a double dashed body between pins 1I (x=905) and 1J (x=1051) at y~373/382; C-01b dashed body from pin 2A (x=1343) past 2C (x=1635) to the right edge at y~372/380; C-01c double dashed body below the bottom rail y~757/766 from pin 1E (x=467) past 1D (x=759) to the right edge (plus dashes above the rail x~1562-2049 at y~746); X-21a double dashed link lines y~258-265 between the G/B chevron (x=1553) and G/W chevron (x=1635); X-20a chevrons on both the V and B/L wires (x~669); X-32 as two chevrons (X-32a/X-32b) on one wire'
+  where: rails y~370-390 and y~746-770; X-21a x 1553-1635 y 245-275; X-20a (669,290); X-32 (1042,971)/(1128,971)
+  why: schema v2 connectors carry one `at` coordinate and no dashed body/link-line element; each occurrence is entered once at the chevron nearest its label
+- what: 'Dashed enclosure outlines of the FEDERAL AND CALIFORNIA box [850,880,1114,1072] (bottom dashed edge interrupted by the caption text) and the CANADA DRL box [1380,1010,1837,1443] (dashed edges, bottom edge interrupted by "CANADA"): entered as box components, but the dashed line style cannot be represented (renderer will draw solid boxes)'
+  where: x 850-1114 y 880-1072; x 1380-1837 y 1010-1443
+  why: schema v2 boxes have no dashed-line style field
+- what: 'BRAKE FLUID LEVEL SENSOR internal float/reed switch symbol: oval/capsule outline [734,1178,784,1271] centred on x=759 containing a vertical contact line broken between y=1219 and y=1232 with two diagonal slash marks (~1203-1228 and ~1222-1248). Its two leads are wires ending at bare coordinates [759,1178] (from sp_sensor_top) and [759,1271] (to sp_sensor_bot)'
+  where: inside component brake_fluid_level_sensor, x 734-784, y 1178-1271
+  why: 'schema v2 has no coil-less float/reed switch element: `contact` internals require closes_when.coil'
+- what: 'PARKING BRAKE SWITCH internal SPST switch symbol: hollow top terminal circle (1188,1391), hollow bottom terminal circle (1188,1437) and an open switch blade from the top circle down-left to ~(1175,1445) (not touching the bottom circle)'
+  where: inside component parking_brake_switch, box [1163,1368,1213,1456]
+  why: schema v2 has no coil-less mechanical switch element (`contact` requires closes_when.coil); box pins are placed on the two terminal circles
+- what: 'Wire colour change across connector X-23 on w1: "L/G (F)" is printed on the op 30 side and "L/B (I)" on the straight vertical x=1051 below the corner (y~230-290) after X-23'
+  where: wire w1, labels near (452-585, 88-100) and (1023-1080, 230-290)
+  why: schema v2 wire.color holds one colour code per wire and connectors do not split a wire; w1 keeps the from-end code L/G and the downstream L/B cannot be stored (zone I is recorded)

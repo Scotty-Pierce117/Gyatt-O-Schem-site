@@ -1,0 +1,50 @@
+schema: 2
+page:
+  id: b1-11-prc-solenoid-valve-f
+  title: B1-11 PRC Solenoid Valve (F)
+  source_page: 3447
+  image_size:
+  - 176
+  - 88
+  status: partial
+  verified: false
+components:
+- id: prc_solenoid_valve
+  type: box
+  name: PRC SOLENOID VALVE
+  box:
+  - 9
+  - 24
+  - 158
+  - 82
+  label_position: none
+labels:
+- text: Y/G
+  at:
+  - 47
+  - 54
+  size: 20
+  halign: center
+- text: W/R
+  at:
+  - 120
+  - 53
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: Heavy rectangular housing border stroke (the `box` component carries only the plain rectangle; the ~3 px thick wall stroke and slight scan irregularity of the top/bottom walls are not expressible)
+  where: outer housing [9, 24, 158, 82]; left wall x 9-11, right wall x 156-158, top wall y 24-27, bottom wall y 79-82
+  why: Schema v2 `box` components are simple rectangles without stroke width or wall-detail properties.
+- what: 'Three hollow locating tabs rising from the top edge of the housing: a narrow left tab, a wider centre tab and a narrow right tab'
+  where: left tab outer x 46-58, y 6-24 (walls x 46-48 and 55-58, top y 6-8); centre tab outer x 68-99, y 6-24 (walls x 68-71 and 96-99, top y 6-8); right tab outer x 110-122, y 6-24 (walls x 110-112 and 119-122, top y 6-8); all open at the housing top wall y 24
+  why: Schema v2 has no tab / notch element for component housings.
+- what: Internal vertical cavity divider wall
+  where: x 82-85, y 24-82 (splits the housing interior into two side-by-side cavities)
+  why: Schema v2 has no element for internal dividers of a connector-face / component box.
+- what: Cavity/terminal pin positions and their wire-colour assignments (2 side-by-side cavities, one colour code per cavity)
+  where: left cavity x ~12-81, y ~28-78 (Y/G); right cavity x ~86-155, y ~28-78 (W/R)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule, so the colour codes are kept as free-standing `labels` and no electrical connection is inferred.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 176x88 image; the only printed content is the housing/divider/tab drawing and the two cavity codes Y/G and W/R
+  why: The "B1-11 PRC Solenoid Valve (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared; the cavity-to-terminal mapping is not inferred.

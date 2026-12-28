@@ -1,0 +1,593 @@
+schema: 2
+page:
+  id: at-charging-and-starting-system
+  title: AT Charging System, Starting System
+  source_page: 3425
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+splices:
+- id: sp_main
+  at:
+  - 653
+  - 99
+  radius: 9
+- id: sp_bl
+  at:
+  - 597
+  - 483
+  radius: 9
+- id: sp_st
+  at:
+  - 705
+  - 1150
+  radius: 9
+- id: sp_st_in
+  at:
+  - 157
+  - 1133
+  radius: 8
+- id: sp_st_out
+  at:
+  - 258
+  - 1151
+  radius: 8
+- id: sp_gnd_motor
+  at:
+  - 157
+  - 1482
+  radius: 13
+- id: sp_gnd_coil
+  at:
+  - 199
+  - 1482
+  radius: 13
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 26
+  - 47
+  - 156
+  - 112
+  pins:
+    neg:
+    - 54
+    - 99
+    pos:
+    - 127
+    - 99
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1359
+  - 294
+  - 1618
+  - 420
+  pins:
+    d:
+    - 1425
+    - 321
+    st:
+    - 1378
+    - 362
+- id: transmission_range_switch
+  type: box
+  name: TRANSMISSION RANGE SWITCH
+  label_lines:
+  - TRANSMISSION
+  - RANGE
+  - SWITCH
+  label_position: right
+  box:
+  - 476
+  - 778
+  - 735
+  - 890
+  pins:
+    p:
+    - 597
+    - 797
+    out:
+    - 706
+    - 890
+- id: starter
+  type: box
+  name: STARTER
+  label_position: above
+  box:
+  - 125
+  - 1019
+  - 272
+  - 1369
+  pins:
+    top:
+    - 253
+    - 1019
+- id: starter_motor
+  type: motor
+  name: M
+  label_position: none
+  center:
+  - 157
+  - 1248
+  radius: 30
+  pins:
+    top:
+    - 157
+    - 1219
+    bottom:
+    - 157
+    - 1278
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 498
+    - 99
+    right:
+    - 589
+    - 99
+- id: st_sign_fuse
+  type: fuse
+  name: ST SIGN
+  rating: 10A
+  pins:
+    left:
+    - 880
+    - 1151
+    right:
+    - 944
+    - 1151
+- id: starter_contact
+  type: contact
+  part_of: starter
+  pins:
+    left:
+    - 180
+    - 1066
+    right:
+    - 209
+    - 1066
+  state: open
+  closes_when:
+    coil: starter_pullin_coil
+    state: energized
+- id: starter_pullin_coil
+  type: coil
+  part_of: starter
+  pins:
+    top:
+    - 198
+    - 1088
+    bottom:
+    - 198
+    - 1133
+- id: starter_holdin_coil
+  type: coil
+  part_of: starter
+  pins:
+    top:
+    - 198
+    - 1151
+    bottom:
+    - 199
+    - 1206
+connectors:
+- id: X-02a
+  label: X-02
+  axis: h
+  at:
+  - 380
+  - 99
+  boxed: true
+- id: X-02b
+  label: X-02
+  axis: h
+  at:
+  - 695
+  - 99
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 695
+  - 190
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1425
+  - 264
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: h
+  at:
+  - 1332
+  - 362
+  boxed: true
+- id: X-09
+  axis: v
+  at:
+  - 597
+  - 566
+  boxed: true
+- id: A-02a
+  label: A-02
+  axis: v
+  at:
+  - 597
+  - 762
+- id: A-02b
+  label: A-02
+  axis: v
+  at:
+  - 706
+  - 906
+- id: A-01a
+  label: A-01
+  axis: v
+  at:
+  - 253
+  - 1001
+- id: A-01b
+  label: A-01
+  axis: h
+  at:
+  - 298
+  - 1151
+- id: X-01a
+  label: X-01
+  axis: h
+  at:
+  - 786
+  - 1151
+  boxed: true
+- id: X-01b
+  label: X-01
+  axis: h
+  at:
+  - 1034
+  - 1151
+  boxed: true
+- id: X-08
+  axis: h
+  at:
+  - 1242
+  - 1151
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 53
+    - 1459
+    right:
+    - 88
+    - 1483
+offpages:
+- id: op_1
+  number: 1
+  at:
+  - 854
+  - 485
+  direction: left
+  bracket: true
+  text:
+  - TRANSMISSION
+  - CONTROL MODULE
+  - (SECTION H-1)
+  - CRUISE
+  - CONTROL MODULE
+  - (SECTION Q)
+- id: op_2
+  number: 2
+  at:
+  - 1583
+  - 1152
+  direction: right
+  bracket: true
+  text:
+  - INSTRUMENT
+  - CLUSTER
+  - (SECTION C-b)
+  - ENGINE
+  - CONTROL
+  - MODULE (ECM)
+  - (SECTION B-1c)
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 540
+  - 33
+- text: MAIN FUSE BLOCK
+  at:
+  - 900
+  - 1092
+- text: D
+  at:
+  - 1405
+  - 309
+- text: B2
+  at:
+  - 1449
+  - 319
+- text: C
+  at:
+  - 1505
+  - 310
+- text: B1
+  at:
+  - 1551
+  - 322
+- text: ST
+  at:
+  - 1378
+  - 347
+- text: 'OFF'
+  at:
+  - 1462
+  - 382
+- text: 'OFF'
+  at:
+  - 1593
+  - 343
+- text: IG2
+  at:
+  - 1399
+  - 402
+- text: IG1
+  at:
+  - 1537
+  - 405
+- text: ACC
+  at:
+  - 1587
+  - 405
+- text: L
+  at:
+  - 510
+  - 810
+- text: S
+  at:
+  - 529
+  - 843
+- text: D
+  at:
+  - 573
+  - 866
+- text: N
+  at:
+  - 620
+  - 866
+- text: R
+  at:
+  - 669
+  - 836
+- text: P
+  at:
+  - 683
+  - 810
+wires:
+- id: w_batt_pos
+  from: battery.pos
+  to: starter.top
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - A-01a
+  waypoints:
+  - - 253
+    - 99
+  verified: false
+- id: w_main_to_starter
+  from: main_fuse.left
+  to: starter.top
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02a
+  - A-01a
+  waypoints:
+  - - 326
+    - 99
+  - - 326
+    - 920
+  - - 253
+    - 991
+  verified: false
+- id: w_main_out
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_we
+  from: splice:sp_main
+  to:
+  - 2049
+  - 99
+  color: W
+  zones:
+  - zone: E
+  connectors:
+  - X-02b
+  verified: false
+- id: w_wf
+  from: splice:sp_main
+  to: ignition_switch.d
+  color: W
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 653
+    - 190
+  - - 1425
+    - 190
+  verified: false
+- id: w_bl_ign
+  from: ignition_switch.st
+  to: splice:sp_bl
+  color: B/L
+  zones:
+  - zone: F
+  connectors:
+  - X-11b
+  waypoints:
+  - - 597
+    - 362
+  verified: false
+- id: w_bl_op1
+  from: splice:sp_bl
+  to: offpage:op_1
+  color: B/L
+  zones:
+  - zone: F
+  verified: false
+- id: w_bl_range
+  from: splice:sp_bl
+  to: transmission_range_switch.p
+  color: B/L
+  zones:
+  - zone: E
+    after: X-09
+  connectors:
+  - X-09
+  - A-02a
+  verified: false
+- id: w_range_out
+  from: transmission_range_switch.out
+  to: splice:sp_st
+  color: B/R
+  zones:
+  - zone: E
+  connectors:
+  - A-02b
+  verified: false
+- id: w_starter_out
+  from: splice:sp_st_out
+  to: splice:sp_st
+  color: B/R
+  zones:
+  - zone: E
+  connectors:
+  - A-01b
+  verified: false
+- id: w_st_fuse_in
+  from: splice:sp_st
+  to: st_sign_fuse.left
+  connectors:
+  - X-01a
+  verified: false
+- id: w_st_fuse_out
+  from: st_sign_fuse.right
+  to: offpage:op_2
+  color: V
+  zones:
+  - zone: E
+    after: X-01b
+    until: X-08
+  - zone: F
+    after: X-08
+  connectors:
+  - X-01b
+  - X-08
+  verified: false
+- id: w_batt_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_gnd_bus_0
+  from: ground:G.right
+  to: splice:sp_gnd_motor
+  verified: false
+- id: w_gnd_bus_1
+  from: splice:sp_gnd_motor
+  to: splice:sp_gnd_coil
+  verified: false
+- id: w_gnd_bus_2
+  from: splice:sp_gnd_coil
+  to:
+  - 2049
+  - 1483
+  verified: false
+- id: w_contact_right
+  from: starter.top
+  to: starter_contact.right
+  waypoints:
+  - - 253
+    - 1066
+  verified: false
+- id: w_contact_left
+  from: starter_contact.left
+  to: splice:sp_st_in
+  waypoints:
+  - - 157
+    - 1066
+  verified: false
+- id: w_motor_top
+  from: splice:sp_st_in
+  to: starter_motor.top
+  verified: false
+- id: w_motor_bot
+  from: starter_motor.bottom
+  to: splice:sp_gnd_motor
+  verified: false
+- id: w_pullin_top
+  from: starter_pullin_coil.top
+  to: splice:sp_st_out
+  waypoints:
+  - - 258
+    - 1088
+  verified: false
+- id: w_pullin_bot
+  from: starter_pullin_coil.bottom
+  to: splice:sp_st_in
+  verified: false
+- id: w_holdin_top
+  from: starter_holdin_coil.top
+  to: splice:sp_st_out
+  verified: false
+- id: w_holdin_bot
+  from: starter_holdin_coil.bottom
+  to: splice:sp_gnd_coil
+  verified: false
+unreadable:
+- where: inside the TRANSMISSION RANGE SWITCH box, on the P-contact line between the P contact (597,797) and the corner (706,797), x 653-677, y 790-803
+  note: 'Unidentified filled marker: a small left-pointing triangle/arrowhead merged with a solid dot (about 22x12 px). It is not one of the symbols in the manual''s Symbol legend pages ([source image], [source image]) and has no schema element; the P-contact line is drawn continuous through/under it. Not interpreted.'
+omitted:
+- what: 'Continuation of the W(E) wire beyond the right image edge: whatever it connects to (component, connector, off-page reference or splice) to the right of x=2049'
+  where: top horizontal wire y~99 from splice sp_main through X-02b to x=2049 (runs to the image edge at x=2049)
+  why: source image clipped at right edge
+- what: Continuation of the bottom ground bus beyond the right image edge
+  where: horizontal bus y~1482-1484 from ground G.right through sp_gnd_coil to x=2049 (runs to the image edge)
+  why: source image clipped at right edge
+- what: 'Cut-off caption at bottom right: visible fragments only "INSTRUME" (line 1, cut mid-word), "CLUSTER" (line 2, complete) and "(SECTION" (line 3, cut); the rest of every line and any associated circle/arrow/symbol/off-page number are off-screen, so the caption is not reconstructed'
+  where: x~1913-2049, y~1292-1375
+  why: source image clipped at right edge
+- what: 'IGNITION SWITCH internals: mechanical multi-position switch blades (thick blade D->OFF contact and C->OFF contact, thin blade to ACC contact), fixed contacts, dashed mechanical linkage arcs, terminal legs for C, IG2, IG1 and ACC that touch the box frame without any wire, and the internal IG1 tie dot'
+  where: inside ignition_switch box [1359,294,1618,420]
+  why: schema v2 `contact` requires closes_when to name a coil; a mechanical key switch is not a coil-driven contact, so its internals are not representable. The printed terminal/position letters (D, B2, C, B1, ST, OFF x2, IG2, IG1, ACC) are transcribed under `labels`.
+- what: 'TRANSMISSION RANGE SWITCH internals: fixed contacts L (525,796), S (542,831), D (578,848), N (616,849), R (653,833) and P (597,797) (hollow circles/squares), the P-contact line to the corner (706,797), the N-contact line, the internal junction dot at (706,850) tying P and N to the outgoing vertical, and the unidentified marker on the P line (see `unreadable`)'
+  where: inside transmission_range_switch box [476,778,735,890]
+  why: mechanical selector switch contacts with no coil; not representable as schema `contact` internals. Only the two external pins (p, out) are declared. The printed position letters (L, S, D, N, R, P) are transcribed under `labels`.
+- what: 'STARTER mechanical plunger link: vertical dashed line from the contact bar (y~1058) down to the pull-in coil and from the pull-in coil down to the hold-in coil (x~191, y~1060-1173)'
+  where: inside starter box [125,1019,272,1369], x~191
+  why: schema v2 has no element for mechanical linkage lines

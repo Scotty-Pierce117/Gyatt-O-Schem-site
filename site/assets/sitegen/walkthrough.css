@@ -1,0 +1,540 @@
+/* walkthrough.css — guided walkthrough runtime + recipe checklist styling.
+ * Light public-site theme; selectors are prefixed with wt- or walkthrough- to stay scoped.
+ */
+
+.walkthrough-section {
+  margin-top: 24px;
+  padding: 16px 18px;
+  border: 1px solid var(--line, #d7e0e8);
+  border-radius: 10px;
+  background: var(--panel, #ffffff);
+}
+
+.walkthrough-section h2 {
+  margin-top: 0;
+}
+
+.walkthrough-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr);
+  gap: 16px;
+  align-items: start;
+  margin-top: 12px;
+}
+
+.walkthrough-diagram-column {
+  min-width: 0;
+}
+
+.walkthrough-diagram-column .diagram-status {
+  margin-bottom: 8px;
+}
+
+.walkthrough-diagram-column .sg-stage {
+  max-height: 72vh;
+  overflow: auto;
+}
+
+.walkthrough-diagram-column .sg-svg-host {
+  min-width: 0;
+}
+
+.walkthrough-panel {
+  min-width: 0;
+}
+
+.walkthrough-runtime-status {
+  margin: 0 0 10px;
+  padding: 8px 11px;
+  border: 1px solid var(--line, #d7e0e8);
+  border-radius: 6px;
+  background: #eef3f7;
+  color: #33475b;
+  font-size: 0.88rem;
+}
+
+.walkthrough-runtime-status.is-error {
+  border-color: #e3a2a2;
+  background: #fdecec;
+  color: #8c2020;
+}
+
+.wt-safety-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 9px 11px;
+  border-left: 4px solid #d79a26;
+  border-radius: 0 8px 8px 0;
+  background: #fff6e2;
+  font-size: 0.9rem;
+}
+
+.wt-safety-banner .wt-safety-notice {
+  color: #4a3a1d;
+}
+
+.wt-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.wt-btn {
+  padding: 7px 12px;
+  border: 1px solid #b7c6d6;
+  border-radius: 7px;
+  background: #f7fafc;
+  color: #173a5e;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.wt-btn:hover:not(:disabled) {
+  border-color: #2c7be5;
+  background: #eaf3ff;
+}
+
+.wt-btn:focus-visible,
+.wt-measurement-input:focus-visible,
+.wt-unit-select:focus-visible,
+.wt-checklist-checkbox:focus-visible,
+.wt-tap-select:focus-visible {
+  outline: 2px solid #2c7be5;
+  outline-offset: 2px;
+}
+
+.wt-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.wt-btn-primary {
+  border-color: #1d4f7c;
+  background: #1d4f7c;
+  color: #ffffff;
+}
+
+.wt-btn-primary:hover:not(:disabled) {
+  border-color: #2c7be5;
+  background: #2c7be5;
+}
+
+.wt-btn-pass {
+  border-color: #8bcf9e;
+  background: #e6f6ea;
+  color: #1c6535;
+}
+
+.wt-btn-fail {
+  border-color: #e3a2a2;
+  background: #fdecec;
+  color: #8c2020;
+}
+
+.wt-btn-small {
+  padding: 4px 9px;
+  font-size: 0.82rem;
+}
+
+.wt-saved-status {
+  margin-left: auto;
+  color: var(--muted, #5b6b7b);
+  font-size: 0.82rem;
+}
+
+.wt-resume-banner {
+  margin: 8px 0;
+  border-left-color: #2c7be5;
+  background: #eef6ff;
+  color: #173a5e;
+}
+
+.wt-feedback {
+  margin: 6px 0;
+  padding: 0;
+  font-size: 0.9rem;
+  min-height: 1.2em;
+}
+
+.wt-feedback.is-pass {
+  color: #1c6535;
+  font-weight: 600;
+}
+
+.wt-feedback.is-fail {
+  color: #8c2020;
+  font-weight: 600;
+}
+
+.wt-feedback.is-invalid {
+  color: #8c2020;
+  font-weight: 600;
+}
+
+.wt-progress {
+  margin: 8px 0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #f0f5fa;
+  color: #33475b;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.wt-card {
+  margin-top: 10px;
+  padding: 13px 14px;
+  border: 1px solid var(--line, #d7e0e8);
+  border-radius: 9px;
+  background: #f8fbfd;
+}
+
+.wt-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.wt-card-head h3 {
+  margin: 0;
+}
+
+.wt-step-id {
+  color: var(--muted, #5b6b7b);
+  font-size: 0.8em;
+}
+
+.wt-instructions,
+.wt-outcome-explanation {
+  margin: 7px 0;
+}
+
+.wt-setup-wrap {
+  margin: 8px 0;
+}
+
+.wt-setup {
+  margin: 4px 0 0;
+  padding-left: 20px;
+  font-size: 0.9rem;
+}
+
+.wt-meter {
+  margin: 6px 0;
+  font-size: 0.9rem;
+}
+
+.wt-expected {
+  margin: 9px 0;
+  padding: 8px 10px;
+  border-left: 3px solid #2c7be5;
+  border-radius: 0 6px 6px 0;
+  background: #eef6ff;
+  font-size: 0.9rem;
+}
+
+.wt-expected-description {
+  color: #33475b;
+}
+
+.wt-tolerance-note,
+.wt-help {
+  margin: 5px 0 0;
+  color: var(--muted, #5b6b7b);
+  font-size: 0.82rem;
+}
+
+.wt-tap-points {
+  margin: 10px 0;
+}
+
+.wt-tap-point {
+  margin-top: 8px;
+  padding: 9px 10px;
+  border: 1px solid var(--line, #d7e0e8);
+  border-radius: 7px;
+  background: #ffffff;
+}
+
+.wt-tap-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.wt-tap-description,
+.wt-tap-note,
+.wt-tap-unresolved,
+.wt-tap-table {
+  margin: 5px 0;
+  font-size: 0.86rem;
+}
+
+.wt-tap-refs {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  font-size: 0.86rem;
+}
+
+.wt-tap-refs li {
+  margin: 4px 0;
+}
+
+.wt-tap-select.is-active {
+  border-color: #ff9f1a;
+  background: #fff1db;
+  color: #6b4300;
+}
+
+.wt-deep-link {
+  font-size: 0.82rem;
+}
+
+.wt-range-form {
+  margin: 10px 0;
+}
+
+.wt-measurement-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.wt-measurement-input {
+  width: 9rem;
+  padding: 7px 9px;
+  border: 1px solid #b7c6d6;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.wt-unit-select {
+  padding: 7px 8px;
+  border: 1px solid #b7c6d6;
+  border-radius: 6px;
+  background: #ffffff;
+  font: inherit;
+}
+
+.wt-unit-label {
+  font-size: 0.86rem;
+  color: #33475b;
+}
+
+.wt-choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.wt-choice-prompt {
+  color: var(--muted, #5b6b7b);
+  font-size: 0.85rem;
+}
+
+.wt-citations {
+  margin: 6px 0 0;
+  padding-left: 20px;
+  color: var(--muted, #5b6b7b);
+  font-size: 0.8rem;
+}
+
+.wt-outcome-card {
+  border-left: 4px solid #2b8a4a;
+  background: #f2fbf5;
+}
+
+.wt-outcome-actions {
+  margin-top: 12px;
+}
+
+.wt-session-log {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line, #d7e0e8);
+}
+
+.wt-session-log h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.wt-session-saved {
+  margin: 0 0 6px;
+  color: var(--muted, #5b6b7b);
+  font-size: 0.82rem;
+}
+
+.wt-summary-text {
+  margin: 0;
+  padding: 10px;
+  max-height: 260px;
+  overflow: auto;
+  border: 1px solid var(--line, #d7e0e8);
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1d2d3c;
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.wt-print-summary {
+  display: none;
+}
+
+/* Recipe checklist ------------------------------------------------------- */
+
+.recipe-tracker-section .wt-safety-line {
+  margin: 0 0 8px;
+}
+
+.wt-checklist {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 7px;
+}
+
+.wt-checklist-item {
+  border: 1px solid var(--line, #d7e0e8);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.wt-checklist-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 11px;
+  cursor: pointer;
+  font-size: 0.92rem;
+}
+
+.wt-checklist-checkbox {
+  margin-top: 3px;
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+}
+
+.wt-checklist-num {
+  color: var(--muted, #5b6b7b);
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+
+.wt-checklist-text {
+  min-width: 0;
+}
+
+.wt-checklist-item:has(.wt-checklist-checkbox:checked) {
+  border-color: #8bcf9e;
+  background: #f2fbf5;
+}
+
+/* Print summary styles --------------------------------------------------- */
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+  }
+
+  .site-header,
+  .site-footer,
+  .breadcrumbs,
+  .guidance-back,
+  .diagram-section,
+  .correction-section,
+  .trust,
+  .trust-legend,
+  .related-section,
+  .record-section,
+  .guidance-outcomes-section,
+  .guidance-professional,
+  [data-guidance-outcomes],
+  [data-procedure-steps],
+  [data-recipe-steps],
+  [data-recipe-parts],
+  [data-recipe-fusing-section],
+  [data-recipe-grounding-section],
+  .walkthrough-diagram-column,
+  .walkthrough-runtime-status,
+  .walkthrough-section .section-note,
+  .wt-controls,
+  .wt-resume-banner,
+  .wt-feedback-wrap,
+  .wt-progress,
+  .wt-card,
+  .wt-safety-line,
+  .wt-saved-status,
+  .wt-choice-row,
+  .wt-range-form,
+  .wt-checklist,
+  .wt-safety-banner {
+    display: none !important;
+  }
+
+  .walkthrough-section,
+  .wt-card,
+  .walkthrough-panel {
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .wt-session-log,
+  .wt-summary-text[data-walkthrough-summary-text],
+  .wt-summary-text[data-recipe-summary-text] {
+    display: none !important;
+  }
+
+  .wt-print-summary {
+    display: block !important;
+    margin-top: 10px;
+  }
+
+  .wt-print-summary .wt-summary-text {
+    max-height: none !important;
+    overflow: visible !important;
+    border: 0 !important;
+    padding: 0 !important;
+    font-size: 10.5pt;
+  }
+}
+
+@media (max-width: 900px) {
+  .walkthrough-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .walkthrough-diagram-column .sg-stage {
+    max-height: 58vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .walkthrough-section * {
+    transition: none !important;
+  }
+}

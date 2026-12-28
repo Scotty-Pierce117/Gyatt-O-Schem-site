@@ -1,0 +1,834 @@
+schema: 2
+page:
+  id: mitchell-fig-25-shift-interlock-circuit
+  title: 'Fig. 25: Shift Interlock Circuit'
+  source_page: 26
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_cigar
+  at:
+  - 841
+  - 1010
+- id: sp_meter
+  at:
+  - 1170
+  - 1010
+- id: sp_stop
+  at:
+  - 1408
+  - 1011
+- id: sp_bluwht
+  at:
+  - 1029
+  - 1246
+- id: sp_brake_top
+  at:
+  - 1408
+  - 1389
+- id: sp_grn
+  at:
+  - 1740
+  - 1672
+- id: sp_mid
+  at:
+  - 1170
+  - 1909
+- id: sp_g100
+  at:
+  - 1078
+  - 2428
+- id: sp_g201
+  at:
+  - 1408
+  - 2428
+components:
+- id: resistor
+  type: box
+  name: RESISTOR
+  label_position: none
+  box:
+  - 425
+  - 1310
+  - 502
+  - 1465
+- id: at_interlock_solenoid
+  type: box
+  name: A/T INTERLOCK SOLENOID
+  label_position: none
+  box:
+  - 1899
+  - 966
+  - 2016
+  - 1290
+  pins:
+    top:
+    - 1899
+    - 1011
+    bottom:
+    - 1899
+    - 1246
+- id: key_interlock_unit
+  type: box
+  name: KEY INTERLOCK UNIT
+  label_position: none
+  box:
+  - 385
+  - 1680
+  - 540
+  - 2654
+  pins:
+    a:
+    - 540
+    - 1718
+    e:
+    - 540
+    - 1909
+    i:
+    - 540
+    - 2098
+    m:
+    - 540
+    - 2287
+    q:
+    - 540
+    - 2475
+    s:
+    - 540
+    - 2571
+- id: brake_switch
+  type: box
+  name: BRAKE SWITCH
+  label_position: none
+  box:
+  - 1866
+  - 1452
+  - 1998
+  - 1606
+  pins:
+    top:
+    - 1930
+    - 1452
+    bottom:
+    - 1975
+    - 1606
+- id: shift_lock_actuator
+  type: box
+  name: SHIFT-LOCK ACTUATOR
+  label_position: none
+  box:
+  - 1803
+  - 1765
+  - 2213
+  - 2665
+  pins:
+    grn:
+    - 1803
+    - 1861
+    blk_yel:
+    - 1803
+    - 1909
+    wht_grn:
+    - 1803
+    - 1955
+    lt_grn:
+    - 1803
+    - 2003
+    blk:
+    - 1803
+    - 2050
+- id: p_range_switch
+  type: box
+  name: P RANGE SWITCH
+  label_position: none
+  box:
+  - 1912
+  - 2353
+  - 2045
+  - 2503
+  pins:
+    top:
+    - 1976
+    - 2353
+    bottom:
+    - 2023
+    - 2503
+internals:
+- id: cigar_fuse
+  type: fuse
+  name: CIGAR FUSE
+  rating: 15A
+  pins:
+    top:
+    - 841
+    - 669
+    bottom:
+    - 841
+    - 724
+- id: meter_fuse
+  type: fuse
+  name: METER FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1170
+    - 669
+    bottom:
+    - 1170
+    - 724
+- id: stop_fuse
+  type: fuse
+  name: STOP FUSE
+  rating: 15A
+  pins:
+    top:
+    - 1408
+    - 669
+    bottom:
+    - 1408
+    - 724
+- id: resistor_winding
+  type: resistor
+  part_of: resistor
+  pins:
+    top:
+    - 461
+    - 1350
+    bottom:
+    - 461
+    - 1435
+- id: at_solenoid_coil
+  type: coil
+  part_of: at_interlock_solenoid
+  name: A/T INTERLOCK SOLENOID
+  pins:
+    top:
+    - 1950
+    - 1080
+    bottom:
+    - 1950
+    - 1158
+grounds:
+- id: G100
+  kind: point
+  at:
+  - 1078
+  - 2671
+  radius: 26
+- id: G201
+  kind: point
+  at:
+  - 1408
+  - 2671
+  radius: 26
+labels:
+- text: HOT IN
+  at:
+  - 841
+  - 568
+  halign: center
+- text: RUN AND ACC
+  at:
+  - 841
+  - 602
+  halign: center
+- text: HOT IN
+  at:
+  - 1181
+  - 568
+  halign: center
+- text: RUN AND START
+  at:
+  - 1173
+  - 602
+  halign: center
+- text: HOT AT
+  at:
+  - 1420
+  - 568
+  halign: center
+- text: ALL TIMES
+  at:
+  - 1418
+  - 602
+  halign: center
+- text: FUSE
+  at:
+  - 1659
+  - 644
+  halign: left
+- text: BLOCK
+  at:
+  - 1659
+  - 679
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 1659
+  - 716
+  halign: left
+- text: PANEL)
+  at:
+  - 1659
+  - 751
+  halign: left
+- text: RESISTOR
+  at:
+  - 525
+  - 1333
+  halign: left
+- text: (BEHIND LEFT
+  at:
+  - 525
+  - 1371
+  halign: left
+- text: SIDE OF I/P)
+  at:
+  - 525
+  - 1405
+  halign: left
+- text: A/T
+  at:
+  - 2036
+  - 978
+  halign: left
+- text: INTERLOCK
+  at:
+  - 2036
+  - 1012
+  halign: left
+- text: SOLENOID
+  at:
+  - 2036
+  - 1046
+  halign: left
+- text: (BEHIND
+  at:
+  - 2036
+  - 1083
+  halign: left
+- text: LEFT SIDE
+  at:
+  - 2036
+  - 1115
+  halign: left
+- text: OF I/P)
+  at:
+  - 2036
+  - 1154
+  halign: left
+- text: BRAKE
+  at:
+  - 2011
+  - 1468
+  halign: left
+- text: SWITCH
+  at:
+  - 2011
+  - 1502
+  halign: left
+- text: (BEHIND LEFT
+  at:
+  - 2011
+  - 1540
+  halign: left
+- text: SIDE
+  at:
+  - 2011
+  - 1571
+  halign: left
+- text: OF I/P)
+  at:
+  - 2011
+  - 1609
+  halign: left
+- text: P RANGE
+  at:
+  - 2061
+  - 2369
+  halign: left
+- text: SWITCH
+  at:
+  - 2061
+  - 2404
+  halign: left
+- text: SHIFT-LOCK ACTUATOR
+  at:
+  - 2008
+  - 2692
+  halign: center
+- text: (UNDER CENTER CONSOLE)
+  at:
+  - 2008
+  - 2728
+  halign: center
+- text: KEY INTERLOCK UNIT
+  at:
+  - 388
+  - 2685
+  halign: left
+- text: (BEHIND LEFT SIDE
+  at:
+  - 388
+  - 2723
+  halign: left
+- text: OF I/P)
+  at:
+  - 388
+  - 2757
+  halign: left
+- text: (FRONT LEFT
+  at:
+  - 1078
+  - 2760
+  halign: center
+- text: FENDER)
+  at:
+  - 1078
+  - 2795
+  halign: center
+- text: (RIGHT SIDE
+  at:
+  - 1408
+  - 2760
+  halign: center
+- text: OF I/P)
+  at:
+  - 1408
+  - 2795
+  halign: center
+- text: A
+  at:
+  - 582
+  - 1701
+  halign: left
+- text: B
+  at:
+  - 582
+  - 1748
+  halign: left
+- text: C
+  at:
+  - 582
+  - 1796
+  halign: left
+- text: D
+  at:
+  - 582
+  - 1844
+  halign: left
+- text: E
+  at:
+  - 582
+  - 1890
+  halign: left
+- text: F
+  at:
+  - 582
+  - 1937
+  halign: left
+- text: G
+  at:
+  - 582
+  - 1985
+  halign: left
+- text: H
+  at:
+  - 582
+  - 2032
+  halign: left
+- text: I
+  at:
+  - 582
+  - 2080
+  halign: left
+- text: J
+  at:
+  - 582
+  - 2126
+  halign: left
+- text: K
+  at:
+  - 582
+  - 2173
+  halign: left
+- text: L
+  at:
+  - 582
+  - 2222
+  halign: left
+- text: M
+  at:
+  - 582
+  - 2268
+  halign: left
+- text: N
+  at:
+  - 582
+  - 2316
+  halign: left
+- text: O
+  at:
+  - 582
+  - 2362
+  halign: left
+- text: P
+  at:
+  - 582
+  - 2410
+  halign: left
+- text: Q
+  at:
+  - 582
+  - 2458
+  halign: left
+- text: R
+  at:
+  - 582
+  - 2504
+  halign: left
+- text: S
+  at:
+  - 582
+  - 2551
+  halign: left
+- text: T
+  at:
+  - 582
+  - 2600
+  halign: left
+wires:
+- id: w_cigar_feed
+  from:
+  - 841
+  - 632
+  to: cigar_fuse.top
+  verified: false
+- id: w_meter_feed
+  from:
+  - 1170
+  - 632
+  to: meter_fuse.top
+  verified: false
+- id: w_stop_feed
+  from:
+  - 1408
+  - 632
+  to: stop_fuse.top
+  verified: false
+- id: w_cigar_out
+  from: cigar_fuse.bottom
+  to: splice:sp_cigar
+  color: B/L
+  verified: false
+- id: w_meter_out
+  from: meter_fuse.bottom
+  to: splice:sp_meter
+  color: B/Y
+  verified: false
+- id: w_stop_out
+  from: stop_fuse.bottom
+  to: splice:sp_stop
+  color: W/G
+  verified: false
+- id: w_cigar_s
+  from: splice:sp_cigar
+  to: key_interlock_unit.s
+  color: B/L
+  waypoints:
+  - - 841
+    - 2571
+  verified: false
+- id: w_bluwht_left
+  from: resistor_winding.top
+  to: splice:sp_bluwht
+  color: L/W
+  waypoints:
+  - - 461
+    - 1246
+  verified: false
+- id: w_bluwht_right
+  from: splice:sp_bluwht
+  to: at_interlock_solenoid.bottom
+  color: L/W
+  verified: false
+- id: w_branch_a
+  from: splice:sp_bluwht
+  to: key_interlock_unit.a
+  color: L/G
+  waypoints:
+  - - 1029
+    - 1718
+  verified: false
+- id: w_sol_top_lead
+  from: at_interlock_solenoid.top
+  to: at_solenoid_coil.top
+  waypoints:
+  - - 1950
+    - 1011
+  verified: false
+- id: w_sol_bottom_lead
+  from: at_solenoid_coil.bottom
+  to: at_interlock_solenoid.bottom
+  waypoints:
+  - - 1950
+    - 1246
+  verified: false
+- id: w_res_e
+  from: resistor_winding.bottom
+  to: key_interlock_unit.e
+  color: L/R
+  waypoints:
+  - - 461
+    - 1527
+  - - 793
+    - 1527
+  - - 793
+    - 1909
+  verified: false
+- id: w_meter_to_mid
+  from: splice:sp_meter
+  to: splice:sp_mid
+  color: B/Y
+  verified: false
+- id: w_sp_mid_act
+  from: splice:sp_mid
+  to: shift_lock_actuator.blk_yel
+  color: B/Y
+  verified: false
+- id: w_q_blk_yel
+  from: key_interlock_unit.q
+  to: splice:sp_mid
+  color: B/Y
+  waypoints:
+  - - 1170
+    - 2475
+  verified: false
+- id: w_stop_sol
+  from: splice:sp_stop
+  to: at_interlock_solenoid.top
+  color: W/G
+  verified: false
+- id: w_stop_vertical
+  from: splice:sp_stop
+  to: splice:sp_brake_top
+  color: W/G
+  verified: false
+- id: w_brake_whtgrn
+  from: splice:sp_brake_top
+  to: brake_switch.top
+  color: W/G
+  waypoints:
+  - - 1930
+    - 1389
+  verified: false
+- id: w_brake_whtgrn_down
+  from: splice:sp_brake_top
+  to: shift_lock_actuator.wht_grn
+  color: W/G
+  waypoints:
+  - - 1408
+    - 1955
+  verified: false
+- id: w_grn_brake
+  from: brake_switch.bottom
+  to: splice:sp_grn
+  color: G
+  waypoints:
+  - - 1975
+    - 1672
+  verified: false
+- id: w_grn_actuator
+  from: splice:sp_grn
+  to: shift_lock_actuator.grn
+  color: G
+  waypoints:
+  - - 1598
+    - 1672
+  - - 1598
+    - 1861
+  verified: false
+- id: w_lt_grn
+  from: key_interlock_unit.m
+  to: shift_lock_actuator.lt_grn
+  color: LG
+  waypoints:
+  - - 936
+    - 2287
+  - - 936
+    - 2003
+  verified: false
+- id: w_i_blk
+  from: key_interlock_unit.i
+  to: splice:sp_g100
+  color: B
+  waypoints:
+  - - 1078
+    - 2098
+  verified: false
+- id: w_g100_blk
+  from: splice:sp_g100
+  to: ground:G100
+  color: B
+  verified: false
+- id: w_act_blk
+  from: shift_lock_actuator.blk
+  to: splice:sp_g201
+  color: B
+  waypoints:
+  - - 1408
+    - 2050
+  verified: false
+- id: w_g201_blk
+  from: splice:sp_g201
+  to: ground:G201
+  color: B
+  verified: false
+- id: w_act_int_grn
+  from: shift_lock_actuator.grn
+  to:
+  - 2023
+  - 1861
+  verified: false
+- id: w_act_int_blk_yel
+  from: shift_lock_actuator.blk_yel
+  to:
+  - 2023
+  - 1909
+  verified: false
+- id: w_act_int_wht_grn
+  from: shift_lock_actuator.wht_grn
+  to:
+  - 2023
+  - 1955
+  verified: false
+- id: w_act_int_lt_grn
+  from: shift_lock_actuator.lt_grn
+  to:
+  - 2023
+  - 2003
+  verified: false
+- id: w_act_int_sw_top
+  from: p_range_switch.top
+  to:
+  - 2023
+  - 2145
+  waypoints:
+  - - 1976
+    - 2145
+  verified: false
+- id: w_act_int_sw_bottom
+  from: shift_lock_actuator.blk
+  to: p_range_switch.bottom
+  waypoints:
+  - - 1882
+    - 2050
+  - - 1882
+    - 2617
+  - - 2023
+    - 2617
+  verified: false
+crossings:
+- wires:
+  - w_bluwht_left
+  - w_cigar_s
+  at:
+  - 841
+  - 1246
+- wires:
+  - w_bluwht_right
+  - w_meter_to_mid
+  at:
+  - 1170
+  - 1246
+- wires:
+  - w_bluwht_right
+  - w_stop_vertical
+  at:
+  - 1408
+  - 1246
+- wires:
+  - w_branch_a
+  - w_res_e
+  at:
+  - 793
+  - 1718
+- wires:
+  - w_branch_a
+  - w_cigar_s
+  at:
+  - 841
+  - 1718
+- wires:
+  - w_cigar_s
+  - w_i_blk
+  at:
+  - 841
+  - 2098
+- wires:
+  - w_cigar_s
+  - w_lt_grn
+  at:
+  - 841
+  - 2287
+- wires:
+  - w_cigar_s
+  - w_q_blk_yel
+  at:
+  - 841
+  - 2475
+- wires:
+  - w_lt_grn
+  - w_i_blk
+  at:
+  - 936
+  - 2098
+- wires:
+  - w_lt_grn
+  - w_q_blk_yel
+  at:
+  - 1170
+  - 2003
+- wires:
+  - w_brake_whtgrn_down
+  - w_sp_mid_act
+  at:
+  - 1408
+  - 1909
+- wires:
+  - w_q_blk_yel
+  - w_g100_blk
+  at:
+  - 1078
+  - 2475
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); its caption FUSE / BLOCK / (LEFT KICK / PANEL) is transcribed as labels
+  where: x=787-1639, y=630-759 (top centre of diagram)
+  why: schema v2 box outline is solid only; no dashed enclosure style. Its contents (cigar_fuse, meter_fuse, stop_fuse) are transcribed individually
+- what: Dashed BRAKE SWITCH outline (dashed rectangle) represented by the solid `box` component brake_switch
+  where: x=1866-1998, y=1452-1606
+  why: schema v2 box has no dashed line style; solid box used for the mechanical switch so its terminals carry wires (same treatment as fig-06 brake switch)
+- what: 'Inline semicircular connector-half (cup) symbols and pin-bracket chevrons: below FUSE BLOCK at x=841, 1170, 1408 (y~762-780); above/below RESISTOR at (461, ~1286-1300) and (461, ~1470-1482); left of A/T INTERLOCK SOLENOID at (1882-1890, 1011) and (1882-1890, 1246); above/below BRAKE SWITCH at (1930, ~1430-1442) and (1975, ~1612-1630); left of SHIFT-LOCK ACTUATOR at x~1785-1800 for y=1861, 1909, 1955, 2003, 2050; above/below P RANGE SWITCH at (1976, ~2328-2344) and (2023, ~2508-2526); right edge of KEY INTERLOCK UNIT: 20 small pin-bracket chevrons at x~541-557 for pins A-T'
+  where: at the assembly boundaries and key-interlock pin rows listed
+  why: Mitchell connector halves carry no printed ID/reference code; schema v2 connectors require an id and model chevron connector occurrences. These are boundary decorations, not separate electrical nodes, so the wires pass through them
+- what: 'Terminal arrowheads: supply up-arrows at the three fuse tops (841/1170/1408, y~633-655), down-arrows at the three fuse bottoms (841/1170/1408, y~727-758); left-pointing arrowheads at A/T INTERLOCK SOLENOID box edge (1899,1011) and (1899,1246); left-pointing arrowheads at SHIFT-LOCK ACTUATOR left edge (1803, 1861/1909/1955/2003/2050); terminal arrows of BRAKE SWITCH and P RANGE SWITCH'
+  where: at the listed terminals
+  why: schema v2 has no wire arrowhead/decoration; wires are drawn plain between their endpoints
+- what: 'BRAKE SWITCH coil-less mechanical switch internals: contact dots at (1930,1489) top, (1883,1570) lower-left and (1975,1570) lower-right, and switch blade drawn from the top dot to the lower-left dot'
+  where: inside BRAKE SWITCH, x=1875-1980, y=1480-1580
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; the two wired terminals are modelled as brake_switch pins top/bottom
+- what: 'P RANGE SWITCH coil-less mechanical switch internals: contact dots at (1976,2380) top, (1930,2475) lower-left and (2022,2475) lower-right, and switch blade drawn from the top dot to the lower-left dot'
+  where: inside P RANGE SWITCH, x=1920-2035, y=2370-2485
+  why: coil-less mechanical switch - schema v2 `contact` requires closes_when.coil; the two wired terminals are modelled as p_range_switch pins top/bottom
+- what: Unlabelled inner tall rectangle module inside SHIFT-LOCK ACTUATOR (solid outline, no printed caption/name); its internal leads are drawn as uncoloured wires ending at bare coordinates on its left boundary [2023,1861], [2023,1909], [2023,1955], [2023,2003], [2023,2145]
+  where: inside SHIFT-LOCK ACTUATOR, box [2023, 1812, 2165, 2192]
+  why: unlabelled sub-module with no printed name or internal detail; schema `box` requires a printed name, so the rectangle art is omitted and the drawn connecting leads end at its boundary
+- what: 'Alternative wire colour: printed block ''BLU/GRN (1995) / BLU/WHT (1996)'' on the KEY INTERLOCK UNIT pin A branch wire (first-listed BLU/GRN stored as L/G)'
+  where: label block at x~950-1010, y~1450-1680 beside the vertical branch x=1029
+  why: schema allows one colour per wire; alternative year/model colour BLU/WHT (1996) cannot be stored
+- what: 'Dashed wire line segments: fuse output stubs from the fuse-block bottom border to the splice dots (x=841, 1170, 1408, y~758-1000); GRN segment from splice sp_grn to the brake-switch bottom corner (x~1745-1975, y=1672); BLK ground leads from sp_g100 to G100 (x=1078, y~2440-2650) and from sp_g201 to G201 (x=1408, y~2440-2650)'
+  where: at the wire spans listed
+  why: schema v2 wires have no dashed line style; these conductors are drawn as plain wires

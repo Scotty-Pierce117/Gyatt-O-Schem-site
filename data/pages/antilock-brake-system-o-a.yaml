@@ -1,0 +1,767 @@
+schema: 2
+page:
+  id: antilock-brake-system-o-a
+  title: Antilock Brake System (O-A)
+  source_page: 3417
+  image_size:
+  - 2050
+  - 1488
+  status: partial
+  verified: false
+splices:
+- id: sp_main
+  at:
+  - 569
+  - 84
+- id: sp_btn
+  at:
+  - 569
+  - 176
+- id: sp_fr_ev
+  at:
+  - 789
+  - 1250
+- id: sp_fr_av
+  at:
+  - 1061
+  - 1250
+- id: sp_fl_ev
+  at:
+  - 1333
+  - 1250
+- id: sp_fl_av
+  at:
+  - 1606
+  - 1250
+- id: sp_rear_ev
+  at:
+  - 1879
+  - 1250
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 40
+  - 35
+  - 157
+  - 100
+  pins:
+    neg:
+    - 70
+    - 85
+    pos:
+    - 143
+    - 84
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1237
+  - 219
+  - 1492
+  - 343
+  pins:
+    b2:
+    - 1301
+    - 247
+    ig1:
+    - 1388
+    - 327
+- id: abs_control_module
+  type: box
+  name: ABS CONTROL MODULE
+  label_position: none
+  box:
+  - 398
+  - 675
+  - 2049
+  - 786
+  pins:
+    ak:
+    - 506
+    - 758
+    bb:
+    - 789
+    - 758
+    z:
+    - 1061
+    - 758
+    e:
+    - 1333
+    - 758
+    ag:
+    - 1606
+    - 758
+    ba:
+    - 1879
+    - 758
+- id: solenoid_enclosure
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 127
+  - 1134
+  - 2049
+  - 1434
+- id: valve_relay
+  type: box
+  name: VALVE RELAY
+  label_lines:
+  - VALVE
+  - RELAY
+  label_position: above
+  box:
+  - 559
+  - 1205
+  - 671
+  - 1395
+- id: solenoid_front_r_ev
+  type: box
+  name: SOLENOID VALVE FRONT R EV
+  label_lines:
+  - SOLENOID
+  - VALVE
+  - FRONT R EV
+  label_position: below
+  box:
+  - 744
+  - 1178
+  - 834
+  - 1233
+- id: solenoid_front_r_av
+  type: box
+  name: SOLENOID VALVE FRONT R AV
+  label_lines:
+  - SOLENOID
+  - VALVE
+  - FRONT R AV
+  label_position: below
+  box:
+  - 1015
+  - 1178
+  - 1107
+  - 1233
+- id: solenoid_front_l_ev
+  type: box
+  name: SOLENOID VALVE FRONT L EV
+  label_lines:
+  - SOLENOID
+  - VALVE
+  - FRONT L EV
+  label_position: below
+  box:
+  - 1287
+  - 1178
+  - 1379
+  - 1233
+- id: solenoid_front_l_av
+  type: box
+  name: SOLENOID VALVE FRONT L AV
+  label_lines:
+  - SOLENOID
+  - VALVE
+  - FRONT L AV
+  label_position: below
+  box:
+  - 1560
+  - 1178
+  - 1652
+  - 1233
+- id: solenoid_rear_ev
+  type: box
+  name: SOLENOID VALVE REAR EV
+  label_lines:
+  - SOLENOID
+  - VALVE
+  - REAR EV
+  label_position: below
+  box:
+  - 1833
+  - 1178
+  - 1925
+  - 1233
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 431
+    - 84
+    right:
+    - 524
+    - 84
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 617
+    - 176
+    right:
+    - 708
+    - 176
+- id: abs_fuse
+  type: fuse
+  name: (ABS)
+  rating: 30A
+  pins:
+    left:
+    - 617
+    - 264
+    right:
+    - 708
+    - 264
+- id: engine_fuse
+  type: fuse
+  name: ENGINE
+  rating: 15A
+  pins:
+    left:
+    - 1765
+    - 477
+    right:
+    - 1828
+    - 477
+- id: valve_relay_coil
+  type: coil
+  part_of: valve_relay
+  pins:
+    left:
+    - 595
+    - 1356
+    right:
+    - 640
+    - 1356
+- id: valve_relay_contact
+  type: contact
+  part_of: valve_relay
+  pins:
+    arm:
+    - 652
+    - 1252
+    fixed:
+    - 580
+    - 1275
+  state: open
+  closes_when:
+    coil: valve_relay_coil
+    state: energized
+- id: s_front_r_ev_coil
+  type: coil
+  part_of: solenoid_front_r_ev
+  pins:
+    top:
+    - 789
+    - 1178
+    bottom:
+    - 789
+    - 1233
+- id: s_front_r_av_coil
+  type: coil
+  part_of: solenoid_front_r_av
+  pins:
+    top:
+    - 1061
+    - 1178
+    bottom:
+    - 1061
+    - 1233
+- id: s_front_l_ev_coil
+  type: coil
+  part_of: solenoid_front_l_ev
+  pins:
+    top:
+    - 1333
+    - 1178
+    bottom:
+    - 1333
+    - 1233
+- id: s_front_l_av_coil
+  type: coil
+  part_of: solenoid_front_l_av
+  pins:
+    top:
+    - 1606
+    - 1178
+    bottom:
+    - 1606
+    - 1233
+- id: s_rear_ev_coil
+  type: coil
+  part_of: solenoid_rear_ev
+  pins:
+    top:
+    - 1879
+    - 1178
+    bottom:
+    - 1879
+    - 1233
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 377
+  - 84
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 762
+  - 264
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1301
+  - 201
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1388
+  - 358
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1683
+  - 477
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1908
+  - 477
+  boxed: true
+- id: O-01
+  axis: v
+  at:
+  - 506
+  - 800
+- id: X-19
+  axis: v
+  at:
+  - 506
+  - 950
+  boxed: true
+- id: O-02
+  axis: v
+  at:
+  - 326
+  - 1111
+- id: O-03
+  axis: v
+  at:
+  - 198
+  - 1111
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 70
+    - 1440
+    right:
+    - 104
+    - 1466
+labels:
+- text: BATTERY
+  at:
+  - 108
+  - 18
+  halign: center
+- text: MAIN FUSE BLOCK
+  at:
+  - 381
+  - 214
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1796
+  - 403
+  halign: center
+- text: ABS CONTROL MODULE
+  at:
+  - 1322
+  - 705
+  halign: center
+- text: AK
+  at:
+  - 506
+  - 758
+  halign: center
+- text: BB
+  at:
+  - 789
+  - 758
+  halign: center
+- text: Z
+  at:
+  - 1061
+  - 758
+  halign: center
+- text: E
+  at:
+  - 1333
+  - 758
+  halign: center
+- text: AG
+  at:
+  - 1606
+  - 758
+  halign: center
+- text: BA
+  at:
+  - 1879
+  - 758
+  halign: center
+- text: P
+  at:
+  - 769
+  - 925
+  halign: center
+- text: D
+  at:
+  - 1282
+  - 235
+  halign: center
+- text: B2
+  at:
+  - 1323
+  - 247
+  halign: center
+- text: ST
+  at:
+  - 1256
+  - 268
+  halign: center
+- text: 'OFF'
+  at:
+  - 1338
+  - 304
+  halign: center
+- text: IG2
+  at:
+  - 1276
+  - 326
+  halign: center
+- text: C
+  at:
+  - 1384
+  - 235
+  halign: center
+- text: B1
+  at:
+  - 1421
+  - 248
+  halign: center
+- text: 'OFF'
+  at:
+  - 1466
+  - 270
+  halign: center
+- text: IG1
+  at:
+  - 1411
+  - 326
+  halign: center
+- text: ACC
+  at:
+  - 1464
+  - 326
+  halign: center
+wires:
+- id: w_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_bat_main
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_splice
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_main_ign
+  from: splice:sp_main
+  to: ignition_switch.b2
+  color: W
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 1301
+    - 84
+  verified: false
+- id: w_main_btn
+  from: splice:sp_main
+  to: splice:sp_btn
+  verified: false
+- id: w_btn_in
+  from: splice:sp_btn
+  to: btn_fuse.left
+  verified: false
+- id: w_btn_out
+  from: btn_fuse.right
+  to: valve_relay_contact.fixed
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - O-02
+  waypoints:
+  - - 1064
+    - 176
+  - - 1064
+    - 479
+  - - 326
+    - 479
+  - - 326
+    - 1275
+  verified: false
+- id: w_abs_in
+  from: splice:sp_btn
+  to: abs_fuse.left
+  waypoints:
+  - - 569
+    - 264
+  verified: false
+- id: w_abs_out
+  from: abs_fuse.right
+  to:
+  - 2049
+  - 1407
+  color: B/L
+  zones:
+  - zone: F
+  connectors:
+  - X-03
+  - O-03
+  waypoints:
+  - - 973
+    - 264
+  - - 973
+    - 373
+  - - 198
+    - 373
+  - - 198
+    - 1411
+  verified: false
+- id: w_ign_eng
+  from: ignition_switch.ig1
+  to: engine_fuse.left
+  color: L
+  zones:
+  - zone: F
+    after: X-11b
+  connectors:
+  - X-11b
+  - X-04a
+  waypoints:
+  - - 1388
+    - 476
+  verified: false
+- id: w_eng_out
+  from: engine_fuse.right
+  to:
+  - 1999
+  - 476
+  connectors:
+  - X-04b
+  verified: false
+- id: w_ak
+  from: abs_control_module.ak
+  to: valve_relay_coil.left
+  color: B/L
+  zones:
+  - zone: F2
+    until: X-19
+  - zone: F
+    after: X-19
+  connectors:
+  - O-01
+  - X-19
+  - O-02
+  waypoints:
+  - - 506
+    - 1356
+  verified: false
+- id: w_bb
+  from: abs_control_module.bb
+  to: s_front_r_ev_coil.top
+  color: Y
+  zones:
+  - zone: F2
+    until: X-19
+  - zone: F
+    after: X-19
+  connectors:
+  - O-01
+  - X-19
+  - O-02
+  verified: false
+- id: w_z
+  from: abs_control_module.z
+  to: s_front_r_av_coil.top
+  color: Y/B
+  zones:
+  - zone: F2
+    until: X-19
+  - zone: F
+    after: X-19
+  connectors:
+  - O-01
+  - X-19
+  - O-02
+  verified: false
+- id: w_e
+  from: abs_control_module.e
+  to: s_front_l_ev_coil.top
+  color: Y/W
+  zones:
+  - zone: F2
+    until: X-19
+  - zone: F
+    after: X-19
+  connectors:
+  - O-01
+  - X-19
+  - O-02
+  verified: false
+- id: w_ag
+  from: abs_control_module.ag
+  to: s_front_l_av_coil.top
+  color: Y/R
+  zones:
+  - zone: F2
+    until: X-19
+  - zone: F
+    after: X-19
+  connectors:
+  - O-01
+  - X-19
+  - O-02
+  verified: false
+- id: w_ba
+  from: abs_control_module.ba
+  to: s_rear_ev_coil.top
+  color: Y/G
+  zones:
+  - zone: F2
+    until: X-19
+  - zone: F
+    after: X-19
+  connectors:
+  - O-01
+  - X-19
+  - O-02
+  verified: false
+- id: w_vr_coil_r
+  from: valve_relay_coil.right
+  to:
+  - 2049
+  - 1354
+  verified: false
+- id: w_rail_1
+  from: valve_relay_contact.arm
+  to: splice:sp_fr_ev
+  verified: false
+- id: w_rail_2
+  from: splice:sp_fr_ev
+  to: splice:sp_fr_av
+  verified: false
+- id: w_rail_3
+  from: splice:sp_fr_av
+  to: splice:sp_fl_ev
+  verified: false
+- id: w_rail_4
+  from: splice:sp_fl_ev
+  to: splice:sp_fl_av
+  verified: false
+- id: w_rail_5
+  from: splice:sp_fl_av
+  to: splice:sp_rear_ev
+  verified: false
+- id: w_rail_6
+  from: splice:sp_rear_ev
+  to:
+  - 2049
+  - 1249
+  verified: false
+- id: w_stub_fr_ev
+  from: s_front_r_ev_coil.bottom
+  to: splice:sp_fr_ev
+  verified: false
+- id: w_stub_fr_av
+  from: s_front_r_av_coil.bottom
+  to: splice:sp_fr_av
+  verified: false
+- id: w_stub_fl_ev
+  from: s_front_l_ev_coil.bottom
+  to: splice:sp_fl_ev
+  verified: false
+- id: w_stub_fl_av
+  from: s_front_l_av_coil.bottom
+  to: splice:sp_fl_av
+  verified: false
+- id: w_stub_rear_ev
+  from: s_rear_ev_coil.bottom
+  to: splice:sp_rear_ev
+  verified: false
+- id: w_ground_bus
+  from: ground:G.right
+  to:
+  - 2049
+  - 1460
+  verified: false
+crossings: []
+unreadable:
+- where: right edge, wire colour label after ENGINE fuse (x~2004-2049, y~462-490)
+  note: Only "B/" and the left part of a third character are visible before the right edge cuts the label off; the rest of the colour code and any zone suffix are not visible. The wire's colour is therefore left unset.
+- where: label line 3 of solenoid valve REAR EV (x~1938-1948, y~1317-1321)
+  note: A tiny isolated mark follows "REAR EV"; it is not legible as a character (probably a scan speck) and is not transcribed as part of the label.
+omitted:
+- what: Continuation of the ENGINE fuse output circuit beyond the clipped colour label (rest of the wire, its colour/zone code, destination and any symbols to the right)
+  where: right edge, x=2049, y~476
+  why: source image clipped at right edge
+- what: Right-hand remainder of the ABS CONTROL MODULE box (right border) and any further module pins, pin labels, wires and connectors to the right of pin BA
+  where: module box y 675-786, x>2049
+  why: source image clipped at right edge
+- what: Right-hand remainder of the multi-wire connectors O-01, X-19 and O-02 (dashed bodies, further chevrons/pins, wires of any further columns)
+  where: right edge, bands y~795-815 (O-01), y~946-955 (X-19), y~1106-1116 (O-02)
+  why: source image clipped at right edge
+- what: 'Right-hand remainder of the lower enclosure (solenoid enclosure): right border, any caption/name, further solenoid valves/coils and connections, and the off-page destinations of the rails that run into the right edge (solenoid common rail y~1250, valve relay coil wire y~1355, B/L line y~1408, and any further horizontal wires)'
+  where: enclosure x 127-2049, y 1134-1434; right edge x=2049
+  why: source image clipped at right edge
+- what: Continuation and destination of the harness ground bus from ground G (and whatever it connects to) beyond the right edge
+  where: right edge, y~1460
+  why: source image clipped at right edge
+- what: IGNITION SWITCH internal contact mechanism (multi-position switch arms, B2 arm to OFF, B1 arms to OFF/IG1/ACC, ST stub, IG2/IG1/ACC leads, internal wiring and junction dot)
+  where: inside component ignition_switch, box [1237, 219, 1492, 343]
+  why: 'schema v2 has no manual multi-position switch element: `contact` internals require closes_when.coil and the ignition switch has no coil. Only the two externally wired terminals (B2, IG1) are declared as component pins; the printed position/terminal markings are listed under `labels`.'
+- what: Valve relay contact pivot dot (top-left end of the drawn contact arm, ~[579, 1230]), which has no external wire attached in the source
+  where: inside component valve_relay, box [559, 1205, 671, 1395]
+  why: every declared pin must be a wire endpoint; the drawn contact is modelled with its two wired terminals only (arm [652, 1252] on the solenoid rail, fixed [580, 1275] on the W/R wire), state open.

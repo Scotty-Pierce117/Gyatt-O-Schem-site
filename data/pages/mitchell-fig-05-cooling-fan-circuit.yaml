@@ -1,0 +1,662 @@
+schema: 2
+page:
+  id: mitchell-fig-05-cooling-fan-circuit
+  title: 'Fig. 5: Cooling Fan Circuit'
+  source_page: 6
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_engine
+  at:
+  - 512
+  - 775
+- id: sp_z1b
+  at:
+  - 1787
+  - 1057
+- id: sp_coolfan_neg
+  at:
+  - 1172
+  - 1953
+- id: sp_jc1
+  at:
+  - 1172
+  - 2119
+- id: sp_condfan_neg
+  at:
+  - 1834
+  - 1953
+- id: sp_jc2
+  at:
+  - 1834
+  - 2119
+components:
+- id: cooling_fan_relay
+  type: box
+  name: COOLING FAN RELAY
+  label_position: none
+  box:
+  - 740
+  - 1403
+  - 1248
+  - 1556
+- id: condenser_fan_relay
+  type: box
+  name: CONDENSER FAN RELAY
+  label_position: none
+  box:
+  - 1544
+  - 1403
+  - 1911
+  - 1556
+- id: cooling_fan_motor_housing
+  type: box
+  name: COOLING FAN MOTOR
+  label_position: none
+  box:
+  - 1118
+  - 1690
+  - 1226
+  - 1843
+- id: cooling_fan_motor
+  type: motor
+  name: COOLING FAN MOTOR
+  label_position: none
+  center:
+  - 1173
+  - 1767
+  radius: 28
+  pins:
+    top:
+    - 1173
+    - 1727
+    bottom:
+    - 1173
+    - 1805
+- id: condenser_fan_motor_housing
+  type: box
+  name: CONDENSER FAN MOTOR
+  label_position: none
+  box:
+  - 1779
+  - 1690
+  - 1888
+  - 1843
+- id: condenser_fan_motor
+  type: motor
+  name: CONDENSER FAN MOTOR
+  label_position: none
+  center:
+  - 1835
+  - 1767
+  radius: 29
+  pins:
+    top:
+    - 1835
+    - 1727
+    bottom:
+    - 1835
+    - 1805
+internals:
+- id: engine_fuse
+  type: fuse
+  name: ENGINE
+  rating: 30A (1995-96) / 15A (1997)
+  pins:
+    top:
+    - 512
+    - 650
+    bottom:
+    - 512
+    - 705
+- id: cooling_fan_fuse
+  type: fuse
+  name: COOLING FAN
+  rating: 20A (1995-96) / 30A (1997)
+  pins:
+    top:
+    - 1125
+    - 650
+    bottom:
+    - 1125
+    - 705
+- id: ad_fan_fuse
+  type: fuse
+  name: AD FAN
+  rating: 20A
+  pins:
+    top:
+    - 1787
+    - 650
+    bottom:
+    - 1787
+    - 705
+- id: cool_relay_coil
+  type: coil
+  name: COOLING FAN RELAY
+  part_of: cooling_fan_relay
+  pins:
+    top:
+    - 794
+    - 1427
+    bottom:
+    - 794
+    - 1527
+- id: cool_relay_resistor
+  type: resistor
+  part_of: cooling_fan_relay
+  pins:
+    top:
+    - 764
+    - 1427
+    bottom:
+    - 764
+    - 1527
+- id: cool_relay_contact
+  type: contact
+  name: COOLING FAN RELAY
+  part_of: cooling_fan_relay
+  pins:
+    in:
+    - 1127
+    - 1448
+    out:
+    - 1174
+    - 1527
+  state: open
+  closes_when:
+    coil: cool_relay_coil
+    state: energized
+- id: cond_relay_coil
+  type: coil
+  name: CONDENSER FAN RELAY
+  part_of: condenser_fan_relay
+  pins:
+    top:
+    - 1598
+    - 1427
+    bottom:
+    - 1598
+    - 1527
+- id: cond_relay_resistor
+  type: resistor
+  part_of: condenser_fan_relay
+  pins:
+    top:
+    - 1568
+    - 1427
+    bottom:
+    - 1568
+    - 1527
+- id: cond_relay_contact
+  type: contact
+  name: CONDENSER FAN RELAY
+  part_of: condenser_fan_relay
+  pins:
+    in:
+    - 1789
+    - 1447
+    out:
+    - 1836
+    - 1527
+  state: open
+  closes_when:
+    coil: cond_relay_coil
+    state: energized
+grounds:
+- id: G104
+  kind: point
+  at:
+  - 1172
+  - 2182
+  radius: 28
+- id: G202
+  kind: point
+  at:
+  - 1834
+  - 2182
+  radius: 28
+labels:
+- text: HOT IN RUN
+  at:
+  - 510
+  - 517
+- text: OR START
+  at:
+  - 511
+  - 555
+- text: HOT AT
+  at:
+  - 1122
+  - 517
+- text: ALL TIMES
+  at:
+  - 1122
+  - 555
+- text: HOT AT
+  at:
+  - 1784
+  - 517
+- text: ALL TIMES
+  at:
+  - 1784
+  - 555
+- text: FUSE
+  at:
+  - 914
+  - 595
+  halign: left
+- text: BLOCK
+  at:
+  - 914
+  - 628
+  halign: left
+- text: MAIN
+  at:
+  - 2034
+  - 594
+  halign: left
+- text: FUSE
+  at:
+  - 2034
+  - 628
+  halign: left
+- text: BLOCK
+  at:
+  - 2034
+  - 662
+  halign: left
+- text: MAIN
+  at:
+  - 577
+  - 1085
+  halign: left
+- text: RELAY
+  at:
+  - 577
+  - 1118
+  halign: left
+- text: (IN MAIN
+  at:
+  - 577
+  - 1151
+  halign: left
+- text: FUSE BOX)
+  at:
+  - 577
+  - 1183
+  halign: left
+- text: R11
+  at:
+  - 817
+  - 1229
+  size: 40
+- text: M34
+  at:
+  - 1370
+  - 1128
+  size: 40
+- text: Z1B
+  at:
+  - 1760
+  - 1025
+  size: 40
+- text: N108
+  at:
+  - 1988
+  - 2086
+  size: 40
+- text: COOLING
+  at:
+  - 1268
+  - 1416
+  halign: left
+- text: FAN RELAY
+  at:
+  - 1268
+  - 1448
+  halign: left
+- text: (IN MAIN
+  at:
+  - 1268
+  - 1479
+  halign: left
+- text: FUSE BLOCK)
+  at:
+  - 1268
+  - 1511
+  halign: left
+- text: CONDENSER
+  at:
+  - 1932
+  - 1413
+  halign: left
+- text: FAN RELAY
+  at:
+  - 1932
+  - 1445
+  halign: left
+- text: (RIGHT FRONT
+  at:
+  - 1932
+  - 1477
+  halign: left
+- text: SIDE OF ENGINE
+  at:
+  - 1932
+  - 1511
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1932
+  - 1543
+  halign: left
+- text: COOLING
+  at:
+  - 1243
+  - 1707
+  halign: left
+- text: FAN MOTOR
+  at:
+  - 1243
+  - 1740
+  halign: left
+- text: CONDENSER
+  at:
+  - 1906
+  - 1708
+  halign: left
+- text: FAN
+  at:
+  - 1906
+  - 1741
+  halign: left
+- text: (FRONT OF ENGINE
+  at:
+  - 1906
+  - 1774
+  halign: left
+- text: COMPARTMENT)
+  at:
+  - 1906
+  - 1807
+  halign: left
+- text: JUNCTION
+  at:
+  - 1232
+  - 2084
+  halign: left
+- text: CONNECTOR 1
+  at:
+  - 1232
+  - 2120
+  halign: left
+- text: JUNCTION
+  at:
+  - 1896
+  - 2084
+  halign: left
+- text: CONNECTOR 2
+  at:
+  - 1896
+  - 2120
+  halign: left
+- text: (REAR OF LEFT
+  at:
+  - 1174
+  - 2255
+- text: FRONT FENDER)
+  at:
+  - 1172
+  - 2288
+- text: (BEHIND LEFT
+  at:
+  - 1841
+  - 2255
+- text: SIDE OF I/P)
+  at:
+  - 1832
+  - 2288
+- text: 1B
+  at:
+  - 1836
+  - 2401
+- text: 2S
+  at:
+  - 1946
+  - 2400
+- text: 1A
+  at:
+  - 1836
+  - 2496
+- text: 1L
+  at:
+  - 1946
+  - 2496
+- text: 1996-97
+  at:
+  - 1834
+  - 2625
+- text: '1995'
+  at:
+  - 1945
+  - 2589
+- text: POWERTRAIN
+  at:
+  - 1970
+  - 2683
+  halign: left
+- text: CONTROL MODULE
+  at:
+  - 1892
+  - 2718
+  halign: left
+- text: (BEHIND RIGHT
+  at:
+  - 1956
+  - 2750
+  halign: left
+- text: REAR SEAT)
+  at:
+  - 1992
+  - 2782
+  halign: left
+wires:
+- id: w_engine_supply
+  from:
+  - 512
+  - 583
+  to: engine_fuse.top
+  verified: false
+- id: w_engine_fuse_out
+  from: engine_fuse.bottom
+  to: splice:sp_engine
+  verified: false
+- id: w_cooling_fuse_supply
+  from:
+  - 1125
+  - 583
+  to: cooling_fan_fuse.top
+  verified: false
+- id: w_cooling_fuse_out
+  from: cooling_fan_fuse.bottom
+  to: cool_relay_contact.in
+  color: B/R
+  verified: false
+- id: w_adfan_fuse_supply
+  from:
+  - 1787
+  - 583
+  to: ad_fan_fuse.top
+  verified: false
+- id: w_adfan_fuse_out
+  from: ad_fan_fuse.bottom
+  to: splice:sp_z1b
+  color: L/Y
+  verified: false
+- id: w_engine_to_main
+  from: splice:sp_engine
+  to:
+  - 511
+  - 1055
+  color: B/W
+  verified: false
+- id: w_main_to_cool
+  from:
+  - 511
+  - 1055
+  to: cool_relay_coil.top
+  color: B/W
+  waypoints:
+  - - 557
+    - 1009
+  - - 795
+    - 1009
+  verified: false
+- id: w_engine_to_cond
+  from: splice:sp_engine
+  to: cond_relay_coil.top
+  color: B/W
+  waypoints:
+  - - 842
+    - 775
+  - - 842
+    - 1247
+  - - 1598
+    - 1247
+  verified: false
+- id: w_z1b_to_cond
+  from: splice:sp_z1b
+  to: cond_relay_contact.in
+  color: L/Y
+  verified: false
+- id: w_cool_res_top
+  from: cool_relay_resistor.top
+  to: cool_relay_coil.top
+  verified: false
+- id: w_cool_res_bottom
+  from: cool_relay_resistor.bottom
+  to: cool_relay_coil.bottom
+  verified: false
+- id: w_cool_coil_neg
+  from: cool_relay_coil.bottom
+  to:
+  - 1977
+  - 2524
+  color: B/G
+  waypoints:
+  - - 793
+    - 2524
+  verified: false
+- id: w_cool_motor_pos
+  from: cool_relay_contact.out
+  to: cooling_fan_motor.top
+  color: Y
+  verified: false
+- id: w_cond_res_top
+  from: cond_relay_resistor.top
+  to: cond_relay_coil.top
+  verified: false
+- id: w_cond_res_bottom
+  from: cond_relay_resistor.bottom
+  to: cond_relay_coil.bottom
+  verified: false
+- id: w_cond_coil_neg
+  from: cond_relay_coil.bottom
+  to:
+  - 1977
+  - 2428
+  color: L/W
+  waypoints:
+  - - 1597
+    - 2428
+  verified: false
+- id: w_cond_motor_pos
+  from: cond_relay_contact.out
+  to: condenser_fan_motor.top
+  color: B/Y
+  verified: false
+- id: w_cool_motor_neg
+  from: cooling_fan_motor.bottom
+  to: splice:sp_coolfan_neg
+  color: B
+  verified: false
+- id: w_coolfan_neg_jc
+  from: splice:sp_coolfan_neg
+  to: splice:sp_jc1
+  color: B
+  verified: false
+- id: w_jc1_branch
+  from: splice:sp_jc1
+  to:
+  - 1208
+  - 2119
+  verified: false
+- id: w_jc1_gnd
+  from: splice:sp_jc1
+  to: ground:G104
+  verified: false
+- id: w_cond_motor_neg
+  from: condenser_fan_motor.bottom
+  to: splice:sp_condfan_neg
+  color: B
+  verified: false
+- id: w_condfan_neg_jc
+  from: splice:sp_condfan_neg
+  to: splice:sp_jc2
+  color: B
+  verified: false
+- id: w_jc2_branch
+  from: splice:sp_jc2
+  to:
+  - 1871
+  - 2119
+  verified: false
+- id: w_jc2_gnd
+  from: splice:sp_jc2
+  to: ground:G202
+  verified: false
+crossings:
+- wires:
+  - w_cooling_fuse_out
+  - w_engine_to_cond
+  at:
+  - 1126
+  - 1247
+unreadable:
+- where: JUNCTION CONNECTOR 2 caption, first word (x~1896-2052, y~2074-2100)
+  note: The word JUNCTION is overprinted by the bold diagram reference code N108; the remaining letter strokes and the identical JUNCTION CONNECTOR 1 caption identify it as JUNCTION, and N108 is transcribed as its own label. The merged overprinted strokes cannot be separated cleanly.
+omitted:
+- what: Dashed FUSE BLOCK enclosure (rectangle) with its bottom terminal cups
+  where: bbox [436, 583, 896, 806] (upper left; contains the ENGINE fuse)
+  why: schema v2 `box` draws a solid outline only; no dashed enclosure style. Its fuse (engine_fuse), supply stub and branch splice are transcribed individually; the caption FUSE / BLOCK is in labels.
+- what: Dashed MAIN FUSE BLOCK enclosure (rectangle) with its bottom terminal cups
+  where: bbox [1029, 583, 2023, 795] (upper middle/right; contains the COOLING FAN and AD FAN fuses)
+  why: schema v2 `box` draws a solid outline only; no dashed enclosure style. Its two fuses (cooling_fan_fuse, ad_fan_fuse), supply stubs and output wires are transcribed individually; the caption MAIN / FUSE / BLOCK is in labels.
+- what: Dashed MAIN RELAY enclosure with its single top semicircular terminal cup at (511,~1056-1070); no relay internals are drawn
+  where: bbox [456, 1075, 564, 1227]; terminal at [511, 1055]
+  why: schema v2 has no dashed outline style and no relay element without drawn coil/contact. The two BLK/WHT wires end/start at the bare terminal coordinate [511, 1055] (not joined in the wire graph; see notes/open questions); the caption MAIN / RELAY / (IN MAIN / FUSE BOX) is in labels.
+- what: Dashed JUNCTION CONNECTOR 1 enclosure and its connector art (top terminal cup, up-pointing arrowhead at the top border, right-pointing branch arrowhead)
+  where: bbox [1125, 2067, 1219, 2172]
+  why: dashed enclosure - schema v2 has no dashed box style. Its contents (splice sp_jc1, branch stub, G104 ground lead) are transcribed; the right branch arrow tip is the bare endpoint [1208, 2119].
+- what: Dashed JUNCTION CONNECTOR 2 enclosure and its connector art (top terminal cup, up-pointing arrowhead at the top border, right-pointing branch arrowhead)
+  where: bbox [1784, 2067, 1880, 2172]
+  why: dashed enclosure - schema v2 has no dashed box style. Its contents (splice sp_jc2, branch stub, G202 ground lead) are transcribed; the right branch arrow tip is the bare endpoint [1871, 2119].
+- what: Dashed POWERTRAIN CONTROL MODULE enclosure plus the '<' socket notches at its left side where the BLU/WHT and BLK/GRN wires terminate
+  where: PCM box bbox [2005, 2374, 2170, 2653]; socket notches at x~1977, y=2428 and y=2524
+  why: dashed enclosure - schema v2 has no dashed box style and no component outline without content. The two wires end at bare coordinates [1977, 2428] and [1977, 2524] just left of the box; the pin labels 1B/2S/1A/1L, year labels and the caption POWERTRAIN / CONTROL MODULE / (BEHIND RIGHT / REAR SEAT) are in labels.
+- what: 'Mitchell terminal/connector chevron marks: semicircular socket cups below the FUSE BLOCK and MAIN FUSE BLOCK bottoms (x=512, 842, 1125, 1787 at y~800-822), at the MAIN RELAY top (511,~1056-1070), outside the top/bottom borders of both relay boxes and both fan motor boxes at every pin (relay cups at x=794/1125 top and 793/1174 bottom for the cooling fan relay, x=1598/1787 top and 1598/1836 bottom for the condenser fan relay; motor cups at x=1173 and 1835 top/bottom), above JUNCTION CONNECTOR 1/2 (x=1172, 1834 at y~2050-2065), and the in-component up/down arrowhead terminal marks at every wire entry/exit'
+  where: throughout the diagram at the listed component/fuse-block/junction-connector/motor boundaries
+  why: drawing convention for plug/socket pins and incoming/outgoing leads; Mitchell prints no connector IDs so they cannot be connectors[] (which require an alphanumeric connector id). Schema v2 has no socket-cup or arrowhead decoration; wires attach directly at the pin coordinates.
+- what: 'Relay symbol art beyond the schema coil/contact/resistor primitives: thick dashed mechanical linkage lines from the coil to the contact blade (inside both relay boxes at y~1480), the contact blade motion arrowheads, the unconnected contact blade tip dots at (1222, 1447) and (1885, 1447), the parallel-resistor lead strokes and the filled coil/resistor junction dots at (794,1427)/(794,1527)/(1598,1427)/(1598,1527)'
+  where: inside cooling_fan_relay [740,1403,1248,1556] and condenser_fan_relay [1544,1403,1911,1556]
+  why: schema v2 renders generic coil, resistor and contact primitives between the declared pins; the extra relay symbol artwork is not representable.
+- what: 'Dashed wire-line styling on three conductor segments: AD FAN fuse output to the Z1B dot (BLU/YEL, y~829-1055), cooling fan return dot sp_coolfan_neg to JUNCTION CONNECTOR 1 (BLK, y~1976-2051), and condenser fan return dot sp_condfan_neg to JUNCTION CONNECTOR 2 (BLK, y~1976-2051)'
+  where: at x=1787 (y~829-1055), x=1172 (y~1976-2051), x=1834 (y~1976-2051)
+  why: schema v2 wires are drawn as solid strokes only; no dashed wire style. The conductors are transcribed as ordinary wires with their printed colour names.
+- what: 'Year-annotation up-arrows under the BLU/WHT and BLK/GRN PCM wires: arrow at x=1833 (shaft y~2537-2603, pointing up to the BLK/GRN wire at pin label 1A) and arrow at x=1942 (shaft y~2537-2572, pointing up toward pin label 1L)'
+  where: below the BLK/GRN horizontal wire at y~2537-2603, x=1833 and x=1942
+  why: annotation arrows, not conductors; transcribed as the labels 1996-97 and 1995 and the pin labels 1A/1L.

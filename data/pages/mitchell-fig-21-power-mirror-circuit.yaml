@@ -1,0 +1,521 @@
+schema: 2
+page:
+  id: mitchell-fig-21-power-mirror-circuit
+  title: 'Fig. 21: Power Mirror Circuit'
+  source_page: 22
+  image_size:
+  - 2480
+  - 3508
+  status: partial
+  verified: false
+splices:
+- id: sp_feed
+  at:
+  - 651.5
+  - 915.5
+- id: sp_blk
+  at:
+  - 1739.5
+  - 1766
+- id: sp_brn
+  at:
+  - 936
+  - 2097.5
+- id: sp_left_bus
+  at:
+  - 936
+  - 2658
+- id: sp_right_bus
+  at:
+  - 1550.5
+  - 2664
+components:
+- id: power_mirror_switch
+  type: box
+  name: POWER OUTSIDE MIRROR SWITCH
+  label_position: none
+  box:
+  - 557
+  - 1072
+  - 1883
+  - 1608
+  pins:
+    feed:
+    - 651.5
+    - 1073
+    brn:
+    - 604.5
+    - 1607
+    lt_grn:
+    - 1125
+    - 1607
+    lt_grn_blk:
+    - 1219.5
+    - 1607
+    brn_yel:
+    - 1455.5
+    - 1607
+    brn_blk:
+    - 1550.5
+    - 1607
+    gnd:
+    - 1739.5
+    - 1607
+- id: left_mirror
+  type: box
+  name: LEFT POWER OUTSIDE MIRROR
+  label_position: none
+  box:
+  - 650
+  - 2443
+  - 1173
+  - 2706
+- id: left_motor_lr
+  type: motor
+  name: LEFT/RIGHT MOTOR
+  label_position: none
+  center:
+  - 700
+  - 2555
+  radius: 28
+  pins:
+    top:
+    - 700
+    - 2517
+    bottom:
+    - 700
+    - 2593
+- id: left_motor_ud
+  type: motor
+  name: UP/DOWN MOTOR
+  label_position: none
+  center:
+  - 936
+  - 2555
+  radius: 28
+  pins:
+    top:
+    - 936
+    - 2517
+    bottom:
+    - 936
+    - 2593
+- id: right_mirror
+  type: box
+  name: RIGHT POWER OUTSIDE MIRROR
+  label_position: none
+  box:
+  - 1313
+  - 2443
+  - 1977
+  - 2712
+- id: right_motor_lr
+  type: motor
+  name: LEFT/RIGHT MOTOR
+  label_position: none
+  center:
+  - 1550.5
+  - 2560.5
+  radius: 28
+  pins:
+    top:
+    - 1550.5
+    - 2523
+    bottom:
+    - 1550.5
+    - 2598
+- id: right_motor_ud
+  type: motor
+  name: UP/DOWN MOTOR
+  label_position: none
+  center:
+  - 1786
+  - 2560.5
+  radius: 28
+  pins:
+    top:
+    - 1786
+    - 2523
+    bottom:
+    - 1786
+    - 2598
+internals:
+- id: cigar_fuse
+  type: fuse
+  name: CIGAR FUSE
+  rating: 15A
+  pins:
+    top:
+    - 651.5
+    - 574
+    bottom:
+    - 651.5
+    - 629
+grounds:
+- id: G202
+  kind: point
+  at:
+  - 1739
+  - 1918
+  radius: 26
+labels:
+- text: HOT IN RUN AND ACC
+  at:
+  - 503
+  - 514
+  halign: left
+- text: FUSE
+  at:
+  - 852
+  - 554
+  halign: left
+- text: BLOCK
+  at:
+  - 852
+  - 587
+  halign: left
+- text: (LEFT KICK
+  at:
+  - 852
+  - 612
+  halign: left
+- text: PANEL)
+  at:
+  - 852
+  - 644
+  halign: left
+- text: POWER
+  at:
+  - 1904
+  - 1095
+  halign: left
+- text: OUTSIDE
+  at:
+  - 1904
+  - 1129
+  halign: left
+- text: MIRROR
+  at:
+  - 1904
+  - 1163
+  halign: left
+- text: SWITCH
+  at:
+  - 1904
+  - 1198
+  halign: left
+- text: UP
+  at:
+  - 688.5
+  - 1236
+  halign: center
+- text: DOWN
+  at:
+  - 826.5
+  - 1236
+  halign: center
+- text: UP
+  at:
+  - 972.5
+  - 1236
+  halign: center
+- text: DOWN
+  at:
+  - 1111
+  - 1236
+  halign: center
+- text: LEFT
+  at:
+  - 1252
+  - 1236
+  halign: center
+- text: RIGHT
+  at:
+  - 1395.5
+  - 1236
+  halign: center
+- text: LEFT
+  at:
+  - 1667
+  - 1236
+  halign: center
+- text: RIGHT
+  at:
+  - 1821
+  - 1236
+  halign: center
+- text: DRIVER
+  at:
+  - 1358
+  - 1437
+  halign: left
+- text: SIDE
+  at:
+  - 1399
+  - 1472
+  halign: left
+- text: PASSENGER
+  at:
+  - 1543
+  - 1440
+  halign: left
+- text: SIDE
+  at:
+  - 1543
+  - 1475
+  halign: left
+- text: (LEFT SIDE
+  at:
+  - 1771
+  - 1956
+  halign: left
+- text: OF I/P)
+  at:
+  - 1771
+  - 1978
+  halign: left
+- text: LEFT POWER OUTSIDE
+  at:
+  - 755
+  - 2736
+  halign: left
+- text: MIRROR
+  at:
+  - 858
+  - 2770
+  halign: left
+- text: RIGHT POWER OUTSIDE
+  at:
+  - 1527
+  - 2742
+  halign: left
+- text: MIRROR
+  at:
+  - 1640
+  - 2776
+  halign: left
+- text: LEFT/
+  at:
+  - 747
+  - 2515
+  halign: left
+- text: RIGHT
+  at:
+  - 747
+  - 2550
+  halign: left
+- text: MOTOR
+  at:
+  - 747
+  - 2584
+  halign: left
+- text: UP/
+  at:
+  - 986
+  - 2515
+  halign: left
+- text: DOWN
+  at:
+  - 986
+  - 2550
+  halign: left
+- text: MOTOR
+  at:
+  - 986
+  - 2584
+  halign: left
+- text: LEFT/
+  at:
+  - 1600
+  - 2521
+  halign: left
+- text: RIGHT
+  at:
+  - 1600
+  - 2556
+  halign: left
+- text: MOTOR
+  at:
+  - 1600
+  - 2590
+  halign: left
+- text: UP/
+  at:
+  - 1837
+  - 2521
+  halign: left
+- text: DOWN
+  at:
+  - 1837
+  - 2556
+  halign: left
+- text: MOTOR
+  at:
+  - 1837
+  - 2590
+  halign: left
+wires:
+- id: w_fuse_feed
+  from:
+  - 651.5
+  - 538
+  to: cigar_fuse.top
+  verified: false
+- id: w_fuse_out
+  from: cigar_fuse.bottom
+  to: splice:sp_feed
+  color: L/B
+  verified: false
+- id: w_feed_switch
+  from: splice:sp_feed
+  to: power_mirror_switch.feed
+  color: L/B
+  verified: false
+- id: w_blk_switch
+  from: power_mirror_switch.gnd
+  to: splice:sp_blk
+  color: B
+  verified: false
+- id: w_blk_g202
+  from: splice:sp_blk
+  to: ground:G202
+  color: B
+  verified: false
+- id: w_brn_main
+  from: power_mirror_switch.brn
+  to: splice:sp_brn
+  color: BR
+  waypoints:
+  - - 604.5
+    - 2097.5
+  verified: false
+- id: w_brn_left
+  from: splice:sp_brn
+  to: left_motor_ud.top
+  color: BR
+  verified: false
+- id: w_brn_right
+  from: splice:sp_brn
+  to: right_motor_ud.top
+  color: BR
+  waypoints:
+  - - 1786
+    - 2097.5
+  verified: false
+- id: w_lt_grn
+  from: power_mirror_switch.lt_grn
+  to: splice:sp_left_bus
+  color: LG
+  waypoints:
+  - - 1125
+    - 2658
+  verified: false
+- id: w_lt_grn_blk
+  from: power_mirror_switch.lt_grn_blk
+  to: splice:sp_right_bus
+  color: LG/B
+  waypoints:
+  - - 1219.5
+    - 2144
+  - - 1361
+    - 2144
+  - - 1361
+    - 2664
+  verified: false
+- id: w_brn_yel
+  from: power_mirror_switch.brn_yel
+  to: left_motor_lr.top
+  color: BR/Y
+  waypoints:
+  - - 1455.5
+    - 2049.5
+  - - 700
+    - 2049.5
+  verified: false
+- id: w_brn_blk
+  from: power_mirror_switch.brn_blk
+  to: right_motor_lr.top
+  color: BR/B
+  verified: false
+- id: w_l_m1_bot
+  from: left_motor_lr.bottom
+  to: splice:sp_left_bus
+  waypoints:
+  - - 700
+    - 2658
+  verified: false
+- id: w_l_m2_bot
+  from: left_motor_ud.bottom
+  to: splice:sp_left_bus
+  verified: false
+- id: w_r_m1_bot
+  from: right_motor_lr.bottom
+  to: splice:sp_right_bus
+  verified: false
+- id: w_r_m2_bot
+  from: right_motor_ud.bottom
+  to: splice:sp_right_bus
+  waypoints:
+  - - 1786
+    - 2664
+  verified: false
+crossings:
+- wires:
+  - w_brn_yel
+  - w_lt_grn
+  at:
+  - 1125
+  - 2049.5
+- wires:
+  - w_brn_yel
+  - w_lt_grn_blk
+  at:
+  - 1219.5
+  - 2049.5
+- wires:
+  - w_brn_main
+  - w_brn_yel
+  at:
+  - 700
+  - 2097.5
+- wires:
+  - w_brn_right
+  - w_lt_grn
+  at:
+  - 1125
+  - 2097.5
+- wires:
+  - w_brn_right
+  - w_lt_grn_blk
+  at:
+  - 1219.5
+  - 2097.5
+- wires:
+  - w_brn_right
+  - w_brn_blk
+  at:
+  - 1550.5
+  - 2097.5
+omitted:
+- what: Dashed FUSE BLOCK enclosure (dashed rectangle); its caption FUSE / BLOCK / (LEFT KICK / PANEL) is transcribed as labels and the CIGAR FUSE 15A symbol inside is transcribed as internals[cigar_fuse]
+  where: dashed box x=597-835, y=536-664 (upper-left of diagram)
+  why: schema v2 boxes are drawn with a solid line; no dashed enclosure style
+- what: 'Coil-less mechanical switch mechanism inside POWER OUTSIDE MIRROR SWITCH: 8 position contact dots at (700,1199) UP, (792,1199) DOWN, (984,1199) UP, (1076,1199) DOWN, (1267,1199) LEFT, (1360,1199) RIGHT, (1693,1199) LEFT, (1786,1199) RIGHT; 4 up-pointing wiper blades on verticals x=747 (y=1191-1348), x=1029.5 (y=1191-1389), x=1314 (y=1191-1342), x=1739.5 (y=1191-1388) with mid dots at y=1293; 2 crossbars y=1341 (x=651-1314, dots at (747,1341) and corner at 1314) and y=1388 (x=1029.5-1739.5, dot at (1739.5,1388)); top rail y=1120 (x=792-1786, dots at (983,1120), (1172,1120), (1266,1120), left end drops to contact UP 792 and right end drops to contact RIGHT 1786); rail y=1152 left piece (x=604.5-1078, dot at (700,1152) feeding contact UP 700, right end drops to contact DOWN 1076) and right piece (x=1360-1694, dot at (1503,1152), left end drops to contact RIGHT 1360 and right end drops to contact LEFT 1693); two bottom-pointing selector blades on verticals x=1172 (y=1120-1568, top dot
+    on rail y=1120, dot at (1172,1465)) and x=1503 (y=1152-1568, top dot on rail y=1152, dot at (1503,1465)); 4 bottom contact dots at (1125,1560), (1219,1560), (1455,1560), (1550,1560) with stubs and down arrowheads to the bottom border; 3 dashed mechanical-gang links at y=1262 (x=747-1029 and x=1314-1740) and y=1502.5 (x=1172-1503); internal dot-less crossings at (651,1152), (793,1152), (1029.5,1341), (1172,1341), (1172,1388), (1503,1388)'
+  where: inside POWER OUTSIDE MIRROR SWITCH box, x=558-1882, y=1073-1607
+  why: coil-less mechanical multi-pole rocker switch is not representable by schema v2 `contact` (requires closes_when.coil); the switch is modelled as a box with pins only at its 7 external wire-attachment terminals, and its position captions are in `labels`
+- what: 'Destination/system and boundary arrowheads (open V arrowheads): at the dashed FUSE BLOCK top border at (651.5,538, pointing up) and bottom border at (651.5,663, pointing down); inside the switch box top at (651.5,1073, pointing up); inside the switch box bottom at x=604.5, 1125, 1219.5, 1455.5, 1550.5, 1739.5 (tips at y=1607, pointing down); inside the left mirror box top at x=700, 936, 1125 and inside the right mirror box top at x=1361, 1550.5, 1786 (tips at y=2444, pointing up)'
+  where: at the FUSE BLOCK, POWER OUTSIDE MIRROR SWITCH and mirror box boundaries listed
+  why: schema v2 has no wire arrowhead/decoration; wires are drawn plain between their endpoints
+- what: 'Inline semicircular connector-half (cup) symbols: below the dashed FUSE BLOCK bottom border at (651.5,~676); above the switch box top border at (651.5,~1060); below the switch box bottom border at x=604.5, 1125, 1219.5, 1455.5, 1550.5, 1739.5 (y~1624); mid-harness on the x=700 and x=1125 leads at y~2278; above the left mirror box top border at x=700, 936, 1125 and above the right mirror box top border at x=1361, 1550.5, 1786 (y~2436)'
+  where: at the boundaries and mid-harness positions listed
+  why: Mitchell connector halves carry no printed ID; schema v2 connectors require an id and model chevron connector occurrences; these cups are inline decoration at boundaries, not separate electrical nodes, so the wires pass through them
+- what: Conflicting printed second colour name 'LT GRN/BLK' printed near the left mirror on the same continuous conductor that is labelled 'LT GRN' at the switch end
+  where: x=1125 lead above LEFT POWER OUTSIDE MIRROR, y~2280-2340
+  why: one continuous conductor with no splice carries two different printed colour names; schema allows one colour per wire; the switch-end name LT GRN is stored as color LG on w_lt_grn
+- what: Conflicting printed second colour name 'BRN/BLK' printed near the left mirror on the same continuous conductor that is labelled 'BRN/YEL' at the switch end
+  where: x=700 lead above LEFT POWER OUTSIDE MIRROR, y~2280-2340 (conductor routed from switch pin x=1455.5)
+  why: one continuous conductor with no splice carries two different printed colour names; schema allows one colour per wire; the switch-end name BRN/YEL is stored as color BR/Y on w_brn_yel
+- what: 'Dashed-line drawing style of two conductor spans: the CIGAR FUSE bottom lead (between the fuse symbol and splice sp_feed) and the BLK ground lead (between splice sp_blk and G202)'
+  where: x=651.5, y~686-895 and x=1739.5, y~1787-1895
+  why: schema v2 wires are drawn plain solid; electrical connectivity is preserved as plain wires w_fuse_out and w_blk_g202

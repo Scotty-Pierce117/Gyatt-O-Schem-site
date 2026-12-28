@@ -1,0 +1,59 @@
+schema: 2
+page:
+  id: b1-25-crankshaft-position-sensor-f
+  title: B1-25 Crankshaft Position Sensor (F)
+  source_page: 3447
+  image_size:
+  - 288
+  - 146
+  status: partial
+  verified: false
+components:
+- id: crankshaft_position_sensor
+  type: box
+  name: CRANKSHAFT POSITION SENSOR
+  box:
+  - 19
+  - 18
+  - 260
+  - 140
+  label_position: none
+labels:
+- text: Y/W
+  at:
+  - 65
+  - 79
+  size: 20
+  halign: center
+- text: Y/B
+  at:
+  - 139
+  - 79
+  size: 20
+  halign: center
+- text: B/LG
+  at:
+  - 212
+  - 80
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: 'Outer housing shell outline detail: stadium-like rounded-rectangle walls (~3 px heavy stroke, corner radius ~20-22 px) with small serrated/tick marks along parts of the top wall (only the plain rectangle [19, 18, 260, 140] is carried by the `box` component)'
+  where: 'outer housing x19-260, y18-140: left wall x19-21, right wall x257-260, top wall y18-21 (x41-237 between the corners), bottom wall y136-140 (x40-237); rounded corners at all four corners'
+  why: Schema v2 `box` components are plain rectangles without stroke width, corner radius or wall-detail properties.
+- what: 'Three raised features on the top wall: left square tab, centre latch box containing an X mark, right square tab'
+  where: left square tab outer x97-113, y5-18 (walls x97-99 and x111-113, top wall y5-7, interior x100-110); centre latch box outer x124-154, y5-21 (side walls x124-127 and x152-154, top wall y5-8, bottom sits on the shell top wall y18-21) with an X mark inside approx x128-150, y9-17; right square tab outer x166-182, y5-18 (walls x166-168 and x180-182, top wall y5-7, interior x169-179)
+  why: Schema v2 has no tab / notch / latch element for component housings.
+- what: Nested inner rounded shroud above the cavity block, matching lower U-shaped bracket below it, and the two side pockets at mid-height
+  where: inner shroud top wall y36-39 spanning approx x50-230, with rounded upper corners curving down (left x48-54 y40-42 -> x44-47 y43-52; right x221-234 y40-46) to meet the cavity block top wall y50-53; lower bracket bottom line y119-122 spanning x49-229, with corners curving up (left x49-52 y116-121 -> x44 y105-116; right x229-233 y111-117 -> x236 y105-111) to meet the cavity block bottom wall y105-108; left side pocket outer x7-21, y91-108 (top bar y91-94, left wall x7-10, bottom bar y105-108) and right side pocket outer x257-270, y91-108 (top bar y91-94, right wall x268-270, bottom bar y105-108)
+  why: Schema v2 has no element for internal frames, ribs, pockets or nested housing outlines inside a connector body.
+- what: 'Central 3-cell cavity strip: heavy serrated/sawtooth-bordered rectangle split into three side-by-side cells by two vertical dividers'
+  where: block x28-250, y50-108 (left wall x28-30, right wall x248-250, top wall y50-53 with serrated ticks, bottom wall y105-108); vertical dividers x101-104 and x174-177 (y50-108); cell interiors x31-100, x105-173 and x178-247, y54-104
+  why: Schema v2 has no connector-face / cavity-grid / divider element and no stroke or serration properties.
+- what: Cavity / terminal positions and their wire-colour assignments (three side-by-side cells, one colour code per cell)
+  where: cell 1 x31-100, y54-104 (Y/W); cell 2 x105-173, y54-104 (Y/B); cell 3 x178-247, y54-104 (B/LG)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule and infer electrical connections the source does not draw, so the colour codes are kept as free-standing `labels`.
+- what: Printed connector identifier / heading, cavity pin numbers, view direction, terminal assignments and any wiring
+  where: Not present anywhere in the 288x146 image; the only printed content is the three cavity colour codes Y/W, Y/B and B/LG
+  why: The "B1-25 Crankshaft Position Sensor (F)" identifier comes from the manual manifest, not from the image. No wires, pin numbers, terminals, grounds, splices or off-page references are drawn, so `wires` is empty and no component `pins` are declared; the cavity-to-terminal mapping is not inferred.

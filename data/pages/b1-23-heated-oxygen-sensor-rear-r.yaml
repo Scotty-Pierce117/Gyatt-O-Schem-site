@@ -1,0 +1,56 @@
+schema: 2
+page:
+  id: b1-23-heated-oxygen-sensor-rear-r
+  title: B1-23 Heated Oxygen Sensor (REAR) (R)
+  source_page: 3447
+  image_size:
+  - 192
+  - 184
+  status: partial
+  verified: false
+components:
+- id: heated_oxygen_sensor_rear
+  type: box
+  name: HEATED OXYGEN SENSOR (REAR)
+  box:
+  - 16
+  - 15
+  - 160
+  - 166
+  label_position: none
+labels:
+- text: B/Y
+  at:
+  - 56
+  - 68
+  size: 20
+  halign: center
+- text: R/L
+  at:
+  - 119
+  - 67
+  size: 20
+  halign: center
+- text: B
+  at:
+  - 56
+  - 115
+  size: 20
+  halign: center
+- text: B/L
+  at:
+  - 119
+  - 115
+  size: 20
+  halign: center
+wires: []
+omitted:
+- what: Rounded connector housing outline, inner cavity-carrier contour arches, locating tabs and side latch blocks
+  where: Outer rounded housing [16, 15, 160, 166] (rounded corners, ~20 px radius); two top locating tabs x 56-70 and x 108-121, y 5-17; bottom locating tab x 82-95, y 166-176; left side latch block [6, 66, 18, 80]; right side latch block [158, 66, 170, 80]; inner contour top arch apex y 30-33, x ~43-135 curving down to y ~40 at x ~38 and x ~139; inner contour bottom arch y 148-151, x ~42-134 curving up to y ~140 at x ~38 and x ~140
+  why: Schema v2 has no connector-face housing element; the `box` component carries only the plain outer rectangle.
+- what: Internal cavity divider walls (one vertical, one horizontal)
+  where: Cavity block [24, 42, 153, 139]; vertical divider x 88-90, y 42-139; horizontal divider y 90-92, x 24-153
+  why: Schema v2 has no element for internal dividers of a connector-face / component box.
+- what: Cavity/terminal pin positions and their wire-colour assignments (2x2 cavity grid, one colour code per cavity)
+  where: upper-left cavity x ~27-87, y ~46-89 (B/Y); upper-right cavity x ~91-149, y ~46-89 (R/L); lower-left cavity x ~27-87, y ~93-135 (B); lower-right cavity x ~91-149, y ~93-135 (B/L)
+  why: The strip draws no wires or electrical connections, and schema v2 has no pin-label / cavity-colour-table field. Declaring component `pins` with no wire endpoints would break the "every declared pin is wired" rule, so the colour codes are kept as free-standing `labels` and no electrical connection is inferred.

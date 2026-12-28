@@ -1,0 +1,572 @@
+schema: 2
+page:
+  id: data-link-connectors
+  title: Data Link Connectors
+  source_page: 3449
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+splices:
+- id: sp_main
+  at:
+  - 857
+  - 93
+  radius: 7
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 23
+  - 41
+  - 154
+  - 107
+  pins:
+    neg:
+    - 54
+    - 92
+    pos:
+    - 126
+    - 92
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1054
+  - 190
+  - 1313
+  - 315
+  pins:
+    b2:
+    - 1122
+    - 218
+    ig2:
+    - 1122
+    - 282
+- id: u_02
+  type: box
+  name: U-02 POWER CONNECTOR
+  label_lines:
+  - U-02
+  - POWER
+  - CONNECTOR
+  label_position: right
+  box:
+  - 779
+  - 771
+  - 857
+  - 847
+  pins:
+    top:
+    - 819
+    - 810
+- id: u_03
+  type: box
+  name: U-03 DATA LINK CONNECTOR-2
+  label_lines:
+  - U-03
+  - DATA LINK
+  - CONNECTOR-2
+  label_position: right
+  box:
+  - 441
+  - 918
+  - 857
+  - 1076
+  pins:
+    w_g:
+    - 553
+    - 974
+    w_b:
+    - 581
+    - 1020
+    b_lg:
+    - 637
+    - 1020
+    b:
+    - 665
+    - 1020
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 727
+    - 93
+    right:
+    - 817
+    - 93
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 727
+    - 203
+    right:
+    - 817
+    - 203
+- id: stop_fuse
+  type: fuse
+  name: STOP
+  rating: 15A
+  pins:
+    top:
+    - 554
+    - 496
+    bottom:
+    - 554
+    - 556
+- id: heater_fuse
+  type: fuse
+  name: HEATER
+  rating: 30A
+  pins:
+    top:
+    - 819
+    - 495
+    bottom:
+    - 819
+    - 556
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 644
+  - 93
+  boxed: true
+- id: X-03a
+  label: X-03
+  axis: h
+  at:
+  - 900
+  - 93
+  boxed: true
+- id: X-03b
+  label: X-03
+  axis: h
+  at:
+  - 645
+  - 203
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1122
+  - 175
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1122
+  - 330
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: v
+  at:
+  - 554
+  - 445
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: v
+  at:
+  - 554
+  - 607
+  boxed: true
+- id: X-21
+  axis: v
+  at:
+  - 554
+  - 772
+  boxed: true
+- id: X-22
+  axis: v
+  at:
+  - 526
+  - 1227
+  boxed: true
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 51
+    - 1452
+    right:
+    - 88
+    - 1474
+- id: '3'
+  kind: point
+  number: 3
+  at:
+  - 640
+  - 1472
+  radius: 24
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 748
+  - 1472
+  radius: 24
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 793
+  - 1472
+  radius: 24
+- id: 3b
+  kind: point
+  number: 3
+  at:
+  - 1260
+  - 1472
+  radius: 24
+offpages:
+- id: op_55
+  number: 55
+  at:
+  - 1667
+  - 1018
+  direction: right
+  text:
+  - SAS UNIT
+  - (SECTION S)
+- id: op_4
+  number: 4
+  at:
+  - 1664
+  - 1128
+  direction: right
+  text:
+  - ENGINE CONTROL
+  - MODULE (ECM)
+  - (SECTION B-1a)
+- id: op_11
+  number: 11
+  at:
+  - 489
+  - 1366
+  direction: right
+  text:
+  - ENGINE CONTROL
+  - MODULE (ECM)
+  - (SECTION B-1c)
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 772
+  - 28
+  halign: center
+- text: FUSE
+  at:
+  - 443
+  - 513
+  halign: left
+- text: BLOCK
+  at:
+  - 443
+  - 541
+  halign: left
+- text: D
+  at:
+  - 1101
+  - 210
+  halign: center
+- text: B2
+  at:
+  - 1145
+  - 215
+  halign: center
+- text: C
+  at:
+  - 1203
+  - 209
+  halign: center
+- text: B1
+  at:
+  - 1247
+  - 215
+  halign: center
+- text: ST
+  at:
+  - 1076
+  - 244
+  halign: center
+- text: 'OFF'
+  at:
+  - 1157
+  - 280
+  halign: center
+- text: IG2
+  at:
+  - 1098
+  - 298
+  halign: center
+- text: 'OFF'
+  at:
+  - 1288
+  - 244
+  halign: center
+- text: IG1
+  at:
+  - 1238
+  - 298
+  halign: center
+- text: ACC
+  at:
+  - 1285
+  - 298
+  halign: center
+- text: '10'
+  at:
+  - 1929
+  - 196
+  halign: center
+wires:
+- id: w_batt_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_batt_pos
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_out
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_w_feed
+  from: splice:sp_main
+  to: ignition_switch.b2
+  color: W
+  zones:
+  - zone: F
+    after: X-03a
+  connectors:
+  - X-03a
+  - X-11a
+  waypoints:
+  - - 1122
+    - 93
+  verified: false
+- id: w_btn_in
+  from: splice:sp_main
+  to: btn_fuse.right
+  waypoints:
+  - - 857
+    - 203
+  verified: false
+- id: w_btn_out
+  from: btn_fuse.left
+  to: stop_fuse.top
+  color: W/R
+  zones:
+  - zone: F
+    after: X-03b
+  connectors:
+  - X-03b
+  - X-04a
+  waypoints:
+  - - 554
+    - 203
+  verified: false
+- id: w_ign_out
+  from: ignition_switch.ig2
+  to: heater_fuse.top
+  color: B/R
+  zones:
+  - zone: F
+    after: X-11b
+  connectors:
+  - X-11b
+  - X-04a
+  waypoints:
+  - - 1122
+    - 411
+  - - 819
+    - 411
+  verified: false
+- id: w_stop_out
+  from: stop_fuse.bottom
+  to: u_03.w_g
+  color: W/G
+  zones:
+  - zone: F
+    until: X-21
+  - zone: I
+    after: X-21
+  connectors:
+  - X-04b
+  - X-21
+  verified: false
+- id: w_heater_out
+  from: heater_fuse.bottom
+  to: u_02.top
+  color: L
+  zones:
+  - zone: F
+    after: X-04b
+  connectors:
+  - X-04b
+  verified: false
+- id: w_wb_out
+  from: u_03.w_b
+  to: offpage:op_11
+  color: W/B
+  zones:
+  - zone: I
+    until: X-22
+  - zone: F
+    after: X-22
+  connectors:
+  - X-22
+  waypoints:
+  - - 581
+    - 1057
+  - - 526
+    - 1057
+  - - 526
+    - 1366
+  verified: false
+- id: w_blg_gnd
+  from: u_03.b_lg
+  to: ground:3
+  color: B/LG
+  zones:
+  - zone: I
+  connectors:
+  - X-22
+  verified: false
+- id: w_b_u03
+  from: u_03.b
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+  waypoints:
+  - - 665
+    - 1057
+  - - 747
+    - 1057
+  verified: false
+- id: w_bf_gnd
+  from:
+  - 1986
+  - 687
+  to: ground:3b
+  color: B
+  zones:
+  - zone: F
+  waypoints:
+  - - 1260
+    - 687
+  verified: false
+- id: w_op55
+  from: offpage:op_55
+  to:
+  - 2006
+  - 823
+  color: BR
+  zones:
+  - zone: F
+  waypoints:
+  - - 2006
+    - 1018
+  verified: false
+- id: w_op4
+  from: offpage:op_4
+  to:
+  - 2033
+  - 823
+  color: B/W
+  zones:
+  - zone: F
+  waypoints:
+  - - 2033
+    - 1128
+  verified: false
+- id: w_op10
+  from:
+  - 1929
+  - 259
+  to:
+  - 2047
+  - 633
+  color: W/B
+  zones:
+  - zone: F
+  waypoints:
+  - - 1929
+    - 444
+  - - 2047
+    - 444
+  verified: false
+- id: w_g_bus1
+  from: ground:G.right
+  to: ground:3
+  verified: false
+- id: w_g_bus2
+  from: ground:3
+  to: ground:7
+  verified: false
+- id: w_g_bus3
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w_g_bus4
+  from: ground:8
+  to:
+  - 2040
+  - 1472
+  verified: false
+crossings: []
+unreadable:
+- where: top right, x~1891-2050, y~78-157 (caption of vertical off-page reference 10)
+  note: 'Multi-line caption cut off at the right edge: only the fragments "ENGINE CO", "MODULE (EC" and "(SECTION" are legible; the rest of each line is off-screen. The destination text is not recorded (not guessed).'
+- where: right edge x~2043-2050, y~1301-1332
+  note: Only the left arc of an unidentified glyph (opening parenthesis, digit or circle) is visible at the right edge; the character cannot be read.
+omitted:
+- what: 'Unnamed rounded-corner enclosure clipped at the right edge: visible left wall x~1970, top edge y~582 and bottom edge y~915 (with rounded left corners), running off the right edge; internal dashed connector-body rectangles (vertical dashes at x~1993, 2006, 2020, 2033, 2046; horizontal dashes at y~664, 756, 792, 838; more beyond the edge) and six visible small circles (r~8): (2048,642) clipped, (1994,687), (2046,687) clipped, (2033,734) with a lead running down to y~775 and then right to the cut at y~775, (2006,815), (2033,815). Its label/identity and right-hand part are off-screen, so it is not declared as a component.'
+  where: x 1968-2050, y 579-918
+  why: source image clipped at right edge; the enclosure's label, identity and right part are off-screen, so it is not reconstructed. Wire ends at the visible circles are bare coordinates ([1986,687], [2006,823], [2033,823], [2047,633]).
+- what: 'Off-page section reference 10, drawn as a vertical downward arrow: circled number 10 (centre ~(1929,196), r~24), filled downward triangle (base y~222, tip (1929,259)), horizontal bracket/underline at y~164 from x~1900 to the clipped right edge with a short left hook down to y~181; only the left part of its multi-line caption is visible and it is clipped (see `unreadable`). Wire w_op10 ends at bare coordinate [1929,259] (arrow tip); only the circle number "10" is recorded under `labels`.'
+  where: x 1891-2050, y 78-260 (circle/arrow x~1905-1952, y 172-260)
+  why: schema v2 offpage.direction allows only left|right, but this arrow points down; the caption is also clipped at the right edge.
+- what: Left arc only of a ground-style circle (r~24, centre ~(2062,1472)) cut off by the right edge at the end of the bottom ground rail; its printed number/content is off-screen so it cannot be identified or declared as a ground point. Ground rail wire w_g_bus4 ends at bare coordinate [2040,1472] where it meets the arc.
+  where: x 2038-2050, y 1450-1494
+  why: source image clipped at right edge
+- what: 'IGNITION SWITCH internal mechanism: wiper arms (B2->OFF thick arrow, B1->OFF thick arrow, C->ACC arm), contact circles, dashed link arcs, filled junction dot/square and internal lead to the ACC/IG1 terminals, plus unwired terminals ST, B1, IG1 and ACC'
+  where: inside component ignition_switch, box [1054,190,1313,315]
+  why: schema v2 internals only model contact elements closed by a coil (contact requires closes_when.coil); a mechanical multi-position switch has no coil and no representable contact type. Only the two externally wired terminals (b2, ig2) are declared as pins; the printed internal markings are under `labels`.
+- what: 'Dashed double-line connector bodies linking the chevrons across wires: X-04a at y~440-452 from x~565 to x~805; X-04b at y~600-615 from x~565 to x~805; X-22 at y~1220-1233 from x~538 to x~625'
+  where: between the spanned wires at each connector occurrence listed in `connectors`
+  why: schema v2 has no connector-body/chevron-link line element, and a connector occurrence has a single `at` coordinate even when it spans several wires.
+- what: 'U-03 housing graphics: two large circles (~(479,994) and ~(820,994), r~18), the dashed inner cavity rectangle (x~537-763, y~949-1047) with dashed internal grid lines, the bevelled inner side outlines, and the small terminal circles (r~8, centres (553,974), (581,1020), (637,1020), (665,1020))'
+  where: inside component u_03, box [441,918,857,1076]
+  why: schema v2 has no connector-face / cavity / terminal-circle symbol; the wired terminal circles are modelled as component pins at their circle centres.
+- what: U-02 inner terminal circle (centre (819,810), r~18) and its lead-in from the box top edge
+  where: inside component u_02, box [779,771,857,847]
+  why: schema v2 has no terminal-circle symbol; the wire-to-circle connection is modelled by pin u_02.top at [819,810].
+- what: 'BATTERY internal symbol: two large polarity circles (- at ~(53,63) and + at ~(125,63), r~14) and the two small terminal circles at ~(54,92) and ~(126,92)'
+  where: inside component battery, box [23,41,154,107]
+  why: schema v2 battery component carries only box + pins; internal polarity glyphs are not expressible.

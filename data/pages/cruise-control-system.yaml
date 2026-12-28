@@ -1,0 +1,762 @@
+schema: 2
+page:
+  id: cruise-control-system
+  title: Cruise Control System
+  source_page: 3428
+  image_size:
+  - 2050
+  - 1504
+  status: partial
+  verified: false
+splices:
+- id: sp_main
+  at:
+  - 597
+  - 92
+- id: sp_p
+  at:
+  - 1988
+  - 988
+components:
+- id: battery
+  type: battery
+  name: BATTERY
+  box:
+  - 25
+  - 40
+  - 157
+  - 104
+  pins:
+    neg:
+    - 52
+    - 100
+    pos:
+    - 136
+    - 91
+- id: ignition_switch
+  type: box
+  name: IGNITION SWITCH
+  label_lines:
+  - IGNITION
+  - SWITCH
+  label_position: right
+  box:
+  - 1374
+  - 245
+  - 1630
+  - 367
+  pins:
+    b1:
+    - 1543
+    - 276
+    ig1:
+    - 1525
+    - 344
+- id: cruise_control_module
+  type: box
+  name: CRUISE CONTROL MODULE
+  label_position: none
+  box:
+  - 230
+  - 544
+  - 2049
+  - 687
+  pins:
+    s:
+    - 1877
+    - 572
+    e:
+    - 281
+    - 656
+    f:
+    - 428
+    - 656
+    n:
+    - 1043
+    - 656
+    l:
+    - 1179
+    - 656
+    t:
+    - 1526
+    - 656
+    h:
+    - 1645
+    - 656
+    o:
+    - 1988
+    - 656
+- id: main_switch
+  type: box
+  name: CRUISE CONTROL MAIN SWITCH
+  label_lines:
+  - CRUISE CONTROL MAIN SWITCH
+  label_position: below
+  box:
+  - 96
+  - 1122
+  - 651
+  - 1358
+  pins:
+    pin_142:
+    - 142
+    - 1122
+    pin_281:
+    - 281
+    - 1122
+    pin_427:
+    - 427
+    - 1122
+    pin_573:
+    - 573
+    - 1122
+- id: cruise_switch
+  type: box
+  name: CRUISE CONTROL SWITCH
+  label_lines:
+  - CRUISE CONTROL SWITCH
+  label_position: below
+  box:
+  - 811
+  - 1122
+  - 1389
+  - 1357
+  pins:
+    pin_1043:
+    - 1043
+    - 1122
+    pin_1179:
+    - 1179
+    - 1122
+    pin_1343:
+    - 1343
+    - 1122
+- id: brake_switch
+  type: box
+  name: BRAKE SWITCH
+  label_lines:
+  - BRAKE
+  - SWITCH
+  label_position: right
+  box:
+  - 1620
+  - 1016
+  - 1670
+  - 1100
+  pins:
+    top:
+    - 1645
+    - 1016
+    bottom:
+    - 1645
+    - 1100
+- id: right_enclosure
+  type: box
+  name: ''
+  label_position: none
+  box:
+  - 1970
+  - 1121
+  - 2049
+  - 1295
+internals:
+- id: main_fuse
+  type: fuse
+  name: MAIN
+  rating: 80A
+  pins:
+    left:
+    - 429
+    - 91
+    right:
+    - 537
+    - 92
+- id: btn_fuse
+  type: fuse
+  name: BTN
+  rating: 40A
+  pins:
+    left:
+    - 658
+    - 92
+    right:
+    - 766
+    - 92
+- id: stop_fuse
+  type: fuse
+  name: STOP
+  rating: 15A
+  pins:
+    left:
+    - 1344
+    - 91
+    right:
+    - 1419
+    - 91
+- id: meter_fuse
+  type: fuse
+  name: METER
+  rating: 15A
+  pins:
+    left:
+    - 893
+    - 428
+    right:
+    - 970
+    - 428
+connectors:
+- id: X-02
+  axis: h
+  at:
+  - 357
+  - 91
+  boxed: true
+- id: X-03
+  axis: h
+  at:
+  - 858
+  - 183
+  boxed: true
+- id: X-04a
+  label: X-04
+  axis: h
+  at:
+  - 1250
+  - 91
+  boxed: true
+- id: X-04b
+  label: X-04
+  axis: h
+  at:
+  - 1510
+  - 91
+  boxed: true
+- id: X-04c
+  label: X-04
+  axis: h
+  at:
+  - 845
+  - 428
+  boxed: true
+- id: X-04d
+  label: X-04
+  axis: h
+  at:
+  - 1016
+  - 428
+  boxed: true
+- id: X-11a
+  label: X-11
+  axis: v
+  at:
+  - 1543
+  - 222
+  boxed: true
+- id: X-11b
+  label: X-11
+  axis: v
+  at:
+  - 1525
+  - 388
+  boxed: true
+- id: X-20
+  axis: h
+  at:
+  - 486
+  - 428
+  boxed: true
+- id: X-21
+  axis: v
+  at:
+  - 427
+  - 938
+  boxed: true
+- id: Q-01a
+  label: Q-01
+  axis: v
+  at:
+  - 1877
+  - 526
+- id: Q-01b
+  label: Q-01
+  axis: v
+  at:
+  - 281
+  - 700
+- id: Q-02
+  axis: v
+  at:
+  - 573
+  - 1100
+- id: Q-03
+  axis: v
+  at:
+  - 1043
+  - 1100
+- id: Q-04a
+  label: Q-04
+  axis: v
+  at:
+  - 1645
+  - 998
+- id: Q-04b
+  label: Q-04
+  axis: v
+  at:
+  - 1645
+  - 1114
+grounds:
+- id: G
+  kind: harness
+  pins:
+    top:
+    - 52
+    - 1446
+    right:
+    - 86
+    - 1470
+- id: '7'
+  kind: point
+  number: 7
+  at:
+  - 740
+  - 1470
+  radius: 23
+- id: '8'
+  kind: point
+  number: 8
+  at:
+  - 786
+  - 1470
+  radius: 23
+- id: '2'
+  kind: point
+  number: 2
+  at:
+  - 1480
+  - 1470
+  radius: 23
+- id: '1'
+  kind: point
+  number: 1
+  at:
+  - 1526
+  - 1470
+  radius: 23
+labels:
+- text: MAIN FUSE BLOCK
+  at:
+  - 593
+  - 22
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 1381
+  - 22
+  halign: center
+- text: FUSE BLOCK
+  at:
+  - 931
+  - 365
+  halign: center
+- text: METER
+  at:
+  - 931
+  - 402
+  halign: center
+- text: CRUISE CONTROL MODULE
+  at:
+  - 1413
+  - 610
+  halign: center
+- text: S
+  at:
+  - 1877
+  - 572
+  halign: center
+- text: E
+  at:
+  - 281
+  - 656
+  halign: center
+- text: F
+  at:
+  - 428
+  - 656
+  halign: center
+- text: N
+  at:
+  - 1043
+  - 656
+  halign: center
+- text: L
+  at:
+  - 1179
+  - 656
+  halign: center
+- text: T
+  at:
+  - 1526
+  - 656
+  halign: center
+- text: H
+  at:
+  - 1645
+  - 656
+  halign: center
+- text: O
+  at:
+  - 1988
+  - 656
+  halign: center
+- text: D
+  at:
+  - 1418
+  - 258
+  halign: center
+- text: B2
+  at:
+  - 1462
+  - 270
+  halign: center
+- text: ST
+  at:
+  - 1393
+  - 300
+  halign: center
+- text: 'OFF'
+  at:
+  - 1475
+  - 328
+  halign: center
+- text: IG2
+  at:
+  - 1408
+  - 350
+  halign: center
+- text: C
+  at:
+  - 1518
+  - 262
+  halign: center
+- text: B1
+  at:
+  - 1562
+  - 270
+  halign: center
+- text: 'OFF'
+  at:
+  - 1605
+  - 292
+  halign: center
+- text: IG1
+  at:
+  - 1556
+  - 350
+  halign: center
+- text: ACC
+  at:
+  - 1596
+  - 350
+  halign: center
+- text: RESUME/
+  at:
+  - 948
+  - 1225
+  halign: center
+- text: ACCEL
+  at:
+  - 940
+  - 1247
+  halign: center
+- text: SET/
+  at:
+  - 1235
+  - 1225
+  halign: center
+- text: COAST
+  at:
+  - 1248
+  - 1247
+  halign: center
+- text: D
+  at:
+  - 266
+  - 1086
+  halign: center
+wires:
+- id: w_battery_neg
+  from: battery.neg
+  to: ground:G.top
+  verified: false
+- id: w_battery_main
+  from: battery.pos
+  to: main_fuse.left
+  color: B
+  zones:
+  - zone: E
+  connectors:
+  - X-02
+  verified: false
+- id: w_main_splice
+  from: main_fuse.right
+  to: splice:sp_main
+  verified: false
+- id: w_main_ignition
+  from: splice:sp_main
+  to: ignition_switch.b1
+  color: W
+  zones:
+  - zone: F
+    after: X-03
+  connectors:
+  - X-03
+  - X-11a
+  waypoints:
+  - - 597
+    - 183
+  - - 1543
+    - 183
+  verified: false
+- id: w_main_btn
+  from: splice:sp_main
+  to: btn_fuse.left
+  verified: false
+- id: w_btn_stop
+  from: btn_fuse.right
+  to: stop_fuse.left
+  color: W/R
+  zones:
+  - zone: F
+  connectors:
+  - X-04a
+  verified: false
+- id: w_stop_module
+  from: stop_fuse.right
+  to: cruise_control_module.s
+  color: W/G
+  zones:
+  - zone: F
+  connectors:
+  - X-04b
+  - Q-01a
+  waypoints:
+  - - 1877
+    - 91
+  verified: false
+- id: w_meter_switch
+  from: meter_fuse.left
+  to: main_switch.pin_142
+  color: B/Y
+  zones:
+  - zone: F
+    after: X-04c
+    until: X-20
+  - zone: I
+    after: X-20
+  connectors:
+  - X-04c
+  - X-20
+  - Q-02
+  waypoints:
+  - - 142
+    - 428
+  verified: false
+- id: w_meter_ignition
+  from: meter_fuse.right
+  to: ignition_switch.ig1
+  color: L
+  zones:
+  - zone: F
+  connectors:
+  - X-04d
+  - X-11b
+  waypoints:
+  - - 1525
+    - 428
+  verified: false
+- id: w_module_e
+  from: cruise_control_module.e
+  to: main_switch.pin_281
+  color: R
+  zones:
+  - zone: F
+    until: X-21
+  - zone: I
+    after: X-21
+  connectors:
+  - Q-01b
+  - X-21
+  - Q-02
+  verified: false
+- id: w_module_f
+  from: cruise_control_module.f
+  to: main_switch.pin_427
+  color: Y/B
+  zones:
+  - zone: F
+    until: X-21
+  - zone: I
+    after: X-21
+  connectors:
+  - Q-01b
+  - X-21
+  - Q-02
+  verified: false
+- id: w_module_n
+  from: cruise_control_module.n
+  to: cruise_switch.pin_1043
+  color: R/W
+  zones:
+  - zone: F
+  connectors:
+  - Q-01b
+  - Q-03
+  verified: false
+- id: w_module_l
+  from: cruise_control_module.l
+  to: cruise_switch.pin_1179
+  color: R/L
+  zones:
+  - zone: F
+  connectors:
+  - Q-01b
+  - Q-03
+  verified: false
+- id: w_module_t
+  from: cruise_control_module.t
+  to: ground:1
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - Q-01b
+  verified: false
+- id: w_module_h
+  from: cruise_control_module.h
+  to: brake_switch.top
+  color: Y
+  zones:
+  - zone: F
+  connectors:
+  - Q-01b
+  - Q-04a
+  verified: false
+- id: w_module_o
+  from: cruise_control_module.o
+  to: splice:sp_p
+  color: P
+  zones:
+  - zone: F
+  connectors:
+  - Q-01b
+  verified: false
+- id: w_brake_out
+  from: brake_switch.bottom
+  to: splice:sp_p
+  color: P
+  zones:
+  - zone: F
+  connectors:
+  - Q-04b
+  waypoints:
+  - - 1645
+    - 1378
+  - - 1850
+    - 1378
+  - - 1850
+    - 988
+  verified: false
+- id: w_p_continue
+  from: splice:sp_p
+  to:
+  - 2049
+  - 1276
+  waypoints:
+  - - 1988
+    - 1276
+  verified: false
+- id: w_main_switch_gnd
+  from: main_switch.pin_573
+  to: ground:7
+  color: B
+  zones:
+  - zone: I
+  connectors:
+  - Q-02
+  waypoints:
+  - - 573
+    - 988
+  - - 739
+    - 988
+  verified: false
+- id: w_cruise_switch_gnd
+  from: cruise_switch.pin_1343
+  to: ground:2
+  color: B
+  zones:
+  - zone: F
+  connectors:
+  - Q-03
+  waypoints:
+  - - 1343
+    - 988
+  - - 1480
+    - 988
+  verified: false
+- id: w_gnd_rail_1
+  from: ground:G.right
+  to: ground:7
+  verified: false
+- id: w_gnd_rail_2
+  from: ground:7
+  to: ground:8
+  verified: false
+- id: w_gnd_rail_3
+  from: ground:8
+  to: ground:2
+  verified: false
+- id: w_gnd_rail_4
+  from: ground:2
+  to: ground:1
+  verified: false
+- id: w_gnd_rail_5
+  from: ground:1
+  to:
+  - 2049
+  - 1470
+  verified: false
+omitted:
+- what: 'Right-hand part of the CRUISE CONTROL MODULE box: right border, any further pin circles/letters to the right of pin O (x>1988), and any wires leaving the module on that side'
+  where: component cruise_control_module, x 1988-2049, y 544-687 (box continues past x=2049)
+  why: source image clipped at right edge
+- what: Continuation of connector Q-01a (dashed body at y~525/535 to the right of the S-pin chevron) and connector Q-01b (dashed body at y~696/705 from x=230) beyond the clipped edge; any further Q-01 pins to the right of O
+  where: Q-01a x 1900-2049, y 525-535; Q-01b x 229-2049, y 695-706
+  why: source image clipped at right edge
+- what: 'Connector on the P wire at (1988,1104): double chevrons on the vertical wire and a horizontal dashed body (y~1103/1111) running to the clipped edge; its printed label is off-screen so no connector id can be declared'
+  where: x 1974-2049, y 1095-1113, on wire w_p_continue
+  why: connector label cut off at right edge; only the chevrons and dashed body are visible
+- what: Right-hand part of the unnamed box at the lower right (right border and any caption, internals, pins or connections)
+  where: component right_enclosure, x 1970-2049, y 1121-1295 (box continues past x=2049)
+  why: source image clipped at right edge
+- what: Continuation of the P wire inside the unnamed right box past the clipped right edge (wire runs right along y=1276 from x=1989 to x=2049)
+  where: wire w_p_continue ends at bare coordinate [2049, 1276]
+  why: source image clipped at right edge
+- what: Continuation of the bottom ground rail past ground point 1 to and beyond the right edge
+  where: wire w_gnd_rail_5 ends at bare coordinate [2049, 1470]
+  why: source image clipped at right edge
+- what: 'IGNITION SWITCH internal contact mechanism: terminal B2 (unwired on this page), ST and IG2 stubs (unwired), the B2 and B1 contact arms with their OFF/IG1/ACC positions, the dashed mechanical linkage, and the internal junction dot where IG1 and ACC join the bottom terminal'
+  where: inside component ignition_switch, box [1374, 245, 1630, 367]
+  why: 'schema v2 has no manual multi-position switch element: `contact` internals require closes_when.coil and the ignition switch has no coil. Only the two externally wired terminals (B1, IG1) are declared as component pins; the internal terminal/position text is listed under `labels`.'
+- what: 'CRUISE CONTROL MAIN SWITCH internal mechanism: the internal wiring from the four Q-02 entry points, the two-position switch contact on the R column (filled contact dots at ~[281,1197] and ~[281,1263] with lever, drawn as a closed contact), the branch dot at ~[427,1157], the lower internal rail with dots at ~[281,1326], and the lamp symbol (circle centred ~[573,1246], r~31) connected between the Y/B branch and the B(I) column'
+  where: inside component main_switch, box [96, 1122, 651, 1358]
+  why: schema v2 internals only model contact elements closed by a coil (`contact` requires closes_when.coil); a mechanical switch has no coil and no representable contact type, and there is no element for internal wiring/lamp branch of a switch box. The four external wires end at the box-edge pins.
+- what: 'CRUISE CONTROL SWITCH internal mechanism: the two momentary contacts RESUME/ACCEL (x=1043, open circles at ~[1043,1210] and ~[1043,1268] with lever) and SET/COAST (x=1179, open circles at ~[1179,1210] and ~[1179,1268] with lever), the common bottom rail with solid dot at ~[1179,1311], and the internal lead from that dot right to the third Q-03 pin column x=1343'
+  where: inside component cruise_switch, box [811, 1122, 1389, 1357]
+  why: schema v2 internals only model contact elements closed by a coil (`contact` requires closes_when.coil); mechanical momentary switches have no coil, so the mechanism is left for a schema/symbol extension.
+- what: 'BRAKE SWITCH internal contact: two filled contact dots at ~[1645,1039] and ~[1645,1082] joined by a lever (drawn closed) between the top and bottom terminals'
+  where: inside component brake_switch, box [1620, 1016, 1670, 1100]
+  why: schema v2 `contact` internals require closes_when.coil; the brake switch is mechanically operated and has no coil.
+- what: 'Two current-flow arrows drawn beside wires: an upward-pointing arrow left of the H column wire (Y) at x~1627, y~730-777 and a downward-pointing arrow left of the O column wire (P) at x~1971, y~730-773'
+  where: beside wires w_module_h and w_module_o, y 730-777
+  why: schema v2 has no free-standing arrow annotation primitive

@@ -1,0 +1,47 @@
+schema: reference-table-1
+id: cooling-fan-connector-locations
+kind: location
+title: Cooling-fan-related connector callouts (Connector Locations 1)
+provenance:
+- pages/connector-locations-1.yaml (labels array callouts)
+- notes/connector-locations-1.md (main under-hood illustration callout list; clipping limits)
+- '[internal]/viewer/offpage_targets.yaml (cooling-fan off-page 63 notes)'
+- manual.yaml page connector-locations-1 (source page 3447; clipped illustration)
+columns:
+- key: connector
+  label: Connector / component id
+  type: text
+- key: printed_label
+  label: Printed callout text
+  type: text
+- key: page
+  label: Page id
+  type: text
+- key: notes
+  label: Notes
+  type: text
+rows:
+- connector: X-01
+  printed_label: MAIN FUSE BLOCK
+  page: connector-locations-1
+  notes: Boxed callout next to a MAIN FUSE BLOCK label on the main under-hood illustration; cooling-fan wire w3 passes X-01.
+- connector: X-02
+  printed_label: MAIN FUSE BLOCK
+  page: connector-locations-1
+  notes: Boxed callout next to a MAIN FUSE BLOCK label on the main under-hood illustration; cooling-fan wire w1 passes X-02.
+- connector: B1-02
+  printed_label: MAIN RELAY
+  page: connector-locations-1
+  notes: Callout next to MAIN RELAY on the main under-hood illustration; connector-face strip is b1-02-main-relay-e.
+- connector: X-10
+  printed_label: (F) - (E)
+  page: connector-locations-1
+  notes: Callout on the main under-hood illustration; cooling-fan wires w5 and w6 pass X-10.
+notes:
+- 'Connector Locations 1 is a clipped pictorial sheet: connectors[] is empty in its page YAML and callouts are transcribed as labels only; the exact drawing coordinates/leader targets are not represented.'
+- Only callouts with a printed connector id and a cooling-fan-circuit link are listed here.
+unresolved:
+- topic: Exact physical locations on the illustration
+  reason: The page is a clipped connector-location illustration with leader lines omitted in schema v2; the table records the printed callout text and page context only, not a measured vehicle location.
+- topic: Clipped right-edge content and circled callout legend
+  reason: notes/connector-locations-1.md records clipped right-edge drawings and numbered circles 1/2/3/6 with no visible legend; any missing callouts are not reconstructed.
